@@ -811,18 +811,31 @@
       "schedule": "",
       "trigger": "automatic_fallback",
       "startedAt": "2026-11-28T11:15:19.882932+00:00",
-      "conclusion": "started"
+      "conclusion": "success",
+      "finishedAt": "2026-11-28T11:54:49.328824+00:00",
+      "stages": {
+        "collection": "success",
+        "source_save": "success",
+        "build": "success",
+        "deployment": "success",
+        "live": "success",
+        "freshness": "success"
+      },
+      "catalogDay": "2026-11-28",
+      "savedSourceSha": "1fe0971e193517d332ae8d0174817f974ac10d3d",
+      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46138981588",
+      "attemptedCatalogDay": "2026-11-28"
     }
   },
   "latest": {
-    "runId": "46127255350",
+    "runId": "46138981588",
     "attempt": "1",
     "conclusion": "success",
-    "mode": "dates",
+    "mode": "full",
     "day": "2026-11-28",
-    "finishedAt": "2026-11-28T09:09:31.173473+00:00",
+    "finishedAt": "2026-11-28T11:54:49.328824+00:00",
     "stages": {
-      "collection": "skipped",
+      "collection": "success",
       "source_save": "success",
       "build": "success",
       "deployment": "success",
@@ -830,8 +843,8 @@
       "freshness": "success"
     },
     "catalogDay": "2026-11-28",
-    "savedSourceSha": "cb42d4038f1c5c5b437bb97ca89aeaa446889497",
-    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46127255350",
+    "savedSourceSha": "1fe0971e193517d332ae8d0174817f974ac10d3d",
+    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46138981588",
     "attemptedCatalogDay": "2026-11-28"
   },
   "completed": {
@@ -1534,6 +1547,26 @@
       "catalogDay": "2026-11-28",
       "savedSourceSha": "cb42d4038f1c5c5b437bb97ca89aeaa446889497",
       "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46127255350",
+      "attemptedCatalogDay": "2026-11-28"
+    },
+    "full:2026-11-28": {
+      "runId": "46138981588",
+      "attempt": "1",
+      "conclusion": "success",
+      "mode": "full",
+      "day": "2026-11-28",
+      "finishedAt": "2026-11-28T11:54:49.328824+00:00",
+      "stages": {
+        "collection": "success",
+        "source_save": "success",
+        "build": "success",
+        "deployment": "success",
+        "live": "success",
+        "freshness": "success"
+      },
+      "catalogDay": "2026-11-28",
+      "savedSourceSha": "1fe0971e193517d332ae8d0174817f974ac10d3d",
+      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46138981588",
       "attemptedCatalogDay": "2026-11-28"
     }
   }
