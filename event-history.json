@@ -1,6 +1,6 @@
 {
   "historyVersion": 2,
-  "updatedAt": "2026-11-28T11:40:54Z",
+  "updatedAt": "2026-11-28T23:27:06Z",
   "events": [
     {
       "archiveKey": "id:official:df86501a61bd2659126a",
@@ -44419,6 +44419,99 @@
       }
     },
     {
+      "archiveKey": "id:manual:afterlight-la-nlt-pomona-2026-11-27",
+      "firstArchivedAt": "2026-11-28T23:25:19Z",
+      "firstSeenOnCalendar": "",
+      "lastSeenOnCalendar": "",
+      "calendarPresence": "absent",
+      "removedFromCalendarAt": "",
+      "reappearedCount": 0,
+      "observedOnOrAfterEventDate": true,
+      "firstObservedOnOrAfterEventDate": "2026-11-28T02:45:46.951839+00:00",
+      "dateState": "past",
+      "observedInGitHistory": false,
+      "firstGitObservedAt": "",
+      "lastGitObservedAt": "",
+      "event": {
+        "id": "manual:afterlight-la-nlt-pomona-2026-11-27",
+        "title": "Afterlight LA: Worship Through the Arts",
+        "startDate": "2026-11-27",
+        "endDate": "2026-11-27",
+        "timezone": "America/Los_Angeles",
+        "city": "Pomona",
+        "state": "CA",
+        "postalCode": "91766",
+        "country": "US",
+        "address": "495 W 2nd St, Suite B",
+        "venue": "Jacob’s Well",
+        "startTime": "",
+        "endTime": "",
+        "doorsTime": "19:00",
+        "ticketUrl": "",
+        "officialUrl": "https://www.instagram.com/p/DfDWl8JSFGD/",
+        "price": "",
+        "firstSeen": "2026-11-28T02:45:46.951839+00:00",
+        "artists": [
+          "NLT"
+        ],
+        "headliner": "NLT",
+        "officialBill": [
+          "NLT"
+        ],
+        "confirmedMusicalBilling": [
+          "NLT"
+        ],
+        "advertisedBilling": [
+          "NLT"
+        ],
+        "publicDescription": "Afterlight LA featured Christian rap group NLT at Jacob’s Well in Pomona for Worship Through the Arts.",
+        "description": "Afterlight LA featured Christian rap group NLT at Jacob’s Well in Pomona for Worship Through the Arts.",
+        "publicNotice": "The organizer advertised doors at 7 PM.",
+        "lastVerified": "2026-11-28T23:25:19.082569+00:00",
+        "auditVerified": "2026-11-28",
+        "confidence": "high",
+        "authority": "official_organizer",
+        "status": "scheduled",
+        "eventType": "concert",
+        "musicConfirmed": true,
+        "liveCHHMusicalPerformanceConfirmed": true,
+        "lineupExplicit": true,
+        "ticketUrlVerified": false,
+        "image": "assets/events/afterlight-la-nlt-pomona-2026-11-27-original.jpg",
+        "imagePosition": "center",
+        "imageType": "event_artwork",
+        "imageOverride": true,
+        "imageSource": "Original flyer published by Afterlight LA",
+        "imageSourceUrl": "https://www.instagram.com/p/DfDWl8JSFGD/",
+        "sourceEventIds": [
+          "afterlight-la-nlt-pomona-2026-11-27",
+          "https://www.instagram.com/p/DfDWl8JSFGD/",
+          "https://www.instagram.com/p/DgOsp9oiqs0/"
+        ],
+        "sources": [
+          {
+            "name": "Afterlight LA flyer",
+            "url": "https://www.instagram.com/p/DfDWl8JSFGD/",
+            "type": "manual_verified",
+            "authority": "official_organizer",
+            "priority": 130
+          },
+          {
+            "name": "NLT performance announcement",
+            "url": "https://www.instagram.com/p/DgOsp9oiqs0/",
+            "type": "manual_verified",
+            "authority": "official_artist",
+            "priority": 125
+          }
+        ],
+        "organizer": {
+          "name": "Afterlight LA",
+          "url": "https://www.instagram.com/afterlightla/"
+        },
+        "organizerWebsite": "https://www.instagram.com/afterlightla/"
+      }
+    },
+    {
       "archiveKey": "id:manual:cj-emulous-state-youth-conference-cocoa-2026",
       "firstArchivedAt": "2026-09-14T01:12:01Z",
       "firstSeenOnCalendar": "2026-09-13T18:39:20Z",
@@ -69765,10 +69858,10 @@
     }
   ],
   "summary": {
-    "totalArchived": 842,
+    "totalArchived": 843,
     "currentlyPresent": 246,
-    "pastDated": 612,
-    "observedOnOrAfterEventDate": 459,
+    "pastDated": 613,
+    "observedOnOrAfterEventDate": 460,
     "gitSnapshotsScanned": 3928,
     "gitHistoryBackfilled": 839
   }
