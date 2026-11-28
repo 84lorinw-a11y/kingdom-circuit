@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-11-27T11:19:03Z",
-  "lastSuccessfulUpdate": "2026-11-27T11:19:03Z",
+  "lastAttempt": "2026-11-28T11:18:03Z",
+  "lastSuccessfulUpdate": "2026-11-28T11:18:03Z",
   "eventsPublished": 208,
-  "candidatesCollected": 419,
+  "candidatesCollected": 418,
   "artistsConfigured": 447,
   "artistsByPriority": {
     "priority1": 115,
@@ -16,13 +16,49 @@
   "freeTextAliasesProtected": 313,
   "artistsMatchedOnTicketmaster": 61,
   "officialEventsFound": 28,
-  "ticketmasterEventsFound": 10,
+  "ticketmasterEventsFound": 9,
   "instagramArtistsConfigured": 402,
   "instagramQueriesRun": 404,
   "instagramQueriesAttempted": 402,
-  "instagramResultsFound": 0,
+  "instagramResultsFound": 3,
   "instagramEventsFound": 0,
   "instagramCandidates": [
+    {
+      "url": "https://www.instagram.com/reel/Ddj38DYsVp_/",
+      "title": "Xeem DTC ‍♂️ ️ | Im groovin for the Lord “PvP” - Xeem - - # ...",
+      "artists": [
+        "Xeem"
+      ],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 3,
+      "reason": "live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DbZKYIhRRGP/",
+      "title": "Xeem DTC ‍♂️ ️ | Stop lying on God “Stop ... - Instagram",
+      "artists": [
+        "Xeem"
+      ],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 3,
+      "reason": "live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DIH5qx7SXOC/",
+      "title": "Xeem (Xavier) ‍♂️ ️ | MY TESTIMONY, there’s ... - Instagram",
+      "artists": [
+        "Xeem"
+      ],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 3,
+      "reason": "live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit"
+    },
     {
       "url": "https://www.instagram.com/p/DboKM3GJM4A/",
       "title": "Official EGR 2026 schedule graphic supplied to The Kingdom Circuit and manually transcribed.",
@@ -450,7 +486,7 @@
     },
     {
       "name": "Hope Fest official venue",
-      "status": "warning",
+      "status": "ok",
       "eventsFound": 0
     },
     {
@@ -475,7 +511,7 @@
     },
     {
       "name": "KJ-52 official site",
-      "status": "ok",
+      "status": "warning",
       "eventsFound": 0
     },
     {
@@ -608,7 +644,7 @@
     "Torey D'Shaun Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/14363770-torey-d%27shaun: HTTP Error 403: Forbidden",
     "Derek Minor Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/12211056-derek-minor: HTTP Error 403: Forbidden",
     "Social Club Misfits Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/13345973-social-club-misfits: HTTP Error 403: Forbidden",
-    "Hope Fest official venue: Unable to retrieve https://www.riverfrontesplanade.com/upcoming-events/hope-fest: HTTP Error 404: Not Found",
+    "KJ-52 official site: robots.txt does not allow automated retrieval",
     "Taelor Gray official site: robots.txt does not allow automated retrieval",
     "Manafest official tour: Unable to retrieve https://www.manafest.com/tour-dates: HTTP Error 404: Not Found",
     "Manafest Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/4465-manafest: HTTP Error 403: Forbidden",
@@ -626,5 +662,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-11-28T08:48:49Z"
+  "artistWebsiteMergeAt": "2026-11-28T11:40:50Z"
 }

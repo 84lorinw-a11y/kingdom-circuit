@@ -1,6 +1,6 @@
 {
   "policyVersion": 7,
-  "generatedAt": "2026-11-07T14:53:00Z",
+  "generatedAt": "2026-11-28T11:41:48Z",
   "highRiskArtists": [
     {
       "artist": "Mike Malagies",
@@ -271,6 +271,16 @@
       "ticketmasterUnmatched": true,
       "ticketmasterFailed": false,
       "reason": "No Ticketmaster match and no healthy dedicated artist calendar was recorded in the latest run."
+    },
+    {
+      "artist": "KJ-52",
+      "healthyDedicatedSources": [],
+      "failedDedicatedSources": [
+        "KJ-52 official site"
+      ],
+      "ticketmasterUnmatched": false,
+      "ticketmasterFailed": false,
+      "reason": "At least one dedicated artist source failed, but another artist calendar or Ticketmaster channel remains available."
     },
     {
       "artist": "Eshon Burgundy",

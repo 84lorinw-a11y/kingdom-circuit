@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T11:39:06Z",
+  "generatedAt": "2026-11-28T11:38:04Z",
   "artistsChecked": 447,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -24,9 +24,9 @@
   },
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 447,
-    "blocked_by_robots": 452,
-    "no_events": 619,
-    "failed": 10
+    "blocked_by_robots": 454,
+    "no_events": 618,
+    "failed": 9
   },
   "newEvents": [],
   "sourceResults": [
@@ -4893,14 +4893,14 @@
       "artist": "KJ-52",
       "source": "official website",
       "url": "https://www.kj52.com",
-      "status": "no_events",
+      "status": "blocked_by_robots",
       "eventsFound": 0
     },
     {
       "artist": "KJ-52",
       "source": "official profile",
       "url": "https://www.kj52.com/",
-      "status": "no_events",
+      "status": "blocked_by_robots",
       "eventsFound": 0
     },
     {
@@ -8227,9 +8227,8 @@
       "artist": "Lady Cam",
       "source": "official website",
       "url": "http://www.iloveladycam.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve http://www.iloveladycam.com/: HTTP Error 429: Too Many Requests"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Lady Cam",
