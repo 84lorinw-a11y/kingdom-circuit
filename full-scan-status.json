@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:39:31Z",
+  "generatedAt": "2026-11-30T11:41:14Z",
   "artistsChecked": 447,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 447,
     "resolved": 266,
-    "rawUpcomingUSRows": 54,
+    "rawUpcomingUSRows": 52,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 55,
-    "newEventsPublished": 14,
+    "rawUpcomingRows": 53,
+    "newEventsPublished": 13,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -24,9 +24,9 @@
   },
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 447,
-    "blocked_by_robots": 454,
-    "no_events": 617,
-    "failed": 10
+    "blocked_by_robots": 452,
+    "no_events": 618,
+    "failed": 11
   },
   "newEvents": [],
   "sourceResults": [
@@ -3477,8 +3477,9 @@
       "artist": "BigBreeze",
       "source": "official website",
       "url": "https://mokbpresents.com/artist/bigbreeze/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://mokbpresents.com/artist/bigbreeze/: HTTP Error 500: Internal Server Error"
     },
     {
       "artist": "BigBreeze",
@@ -4893,14 +4894,14 @@
       "artist": "KJ-52",
       "source": "official website",
       "url": "https://www.kj52.com",
-      "status": "blocked_by_robots",
+      "status": "no_events",
       "eventsFound": 0
     },
     {
       "artist": "KJ-52",
       "source": "official profile",
       "url": "https://www.kj52.com/",
-      "status": "blocked_by_robots",
+      "status": "no_events",
       "eventsFound": 0
     },
     {
