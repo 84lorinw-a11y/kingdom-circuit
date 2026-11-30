@@ -461,7 +461,91 @@ const ARTIST_ROSTER_ORDER = [
   "Mynista",
   "Plain James",
   "Marqus Anthony",
-  "J68"
+  "J68",
+  "Lyrical Levite",
+  "BIG FIL",
+  "WXLF",
+  "IAMBARABBAS",
+  "King James Version",
+  "just stevie",
+  "Isaiah Flames",
+  "Damac",
+  "LnT",
+  "Lowkey Christian Rapper",
+  "Anewmefr",
+  "Jah Heer",
+  "Da Representa",
+  "King Chav",
+  "King Kami",
+  "iNTELLECT",
+  "ILISH",
+  "E BELL",
+  "Lu Bennett",
+  "2Timothy",
+  "JM3",
+  "Hi-Lite Real",
+  "Habibi Matt",
+  "Justin Martyr",
+  "K. Cartel",
+  "SAINT RJ",
+  "Crash Muzic",
+  "NoaJ",
+  "Yasherr",
+  "A-Dub White",
+  "Christ Saved JV",
+  "YungSoloman",
+  "Zae Ortiz",
+  "J.Fieldz",
+  "Lil Raskull",
+  "Dedge P",
+  "Cadence",
+  "Joshua Kriese",
+  "Zono",
+  "Malachi Divine",
+  "JustMic",
+  "Sincere Truth",
+  "peace2irin",
+  "TruthWon",
+  "Blayne",
+  "Profound Artist",
+  "RaJan Monroe",
+  "Reborn tha Rebizzle",
+  "YoshuaTheMessenger",
+  "MVRCO",
+  "FEARLESS4REAL",
+  "Issa Rebel",
+  "33EDD",
+  "Mendo",
+  "The Minista",
+  "Jefedapreacher",
+  "Sean Campbell",
+  "Juel Anthony",
+  "Prince Petey",
+  "JoDavSco",
+  "Hope Deala",
+  "Foreword Nation",
+  "Dame Minor",
+  "Ambassador Ox",
+  "Ray2k",
+  "Jerrell Golden",
+  "Kingdom Key",
+  "LIKTHEARTIST",
+  "GODBL3SS",
+  "Holy YDFC",
+  "WARD",
+  "Proclaim",
+  "Anomilli",
+  "eCsiLe",
+  "G.G.G.",
+  "Tiburon Tha Rapper",
+  "Byron Tobias",
+  "Teibo",
+  "Crusif",
+  "Oryan Latin",
+  "JusJames",
+  "D.I.D.A.C.T.I.C.",
+  "JDaven",
+  ".Fable."
 ];
 const VERIFIED_ARTIST_REGISTRY = {
   "808 beezy": {
@@ -6969,6 +7053,1159 @@ const VERIFIED_ARTIST_REGISTRY = {
     "imagePosition": "50% 25%",
     "state": "TX",
     "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "lyrical levite": {
+    "aliases": [
+      "Lyrical Levite"
+    ],
+    "website": "https://linktr.ee/Lyrical_Levite",
+    "instagramProfile": "https://www.instagram.com/reallevite/",
+    "spotifyProfile": "https://open.spotify.com/artist/3Y9TVe9CzUf8ZYyo2jrGfg",
+    "youtubeProfile": "https://www.youtube.com/@reallevite",
+    "officialImageSource": "https://www.instagram.com/reallevite/",
+    "imageUrl": "assets/artists/lyrical-levite-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "big fil": {
+    "aliases": [
+      "BIG FIL",
+      "Big Phil"
+    ],
+    "website": "https://linktr.ee/bigfil904",
+    "instagramProfile": "https://www.instagram.com/bigfil904/",
+    "spotifyProfile": "https://open.spotify.com/artist/3Z9WkQI6AWxDCHBFeA9FDF",
+    "youtubeProfile": "https://www.youtube.com/channel/UCtgaP3QWD1J_3jsXgXjMOzQ",
+    "officialImageSource": "https://www.instagram.com/bigfil904/",
+    "imageUrl": "assets/artists/big-fil-official-profile-nov30.jpg",
+    "imagePosition": "52% 23%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "wxlf": {
+    "aliases": [
+      "WXLF"
+    ],
+    "website": "https://linktr.ee/iamwxlf",
+    "instagramProfile": "https://www.instagram.com/iamwxlf/",
+    "spotifyProfile": "https://open.spotify.com/artist/7qznACJ6acDAbx0LV39BrM",
+    "youtubeProfile": "https://www.youtube.com/c/WXLFUNDF",
+    "officialImageSource": "https://www.instagram.com/iamwxlf/",
+    "imageUrl": "assets/artists/wxlf-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "iambarabbas": {
+    "aliases": [
+      "IAMBARABBAS"
+    ],
+    "website": "https://links.dimensions.fm/IAMBARABBAS",
+    "instagramProfile": "https://www.instagram.com/_iambarabbas/",
+    "spotifyProfile": "https://open.spotify.com/artist/4ccNqx9lakDugmQkY61ZV0",
+    "youtubeProfile": "https://www.youtube.com/@iambarabbas7",
+    "officialImageSource": "https://www.instagram.com/_iambarabbas/",
+    "imageUrl": "assets/artists/iambarabbas-official-profile-nov30.jpg",
+    "imagePosition": "52% 31%",
+    "sourceRegistryVerified": true
+  },
+  "king james version": {
+    "aliases": [
+      "King James Version",
+      "King James"
+    ],
+    "website": "https://linktr.ee/kingjamesversi0n",
+    "instagramProfile": "https://www.instagram.com/kingjamesversi0n/",
+    "spotifyProfile": "https://open.spotify.com/artist/4C8dOSecawb6M8V22vBsMW",
+    "youtubeProfile": "https://www.youtube.com/channel/UCZhN1-HjrKzHt_2MiH60GJA",
+    "officialImageSource": "https://www.instagram.com/kingjamesversi0n/",
+    "imageUrl": "assets/artists/king-james-version-official-profile-nov30.jpg",
+    "imagePosition": "51% 34%",
+    "sourceRegistryVerified": true
+  },
+  "just stevie": {
+    "aliases": [
+      "just stevie"
+    ],
+    "website": "https://linktr.ee/juststevieofficial",
+    "instagramProfile": "https://www.instagram.com/juststevieofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/4uZKt4YpMiNqdnAQJttNO2",
+    "youtubeProfile": "https://www.youtube.com/channel/UCh8Jci7zdn03IGIveRn8OzQ",
+    "officialImageSource": "https://www.instagram.com/juststevieofficial/",
+    "imageUrl": "assets/artists/just-stevie-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "isaiah flames": {
+    "aliases": [
+      "Isaiah Flames"
+    ],
+    "website": "https://solo.to/isaiahflames",
+    "instagramProfile": "https://www.instagram.com/isaiahflames/",
+    "spotifyProfile": "https://open.spotify.com/artist/3tD1ogFDTnbb6c1XefyW6b",
+    "youtubeProfile": "https://www.youtube.com/channel/UCd0oQXXYUjufcNw4-4vRCKw",
+    "officialImageSource": "https://www.instagram.com/isaiahflames/",
+    "imageUrl": "assets/artists/isaiah-flames-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "damac": {
+    "aliases": [
+      "Damac"
+    ],
+    "website": "https://iamdamac.com/",
+    "instagramProfile": "https://www.instagram.com/damacmuzik/",
+    "spotifyProfile": "https://open.spotify.com/artist/2Yo1GTUILi8K6UKntxEgRT",
+    "youtubeProfile": "https://www.youtube.com/channel/UC31412hq0snycraFDT0cgKg",
+    "officialImageSource": "https://www.instagram.com/damacmuzik/",
+    "imageUrl": "assets/artists/damac-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "lnt": {
+    "aliases": [
+      "LnT",
+      "LNT"
+    ],
+    "website": "https://linktr.ee/lnt_",
+    "instagramProfile": "https://www.instagram.com/iam.lnt/",
+    "spotifyProfile": "https://open.spotify.com/artist/2PVlFoSBz6dQAy4HB5rc3C",
+    "youtubeProfile": "https://www.youtube.com/@LnT_LnT",
+    "officialImageSource": "https://www.instagram.com/iam.lnt/",
+    "imageUrl": "assets/artists/lnt-official-profile-nov30.png",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "lowkey christian rapper": {
+    "aliases": [
+      "Lowkey Christian Rapper"
+    ],
+    "website": "https://linktr.ee/lowkeychristianrapper",
+    "instagramProfile": "https://www.instagram.com/lowkey_christian_rapper/",
+    "spotifyProfile": "https://open.spotify.com/artist/0iW0ofqmex59hlKSDJyuja",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGKj8TgbAGAFmR2jM9_eEBg",
+    "officialImageSource": "https://www.instagram.com/lowkey_christian_rapper/",
+    "imageUrl": "assets/artists/lowkey-christian-rapper-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "anewmefr": {
+    "aliases": [
+      "Anewmefr"
+    ],
+    "website": "https://linktr.ee/anewmefr",
+    "instagramProfile": "https://www.instagram.com/anewmefr/",
+    "spotifyProfile": "https://open.spotify.com/artist/3p61lmfWMj8mLmq2FhAs0N",
+    "youtubeProfile": "https://www.youtube.com/channel/UCJIlyCK_d3uyiSiDVMjN_Wg",
+    "officialImageSource": "https://www.instagram.com/anewmefr/",
+    "imageUrl": "assets/artists/anewmefr-official-profile-nov30.jpg",
+    "imagePosition": "52% 34%",
+    "sourceRegistryVerified": true
+  },
+  "jah heer": {
+    "aliases": [
+      "Jah Heer"
+    ],
+    "website": "https://linktr.ee/jahheermusic",
+    "instagramProfile": "https://www.instagram.com/jahheerx/",
+    "spotifyProfile": "https://open.spotify.com/artist/7t7c2HsZbePsrHjo7uZhmg",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGlHaGtNYRI0BaMwF6_abig",
+    "officialImageSource": "https://www.instagram.com/jahheerx/",
+    "imageUrl": "assets/artists/jah-heer-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "da representa": {
+    "aliases": [
+      "Da Representa"
+    ],
+    "website": "https://linktr.ee/da_representa210",
+    "instagramProfile": "https://www.instagram.com/da_representa210/",
+    "spotifyProfile": "https://open.spotify.com/artist/4z36b3W9ZTOErWKuZiewc6",
+    "youtubeProfile": "https://www.youtube.com/@darepresenta8359",
+    "officialImageSource": "https://www.instagram.com/da_representa210/",
+    "imageUrl": "assets/artists/da-representa-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "king chav": {
+    "aliases": [
+      "King Chav"
+    ],
+    "website": "https://www.instagram.com/iamkingchav/",
+    "instagramProfile": "https://www.instagram.com/iamkingchav/",
+    "spotifyProfile": "https://open.spotify.com/artist/1e5ZIHiMERAHN9fsK3sdGt",
+    "youtubeProfile": "https://www.youtube.com/channel/UCYblyoMAFMIIKVky6uUHYDA",
+    "officialImageSource": "https://www.instagram.com/iamkingchav/",
+    "imageUrl": "assets/artists/king-chav-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "king kami": {
+    "aliases": [
+      "King Kami"
+    ],
+    "website": "https://linktr.ee/Kingkamibrand",
+    "instagramProfile": "https://www.instagram.com/kingkami.official/",
+    "spotifyProfile": "https://open.spotify.com/artist/21wYAV0oXUhRUvSTUdDGW9",
+    "youtubeProfile": "https://www.youtube.com/channel/UC1ExZzNszQkyz69cEcvsfzw",
+    "officialImageSource": "https://www.instagram.com/kingkami.official/",
+    "imageUrl": "assets/artists/king-kami-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "NC",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "intellect": {
+    "aliases": [
+      "iNTELLECT"
+    ],
+    "website": "https://linktr.ee/intellect_419",
+    "instagramProfile": "https://www.instagram.com/intellect_419/",
+    "spotifyProfile": "https://open.spotify.com/artist/0QHayCOHLgGE7vWBHXwCYl",
+    "youtubeProfile": "https://www.youtube.com/channel/UCe5ua6T_zi88b2AlshQcMnw",
+    "officialImageSource": "https://www.instagram.com/intellect_419/",
+    "imageUrl": "assets/artists/intellect-official-profile-nov30.jpg",
+    "imagePosition": "55% 34%",
+    "state": "OH",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "ilish": {
+    "aliases": [
+      "ILISH"
+    ],
+    "website": "https://temple.groover.co/ilish",
+    "instagramProfile": "https://www.instagram.com/ilishmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/0k9MEyUMyo7Tx0F1C1cnCi",
+    "youtubeProfile": "https://www.youtube.com/channel/UCBVZOFSVLzZZ0UhsEf_tL2A",
+    "officialImageSource": "https://www.instagram.com/ilishmusic/",
+    "imageUrl": "assets/artists/ilish-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "e bell": {
+    "aliases": [
+      "E BELL"
+    ],
+    "website": "https://linktr.ee/ebellsound",
+    "instagramProfile": "https://www.instagram.com/realebell/",
+    "spotifyProfile": "https://open.spotify.com/artist/58Ia3x7gbkNZcsBYwjAopg",
+    "youtubeProfile": "https://www.youtube.com/channel/UCjNkSFUypIH-UkUv4qld50g",
+    "officialImageSource": "https://www.instagram.com/realebell/",
+    "imageUrl": "assets/artists/e-bell-official-profile-nov30.jpg",
+    "imagePosition": "50% 34%",
+    "sourceRegistryVerified": true
+  },
+  "lu bennett": {
+    "aliases": [
+      "Lu Bennett"
+    ],
+    "website": "https://linktr.ee/realbagministries",
+    "instagramProfile": "https://www.instagram.com/lubennettofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/6u46KDA8iBu0djrx4Py06D",
+    "youtubeProfile": "https://www.youtube.com/channel/UCo0sZOs7kKpqu0Jg2uYpEWQ",
+    "officialImageSource": "https://www.instagram.com/lubennettofficial/",
+    "imageUrl": "assets/artists/lu-bennett-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "NC",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "2timothy": {
+    "aliases": [
+      "2Timothy"
+    ],
+    "website": "https://linktr.ee/2timothymusic",
+    "instagramProfile": "https://www.instagram.com/2timothymusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/29mV0acTuQF9Uq7Xz3cyCT",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGrqn7HOWEcEuVPHXFiqUWw",
+    "officialImageSource": "https://www.instagram.com/2timothymusic/",
+    "imageUrl": "assets/artists/2timothy-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "jm3": {
+    "aliases": [
+      "JM3"
+    ],
+    "website": "https://www.instagram.com/jm3fromthep/",
+    "instagramProfile": "https://www.instagram.com/jm3fromthep/",
+    "spotifyProfile": "https://open.spotify.com/artist/3ECkDrnMbXt17Qy0vo2n5u",
+    "youtubeProfile": "https://www.youtube.com/@jm3fromthep",
+    "officialImageSource": "https://www.instagram.com/jm3fromthep/",
+    "imageUrl": "assets/artists/jm3-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "hi-lite real": {
+    "aliases": [
+      "Hi-Lite Real"
+    ],
+    "website": "https://linktr.ee/hilitereal",
+    "instagramProfile": "https://www.instagram.com/hilitelife/",
+    "spotifyProfile": "https://open.spotify.com/artist/6vPumfxgVt9IdhyXptKZut",
+    "youtubeProfile": "https://www.youtube.com/c/HiLiteReal",
+    "officialImageSource": "https://www.instagram.com/hilitelife/",
+    "imageUrl": "assets/artists/hi-lite-real-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "GA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "habibi matt": {
+    "aliases": [
+      "Habibi Matt"
+    ],
+    "website": "https://dot.cards/habibimatt",
+    "instagramProfile": "https://www.instagram.com/habibimattmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1OhjmZIrRukqn2Cs4IgFHw",
+    "youtubeProfile": "https://www.youtube.com/@HabibiMattMusic",
+    "officialImageSource": "https://www.instagram.com/habibimattmusic/",
+    "imageUrl": "assets/artists/habibi-matt-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "justin martyr": {
+    "aliases": [
+      "Justin Martyr"
+    ],
+    "website": "https://justinmartyr305.com/",
+    "instagramProfile": "https://www.instagram.com/justinmartyr305/",
+    "spotifyProfile": "https://open.spotify.com/artist/3yZW8nZcCL3kVKxSIhePnN",
+    "youtubeProfile": "https://www.youtube.com/@JustinMartyr305",
+    "officialImageSource": "https://www.instagram.com/justinmartyr305/",
+    "imageUrl": "assets/artists/justin-martyr-official-profile-nov30.jpg",
+    "imagePosition": "52% 50%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "k. cartel": {
+    "aliases": [
+      "K. Cartel"
+    ],
+    "website": "https://linktr.ee/k.cartel94",
+    "instagramProfile": "https://www.instagram.com/k.cartel94/",
+    "spotifyProfile": "https://open.spotify.com/artist/7EzKSVPrDUczW9HUFSZ2O9",
+    "youtubeProfile": "https://www.youtube.com/channel/UCISWewVosamUanyCBv-6IWQ",
+    "officialImageSource": "https://www.instagram.com/k.cartel94/",
+    "imageUrl": "assets/artists/k-cartel-official-profile-nov30.jpg",
+    "imagePosition": "48% 32%",
+    "sourceRegistryVerified": true
+  },
+  "saint rj": {
+    "aliases": [
+      "SAINT RJ"
+    ],
+    "website": "https://linktr.ee/saintrjofficial",
+    "instagramProfile": "https://www.instagram.com/saintrjofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/0J6IrUfdXgS0wLFbdl4FHL",
+    "youtubeProfile": "https://www.youtube.com/@saintrjofficial",
+    "officialImageSource": "https://www.instagram.com/saintrjofficial/",
+    "imageUrl": "assets/artists/saint-rj-official-profile-nov30.jpg",
+    "imagePosition": "50% 28%",
+    "sourceRegistryVerified": true
+  },
+  "crash muzic": {
+    "aliases": [
+      "Crash Muzic"
+    ],
+    "website": "https://dot.cards/crashmuzic",
+    "instagramProfile": "https://www.instagram.com/imakecrashmuzic/",
+    "spotifyProfile": "https://open.spotify.com/artist/48IiDIE9tG5dCcQeMCGciR",
+    "youtubeProfile": "https://www.youtube.com/channel/UCZo4yklYU-0Um7XFYMP0QTQ",
+    "officialImageSource": "https://www.instagram.com/imakecrashmuzic/",
+    "imageUrl": "assets/artists/crash-muzic-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "noaj": {
+    "aliases": [
+      "NoaJ"
+    ],
+    "website": "https://linktr.ee/noaj222",
+    "instagramProfile": "https://www.instagram.com/noajbytheway/",
+    "spotifyProfile": "https://open.spotify.com/artist/1KH02CaqmWORQo8MX5Oe72",
+    "youtubeProfile": "https://www.youtube.com/@NoaJ-ontheTrack",
+    "officialImageSource": "https://www.instagram.com/noajbytheway/",
+    "imageUrl": "assets/artists/noaj-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "yasherr": {
+    "aliases": [
+      "Yasherr"
+    ],
+    "website": "https://www.instagram.com/yasherr_music_zw/",
+    "instagramProfile": "https://www.instagram.com/yasherr_music_zw/",
+    "spotifyProfile": "https://open.spotify.com/artist/33vROnT1py2qjJtm1x9F7b",
+    "youtubeProfile": "https://www.youtube.com/channel/UC-iIRlclsjmXwxw8LG4VwaA",
+    "officialImageSource": "https://www.instagram.com/yasherr_music_zw/",
+    "imageUrl": "assets/artists/yasherr-official-profile-nov30.jpg",
+    "imagePosition": "50% 28%",
+    "sourceRegistryVerified": true
+  },
+  "a-dub white": {
+    "aliases": [
+      "A-Dub White"
+    ],
+    "website": "https://linktr.ee/adubsmusic",
+    "instagramProfile": "https://www.instagram.com/adubsmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/0fIrICgUetNRbRQxq3yxyZ",
+    "youtubeProfile": "https://www.youtube.com/adubsmusic1",
+    "officialImageSource": "https://www.instagram.com/adubsmusic/",
+    "imageUrl": "assets/artists/a-dub-white-official-profile-nov30.jpg",
+    "imagePosition": "50% 32%",
+    "sourceRegistryVerified": true
+  },
+  "christ saved jv": {
+    "aliases": [
+      "Christ Saved JV",
+      "JV"
+    ],
+    "website": "https://linktr.ee/ChristSavedJV",
+    "instagramProfile": "https://www.instagram.com/christsavedjv/",
+    "spotifyProfile": "https://open.spotify.com/artist/0FkvFScOjWj4cIdFAyvXit",
+    "youtubeProfile": "https://www.youtube.com/@ChristSavedJV",
+    "officialImageSource": "https://www.instagram.com/christsavedjv/",
+    "imageUrl": "assets/artists/christ-saved-jv-official-profile-nov30.jpg",
+    "imagePosition": "48% 33%",
+    "sourceRegistryVerified": true
+  },
+  "yungsoloman": {
+    "aliases": [
+      "YungSoloman"
+    ],
+    "website": "https://linktr.ee/yungsolomanmusic",
+    "instagramProfile": "https://www.instagram.com/officialyungsoloman/",
+    "spotifyProfile": "https://open.spotify.com/artist/2xKh5GgCyU69iqv8jJbvai",
+    "youtubeProfile": "https://www.youtube.com/@yungsoloman",
+    "officialImageSource": "https://www.instagram.com/officialyungsoloman/",
+    "imageUrl": "assets/artists/yungsoloman-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "zae ortiz": {
+    "aliases": [
+      "Zae Ortiz"
+    ],
+    "website": "https://www.instagram.com/zaeortiz/",
+    "instagramProfile": "https://www.instagram.com/zaeortiz/",
+    "spotifyProfile": "https://open.spotify.com/artist/1SdnwUpeirigAeSNZHrgk2",
+    "youtubeProfile": "https://www.youtube.com/channel/UC-rruayUa5etdVGEB3H3H6w",
+    "officialImageSource": "https://www.instagram.com/zaeortiz/",
+    "imageUrl": "assets/artists/zae-ortiz-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "j.fieldz": {
+    "aliases": [
+      "J.Fieldz"
+    ],
+    "website": "https://j-fieldz-godreal.merlin.site/",
+    "instagramProfile": "https://www.instagram.com/j.fieldz_godreal/",
+    "spotifyProfile": "https://open.spotify.com/artist/6xFT0oh4WNBe6ZGPXBNKIn",
+    "youtubeProfile": "https://www.youtube.com/channel/UCg2whTRtfgnhN2hQrF4d_iw",
+    "officialImageSource": "https://www.instagram.com/j.fieldz_godreal/",
+    "imageUrl": "assets/artists/j-fieldz-official-profile-nov30.webp",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "lil raskull": {
+    "aliases": [
+      "Lil Raskull"
+    ],
+    "website": "https://www.instagram.com/lilraskull/",
+    "instagramProfile": "https://www.instagram.com/lilraskull/",
+    "spotifyProfile": "https://open.spotify.com/artist/6KFJVusHfTxj8S9YNwcVFh",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGhTktCWsoJIOOQ8Q5byywQ",
+    "officialImageSource": "https://www.instagram.com/lilraskull/",
+    "imageUrl": "assets/artists/lil-raskull-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "dedge p": {
+    "aliases": [
+      "Dedge P"
+    ],
+    "website": "https://linktr.ee/dedgep",
+    "instagramProfile": "https://www.instagram.com/dedgep/",
+    "spotifyProfile": "https://open.spotify.com/artist/2F9mrgpHWPED2jbZUyrxsl",
+    "youtubeProfile": "https://www.youtube.com/DedgeP",
+    "officialImageSource": "https://www.instagram.com/dedgep/",
+    "imageUrl": "assets/artists/dedge-p-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "cadence": {
+    "aliases": [
+      "Cadence"
+    ],
+    "website": "https://linktr.ee/Cadencethewitness",
+    "instagramProfile": "https://www.instagram.com/cadencethewitness/",
+    "spotifyProfile": "https://open.spotify.com/artist/4U0DbdtB3OEmfTVmt7hCy5",
+    "youtubeProfile": "https://www.youtube.com/@cadencethewitness",
+    "officialImageSource": "https://www.instagram.com/cadencethewitness/",
+    "imageUrl": "assets/artists/cadence-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "joshua kriese": {
+    "aliases": [
+      "Joshua Kriese"
+    ],
+    "website": "https://linktr.ee/joshuakriese",
+    "instagramProfile": "https://www.instagram.com/joshuakriesemusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1LKRJxvsasCK6HSAFUUAXP",
+    "youtubeProfile": "https://www.youtube.com/@joshuakriese4604",
+    "officialImageSource": "https://www.instagram.com/joshuakriesemusic/",
+    "imageUrl": "assets/artists/joshua-kriese-official-profile-nov30.jpg",
+    "imagePosition": "26% 38%",
+    "sourceRegistryVerified": true
+  },
+  "zono": {
+    "aliases": [
+      "Zono"
+    ],
+    "website": "https://linktr.ee/zono_",
+    "instagramProfile": "https://www.instagram.com/whereszono/",
+    "spotifyProfile": "https://open.spotify.com/artist/3ISkgA3f7UOgAHdheH0jjp",
+    "youtubeProfile": "https://www.youtube.com/@whereszono",
+    "officialImageSource": "https://www.instagram.com/whereszono/",
+    "imageUrl": "assets/artists/zono-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "malachi divine": {
+    "aliases": [
+      "Malachi Divine"
+    ],
+    "website": "https://linktr.ee/malachi.divine",
+    "instagramProfile": "https://www.instagram.com/malachi.divine/",
+    "spotifyProfile": "https://open.spotify.com/artist/1cKNjFhBc9tOQq5yypJ3H8",
+    "youtubeProfile": "https://www.youtube.com/channel/UClV7WKTa0YeI0gZalFTWU6g",
+    "officialImageSource": "https://www.instagram.com/malachi.divine/",
+    "imageUrl": "assets/artists/malachi-divine-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "justmic": {
+    "aliases": [
+      "JustMic"
+    ],
+    "website": "https://linktr.ee/justmic",
+    "instagramProfile": "https://www.instagram.com/justmic216/",
+    "spotifyProfile": "https://open.spotify.com/artist/7LDCp9kNRVBADjpfj5AKXV",
+    "youtubeProfile": "https://www.youtube.com/@JustMic216",
+    "officialImageSource": "https://www.instagram.com/justmic216/",
+    "imageUrl": "assets/artists/justmic-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "OH",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "sincere truth": {
+    "aliases": [
+      "Sincere Truth"
+    ],
+    "website": "https://linktr.ee/SincereTruth",
+    "instagramProfile": "https://www.instagram.com/sinceretruthofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/69BpVvDzUlOuFsYeij2hcw",
+    "youtubeProfile": "https://www.youtube.com/channel/UCpCD-FXoZX-GXEztgV7hWWQ",
+    "officialImageSource": "https://www.instagram.com/sinceretruthofficial/",
+    "imageUrl": "assets/artists/sincere-truth-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "peace2irin": {
+    "aliases": [
+      "peace2irin"
+    ],
+    "website": "https://linktr.ee/peace2irin",
+    "instagramProfile": "https://www.instagram.com/peace2irin/",
+    "spotifyProfile": "https://open.spotify.com/artist/6ymTy9o52mY8r7J3udg1bI",
+    "youtubeProfile": "https://www.youtube.com/@peace2irin",
+    "officialImageSource": "https://www.instagram.com/peace2irin/",
+    "imageUrl": "assets/artists/peace2irin-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "truthwon": {
+    "aliases": [
+      "TruthWon"
+    ],
+    "website": "https://truthwonmusic.com/",
+    "instagramProfile": "https://www.instagram.com/truthwonmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/6Cii0IUiNPcqCzG9jqKi45",
+    "youtubeProfile": "https://www.youtube.com/channel/UC3u6IDOteHggdnXK9xO5PxA",
+    "officialImageSource": "https://www.instagram.com/truthwonmusic/",
+    "imageUrl": "assets/artists/truthwon-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "blayne": {
+    "aliases": [
+      "Blayne"
+    ],
+    "website": "https://movetheword.com/",
+    "instagramProfile": "https://www.instagram.com/blaynemovetheword/",
+    "spotifyProfile": "https://open.spotify.com/artist/6CSidgbYAG32NRxvkc2IUE",
+    "youtubeProfile": "https://www.youtube.com/@blaynemovetheword",
+    "officialImageSource": "https://www.instagram.com/blaynemovetheword/",
+    "imageUrl": "assets/artists/blayne-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "profound artist": {
+    "aliases": [
+      "Profound Artist"
+    ],
+    "website": "https://linktr.ee/profoundartist",
+    "instagramProfile": "https://www.instagram.com/profoundartist/",
+    "spotifyProfile": "https://open.spotify.com/artist/77E86szHcviDnptD7VFk15",
+    "youtubeProfile": "https://www.youtube.com/channel/UCJ1vHlyWoJv5sdzgbyf0l5Q",
+    "officialImageSource": "https://www.instagram.com/profoundartist/",
+    "imageUrl": "assets/artists/profound-artist-official-profile-nov30.jpg",
+    "imagePosition": "50% 36%",
+    "sourceRegistryVerified": true
+  },
+  "rajan monroe": {
+    "aliases": [
+      "RaJan Monroe"
+    ],
+    "website": "https://www.rajanmonroe.com/",
+    "instagramProfile": "https://www.instagram.com/rajanmonroe/",
+    "spotifyProfile": "https://open.spotify.com/artist/0oF0QUoqa0NGRgXTNtFtkT",
+    "youtubeProfile": "https://www.youtube.com/@rajanmonroe",
+    "officialImageSource": "https://www.instagram.com/rajanmonroe/",
+    "imageUrl": "assets/artists/rajan-monroe-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "TX",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "reborn tha rebizzle": {
+    "aliases": [
+      "Reborn tha Rebizzle"
+    ],
+    "website": "https://reborntharebizzle.com/",
+    "instagramProfile": "https://www.instagram.com/reborntharebizzle/",
+    "spotifyProfile": "https://open.spotify.com/artist/74r0Wk6h3tijwBaePkiHtc",
+    "youtubeProfile": "https://www.youtube.com/@reborntharebizzle",
+    "officialImageSource": "https://www.instagram.com/reborntharebizzle/",
+    "imageUrl": "assets/artists/reborn-tha-rebizzle-official-profile-nov30.jpg",
+    "imagePosition": "50% 24%",
+    "state": "CT",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "yoshuathemessenger": {
+    "aliases": [
+      "YoshuaTheMessenger"
+    ],
+    "website": "https://linktr.ee/thebestmessenger",
+    "instagramProfile": "https://www.instagram.com/yoshuathemesngr/",
+    "spotifyProfile": "https://open.spotify.com/artist/77K2MrAJV9HbLqhcr575xz",
+    "youtubeProfile": "https://www.youtube.com/@yoshuathemesngr",
+    "officialImageSource": "https://www.instagram.com/yoshuathemesngr/",
+    "imageUrl": "assets/artists/yoshuathemessenger-official-profile-nov30.jpg",
+    "imagePosition": "52% 18%",
+    "sourceRegistryVerified": true
+  },
+  "mvrco": {
+    "aliases": [
+      "MVRCO"
+    ],
+    "website": "https://linktr.ee/whoismvrco",
+    "instagramProfile": "https://www.instagram.com/whoismvrco/",
+    "spotifyProfile": "https://open.spotify.com/artist/6w2hGCpCugtppYFoMKKNo1",
+    "youtubeProfile": "https://www.youtube.com/@whoismvrco",
+    "officialImageSource": "https://www.instagram.com/whoismvrco/",
+    "imageUrl": "assets/artists/mvrco-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "fearless4real": {
+    "aliases": [
+      "FEARLESS4REAL"
+    ],
+    "website": "https://www.instagram.com/yaboyfearless/",
+    "instagramProfile": "https://www.instagram.com/yaboyfearless/",
+    "spotifyProfile": "https://open.spotify.com/artist/1gRU10OI7HauiKm6voTOiD",
+    "youtubeProfile": "https://www.youtube.com/channel/UC17tWRMLprhxeqK7SP49VQw",
+    "officialImageSource": "https://www.instagram.com/yaboyfearless/",
+    "imageUrl": "assets/artists/fearless4real-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "issa rebel": {
+    "aliases": [
+      "Issa Rebel"
+    ],
+    "website": "https://hyperfollow.com/issarebel",
+    "instagramProfile": "https://www.instagram.com/issa.rebel/",
+    "spotifyProfile": "https://open.spotify.com/artist/5uR1RUC8KGcbblIj8CAmy5",
+    "youtubeProfile": "https://www.youtube.com/channel/UCd8z6g9GnsDmkszZuz5gicA",
+    "officialImageSource": "https://www.instagram.com/issa.rebel/",
+    "imageUrl": "assets/artists/issa-rebel-official-profile-nov30.jpg",
+    "imagePosition": "48% 27%",
+    "sourceRegistryVerified": true
+  },
+  "33edd": {
+    "aliases": [
+      "33EDD"
+    ],
+    "website": "https://linktr.ee/33EDD",
+    "instagramProfile": "https://www.instagram.com/itsmister33/",
+    "spotifyProfile": "https://open.spotify.com/artist/4GwMYa8dxwXAaQ3c59dIKU",
+    "youtubeProfile": "https://www.youtube.com/@33-EDD",
+    "officialImageSource": "https://www.instagram.com/itsmister33/",
+    "imageUrl": "assets/artists/33edd-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "mendo": {
+    "aliases": [
+      "Mendo"
+    ],
+    "website": "https://www.instagram.com/i.am.mendo/",
+    "instagramProfile": "https://www.instagram.com/i.am.mendo/",
+    "spotifyProfile": "https://open.spotify.com/artist/5L5927NeroO4rvmaCMt6cd",
+    "youtubeProfile": "https://www.youtube.com/channel/UCEkgPrLpCzkYWB_SrYp7IZA",
+    "officialImageSource": "https://www.instagram.com/i.am.mendo/",
+    "imageUrl": "assets/artists/mendo-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "the minista": {
+    "aliases": [
+      "The Minista"
+    ],
+    "website": "https://www.therealminista.com/music",
+    "instagramProfile": "https://www.instagram.com/toddminista/",
+    "spotifyProfile": "https://open.spotify.com/artist/2KKVLIpiTPIBtvAyH3mBLm",
+    "youtubeProfile": "https://www.youtube.com/@theministaatl",
+    "officialImageSource": "https://www.instagram.com/toddminista/",
+    "imageUrl": "assets/artists/the-minista-official-profile-nov30.png",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "jefedapreacher": {
+    "aliases": [
+      "Jefedapreacher"
+    ],
+    "website": "https://linktr.ee/AyeJeff",
+    "instagramProfile": "https://www.instagram.com/jefedapreacher/",
+    "spotifyProfile": "https://open.spotify.com/artist/3qzejDKyNIauU5XErqBYo9",
+    "youtubeProfile": "https://www.youtube.com/@BIGJEFE08",
+    "officialImageSource": "https://www.instagram.com/jefedapreacher/",
+    "imageUrl": "assets/artists/jefedapreacher-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "sean campbell": {
+    "aliases": [
+      "Sean Campbell"
+    ],
+    "website": "https://linktr.ee/seancofficial",
+    "instagramProfile": "https://www.instagram.com/seancampbell_music/",
+    "spotifyProfile": "https://open.spotify.com/artist/5NYY0rt4N8AfPk68vIpaJD",
+    "youtubeProfile": "https://www.youtube.com/@SeanCampbellLive",
+    "officialImageSource": "https://www.instagram.com/seancampbell_music/",
+    "imageUrl": "assets/artists/sean-campbell-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "juel anthony": {
+    "aliases": [
+      "Juel Anthony"
+    ],
+    "website": "https://dot.cards/juel_anthony",
+    "instagramProfile": "https://www.instagram.com/jordynjuel247/",
+    "spotifyProfile": "https://open.spotify.com/artist/281M2izI9HKZFG85Yct2Pt",
+    "youtubeProfile": "https://www.youtube.com/@juelanthony",
+    "officialImageSource": "https://www.instagram.com/jordynjuel247/",
+    "imageUrl": "assets/artists/juel-anthony-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "OH",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "prince petey": {
+    "aliases": [
+      "Prince Petey",
+      "Petey P."
+    ],
+    "website": "https://linktr.ee/peteyp34",
+    "instagramProfile": "https://www.instagram.com/prince.petey.18/",
+    "spotifyProfile": "https://open.spotify.com/artist/3GhkdobHbdQNILwqRA6bi6",
+    "youtubeProfile": "https://www.youtube.com/channel/UCf02zcMXYqTSVDqchIEsChg",
+    "officialImageSource": "https://www.instagram.com/prince.petey.18/",
+    "imageUrl": "assets/artists/prince-petey-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "jodavsco": {
+    "aliases": [
+      "JoDavSco",
+      "Jodavsco"
+    ],
+    "website": "https://linktr.ee/Jodavsco_",
+    "instagramProfile": "https://www.instagram.com/jodavsco/",
+    "spotifyProfile": "https://open.spotify.com/artist/2fVmmRrkulMNHGHdRUWL9a",
+    "youtubeProfile": "https://www.youtube.com/channel/UCUJ9H2f45HGESaVm_LdUp8w",
+    "officialImageSource": "https://www.instagram.com/jodavsco/",
+    "imageUrl": "assets/artists/jodavsco-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "hope deala": {
+    "aliases": [
+      "Hope Deala"
+    ],
+    "website": "https://linktr.ee/thehopedeala",
+    "instagramProfile": "https://www.instagram.com/thehopedeala/",
+    "spotifyProfile": "https://open.spotify.com/artist/4JjwLV6hLbIQJe1JLu2LtQ",
+    "youtubeProfile": "https://www.youtube.com/@thehopedealaofficial",
+    "officialImageSource": "https://www.instagram.com/thehopedeala/",
+    "imageUrl": "assets/artists/hope-deala-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "foreword nation": {
+    "aliases": [
+      "Foreword Nation"
+    ],
+    "website": "https://linktr.ee/Forewordnation",
+    "instagramProfile": "https://www.instagram.com/foreword_nation_hiphop/",
+    "spotifyProfile": "https://open.spotify.com/artist/5BafD5HEM3dmiJeB3hwJqp",
+    "youtubeProfile": "https://www.youtube.com/channel/UCWMiifp3ceojpQfyS-X0INQ",
+    "officialImageSource": "https://www.instagram.com/foreword_nation_hiphop/",
+    "imageUrl": "assets/artists/foreword-nation-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "dame minor": {
+    "aliases": [
+      "Dame Minor"
+    ],
+    "website": "https://linktr.ee/dameminor",
+    "instagramProfile": "https://www.instagram.com/dame.minor/",
+    "spotifyProfile": "https://open.spotify.com/artist/3uuzeXwjIwrrWf0DorH6W8",
+    "youtubeProfile": "https://www.youtube.com/@dameminor",
+    "officialImageSource": "https://www.instagram.com/dame.minor/",
+    "imageUrl": "assets/artists/dame-minor-official-profile-nov30.jpg",
+    "imagePosition": "51% 19%",
+    "sourceRegistryVerified": true
+  },
+  "ambassador ox": {
+    "aliases": [
+      "Ambassador Ox"
+    ],
+    "website": "https://www.instagram.com/lieutenant_ambassador__ox/",
+    "instagramProfile": "https://www.instagram.com/lieutenant_ambassador__ox/",
+    "spotifyProfile": "https://open.spotify.com/artist/59I5oKFqJ4pJM76KYaRsmG",
+    "youtubeProfile": "https://www.youtube.com/@AmbassadorOx7",
+    "officialImageSource": "https://www.instagram.com/lieutenant_ambassador__ox/",
+    "imageUrl": "assets/artists/ambassador-ox-official-profile-nov30.jpg",
+    "imagePosition": "52% 27%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "ray2k": {
+    "aliases": [
+      "Ray2k"
+    ],
+    "website": "https://linktr.ee/ray2kmusic",
+    "instagramProfile": "https://www.instagram.com/ray2kmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1ReSG3j0qRPd8HGAW9kJhL",
+    "youtubeProfile": "https://www.youtube.com/@Ray2kMusic",
+    "officialImageSource": "https://www.instagram.com/ray2kmusic/",
+    "imageUrl": "assets/artists/ray2k-official-profile-nov30.jpg",
+    "imagePosition": "53% 25%",
+    "state": "NC",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "jerrell golden": {
+    "aliases": [
+      "Jerrell Golden"
+    ],
+    "website": "https://linktr.ee/jerrellgoldensr",
+    "instagramProfile": "https://www.instagram.com/officialjerrellgolden/",
+    "spotifyProfile": "https://open.spotify.com/artist/74BjgthM077QLUIbTUt8Gt",
+    "youtubeProfile": "https://www.youtube.com/channel/UCRkA88OJM5p6SoEcgZ2sRbw",
+    "officialImageSource": "https://www.instagram.com/officialjerrellgolden/",
+    "imageUrl": "assets/artists/jerrell-golden-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "VA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "kingdom key": {
+    "aliases": [
+      "Kingdom Key"
+    ],
+    "website": "https://linktr.ee/kingdomkey",
+    "instagramProfile": "https://www.instagram.com/kingdomkeymusic619/",
+    "spotifyProfile": "https://open.spotify.com/artist/3tPHiby4GtYtGPAV0jEOff",
+    "youtubeProfile": "https://www.youtube.com/channel/UClfCkeUnj14tODlS6OxdJbQ",
+    "officialImageSource": "https://www.instagram.com/kingdomkeymusic619/",
+    "imageUrl": "assets/artists/kingdom-key-official-profile-nov30.jpg",
+    "imagePosition": "50% 42%",
+    "sourceRegistryVerified": true
+  },
+  "liktheartist": {
+    "aliases": [
+      "LIKTHEARTIST",
+      "LIK"
+    ],
+    "website": "https://4himibreathe.univer.se/",
+    "instagramProfile": "https://www.instagram.com/liktheartist/",
+    "spotifyProfile": "https://open.spotify.com/artist/1polg13QKovBdBa2YNCCDG",
+    "youtubeProfile": "https://www.youtube.com/channel/UC2qOHlunHgbMHveEEjVUK0A",
+    "officialImageSource": "https://www.instagram.com/liktheartist/",
+    "imageUrl": "assets/artists/liktheartist-official-profile-nov30.jpg",
+    "imagePosition": "51% 28%",
+    "sourceRegistryVerified": true
+  },
+  "godbl3ss": {
+    "aliases": [
+      "GODBL3SS"
+    ],
+    "website": "https://linktr.ee/GODBL3SS",
+    "instagramProfile": "https://www.instagram.com/gb_godbl3ss/",
+    "spotifyProfile": "https://open.spotify.com/artist/68TUGbuvxtKWwtejelzqXU",
+    "youtubeProfile": "https://www.youtube.com/@gb_godbl3ss",
+    "officialImageSource": "https://www.instagram.com/gb_godbl3ss/",
+    "imageUrl": "assets/artists/godbl3ss-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "holy ydfc": {
+    "aliases": [
+      "Holy YDFC",
+      "Holy DFC"
+    ],
+    "website": "https://holyydfc.com/",
+    "instagramProfile": "https://www.instagram.com/darrell.harlanjr/",
+    "spotifyProfile": "https://open.spotify.com/artist/3aoPMJ35Ar6cVRjPYeK5Le",
+    "youtubeProfile": "https://www.youtube.com/channel/UCPGj0co11fyWBI2REzUsWpg",
+    "officialImageSource": "https://www.instagram.com/darrell.harlanjr/",
+    "imageUrl": "assets/artists/holy-ydfc-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "ward": {
+    "aliases": [
+      "WARD"
+    ],
+    "website": "https://www.wardraps.com/",
+    "instagramProfile": "https://www.instagram.com/wardraps/",
+    "spotifyProfile": "https://open.spotify.com/artist/6GHsql1Kd2Ka20UpEOLnnV",
+    "youtubeProfile": "https://www.youtube.com/@WARDraps",
+    "officialImageSource": "https://www.instagram.com/wardraps/",
+    "imageUrl": "assets/artists/ward-official-profile-nov30.jpg",
+    "imagePosition": "50% 32%",
+    "sourceRegistryVerified": true
+  },
+  "proclaim": {
+    "aliases": [
+      "Proclaim"
+    ],
+    "website": "https://www.instagram.com/proclaim_sos/",
+    "instagramProfile": "https://www.instagram.com/proclaim_sos/",
+    "spotifyProfile": "https://open.spotify.com/artist/1bGigIUVE2lV2ie6pJahNB",
+    "youtubeProfile": "https://www.youtube.com/@Proclaim-SOS",
+    "officialImageSource": "https://www.instagram.com/proclaim_sos/",
+    "imageUrl": "assets/artists/proclaim-official-profile-nov30.jpg",
+    "imagePosition": "34% 35%",
+    "sourceRegistryVerified": true
+  },
+  "anomilli": {
+    "aliases": [
+      "Anomilli"
+    ],
+    "website": "https://www.instagram.com/anomilli/",
+    "instagramProfile": "https://www.instagram.com/anomilli/",
+    "spotifyProfile": "https://open.spotify.com/artist/16CvL1IzMtD70aXGuC477Z",
+    "youtubeProfile": "https://www.youtube.com/@Anomilli",
+    "officialImageSource": "https://www.instagram.com/anomilli/",
+    "imageUrl": "assets/artists/anomilli-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "ecsile": {
+    "aliases": [
+      "eCsiLe"
+    ],
+    "website": "https://ecsile.wixsite.com/ecsileofficial",
+    "instagramProfile": "https://www.instagram.com/ecsiletheemancipated/",
+    "spotifyProfile": "https://open.spotify.com/artist/4HOA8p14q1q4CmZq0WGnmd",
+    "youtubeProfile": "https://www.youtube.com/channel/UCJKee0EVG1Pllu28zkXNYYw",
+    "officialImageSource": "https://www.instagram.com/ecsiletheemancipated/",
+    "imageUrl": "assets/artists/ecsile-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "OR",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "g.g.g.": {
+    "aliases": [
+      "G.G.G."
+    ],
+    "website": "https://www.instagram.com/ggg_tbc/",
+    "instagramProfile": "https://www.instagram.com/ggg_tbc/",
+    "spotifyProfile": "https://open.spotify.com/artist/3glO2j3nkkcpmbYkwkuKYe",
+    "youtubeProfile": "https://www.youtube.com/@gtrippled",
+    "officialImageSource": "https://www.instagram.com/ggg_tbc/",
+    "imageUrl": "assets/artists/g-g-g-official-profile-nov30.jpg",
+    "imagePosition": "55% 28%",
+    "sourceRegistryVerified": true
+  },
+  "tiburon tha rapper": {
+    "aliases": [
+      "Tiburon Tha Rapper",
+      "Tiburon"
+    ],
+    "website": "https://www.instagram.com/tiburontharapper/",
+    "instagramProfile": "https://www.instagram.com/tiburontharapper/",
+    "spotifyProfile": "https://open.spotify.com/artist/3OFmbcu6XJvfJU9swfUlCV",
+    "youtubeProfile": "https://www.youtube.com/channel/UC3D9mkIg2y9nfGS3a8XGtbw",
+    "officialImageSource": "https://www.instagram.com/tiburontharapper/",
+    "imageUrl": "assets/artists/tiburon-tha-rapper-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "byron tobias": {
+    "aliases": [
+      "Byron Tobias",
+      "B. Tobias"
+    ],
+    "website": "https://link.me/btobiasmusic",
+    "instagramProfile": "https://www.instagram.com/btobiasmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/3VdsNhPfilbU7y5C0tOhVR",
+    "youtubeProfile": "https://www.youtube.com/@Byron_TI",
+    "officialImageSource": "https://www.instagram.com/btobiasmusic/",
+    "imageUrl": "assets/artists/byron-tobias-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "teibo": {
+    "aliases": [
+      "Teibo"
+    ],
+    "website": "https://www.instagram.com/teibomusic/",
+    "instagramProfile": "https://www.instagram.com/teibomusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1WuOSoxtiCdfii3ZJkry5J",
+    "youtubeProfile": "https://www.youtube.com/@teibo",
+    "officialImageSource": "https://www.instagram.com/teibomusic/",
+    "imageUrl": "assets/artists/teibo-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "crusif": {
+    "aliases": [
+      "Crusif"
+    ],
+    "website": "https://www.instagram.com/crusifmusic/",
+    "instagramProfile": "https://www.instagram.com/crusifmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/2jfAujJgnKRl4j22DM5SBH",
+    "youtubeProfile": "https://www.youtube.com/@CrusifMusic",
+    "officialImageSource": "https://www.instagram.com/crusifmusic/",
+    "imageUrl": "assets/artists/crusif-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "oryan latin": {
+    "aliases": [
+      "Oryan Latin"
+    ],
+    "website": "https://linktr.ee/oryanlatin",
+    "instagramProfile": "https://www.instagram.com/oryanlatin/",
+    "spotifyProfile": "https://open.spotify.com/artist/44zS4Jcdppgy4P4BdRjNen",
+    "youtubeProfile": "https://www.youtube.com/channel/UCtkGzy2rUWi4JIRI4hi1EDg",
+    "officialImageSource": "https://www.instagram.com/oryanlatin/",
+    "imageUrl": "assets/artists/oryan-latin-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "TX",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "jusjames": {
+    "aliases": [
+      "JusJames"
+    ],
+    "website": "https://link.me/jusjames916",
+    "instagramProfile": "https://www.instagram.com/jusjames916/",
+    "spotifyProfile": "https://open.spotify.com/artist/7AGILPHsAft2UTAGpvAyDW",
+    "youtubeProfile": "https://www.youtube.com/@JusJamesMusic",
+    "officialImageSource": "https://www.instagram.com/jusjames916/",
+    "imageUrl": "assets/artists/jusjames-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "d.i.d.a.c.t.i.c.": {
+    "aliases": [
+      "D.I.D.A.C.T.I.C."
+    ],
+    "website": "https://hyperfollow.com/didactic",
+    "instagramProfile": "https://www.instagram.com/didactic318/",
+    "spotifyProfile": "https://open.spotify.com/artist/4cnMKWuCf9DZ5lBCJx4qnt",
+    "youtubeProfile": "https://www.youtube.com/@didactic318",
+    "officialImageSource": "https://www.instagram.com/didactic318/",
+    "imageUrl": "assets/artists/d-i-d-a-c-t-i-c-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "NB",
+    "country": "CA",
+    "sourceRegistryVerified": true
+  },
+  "jdaven": {
+    "aliases": [
+      "JDaven"
+    ],
+    "website": "https://www.instagram.com/jdaven316/",
+    "instagramProfile": "https://www.instagram.com/jdaven316/",
+    "spotifyProfile": "https://open.spotify.com/artist/4d2eR5QHMVJV9magIR9jLd",
+    "youtubeProfile": "https://www.youtube.com/@jdaven316",
+    "officialImageSource": "https://www.instagram.com/jdaven316/",
+    "imageUrl": "assets/artists/jdaven-official-profile-nov30.jpg",
+    "imagePosition": "66% 47%",
+    "sourceRegistryVerified": true
+  },
+  ".fable.": {
+    "aliases": [
+      ".Fable."
+    ],
+    "website": "https://linktr.ee/lermabenjamin6",
+    "instagramProfile": "https://www.instagram.com/fable.raps/",
+    "spotifyProfile": "https://open.spotify.com/artist/5BdsaqmMJfWUModvWg09LL",
+    "youtubeProfile": "https://www.youtube.com/@24FableRaps",
+    "officialImageSource": "https://www.instagram.com/fable.raps/",
+    "imageUrl": "assets/artists/fable-official-profile-nov30.jpg",
+    "imagePosition": "50% 34%",
     "sourceRegistryVerified": true
   }
 };
@@ -13479,6 +14716,1159 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "state": "TX",
     "country": "US",
     "sourceRegistryVerified": true
+  },
+  "lyrical levite": {
+    "aliases": [
+      "Lyrical Levite"
+    ],
+    "website": "https://linktr.ee/Lyrical_Levite",
+    "instagramProfile": "https://www.instagram.com/reallevite/",
+    "spotifyProfile": "https://open.spotify.com/artist/3Y9TVe9CzUf8ZYyo2jrGfg",
+    "youtubeProfile": "https://www.youtube.com/@reallevite",
+    "officialImageSource": "https://www.instagram.com/reallevite/",
+    "imageUrl": "assets/artists/lyrical-levite-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "big fil": {
+    "aliases": [
+      "BIG FIL",
+      "Big Phil"
+    ],
+    "website": "https://linktr.ee/bigfil904",
+    "instagramProfile": "https://www.instagram.com/bigfil904/",
+    "spotifyProfile": "https://open.spotify.com/artist/3Z9WkQI6AWxDCHBFeA9FDF",
+    "youtubeProfile": "https://www.youtube.com/channel/UCtgaP3QWD1J_3jsXgXjMOzQ",
+    "officialImageSource": "https://www.instagram.com/bigfil904/",
+    "imageUrl": "assets/artists/big-fil-official-profile-nov30.jpg",
+    "imagePosition": "52% 23%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "wxlf": {
+    "aliases": [
+      "WXLF"
+    ],
+    "website": "https://linktr.ee/iamwxlf",
+    "instagramProfile": "https://www.instagram.com/iamwxlf/",
+    "spotifyProfile": "https://open.spotify.com/artist/7qznACJ6acDAbx0LV39BrM",
+    "youtubeProfile": "https://www.youtube.com/c/WXLFUNDF",
+    "officialImageSource": "https://www.instagram.com/iamwxlf/",
+    "imageUrl": "assets/artists/wxlf-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "iambarabbas": {
+    "aliases": [
+      "IAMBARABBAS"
+    ],
+    "website": "https://links.dimensions.fm/IAMBARABBAS",
+    "instagramProfile": "https://www.instagram.com/_iambarabbas/",
+    "spotifyProfile": "https://open.spotify.com/artist/4ccNqx9lakDugmQkY61ZV0",
+    "youtubeProfile": "https://www.youtube.com/@iambarabbas7",
+    "officialImageSource": "https://www.instagram.com/_iambarabbas/",
+    "imageUrl": "assets/artists/iambarabbas-official-profile-nov30.jpg",
+    "imagePosition": "52% 31%",
+    "sourceRegistryVerified": true
+  },
+  "king james version": {
+    "aliases": [
+      "King James Version",
+      "King James"
+    ],
+    "website": "https://linktr.ee/kingjamesversi0n",
+    "instagramProfile": "https://www.instagram.com/kingjamesversi0n/",
+    "spotifyProfile": "https://open.spotify.com/artist/4C8dOSecawb6M8V22vBsMW",
+    "youtubeProfile": "https://www.youtube.com/channel/UCZhN1-HjrKzHt_2MiH60GJA",
+    "officialImageSource": "https://www.instagram.com/kingjamesversi0n/",
+    "imageUrl": "assets/artists/king-james-version-official-profile-nov30.jpg",
+    "imagePosition": "51% 34%",
+    "sourceRegistryVerified": true
+  },
+  "just stevie": {
+    "aliases": [
+      "just stevie"
+    ],
+    "website": "https://linktr.ee/juststevieofficial",
+    "instagramProfile": "https://www.instagram.com/juststevieofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/4uZKt4YpMiNqdnAQJttNO2",
+    "youtubeProfile": "https://www.youtube.com/channel/UCh8Jci7zdn03IGIveRn8OzQ",
+    "officialImageSource": "https://www.instagram.com/juststevieofficial/",
+    "imageUrl": "assets/artists/just-stevie-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "isaiah flames": {
+    "aliases": [
+      "Isaiah Flames"
+    ],
+    "website": "https://solo.to/isaiahflames",
+    "instagramProfile": "https://www.instagram.com/isaiahflames/",
+    "spotifyProfile": "https://open.spotify.com/artist/3tD1ogFDTnbb6c1XefyW6b",
+    "youtubeProfile": "https://www.youtube.com/channel/UCd0oQXXYUjufcNw4-4vRCKw",
+    "officialImageSource": "https://www.instagram.com/isaiahflames/",
+    "imageUrl": "assets/artists/isaiah-flames-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "damac": {
+    "aliases": [
+      "Damac"
+    ],
+    "website": "https://iamdamac.com/",
+    "instagramProfile": "https://www.instagram.com/damacmuzik/",
+    "spotifyProfile": "https://open.spotify.com/artist/2Yo1GTUILi8K6UKntxEgRT",
+    "youtubeProfile": "https://www.youtube.com/channel/UC31412hq0snycraFDT0cgKg",
+    "officialImageSource": "https://www.instagram.com/damacmuzik/",
+    "imageUrl": "assets/artists/damac-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "lnt": {
+    "aliases": [
+      "LnT",
+      "LNT"
+    ],
+    "website": "https://linktr.ee/lnt_",
+    "instagramProfile": "https://www.instagram.com/iam.lnt/",
+    "spotifyProfile": "https://open.spotify.com/artist/2PVlFoSBz6dQAy4HB5rc3C",
+    "youtubeProfile": "https://www.youtube.com/@LnT_LnT",
+    "officialImageSource": "https://www.instagram.com/iam.lnt/",
+    "imageUrl": "assets/artists/lnt-official-profile-nov30.png",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "lowkey christian rapper": {
+    "aliases": [
+      "Lowkey Christian Rapper"
+    ],
+    "website": "https://linktr.ee/lowkeychristianrapper",
+    "instagramProfile": "https://www.instagram.com/lowkey_christian_rapper/",
+    "spotifyProfile": "https://open.spotify.com/artist/0iW0ofqmex59hlKSDJyuja",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGKj8TgbAGAFmR2jM9_eEBg",
+    "officialImageSource": "https://www.instagram.com/lowkey_christian_rapper/",
+    "imageUrl": "assets/artists/lowkey-christian-rapper-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "anewmefr": {
+    "aliases": [
+      "Anewmefr"
+    ],
+    "website": "https://linktr.ee/anewmefr",
+    "instagramProfile": "https://www.instagram.com/anewmefr/",
+    "spotifyProfile": "https://open.spotify.com/artist/3p61lmfWMj8mLmq2FhAs0N",
+    "youtubeProfile": "https://www.youtube.com/channel/UCJIlyCK_d3uyiSiDVMjN_Wg",
+    "officialImageSource": "https://www.instagram.com/anewmefr/",
+    "imageUrl": "assets/artists/anewmefr-official-profile-nov30.jpg",
+    "imagePosition": "52% 34%",
+    "sourceRegistryVerified": true
+  },
+  "jah heer": {
+    "aliases": [
+      "Jah Heer"
+    ],
+    "website": "https://linktr.ee/jahheermusic",
+    "instagramProfile": "https://www.instagram.com/jahheerx/",
+    "spotifyProfile": "https://open.spotify.com/artist/7t7c2HsZbePsrHjo7uZhmg",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGlHaGtNYRI0BaMwF6_abig",
+    "officialImageSource": "https://www.instagram.com/jahheerx/",
+    "imageUrl": "assets/artists/jah-heer-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "da representa": {
+    "aliases": [
+      "Da Representa"
+    ],
+    "website": "https://linktr.ee/da_representa210",
+    "instagramProfile": "https://www.instagram.com/da_representa210/",
+    "spotifyProfile": "https://open.spotify.com/artist/4z36b3W9ZTOErWKuZiewc6",
+    "youtubeProfile": "https://www.youtube.com/@darepresenta8359",
+    "officialImageSource": "https://www.instagram.com/da_representa210/",
+    "imageUrl": "assets/artists/da-representa-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "king chav": {
+    "aliases": [
+      "King Chav"
+    ],
+    "website": "https://www.instagram.com/iamkingchav/",
+    "instagramProfile": "https://www.instagram.com/iamkingchav/",
+    "spotifyProfile": "https://open.spotify.com/artist/1e5ZIHiMERAHN9fsK3sdGt",
+    "youtubeProfile": "https://www.youtube.com/channel/UCYblyoMAFMIIKVky6uUHYDA",
+    "officialImageSource": "https://www.instagram.com/iamkingchav/",
+    "imageUrl": "assets/artists/king-chav-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "king kami": {
+    "aliases": [
+      "King Kami"
+    ],
+    "website": "https://linktr.ee/Kingkamibrand",
+    "instagramProfile": "https://www.instagram.com/kingkami.official/",
+    "spotifyProfile": "https://open.spotify.com/artist/21wYAV0oXUhRUvSTUdDGW9",
+    "youtubeProfile": "https://www.youtube.com/channel/UC1ExZzNszQkyz69cEcvsfzw",
+    "officialImageSource": "https://www.instagram.com/kingkami.official/",
+    "imageUrl": "assets/artists/king-kami-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "NC",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "intellect": {
+    "aliases": [
+      "iNTELLECT"
+    ],
+    "website": "https://linktr.ee/intellect_419",
+    "instagramProfile": "https://www.instagram.com/intellect_419/",
+    "spotifyProfile": "https://open.spotify.com/artist/0QHayCOHLgGE7vWBHXwCYl",
+    "youtubeProfile": "https://www.youtube.com/channel/UCe5ua6T_zi88b2AlshQcMnw",
+    "officialImageSource": "https://www.instagram.com/intellect_419/",
+    "imageUrl": "assets/artists/intellect-official-profile-nov30.jpg",
+    "imagePosition": "55% 34%",
+    "state": "OH",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "ilish": {
+    "aliases": [
+      "ILISH"
+    ],
+    "website": "https://temple.groover.co/ilish",
+    "instagramProfile": "https://www.instagram.com/ilishmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/0k9MEyUMyo7Tx0F1C1cnCi",
+    "youtubeProfile": "https://www.youtube.com/channel/UCBVZOFSVLzZZ0UhsEf_tL2A",
+    "officialImageSource": "https://www.instagram.com/ilishmusic/",
+    "imageUrl": "assets/artists/ilish-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "e bell": {
+    "aliases": [
+      "E BELL"
+    ],
+    "website": "https://linktr.ee/ebellsound",
+    "instagramProfile": "https://www.instagram.com/realebell/",
+    "spotifyProfile": "https://open.spotify.com/artist/58Ia3x7gbkNZcsBYwjAopg",
+    "youtubeProfile": "https://www.youtube.com/channel/UCjNkSFUypIH-UkUv4qld50g",
+    "officialImageSource": "https://www.instagram.com/realebell/",
+    "imageUrl": "assets/artists/e-bell-official-profile-nov30.jpg",
+    "imagePosition": "50% 34%",
+    "sourceRegistryVerified": true
+  },
+  "lu bennett": {
+    "aliases": [
+      "Lu Bennett"
+    ],
+    "website": "https://linktr.ee/realbagministries",
+    "instagramProfile": "https://www.instagram.com/lubennettofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/6u46KDA8iBu0djrx4Py06D",
+    "youtubeProfile": "https://www.youtube.com/channel/UCo0sZOs7kKpqu0Jg2uYpEWQ",
+    "officialImageSource": "https://www.instagram.com/lubennettofficial/",
+    "imageUrl": "assets/artists/lu-bennett-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "NC",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "2timothy": {
+    "aliases": [
+      "2Timothy"
+    ],
+    "website": "https://linktr.ee/2timothymusic",
+    "instagramProfile": "https://www.instagram.com/2timothymusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/29mV0acTuQF9Uq7Xz3cyCT",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGrqn7HOWEcEuVPHXFiqUWw",
+    "officialImageSource": "https://www.instagram.com/2timothymusic/",
+    "imageUrl": "assets/artists/2timothy-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "jm3": {
+    "aliases": [
+      "JM3"
+    ],
+    "website": "https://www.instagram.com/jm3fromthep/",
+    "instagramProfile": "https://www.instagram.com/jm3fromthep/",
+    "spotifyProfile": "https://open.spotify.com/artist/3ECkDrnMbXt17Qy0vo2n5u",
+    "youtubeProfile": "https://www.youtube.com/@jm3fromthep",
+    "officialImageSource": "https://www.instagram.com/jm3fromthep/",
+    "imageUrl": "assets/artists/jm3-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "hi-lite real": {
+    "aliases": [
+      "Hi-Lite Real"
+    ],
+    "website": "https://linktr.ee/hilitereal",
+    "instagramProfile": "https://www.instagram.com/hilitelife/",
+    "spotifyProfile": "https://open.spotify.com/artist/6vPumfxgVt9IdhyXptKZut",
+    "youtubeProfile": "https://www.youtube.com/c/HiLiteReal",
+    "officialImageSource": "https://www.instagram.com/hilitelife/",
+    "imageUrl": "assets/artists/hi-lite-real-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "GA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "habibi matt": {
+    "aliases": [
+      "Habibi Matt"
+    ],
+    "website": "https://dot.cards/habibimatt",
+    "instagramProfile": "https://www.instagram.com/habibimattmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1OhjmZIrRukqn2Cs4IgFHw",
+    "youtubeProfile": "https://www.youtube.com/@HabibiMattMusic",
+    "officialImageSource": "https://www.instagram.com/habibimattmusic/",
+    "imageUrl": "assets/artists/habibi-matt-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "justin martyr": {
+    "aliases": [
+      "Justin Martyr"
+    ],
+    "website": "https://justinmartyr305.com/",
+    "instagramProfile": "https://www.instagram.com/justinmartyr305/",
+    "spotifyProfile": "https://open.spotify.com/artist/3yZW8nZcCL3kVKxSIhePnN",
+    "youtubeProfile": "https://www.youtube.com/@JustinMartyr305",
+    "officialImageSource": "https://www.instagram.com/justinmartyr305/",
+    "imageUrl": "assets/artists/justin-martyr-official-profile-nov30.jpg",
+    "imagePosition": "52% 50%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "k. cartel": {
+    "aliases": [
+      "K. Cartel"
+    ],
+    "website": "https://linktr.ee/k.cartel94",
+    "instagramProfile": "https://www.instagram.com/k.cartel94/",
+    "spotifyProfile": "https://open.spotify.com/artist/7EzKSVPrDUczW9HUFSZ2O9",
+    "youtubeProfile": "https://www.youtube.com/channel/UCISWewVosamUanyCBv-6IWQ",
+    "officialImageSource": "https://www.instagram.com/k.cartel94/",
+    "imageUrl": "assets/artists/k-cartel-official-profile-nov30.jpg",
+    "imagePosition": "48% 32%",
+    "sourceRegistryVerified": true
+  },
+  "saint rj": {
+    "aliases": [
+      "SAINT RJ"
+    ],
+    "website": "https://linktr.ee/saintrjofficial",
+    "instagramProfile": "https://www.instagram.com/saintrjofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/0J6IrUfdXgS0wLFbdl4FHL",
+    "youtubeProfile": "https://www.youtube.com/@saintrjofficial",
+    "officialImageSource": "https://www.instagram.com/saintrjofficial/",
+    "imageUrl": "assets/artists/saint-rj-official-profile-nov30.jpg",
+    "imagePosition": "50% 28%",
+    "sourceRegistryVerified": true
+  },
+  "crash muzic": {
+    "aliases": [
+      "Crash Muzic"
+    ],
+    "website": "https://dot.cards/crashmuzic",
+    "instagramProfile": "https://www.instagram.com/imakecrashmuzic/",
+    "spotifyProfile": "https://open.spotify.com/artist/48IiDIE9tG5dCcQeMCGciR",
+    "youtubeProfile": "https://www.youtube.com/channel/UCZo4yklYU-0Um7XFYMP0QTQ",
+    "officialImageSource": "https://www.instagram.com/imakecrashmuzic/",
+    "imageUrl": "assets/artists/crash-muzic-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "noaj": {
+    "aliases": [
+      "NoaJ"
+    ],
+    "website": "https://linktr.ee/noaj222",
+    "instagramProfile": "https://www.instagram.com/noajbytheway/",
+    "spotifyProfile": "https://open.spotify.com/artist/1KH02CaqmWORQo8MX5Oe72",
+    "youtubeProfile": "https://www.youtube.com/@NoaJ-ontheTrack",
+    "officialImageSource": "https://www.instagram.com/noajbytheway/",
+    "imageUrl": "assets/artists/noaj-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "yasherr": {
+    "aliases": [
+      "Yasherr"
+    ],
+    "website": "https://www.instagram.com/yasherr_music_zw/",
+    "instagramProfile": "https://www.instagram.com/yasherr_music_zw/",
+    "spotifyProfile": "https://open.spotify.com/artist/33vROnT1py2qjJtm1x9F7b",
+    "youtubeProfile": "https://www.youtube.com/channel/UC-iIRlclsjmXwxw8LG4VwaA",
+    "officialImageSource": "https://www.instagram.com/yasherr_music_zw/",
+    "imageUrl": "assets/artists/yasherr-official-profile-nov30.jpg",
+    "imagePosition": "50% 28%",
+    "sourceRegistryVerified": true
+  },
+  "a-dub white": {
+    "aliases": [
+      "A-Dub White"
+    ],
+    "website": "https://linktr.ee/adubsmusic",
+    "instagramProfile": "https://www.instagram.com/adubsmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/0fIrICgUetNRbRQxq3yxyZ",
+    "youtubeProfile": "https://www.youtube.com/adubsmusic1",
+    "officialImageSource": "https://www.instagram.com/adubsmusic/",
+    "imageUrl": "assets/artists/a-dub-white-official-profile-nov30.jpg",
+    "imagePosition": "50% 32%",
+    "sourceRegistryVerified": true
+  },
+  "christ saved jv": {
+    "aliases": [
+      "Christ Saved JV",
+      "JV"
+    ],
+    "website": "https://linktr.ee/ChristSavedJV",
+    "instagramProfile": "https://www.instagram.com/christsavedjv/",
+    "spotifyProfile": "https://open.spotify.com/artist/0FkvFScOjWj4cIdFAyvXit",
+    "youtubeProfile": "https://www.youtube.com/@ChristSavedJV",
+    "officialImageSource": "https://www.instagram.com/christsavedjv/",
+    "imageUrl": "assets/artists/christ-saved-jv-official-profile-nov30.jpg",
+    "imagePosition": "48% 33%",
+    "sourceRegistryVerified": true
+  },
+  "yungsoloman": {
+    "aliases": [
+      "YungSoloman"
+    ],
+    "website": "https://linktr.ee/yungsolomanmusic",
+    "instagramProfile": "https://www.instagram.com/officialyungsoloman/",
+    "spotifyProfile": "https://open.spotify.com/artist/2xKh5GgCyU69iqv8jJbvai",
+    "youtubeProfile": "https://www.youtube.com/@yungsoloman",
+    "officialImageSource": "https://www.instagram.com/officialyungsoloman/",
+    "imageUrl": "assets/artists/yungsoloman-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "zae ortiz": {
+    "aliases": [
+      "Zae Ortiz"
+    ],
+    "website": "https://www.instagram.com/zaeortiz/",
+    "instagramProfile": "https://www.instagram.com/zaeortiz/",
+    "spotifyProfile": "https://open.spotify.com/artist/1SdnwUpeirigAeSNZHrgk2",
+    "youtubeProfile": "https://www.youtube.com/channel/UC-rruayUa5etdVGEB3H3H6w",
+    "officialImageSource": "https://www.instagram.com/zaeortiz/",
+    "imageUrl": "assets/artists/zae-ortiz-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "j.fieldz": {
+    "aliases": [
+      "J.Fieldz"
+    ],
+    "website": "https://j-fieldz-godreal.merlin.site/",
+    "instagramProfile": "https://www.instagram.com/j.fieldz_godreal/",
+    "spotifyProfile": "https://open.spotify.com/artist/6xFT0oh4WNBe6ZGPXBNKIn",
+    "youtubeProfile": "https://www.youtube.com/channel/UCg2whTRtfgnhN2hQrF4d_iw",
+    "officialImageSource": "https://www.instagram.com/j.fieldz_godreal/",
+    "imageUrl": "assets/artists/j-fieldz-official-profile-nov30.webp",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "lil raskull": {
+    "aliases": [
+      "Lil Raskull"
+    ],
+    "website": "https://www.instagram.com/lilraskull/",
+    "instagramProfile": "https://www.instagram.com/lilraskull/",
+    "spotifyProfile": "https://open.spotify.com/artist/6KFJVusHfTxj8S9YNwcVFh",
+    "youtubeProfile": "https://www.youtube.com/channel/UCGhTktCWsoJIOOQ8Q5byywQ",
+    "officialImageSource": "https://www.instagram.com/lilraskull/",
+    "imageUrl": "assets/artists/lil-raskull-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "dedge p": {
+    "aliases": [
+      "Dedge P"
+    ],
+    "website": "https://linktr.ee/dedgep",
+    "instagramProfile": "https://www.instagram.com/dedgep/",
+    "spotifyProfile": "https://open.spotify.com/artist/2F9mrgpHWPED2jbZUyrxsl",
+    "youtubeProfile": "https://www.youtube.com/DedgeP",
+    "officialImageSource": "https://www.instagram.com/dedgep/",
+    "imageUrl": "assets/artists/dedge-p-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "cadence": {
+    "aliases": [
+      "Cadence"
+    ],
+    "website": "https://linktr.ee/Cadencethewitness",
+    "instagramProfile": "https://www.instagram.com/cadencethewitness/",
+    "spotifyProfile": "https://open.spotify.com/artist/4U0DbdtB3OEmfTVmt7hCy5",
+    "youtubeProfile": "https://www.youtube.com/@cadencethewitness",
+    "officialImageSource": "https://www.instagram.com/cadencethewitness/",
+    "imageUrl": "assets/artists/cadence-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "joshua kriese": {
+    "aliases": [
+      "Joshua Kriese"
+    ],
+    "website": "https://linktr.ee/joshuakriese",
+    "instagramProfile": "https://www.instagram.com/joshuakriesemusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1LKRJxvsasCK6HSAFUUAXP",
+    "youtubeProfile": "https://www.youtube.com/@joshuakriese4604",
+    "officialImageSource": "https://www.instagram.com/joshuakriesemusic/",
+    "imageUrl": "assets/artists/joshua-kriese-official-profile-nov30.jpg",
+    "imagePosition": "26% 38%",
+    "sourceRegistryVerified": true
+  },
+  "zono": {
+    "aliases": [
+      "Zono"
+    ],
+    "website": "https://linktr.ee/zono_",
+    "instagramProfile": "https://www.instagram.com/whereszono/",
+    "spotifyProfile": "https://open.spotify.com/artist/3ISkgA3f7UOgAHdheH0jjp",
+    "youtubeProfile": "https://www.youtube.com/@whereszono",
+    "officialImageSource": "https://www.instagram.com/whereszono/",
+    "imageUrl": "assets/artists/zono-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "malachi divine": {
+    "aliases": [
+      "Malachi Divine"
+    ],
+    "website": "https://linktr.ee/malachi.divine",
+    "instagramProfile": "https://www.instagram.com/malachi.divine/",
+    "spotifyProfile": "https://open.spotify.com/artist/1cKNjFhBc9tOQq5yypJ3H8",
+    "youtubeProfile": "https://www.youtube.com/channel/UClV7WKTa0YeI0gZalFTWU6g",
+    "officialImageSource": "https://www.instagram.com/malachi.divine/",
+    "imageUrl": "assets/artists/malachi-divine-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "justmic": {
+    "aliases": [
+      "JustMic"
+    ],
+    "website": "https://linktr.ee/justmic",
+    "instagramProfile": "https://www.instagram.com/justmic216/",
+    "spotifyProfile": "https://open.spotify.com/artist/7LDCp9kNRVBADjpfj5AKXV",
+    "youtubeProfile": "https://www.youtube.com/@JustMic216",
+    "officialImageSource": "https://www.instagram.com/justmic216/",
+    "imageUrl": "assets/artists/justmic-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "OH",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "sincere truth": {
+    "aliases": [
+      "Sincere Truth"
+    ],
+    "website": "https://linktr.ee/SincereTruth",
+    "instagramProfile": "https://www.instagram.com/sinceretruthofficial/",
+    "spotifyProfile": "https://open.spotify.com/artist/69BpVvDzUlOuFsYeij2hcw",
+    "youtubeProfile": "https://www.youtube.com/channel/UCpCD-FXoZX-GXEztgV7hWWQ",
+    "officialImageSource": "https://www.instagram.com/sinceretruthofficial/",
+    "imageUrl": "assets/artists/sincere-truth-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "peace2irin": {
+    "aliases": [
+      "peace2irin"
+    ],
+    "website": "https://linktr.ee/peace2irin",
+    "instagramProfile": "https://www.instagram.com/peace2irin/",
+    "spotifyProfile": "https://open.spotify.com/artist/6ymTy9o52mY8r7J3udg1bI",
+    "youtubeProfile": "https://www.youtube.com/@peace2irin",
+    "officialImageSource": "https://www.instagram.com/peace2irin/",
+    "imageUrl": "assets/artists/peace2irin-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "truthwon": {
+    "aliases": [
+      "TruthWon"
+    ],
+    "website": "https://truthwonmusic.com/",
+    "instagramProfile": "https://www.instagram.com/truthwonmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/6Cii0IUiNPcqCzG9jqKi45",
+    "youtubeProfile": "https://www.youtube.com/channel/UC3u6IDOteHggdnXK9xO5PxA",
+    "officialImageSource": "https://www.instagram.com/truthwonmusic/",
+    "imageUrl": "assets/artists/truthwon-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "blayne": {
+    "aliases": [
+      "Blayne"
+    ],
+    "website": "https://movetheword.com/",
+    "instagramProfile": "https://www.instagram.com/blaynemovetheword/",
+    "spotifyProfile": "https://open.spotify.com/artist/6CSidgbYAG32NRxvkc2IUE",
+    "youtubeProfile": "https://www.youtube.com/@blaynemovetheword",
+    "officialImageSource": "https://www.instagram.com/blaynemovetheword/",
+    "imageUrl": "assets/artists/blayne-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "profound artist": {
+    "aliases": [
+      "Profound Artist"
+    ],
+    "website": "https://linktr.ee/profoundartist",
+    "instagramProfile": "https://www.instagram.com/profoundartist/",
+    "spotifyProfile": "https://open.spotify.com/artist/77E86szHcviDnptD7VFk15",
+    "youtubeProfile": "https://www.youtube.com/channel/UCJ1vHlyWoJv5sdzgbyf0l5Q",
+    "officialImageSource": "https://www.instagram.com/profoundartist/",
+    "imageUrl": "assets/artists/profound-artist-official-profile-nov30.jpg",
+    "imagePosition": "50% 36%",
+    "sourceRegistryVerified": true
+  },
+  "rajan monroe": {
+    "aliases": [
+      "RaJan Monroe"
+    ],
+    "website": "https://www.rajanmonroe.com/",
+    "instagramProfile": "https://www.instagram.com/rajanmonroe/",
+    "spotifyProfile": "https://open.spotify.com/artist/0oF0QUoqa0NGRgXTNtFtkT",
+    "youtubeProfile": "https://www.youtube.com/@rajanmonroe",
+    "officialImageSource": "https://www.instagram.com/rajanmonroe/",
+    "imageUrl": "assets/artists/rajan-monroe-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "TX",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "reborn tha rebizzle": {
+    "aliases": [
+      "Reborn tha Rebizzle"
+    ],
+    "website": "https://reborntharebizzle.com/",
+    "instagramProfile": "https://www.instagram.com/reborntharebizzle/",
+    "spotifyProfile": "https://open.spotify.com/artist/74r0Wk6h3tijwBaePkiHtc",
+    "youtubeProfile": "https://www.youtube.com/@reborntharebizzle",
+    "officialImageSource": "https://www.instagram.com/reborntharebizzle/",
+    "imageUrl": "assets/artists/reborn-tha-rebizzle-official-profile-nov30.jpg",
+    "imagePosition": "50% 24%",
+    "state": "CT",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "yoshuathemessenger": {
+    "aliases": [
+      "YoshuaTheMessenger"
+    ],
+    "website": "https://linktr.ee/thebestmessenger",
+    "instagramProfile": "https://www.instagram.com/yoshuathemesngr/",
+    "spotifyProfile": "https://open.spotify.com/artist/77K2MrAJV9HbLqhcr575xz",
+    "youtubeProfile": "https://www.youtube.com/@yoshuathemesngr",
+    "officialImageSource": "https://www.instagram.com/yoshuathemesngr/",
+    "imageUrl": "assets/artists/yoshuathemessenger-official-profile-nov30.jpg",
+    "imagePosition": "52% 18%",
+    "sourceRegistryVerified": true
+  },
+  "mvrco": {
+    "aliases": [
+      "MVRCO"
+    ],
+    "website": "https://linktr.ee/whoismvrco",
+    "instagramProfile": "https://www.instagram.com/whoismvrco/",
+    "spotifyProfile": "https://open.spotify.com/artist/6w2hGCpCugtppYFoMKKNo1",
+    "youtubeProfile": "https://www.youtube.com/@whoismvrco",
+    "officialImageSource": "https://www.instagram.com/whoismvrco/",
+    "imageUrl": "assets/artists/mvrco-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "fearless4real": {
+    "aliases": [
+      "FEARLESS4REAL"
+    ],
+    "website": "https://www.instagram.com/yaboyfearless/",
+    "instagramProfile": "https://www.instagram.com/yaboyfearless/",
+    "spotifyProfile": "https://open.spotify.com/artist/1gRU10OI7HauiKm6voTOiD",
+    "youtubeProfile": "https://www.youtube.com/channel/UC17tWRMLprhxeqK7SP49VQw",
+    "officialImageSource": "https://www.instagram.com/yaboyfearless/",
+    "imageUrl": "assets/artists/fearless4real-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "issa rebel": {
+    "aliases": [
+      "Issa Rebel"
+    ],
+    "website": "https://hyperfollow.com/issarebel",
+    "instagramProfile": "https://www.instagram.com/issa.rebel/",
+    "spotifyProfile": "https://open.spotify.com/artist/5uR1RUC8KGcbblIj8CAmy5",
+    "youtubeProfile": "https://www.youtube.com/channel/UCd8z6g9GnsDmkszZuz5gicA",
+    "officialImageSource": "https://www.instagram.com/issa.rebel/",
+    "imageUrl": "assets/artists/issa-rebel-official-profile-nov30.jpg",
+    "imagePosition": "48% 27%",
+    "sourceRegistryVerified": true
+  },
+  "33edd": {
+    "aliases": [
+      "33EDD"
+    ],
+    "website": "https://linktr.ee/33EDD",
+    "instagramProfile": "https://www.instagram.com/itsmister33/",
+    "spotifyProfile": "https://open.spotify.com/artist/4GwMYa8dxwXAaQ3c59dIKU",
+    "youtubeProfile": "https://www.youtube.com/@33-EDD",
+    "officialImageSource": "https://www.instagram.com/itsmister33/",
+    "imageUrl": "assets/artists/33edd-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "mendo": {
+    "aliases": [
+      "Mendo"
+    ],
+    "website": "https://www.instagram.com/i.am.mendo/",
+    "instagramProfile": "https://www.instagram.com/i.am.mendo/",
+    "spotifyProfile": "https://open.spotify.com/artist/5L5927NeroO4rvmaCMt6cd",
+    "youtubeProfile": "https://www.youtube.com/channel/UCEkgPrLpCzkYWB_SrYp7IZA",
+    "officialImageSource": "https://www.instagram.com/i.am.mendo/",
+    "imageUrl": "assets/artists/mendo-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "the minista": {
+    "aliases": [
+      "The Minista"
+    ],
+    "website": "https://www.therealminista.com/music",
+    "instagramProfile": "https://www.instagram.com/toddminista/",
+    "spotifyProfile": "https://open.spotify.com/artist/2KKVLIpiTPIBtvAyH3mBLm",
+    "youtubeProfile": "https://www.youtube.com/@theministaatl",
+    "officialImageSource": "https://www.instagram.com/toddminista/",
+    "imageUrl": "assets/artists/the-minista-official-profile-nov30.png",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "jefedapreacher": {
+    "aliases": [
+      "Jefedapreacher"
+    ],
+    "website": "https://linktr.ee/AyeJeff",
+    "instagramProfile": "https://www.instagram.com/jefedapreacher/",
+    "spotifyProfile": "https://open.spotify.com/artist/3qzejDKyNIauU5XErqBYo9",
+    "youtubeProfile": "https://www.youtube.com/@BIGJEFE08",
+    "officialImageSource": "https://www.instagram.com/jefedapreacher/",
+    "imageUrl": "assets/artists/jefedapreacher-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "sean campbell": {
+    "aliases": [
+      "Sean Campbell"
+    ],
+    "website": "https://linktr.ee/seancofficial",
+    "instagramProfile": "https://www.instagram.com/seancampbell_music/",
+    "spotifyProfile": "https://open.spotify.com/artist/5NYY0rt4N8AfPk68vIpaJD",
+    "youtubeProfile": "https://www.youtube.com/@SeanCampbellLive",
+    "officialImageSource": "https://www.instagram.com/seancampbell_music/",
+    "imageUrl": "assets/artists/sean-campbell-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "juel anthony": {
+    "aliases": [
+      "Juel Anthony"
+    ],
+    "website": "https://dot.cards/juel_anthony",
+    "instagramProfile": "https://www.instagram.com/jordynjuel247/",
+    "spotifyProfile": "https://open.spotify.com/artist/281M2izI9HKZFG85Yct2Pt",
+    "youtubeProfile": "https://www.youtube.com/@juelanthony",
+    "officialImageSource": "https://www.instagram.com/jordynjuel247/",
+    "imageUrl": "assets/artists/juel-anthony-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "OH",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "prince petey": {
+    "aliases": [
+      "Prince Petey",
+      "Petey P."
+    ],
+    "website": "https://linktr.ee/peteyp34",
+    "instagramProfile": "https://www.instagram.com/prince.petey.18/",
+    "spotifyProfile": "https://open.spotify.com/artist/3GhkdobHbdQNILwqRA6bi6",
+    "youtubeProfile": "https://www.youtube.com/channel/UCf02zcMXYqTSVDqchIEsChg",
+    "officialImageSource": "https://www.instagram.com/prince.petey.18/",
+    "imageUrl": "assets/artists/prince-petey-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "jodavsco": {
+    "aliases": [
+      "JoDavSco",
+      "Jodavsco"
+    ],
+    "website": "https://linktr.ee/Jodavsco_",
+    "instagramProfile": "https://www.instagram.com/jodavsco/",
+    "spotifyProfile": "https://open.spotify.com/artist/2fVmmRrkulMNHGHdRUWL9a",
+    "youtubeProfile": "https://www.youtube.com/channel/UCUJ9H2f45HGESaVm_LdUp8w",
+    "officialImageSource": "https://www.instagram.com/jodavsco/",
+    "imageUrl": "assets/artists/jodavsco-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "hope deala": {
+    "aliases": [
+      "Hope Deala"
+    ],
+    "website": "https://linktr.ee/thehopedeala",
+    "instagramProfile": "https://www.instagram.com/thehopedeala/",
+    "spotifyProfile": "https://open.spotify.com/artist/4JjwLV6hLbIQJe1JLu2LtQ",
+    "youtubeProfile": "https://www.youtube.com/@thehopedealaofficial",
+    "officialImageSource": "https://www.instagram.com/thehopedeala/",
+    "imageUrl": "assets/artists/hope-deala-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "foreword nation": {
+    "aliases": [
+      "Foreword Nation"
+    ],
+    "website": "https://linktr.ee/Forewordnation",
+    "instagramProfile": "https://www.instagram.com/foreword_nation_hiphop/",
+    "spotifyProfile": "https://open.spotify.com/artist/5BafD5HEM3dmiJeB3hwJqp",
+    "youtubeProfile": "https://www.youtube.com/channel/UCWMiifp3ceojpQfyS-X0INQ",
+    "officialImageSource": "https://www.instagram.com/foreword_nation_hiphop/",
+    "imageUrl": "assets/artists/foreword-nation-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "dame minor": {
+    "aliases": [
+      "Dame Minor"
+    ],
+    "website": "https://linktr.ee/dameminor",
+    "instagramProfile": "https://www.instagram.com/dame.minor/",
+    "spotifyProfile": "https://open.spotify.com/artist/3uuzeXwjIwrrWf0DorH6W8",
+    "youtubeProfile": "https://www.youtube.com/@dameminor",
+    "officialImageSource": "https://www.instagram.com/dame.minor/",
+    "imageUrl": "assets/artists/dame-minor-official-profile-nov30.jpg",
+    "imagePosition": "51% 19%",
+    "sourceRegistryVerified": true
+  },
+  "ambassador ox": {
+    "aliases": [
+      "Ambassador Ox"
+    ],
+    "website": "https://www.instagram.com/lieutenant_ambassador__ox/",
+    "instagramProfile": "https://www.instagram.com/lieutenant_ambassador__ox/",
+    "spotifyProfile": "https://open.spotify.com/artist/59I5oKFqJ4pJM76KYaRsmG",
+    "youtubeProfile": "https://www.youtube.com/@AmbassadorOx7",
+    "officialImageSource": "https://www.instagram.com/lieutenant_ambassador__ox/",
+    "imageUrl": "assets/artists/ambassador-ox-official-profile-nov30.jpg",
+    "imagePosition": "52% 27%",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "ray2k": {
+    "aliases": [
+      "Ray2k"
+    ],
+    "website": "https://linktr.ee/ray2kmusic",
+    "instagramProfile": "https://www.instagram.com/ray2kmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1ReSG3j0qRPd8HGAW9kJhL",
+    "youtubeProfile": "https://www.youtube.com/@Ray2kMusic",
+    "officialImageSource": "https://www.instagram.com/ray2kmusic/",
+    "imageUrl": "assets/artists/ray2k-official-profile-nov30.jpg",
+    "imagePosition": "53% 25%",
+    "state": "NC",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "jerrell golden": {
+    "aliases": [
+      "Jerrell Golden"
+    ],
+    "website": "https://linktr.ee/jerrellgoldensr",
+    "instagramProfile": "https://www.instagram.com/officialjerrellgolden/",
+    "spotifyProfile": "https://open.spotify.com/artist/74BjgthM077QLUIbTUt8Gt",
+    "youtubeProfile": "https://www.youtube.com/channel/UCRkA88OJM5p6SoEcgZ2sRbw",
+    "officialImageSource": "https://www.instagram.com/officialjerrellgolden/",
+    "imageUrl": "assets/artists/jerrell-golden-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "VA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "kingdom key": {
+    "aliases": [
+      "Kingdom Key"
+    ],
+    "website": "https://linktr.ee/kingdomkey",
+    "instagramProfile": "https://www.instagram.com/kingdomkeymusic619/",
+    "spotifyProfile": "https://open.spotify.com/artist/3tPHiby4GtYtGPAV0jEOff",
+    "youtubeProfile": "https://www.youtube.com/channel/UClfCkeUnj14tODlS6OxdJbQ",
+    "officialImageSource": "https://www.instagram.com/kingdomkeymusic619/",
+    "imageUrl": "assets/artists/kingdom-key-official-profile-nov30.jpg",
+    "imagePosition": "50% 42%",
+    "sourceRegistryVerified": true
+  },
+  "liktheartist": {
+    "aliases": [
+      "LIKTHEARTIST",
+      "LIK"
+    ],
+    "website": "https://4himibreathe.univer.se/",
+    "instagramProfile": "https://www.instagram.com/liktheartist/",
+    "spotifyProfile": "https://open.spotify.com/artist/1polg13QKovBdBa2YNCCDG",
+    "youtubeProfile": "https://www.youtube.com/channel/UC2qOHlunHgbMHveEEjVUK0A",
+    "officialImageSource": "https://www.instagram.com/liktheartist/",
+    "imageUrl": "assets/artists/liktheartist-official-profile-nov30.jpg",
+    "imagePosition": "51% 28%",
+    "sourceRegistryVerified": true
+  },
+  "godbl3ss": {
+    "aliases": [
+      "GODBL3SS"
+    ],
+    "website": "https://linktr.ee/GODBL3SS",
+    "instagramProfile": "https://www.instagram.com/gb_godbl3ss/",
+    "spotifyProfile": "https://open.spotify.com/artist/68TUGbuvxtKWwtejelzqXU",
+    "youtubeProfile": "https://www.youtube.com/@gb_godbl3ss",
+    "officialImageSource": "https://www.instagram.com/gb_godbl3ss/",
+    "imageUrl": "assets/artists/godbl3ss-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "holy ydfc": {
+    "aliases": [
+      "Holy YDFC",
+      "Holy DFC"
+    ],
+    "website": "https://holyydfc.com/",
+    "instagramProfile": "https://www.instagram.com/darrell.harlanjr/",
+    "spotifyProfile": "https://open.spotify.com/artist/3aoPMJ35Ar6cVRjPYeK5Le",
+    "youtubeProfile": "https://www.youtube.com/channel/UCPGj0co11fyWBI2REzUsWpg",
+    "officialImageSource": "https://www.instagram.com/darrell.harlanjr/",
+    "imageUrl": "assets/artists/holy-ydfc-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "ward": {
+    "aliases": [
+      "WARD"
+    ],
+    "website": "https://www.wardraps.com/",
+    "instagramProfile": "https://www.instagram.com/wardraps/",
+    "spotifyProfile": "https://open.spotify.com/artist/6GHsql1Kd2Ka20UpEOLnnV",
+    "youtubeProfile": "https://www.youtube.com/@WARDraps",
+    "officialImageSource": "https://www.instagram.com/wardraps/",
+    "imageUrl": "assets/artists/ward-official-profile-nov30.jpg",
+    "imagePosition": "50% 32%",
+    "sourceRegistryVerified": true
+  },
+  "proclaim": {
+    "aliases": [
+      "Proclaim"
+    ],
+    "website": "https://www.instagram.com/proclaim_sos/",
+    "instagramProfile": "https://www.instagram.com/proclaim_sos/",
+    "spotifyProfile": "https://open.spotify.com/artist/1bGigIUVE2lV2ie6pJahNB",
+    "youtubeProfile": "https://www.youtube.com/@Proclaim-SOS",
+    "officialImageSource": "https://www.instagram.com/proclaim_sos/",
+    "imageUrl": "assets/artists/proclaim-official-profile-nov30.jpg",
+    "imagePosition": "34% 35%",
+    "sourceRegistryVerified": true
+  },
+  "anomilli": {
+    "aliases": [
+      "Anomilli"
+    ],
+    "website": "https://www.instagram.com/anomilli/",
+    "instagramProfile": "https://www.instagram.com/anomilli/",
+    "spotifyProfile": "https://open.spotify.com/artist/16CvL1IzMtD70aXGuC477Z",
+    "youtubeProfile": "https://www.youtube.com/@Anomilli",
+    "officialImageSource": "https://www.instagram.com/anomilli/",
+    "imageUrl": "assets/artists/anomilli-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "ecsile": {
+    "aliases": [
+      "eCsiLe"
+    ],
+    "website": "https://ecsile.wixsite.com/ecsileofficial",
+    "instagramProfile": "https://www.instagram.com/ecsiletheemancipated/",
+    "spotifyProfile": "https://open.spotify.com/artist/4HOA8p14q1q4CmZq0WGnmd",
+    "youtubeProfile": "https://www.youtube.com/channel/UCJKee0EVG1Pllu28zkXNYYw",
+    "officialImageSource": "https://www.instagram.com/ecsiletheemancipated/",
+    "imageUrl": "assets/artists/ecsile-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "OR",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "g.g.g.": {
+    "aliases": [
+      "G.G.G."
+    ],
+    "website": "https://www.instagram.com/ggg_tbc/",
+    "instagramProfile": "https://www.instagram.com/ggg_tbc/",
+    "spotifyProfile": "https://open.spotify.com/artist/3glO2j3nkkcpmbYkwkuKYe",
+    "youtubeProfile": "https://www.youtube.com/@gtrippled",
+    "officialImageSource": "https://www.instagram.com/ggg_tbc/",
+    "imageUrl": "assets/artists/g-g-g-official-profile-nov30.jpg",
+    "imagePosition": "55% 28%",
+    "sourceRegistryVerified": true
+  },
+  "tiburon tha rapper": {
+    "aliases": [
+      "Tiburon Tha Rapper",
+      "Tiburon"
+    ],
+    "website": "https://www.instagram.com/tiburontharapper/",
+    "instagramProfile": "https://www.instagram.com/tiburontharapper/",
+    "spotifyProfile": "https://open.spotify.com/artist/3OFmbcu6XJvfJU9swfUlCV",
+    "youtubeProfile": "https://www.youtube.com/channel/UC3D9mkIg2y9nfGS3a8XGtbw",
+    "officialImageSource": "https://www.instagram.com/tiburontharapper/",
+    "imageUrl": "assets/artists/tiburon-tha-rapper-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "byron tobias": {
+    "aliases": [
+      "Byron Tobias",
+      "B. Tobias"
+    ],
+    "website": "https://link.me/btobiasmusic",
+    "instagramProfile": "https://www.instagram.com/btobiasmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/3VdsNhPfilbU7y5C0tOhVR",
+    "youtubeProfile": "https://www.youtube.com/@Byron_TI",
+    "officialImageSource": "https://www.instagram.com/btobiasmusic/",
+    "imageUrl": "assets/artists/byron-tobias-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "teibo": {
+    "aliases": [
+      "Teibo"
+    ],
+    "website": "https://www.instagram.com/teibomusic/",
+    "instagramProfile": "https://www.instagram.com/teibomusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/1WuOSoxtiCdfii3ZJkry5J",
+    "youtubeProfile": "https://www.youtube.com/@teibo",
+    "officialImageSource": "https://www.instagram.com/teibomusic/",
+    "imageUrl": "assets/artists/teibo-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "crusif": {
+    "aliases": [
+      "Crusif"
+    ],
+    "website": "https://www.instagram.com/crusifmusic/",
+    "instagramProfile": "https://www.instagram.com/crusifmusic/",
+    "spotifyProfile": "https://open.spotify.com/artist/2jfAujJgnKRl4j22DM5SBH",
+    "youtubeProfile": "https://www.youtube.com/@CrusifMusic",
+    "officialImageSource": "https://www.instagram.com/crusifmusic/",
+    "imageUrl": "assets/artists/crusif-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "sourceRegistryVerified": true
+  },
+  "oryan latin": {
+    "aliases": [
+      "Oryan Latin"
+    ],
+    "website": "https://linktr.ee/oryanlatin",
+    "instagramProfile": "https://www.instagram.com/oryanlatin/",
+    "spotifyProfile": "https://open.spotify.com/artist/44zS4Jcdppgy4P4BdRjNen",
+    "youtubeProfile": "https://www.youtube.com/channel/UCtkGzy2rUWi4JIRI4hi1EDg",
+    "officialImageSource": "https://www.instagram.com/oryanlatin/",
+    "imageUrl": "assets/artists/oryan-latin-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "TX",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "jusjames": {
+    "aliases": [
+      "JusJames"
+    ],
+    "website": "https://link.me/jusjames916",
+    "instagramProfile": "https://www.instagram.com/jusjames916/",
+    "spotifyProfile": "https://open.spotify.com/artist/7AGILPHsAft2UTAGpvAyDW",
+    "youtubeProfile": "https://www.youtube.com/@JusJamesMusic",
+    "officialImageSource": "https://www.instagram.com/jusjames916/",
+    "imageUrl": "assets/artists/jusjames-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "CA",
+    "country": "US",
+    "sourceRegistryVerified": true
+  },
+  "d.i.d.a.c.t.i.c.": {
+    "aliases": [
+      "D.I.D.A.C.T.I.C."
+    ],
+    "website": "https://hyperfollow.com/didactic",
+    "instagramProfile": "https://www.instagram.com/didactic318/",
+    "spotifyProfile": "https://open.spotify.com/artist/4cnMKWuCf9DZ5lBCJx4qnt",
+    "youtubeProfile": "https://www.youtube.com/@didactic318",
+    "officialImageSource": "https://www.instagram.com/didactic318/",
+    "imageUrl": "assets/artists/d-i-d-a-c-t-i-c-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%",
+    "state": "NB",
+    "country": "CA",
+    "sourceRegistryVerified": true
+  },
+  "jdaven": {
+    "aliases": [
+      "JDaven"
+    ],
+    "website": "https://www.instagram.com/jdaven316/",
+    "instagramProfile": "https://www.instagram.com/jdaven316/",
+    "spotifyProfile": "https://open.spotify.com/artist/4d2eR5QHMVJV9magIR9jLd",
+    "youtubeProfile": "https://www.youtube.com/@jdaven316",
+    "officialImageSource": "https://www.instagram.com/jdaven316/",
+    "imageUrl": "assets/artists/jdaven-official-profile-nov30.jpg",
+    "imagePosition": "66% 47%",
+    "sourceRegistryVerified": true
+  },
+  ".fable.": {
+    "aliases": [
+      ".Fable."
+    ],
+    "website": "https://linktr.ee/lermabenjamin6",
+    "instagramProfile": "https://www.instagram.com/fable.raps/",
+    "spotifyProfile": "https://open.spotify.com/artist/5BdsaqmMJfWUModvWg09LL",
+    "youtubeProfile": "https://www.youtube.com/@24FableRaps",
+    "officialImageSource": "https://www.instagram.com/fable.raps/",
+    "imageUrl": "assets/artists/fable-official-profile-nov30.jpg",
+    "imagePosition": "50% 34%",
+    "sourceRegistryVerified": true
   }
 };
 const STATIC_ARTIST_PORTRAITS = {
@@ -15269,6 +17659,342 @@ const STATIC_ARTIST_PORTRAITS = {
   "j68": {
     "imageUrl": "assets/artists/j68-official-profile-nov14.jpg",
     "imagePosition": "50% 25%"
+  },
+  "lyrical levite": {
+    "imageUrl": "assets/artists/lyrical-levite-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "big fil": {
+    "imageUrl": "assets/artists/big-fil-official-profile-nov30.jpg",
+    "imagePosition": "52% 23%"
+  },
+  "wxlf": {
+    "imageUrl": "assets/artists/wxlf-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "iambarabbas": {
+    "imageUrl": "assets/artists/iambarabbas-official-profile-nov30.jpg",
+    "imagePosition": "52% 31%"
+  },
+  "king james version": {
+    "imageUrl": "assets/artists/king-james-version-official-profile-nov30.jpg",
+    "imagePosition": "51% 34%"
+  },
+  "just stevie": {
+    "imageUrl": "assets/artists/just-stevie-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "isaiah flames": {
+    "imageUrl": "assets/artists/isaiah-flames-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "damac": {
+    "imageUrl": "assets/artists/damac-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "lnt": {
+    "imageUrl": "assets/artists/lnt-official-profile-nov30.png",
+    "imagePosition": "50% 30%"
+  },
+  "lowkey christian rapper": {
+    "imageUrl": "assets/artists/lowkey-christian-rapper-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "anewmefr": {
+    "imageUrl": "assets/artists/anewmefr-official-profile-nov30.jpg",
+    "imagePosition": "52% 34%"
+  },
+  "jah heer": {
+    "imageUrl": "assets/artists/jah-heer-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "da representa": {
+    "imageUrl": "assets/artists/da-representa-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "king chav": {
+    "imageUrl": "assets/artists/king-chav-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "king kami": {
+    "imageUrl": "assets/artists/king-kami-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "intellect": {
+    "imageUrl": "assets/artists/intellect-official-profile-nov30.jpg",
+    "imagePosition": "55% 34%"
+  },
+  "ilish": {
+    "imageUrl": "assets/artists/ilish-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "e bell": {
+    "imageUrl": "assets/artists/e-bell-official-profile-nov30.jpg",
+    "imagePosition": "50% 34%"
+  },
+  "lu bennett": {
+    "imageUrl": "assets/artists/lu-bennett-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "2timothy": {
+    "imageUrl": "assets/artists/2timothy-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "jm3": {
+    "imageUrl": "assets/artists/jm3-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "hi-lite real": {
+    "imageUrl": "assets/artists/hi-lite-real-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "habibi matt": {
+    "imageUrl": "assets/artists/habibi-matt-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "justin martyr": {
+    "imageUrl": "assets/artists/justin-martyr-official-profile-nov30.jpg",
+    "imagePosition": "52% 50%"
+  },
+  "k. cartel": {
+    "imageUrl": "assets/artists/k-cartel-official-profile-nov30.jpg",
+    "imagePosition": "48% 32%"
+  },
+  "saint rj": {
+    "imageUrl": "assets/artists/saint-rj-official-profile-nov30.jpg",
+    "imagePosition": "50% 28%"
+  },
+  "crash muzic": {
+    "imageUrl": "assets/artists/crash-muzic-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "noaj": {
+    "imageUrl": "assets/artists/noaj-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "yasherr": {
+    "imageUrl": "assets/artists/yasherr-official-profile-nov30.jpg",
+    "imagePosition": "50% 28%"
+  },
+  "a-dub white": {
+    "imageUrl": "assets/artists/a-dub-white-official-profile-nov30.jpg",
+    "imagePosition": "50% 32%"
+  },
+  "christ saved jv": {
+    "imageUrl": "assets/artists/christ-saved-jv-official-profile-nov30.jpg",
+    "imagePosition": "48% 33%"
+  },
+  "yungsoloman": {
+    "imageUrl": "assets/artists/yungsoloman-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "zae ortiz": {
+    "imageUrl": "assets/artists/zae-ortiz-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "j.fieldz": {
+    "imageUrl": "assets/artists/j-fieldz-official-profile-nov30.webp",
+    "imagePosition": "50% 30%"
+  },
+  "lil raskull": {
+    "imageUrl": "assets/artists/lil-raskull-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "dedge p": {
+    "imageUrl": "assets/artists/dedge-p-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "cadence": {
+    "imageUrl": "assets/artists/cadence-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "joshua kriese": {
+    "imageUrl": "assets/artists/joshua-kriese-official-profile-nov30.jpg",
+    "imagePosition": "26% 38%"
+  },
+  "zono": {
+    "imageUrl": "assets/artists/zono-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "malachi divine": {
+    "imageUrl": "assets/artists/malachi-divine-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "justmic": {
+    "imageUrl": "assets/artists/justmic-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "sincere truth": {
+    "imageUrl": "assets/artists/sincere-truth-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "peace2irin": {
+    "imageUrl": "assets/artists/peace2irin-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "truthwon": {
+    "imageUrl": "assets/artists/truthwon-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "blayne": {
+    "imageUrl": "assets/artists/blayne-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "profound artist": {
+    "imageUrl": "assets/artists/profound-artist-official-profile-nov30.jpg",
+    "imagePosition": "50% 36%"
+  },
+  "rajan monroe": {
+    "imageUrl": "assets/artists/rajan-monroe-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "reborn tha rebizzle": {
+    "imageUrl": "assets/artists/reborn-tha-rebizzle-official-profile-nov30.jpg",
+    "imagePosition": "50% 24%"
+  },
+  "yoshuathemessenger": {
+    "imageUrl": "assets/artists/yoshuathemessenger-official-profile-nov30.jpg",
+    "imagePosition": "52% 18%"
+  },
+  "mvrco": {
+    "imageUrl": "assets/artists/mvrco-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "fearless4real": {
+    "imageUrl": "assets/artists/fearless4real-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "issa rebel": {
+    "imageUrl": "assets/artists/issa-rebel-official-profile-nov30.jpg",
+    "imagePosition": "48% 27%"
+  },
+  "33edd": {
+    "imageUrl": "assets/artists/33edd-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "mendo": {
+    "imageUrl": "assets/artists/mendo-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "the minista": {
+    "imageUrl": "assets/artists/the-minista-official-profile-nov30.png",
+    "imagePosition": "50% 30%"
+  },
+  "jefedapreacher": {
+    "imageUrl": "assets/artists/jefedapreacher-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "sean campbell": {
+    "imageUrl": "assets/artists/sean-campbell-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "juel anthony": {
+    "imageUrl": "assets/artists/juel-anthony-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "prince petey": {
+    "imageUrl": "assets/artists/prince-petey-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "jodavsco": {
+    "imageUrl": "assets/artists/jodavsco-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "hope deala": {
+    "imageUrl": "assets/artists/hope-deala-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "foreword nation": {
+    "imageUrl": "assets/artists/foreword-nation-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "dame minor": {
+    "imageUrl": "assets/artists/dame-minor-official-profile-nov30.jpg",
+    "imagePosition": "51% 19%"
+  },
+  "ambassador ox": {
+    "imageUrl": "assets/artists/ambassador-ox-official-profile-nov30.jpg",
+    "imagePosition": "52% 27%"
+  },
+  "ray2k": {
+    "imageUrl": "assets/artists/ray2k-official-profile-nov30.jpg",
+    "imagePosition": "53% 25%"
+  },
+  "jerrell golden": {
+    "imageUrl": "assets/artists/jerrell-golden-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "kingdom key": {
+    "imageUrl": "assets/artists/kingdom-key-official-profile-nov30.jpg",
+    "imagePosition": "50% 42%"
+  },
+  "liktheartist": {
+    "imageUrl": "assets/artists/liktheartist-official-profile-nov30.jpg",
+    "imagePosition": "51% 28%"
+  },
+  "godbl3ss": {
+    "imageUrl": "assets/artists/godbl3ss-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "holy ydfc": {
+    "imageUrl": "assets/artists/holy-ydfc-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "ward": {
+    "imageUrl": "assets/artists/ward-official-profile-nov30.jpg",
+    "imagePosition": "50% 32%"
+  },
+  "proclaim": {
+    "imageUrl": "assets/artists/proclaim-official-profile-nov30.jpg",
+    "imagePosition": "34% 35%"
+  },
+  "anomilli": {
+    "imageUrl": "assets/artists/anomilli-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "ecsile": {
+    "imageUrl": "assets/artists/ecsile-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "g.g.g.": {
+    "imageUrl": "assets/artists/g-g-g-official-profile-nov30.jpg",
+    "imagePosition": "55% 28%"
+  },
+  "tiburon tha rapper": {
+    "imageUrl": "assets/artists/tiburon-tha-rapper-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "byron tobias": {
+    "imageUrl": "assets/artists/byron-tobias-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "teibo": {
+    "imageUrl": "assets/artists/teibo-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "crusif": {
+    "imageUrl": "assets/artists/crusif-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "oryan latin": {
+    "imageUrl": "assets/artists/oryan-latin-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "jusjames": {
+    "imageUrl": "assets/artists/jusjames-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "d.i.d.a.c.t.i.c.": {
+    "imageUrl": "assets/artists/d-i-d-a-c-t-i-c-official-profile-nov30.jpg",
+    "imagePosition": "50% 30%"
+  },
+  "jdaven": {
+    "imageUrl": "assets/artists/jdaven-official-profile-nov30.jpg",
+    "imagePosition": "66% 47%"
+  },
+  ".fable.": {
+    "imageUrl": "assets/artists/fable-official-profile-nov30.jpg",
+    "imagePosition": "50% 34%"
   }
 };
 
