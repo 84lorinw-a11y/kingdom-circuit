@@ -46,6 +46,17 @@ PUBLISHED_DATES = {
 }
 
 
+def provider_place(row):
+    from build_seo_site import norm
+    place = tuple(norm(row.get(field)) for field in ('venue', 'city', 'state'))
+    # Reach and Bandsintown both originally used the Atlanta metro placeholder.
+    # Only this confirmed booking may reconcile it with the school in Suwanee.
+    if (row.get('id') in {'bandsintown:1040595947', 'official:540ae4cdd11793a36815'}
+            and row.get('startDate') == '2027-02-13' and place == ('tbd', 'atlanta', 'ga')):
+        return ('peachtree ridge high school', 'suwanee', 'ga')
+    return place
+
+
 def reconcile_provider_duplicates(feeds, history=()):
     """Keep reviewed identity/details when these exact provider duplicates arrive.
 
@@ -113,8 +124,7 @@ def reconcile_provider_duplicates(feeds, history=()):
                 and wanted_performers == {'issac mansfield', 'giovani', 'syl noiz'}
             )
             same = (row.get('startDate') == wanted.get('startDate') == verified['startDate']
-                    and all(norm(row.get(k)) == norm(wanted.get(k)) and norm(row.get(k))
-                            for k in ('venue', 'city', 'state'))
+                    and all(provider_place(row)) and provider_place(row) == provider_place(wanted)
                     and (performers == wanted_performers or manual_bill or liberty_partial_bill
                          or unity_partial_bill or glo_partial_bill)
                     and bool(wanted.get('artists'))
@@ -129,8 +139,7 @@ def reconcile_provider_duplicates(feeds, history=()):
             event = entry.get('event', entry)
             if (event.get('id') in {canonical_id, alias}
                     and event.get('startDate') == wanted.get('startDate')
-                    and all(norm(event.get(k)) == norm(wanted.get(k))
-                            for k in ('venue', 'city', 'state'))):
+                    and provider_place(event) == provider_place(wanted)):
                 ages.extend(value for value in (event.get('firstSeen'),
                             entry.get('firstSeenOnCalendar')) if value)
         if ages:

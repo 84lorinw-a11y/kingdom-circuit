@@ -1,6 +1,5 @@
 """Connect published historical pages without changing current event facts."""
 import datetime as dt
-import calendar
 from collections import defaultdict
 import json
 from html import escape
@@ -65,10 +64,18 @@ def connect(root, site, state, history, today):
         block += '</p></nav>'
         text = replace_block(text, block)
         file.write_text(text)
-    months = [(path, facts.h1 or facts.title) for path, (_, _, facts) in pages.items()
-              if re.fullmatch(r'/shows/(?:january|february|march|april|may|june|july|august|september|october|november|december)-\d{4}/', path)
-              and 'noindex' not in facts.robots
-              and dt.date(int(path.strip('/').split('-')[-1]), list(calendar.month_name).index(path.split('/')[2].split('-')[0].title()), 1).isoformat() < today[:7] + '-01']
+    from finalize_seo_indexing_core import MONTH_RE
+    current_month = dt.date.fromisoformat(today).replace(day=1)
+    upcoming_links = set(PageFacts(all_shows.read_text()).links)
+    months = []
+    for path, (_, _, facts) in pages.items():
+        slug = path.removeprefix('/shows/').removesuffix('/')
+        if not path.startswith('/shows/') or not MONTH_RE.fullmatch(slug) or 'noindex' in facts.robots:
+            continue
+        month = dt.datetime.strptime(slug, '%B-%Y').date()
+        # The upcoming month link disappears as soon as its last show ends.
+        if month < current_month or (month == current_month and path not in upcoming_links):
+            months.append((path, facts.h1 or facts.title))
     if not archived and not months:
         return {'events': 0, 'months': 0}
     body = '<main id="kc-main-content" class="kc-show-archive"><section class="page-hero hero-compact"><p><a href="/shows/">All Shows</a></p><h1>Show archive</h1><p>Previously listed shows and monthly calendars. These are historical records, not the current upcoming calendar.</p></section>'

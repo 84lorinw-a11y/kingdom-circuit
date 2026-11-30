@@ -179,6 +179,29 @@ class VerifiedShowArtworkTests(unittest.TestCase):
         self.assertNotIn('Bre Black', incoming['artists'])
         self.assertIn('Bre Black', incoming['advertisedBilling'])
 
+    def test_ignition_atlanta_label_placeholder_matches_only_the_reviewed_school(self):
+        from apply_verified_show_information import enrich
+        root = Path(__file__).resolve().parents[1]
+        registry = json.loads((root / 'config/verified-show-information.json').read_text())['events']
+        raw = dict(id='bandsintown:1040595947', title='1K Phew at TBD', startDate='2027-02-13',
+                   startTime='09:30', venue='TBD', address='TBD', city='Atlanta', state='GA',
+                   country='US', artists=['1K Phew'], firstSeen='2026-10-20')
+        canonical = enrich(raw, registry)
+        self.assertEqual(('Peachtree Ridge High School', 'Suwanee', '', '30024'),
+                         (canonical['venue'], canonical['city'], canonical['startTime'], canonical['postalCode']))
+        alias = dict(raw, id='official:540ae4cdd11793a36815', startTime='')
+        feeds = {'primary': [copy.deepcopy(canonical), copy.deepcopy(alias)]}
+        history = [{'event': raw, 'firstSeenOnCalendar': '2026-10-15'}]
+        self.assertEqual(1, artwork.reconcile_provider_duplicates(feeds, history))
+        survivor, = feeds['primary']
+        self.assertEqual('2026-10-15', survivor['firstSeen'])
+        self.assertEqual('Suwanee', survivor['city'])
+        self.assertEqual('', survivor['startTime'])
+        self.assertEqual(enrich(survivor, registry), survivor)
+        for different in ({'city': 'Macon'}, {'venue': 'Different High School'}, {'state': 'FL'}):
+            with self.subTest(different=different), self.assertRaisesRegex(ValueError, 'identity conflict'):
+                artwork.reconcile_provider_duplicates({'primary': [copy.deepcopy(canonical), dict(alias, **different)]})
+
     def test_observed_label_calendar_duplicates_keep_published_provider_pages(self):
         for identity, verified in artwork.PUBLISHED_DATES.items():
             alias, canonical_id = next((k, v) for k, v in artwork.PROVIDER_ALIASES.items()

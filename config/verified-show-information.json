@@ -7415,13 +7415,15 @@
       "expectedVenue": "TBD",
       "expectedAddress": "TBD",
       "facts": {
-        "ageRestriction": "Student conference for grades 7–12.",
+        "ageRestriction": "Student conference for grades 7 through 12 and college students.",
         "price": "Student registration $20; includes meals, night market and snacks.",
         "organizer": {
           "name": "Ignition Student Conference",
           "url": "https://www.ignitionstudents.org/"
         },
-        "publicDescription": "Ignition is a Christian student conference for grades 7–12. Student admission includes meals, a night market and snacks. This listing tracks 1K Phew’s appearance during the conference."
+        "publicDescription": "1K Phew is scheduled to perform on Saturday at Ignition Atlanta. Student registration includes meals, a night market and snacks.",
+        "timezone": "America/New_York",
+        "scheduleNote": "Saturday conference hours are 9 AM to 8 PM Eastern. The organizer has not announced a performance time for 1K Phew."
       },
       "sources": [
         {
@@ -7481,6 +7483,24 @@
           "url": "https://www.reachrecords.com/events/",
           "evidence": "See combined evidence below.",
           "reviewedAt": "2026-11-06"
+        },
+        {
+          "url": "https://www.ignitionstudents.org/atlanta",
+          "fields": [
+            "title",
+            "venue",
+            "city",
+            "address",
+            "postalCode",
+            "timezone",
+            "startTime",
+            "scheduleNote",
+            "publicDescription",
+            "ageRestriction"
+          ],
+          "quoteOrSummary": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance.",
+          "reviewedAt": "2026-11-30",
+          "confidence": "high"
         }
       ],
       "corrections": [
@@ -7502,6 +7522,94 @@
           },
           "reviewedAt": "2026-11-05",
           "reason": "Fresh official-source follow-up resolves or supplements previously unknown facts."
+        },
+        {
+          "expected": {
+            "city": "Atlanta",
+            "venue": "TBD"
+          },
+          "facts": {
+            "city": "Suwanee",
+            "venue": "Peachtree Ridge High School"
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
+        },
+        {
+          "expected": {
+            "address": "TBD",
+            "postalCode": null
+          },
+          "facts": {
+            "address": "1555 Old Peachtree Rd NW",
+            "postalCode": "30024"
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
+        },
+        {
+          "expected": {
+            "address": "",
+            "postalCode": null
+          },
+          "facts": {
+            "address": "1555 Old Peachtree Rd NW",
+            "postalCode": "30024"
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
+        },
+        {
+          "expected": {
+            "title": "1K Phew at TBD"
+          },
+          "facts": {
+            "title": "1K Phew at Ignition Atlanta"
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
+        },
+        {
+          "expected": {
+            "startTime": "09:30"
+          },
+          "facts": {
+            "startTime": ""
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
+        },
+        {
+          "expected": {
+            "startTime": "09:30",
+            "startDateTime": "2027-02-13T09:30:00-05:00"
+          },
+          "facts": {
+            "startTime": "",
+            "startDateTime": ""
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
+        },
+        {
+          "expected": {
+            "publicDescription": "Ignition is a Christian student conference for grades 7–12. Student admission includes meals, a night market and snacks. This listing tracks 1K Phew’s appearance during the conference."
+          },
+          "facts": {
+            "publicDescription": "1K Phew is scheduled to perform on Saturday at Ignition Atlanta. Student registration includes meals, a night market and snacks."
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
+        },
+        {
+          "expected": {
+            "ageRestriction": "Student conference for grades 7–12."
+          },
+          "facts": {
+            "ageRestriction": "Student conference for grades 7 through 12 and college students."
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The city specific organizer page confirms the school and Suwanee address. Its Saturday schedule covers the whole conference and does not assign 9:30 AM to the performance."
         }
       ]
     },

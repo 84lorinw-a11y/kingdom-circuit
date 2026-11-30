@@ -36,6 +36,19 @@ class HistoryNavigationTests(unittest.TestCase):
         first={str(f.relative_to(self.site)):f.read_bytes() for f in self.site.rglob('*.html')}
         hn.connect(self.root,self.site,state,{'old':event},'2026-11-16')
         self.assertEqual(first,{str(f.relative_to(self.site)):f.read_bytes() for f in self.site.rglob('*.html')})
+    def test_current_month_moves_to_archive_when_its_upcoming_link_ends(self):
+        month = '/shows/november-2026/'
+        self.page(month, 'November shows')
+        self.page('/shows/december-2026/', 'December shows')
+        self.page('/shows/', f'<a href="{month}">November shows</a>')
+        archive = self.site / 'shows/archive/index.html'
+        hn.connect(self.root, self.site, {}, {}, '2026-11-29')
+        self.assertNotIn(f'href="{month}"', archive.read_text())
+        self.page('/shows/', 'Upcoming shows')
+        hn.connect(self.root, self.site, {}, {}, '2026-11-30')
+        self.assertIn(f'href="{month}"', archive.read_text())
+        self.assertNotIn('href="/shows/december-2026/"', archive.read_text())
+
     def test_private_and_noncanonical_pages_are_not_promoted(self):
         self.page('/event/private/','Private event. Not open to the public.')
         self.page('/event/review/','Under review','noindex,follow')
