@@ -6908,6 +6908,11 @@
           "url": "/Users/lorinwilliamson/Documents/Kingdom Circuit Workspaces/nov5-show-information-production/assets/optimized/c88d87cc8f2fe8824803e767-w1122.webp",
           "reviewedAt": "2026-11-05",
           "quoteOrSummary": "Previously visually reviewed official current flyer locates event at Royse City High School700FM2642; see prior batch2 evidence. Not newly fetched from Instagram."
+        },
+        {
+          "url": "https://www.instagram.com/p/Df_Jj_yt6BI/",
+          "reviewedAt": "2026-11-30",
+          "quoteOrSummary": "The new artist flyer prints New Hope Baptist Church, 801 E. Old Greenville Rd, and a 2 PM time."
         }
       ],
       "corrections": [
@@ -6932,6 +6937,42 @@
           },
           "reviewedAt": "2026-11-05",
           "reason": "Fresh official-source conflict / restricted public RSVP location audit; do not infer missing facts."
+        },
+        {
+          "expected": {
+            "venue": "",
+            "address": "",
+            "postalCode": "",
+            "price": "Free concert; register through Eventbrite for the giveaways.",
+            "publicDescription": "A free Christmas hip-hop worship concert presented by The Hip Hop Worship Gathering and New Hope Baptist Church Royse City. Doors are listed at 4 PM and the concert at 5 PM. Registration through Eventbrite is for giveaways. The flyer and ticket page name different venues; confirm the location with the organizer before attending.",
+            "publicNotice": "Venue not confirmed: the official flyer lists Royse City High School, while Eventbrite lists New Hope Baptist Church. Confirm the location with the organizer before traveling.",
+            "scheduleNote": "The flyer lists Royse City High School, 700 FM 2642. Eventbrite lists New Hope Baptist Church, 801 E. Old Greenville Rd. The organizer needs to confirm the venue."
+          },
+          "facts": {
+            "venue": "New Hope Baptist Church",
+            "address": "801 E. Old Greenville Rd",
+            "postalCode": "75189",
+            "price": "Free admission. Register through Eventbrite for the giveaways.",
+            "publicDescription": "The Hip Hop Worship Gathering and New Hope Baptist Church present a free Christmas hip hop concert. Emcee N.I.C.E. headlines. Miss Victoria hosts alongside host pastor Reverend Stephen Grays. Register through Eventbrite for the giveaways.",
+            "publicNotice": "The artist flyer lists 2 PM. Eventbrite lists doors at 4 PM and the concert at 5 PM. The start time awaits confirmation.",
+            "scheduleNote": "Rainbow Israel’s flyer lists 2 PM Central. Eventbrite lists 4 PM doors and a 5 PM concert. Check with the organizer before traveling."
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The November 20 artist flyer and the organizer ticket agree on the church. Both disagree on the concert time."
+        },
+        {
+          "expected": {
+            "startTime": "17:00",
+            "startDateTime": "2026-12-12T17:00:00-06:00",
+            "doorsTime": "16:00"
+          },
+          "facts": {
+            "startTime": "",
+            "startDateTime": "",
+            "doorsTime": ""
+          },
+          "reviewedAt": "2026-11-30",
+          "reason": "The artist flyer gives 2 PM and Eventbrite gives 4 PM doors and 5 PM start. Keep those times in the attributed notice pending organizer clarification."
         }
       ]
     },

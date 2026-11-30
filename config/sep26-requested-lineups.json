@@ -3472,5 +3472,50 @@
         "priority": 120
       }
     ]
+  },
+  "bandsintown:109165412": {
+    "startDate": "2026-12-27",
+    "startTime": "20:00",
+    "startDateTime": "2026-12-27T20:00:00-05:00",
+    "doorsTime": "19:00",
+    "timezone": "America/New_York",
+    "ageRestriction": "21+",
+    "postalCode": "19107",
+    "artists": [
+      "Alex Jean"
+    ],
+    "officialBill": [
+      "Alex Jean",
+      "Reece"
+    ],
+    "advertisedBilling": [
+      "Alex Jean",
+      "Reece"
+    ],
+    "supportActs": [
+      "Reece"
+    ],
+    "lineupExplicit": true,
+    "publicDescription": "Alex Jean performs with special guest Reece at Underground Arts in Philadelphia.",
+    "officialUrl": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-alex-jean-214776",
+    "ticketUrl": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-alex-jean-214776",
+    "ticketUrlVerified": true,
+    "sources": [
+      {
+        "name": "Underground Arts official ticket and show times",
+        "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-alex-jean-214776",
+        "type": "venue_ticket",
+        "authority": "venue_ticket",
+        "priority": 125
+      },
+      {
+        "name": "Alex Jean’s Philadelphia concert lineup",
+        "url": "https://www.bandsintown.com/e/109165412-alex-jean-at-underground-arts?came_from=2210",
+        "type": "artist_calendar",
+        "authority": "artist_calendar",
+        "priority": 115
+      }
+    ],
+    "auditVerified": "2026-11-30"
   }
 }

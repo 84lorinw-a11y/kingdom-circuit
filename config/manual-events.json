@@ -8755,13 +8755,13 @@
     "title": "HHWG & New Hope Baptist Church Christmas Extravaganza",
     "startDate": "2026-12-12",
     "endDate": "2026-12-12",
-    "startTime": "17:00",
+    "startTime": "",
     "endTime": "",
-    "startDateTime": "2026-12-12T17:00:00-06:00",
+    "startDateTime": "",
     "timezone": "America/Chicago",
-    "doorsTime": "16:00",
-    "venue": "Royse City High School",
-    "address": "700 FM 2642",
+    "doorsTime": "",
+    "venue": "New Hope Baptist Church",
+    "address": "801 E. Old Greenville Rd",
     "city": "Royse City",
     "state": "TX",
     "postalCode": "75189",
@@ -8803,24 +8803,31 @@
     "musicConfirmed": true,
     "officialUrl": "https://www.eventbrite.com/e/hhwg-new-hope-baptist-church-christmas-extravaganza-tickets-2001777780227",
     "ticketUrl": "https://www.eventbrite.com/e/hhwg-new-hope-baptist-church-christmas-extravaganza-tickets-2001777780227",
-    "image": "assets/events/hhwg-christmas-extravaganza-2026-12-12.png",
+    "image": "assets/events/hhwg-christmas-extravaganza-royse-city-2026-12-12-nov20-original.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
     "detailImageLayout": "portrait",
-    "imageSource": "Official portrait flyer supplied by Rainbow Israel through the site owner, October 15, 2026",
-    "price": "Free; Eventbrite registration required",
+    "imageSource": "Rainbow Israel’s November 20 concert flyer",
+    "price": "Free admission. Register through Eventbrite for the giveaways.",
     "ageRestriction": "All ages",
     "organizer": "The Hip Hop Worship Gathering & New Hope Baptist Church Royse City",
-    "description": "A free Christmas hip-hop worship concert featuring Emcee N.I.C.E., The Hip Hop Worship Gathering, Jai Symphony, Rainbow Israel, Shaquille Jones, Soloso, Zsel The Artist, Terrance Watson, Royse City High School Choir, The N3w Hop3 Band, and James Okon. Hosted by Miss Victoria, with host pastor Reverend Stephen Grays. Doors at 4 PM; the organizer agenda starts at 5 PM. Register through Eventbrite. The artist-supplied flyer lists Royse City High School; the ticket page currently lists a different venue, so confirm the location with the organizer before attending.",
+    "description": "The Hip Hop Worship Gathering and New Hope Baptist Church present a free Christmas hip hop concert. Emcee N.I.C.E. headlines. Miss Victoria hosts alongside host pastor Reverend Stephen Grays. Register through Eventbrite for the giveaways.",
     "sourceName": "Rainbow Israel supplied flyer and official Eventbrite listing",
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-10-15T21:52:01Z",
-    "lastVerified": "2026-10-15T21:52:01Z",
-    "auditVerified": "2026-10-15",
-    "notes": "Owner requested artist photo replacement and shared this show/flyer. New supplied flyer explicitly lists Royse City High School, 700 FM 2642, December 12, 2026. Eventbrite still lists the church at 801 E. Old Greenville Rd and has erroneous San Francisco map coordinates/category and Pacific-time datetime metadata. Preserve the flyer venue pending clarification; owner asked about discrepancy. Use the organizer agenda explicit 5 PM local start and listed 4 PM doors in America/Chicago, not the erroneous UTC conversion. End time omitted: headline ends 10 PM, agenda ends 9 PM. Seven named performers from expanded Eventbrite lineup plus HHWG and three additional ensembles/performers explicitly named on flyer; Miss Victoria is host and Rev. Stephen Grays is host pastor, not inferred musical performers. Only verified Rainbow Israel and Shaquille Jones directory identities are associated; no identities inferred from unlabeled photos.",
+    "lastVerified": "2026-11-30T17:16:30.058492+00:00",
+    "auditVerified": "2026-11-30",
+    "notes": "The November 20 artist flyer and organizer ticket both identify New Hope Baptist Church. Their start times differ. Eventbrite also gives conflicting end times. Preserve the original owner supplied October artwork in the repository. Miss Victoria hosts and Reverend Stephen Grays is the host pastor. The curated artist associations are Rainbow Israel and Shaquille Jones.",
     "sources": [
+      {
+        "name": "Rainbow Israel’s revised show flyer",
+        "url": "https://www.instagram.com/p/Df_Jj_yt6BI/",
+        "type": "manual_verified",
+        "authority": "artist_calendar",
+        "priority": 120
+      },
       {
         "name": "Rainbow Israel direct artist-supplied Christmas flyer, relayed by owner October 15, 2026",
         "type": "artist_submission",
@@ -8847,7 +8854,12 @@
     ],
     "mergedFromIds": [
       "manual:hhwg-christmas-extravaganza-royse-city-2026-12-12"
-    ]
+    ],
+    "publicDescription": "The Hip Hop Worship Gathering and New Hope Baptist Church present a free Christmas hip hop concert. Emcee N.I.C.E. headlines. Miss Victoria hosts alongside host pastor Reverend Stephen Grays. Register through Eventbrite for the giveaways.",
+    "publicNotice": "The artist flyer lists 2 PM. Eventbrite lists doors at 4 PM and the concert at 5 PM. The start time awaits confirmation.",
+    "scheduleNote": "Rainbow Israel’s flyer lists 2 PM Central. Eventbrite lists 4 PM doors and a 5 PM concert. Check with the organizer before traveling.",
+    "imageSourceUrl": "https://www.instagram.com/p/Df_Jj_yt6BI/",
+    "eventInstagram": "https://www.instagram.com/p/Df_Jj_yt6BI/"
   },
   {
     "id": "mike-malagies-its-a-god-night-orlando-2026-12-12",
@@ -31154,39 +31166,43 @@
       "K Glory",
       "Keyz",
       "Flawlessz Stylez",
-      "K"
+      "K",
+      "Tuesday"
     ],
     "advertisedBilling": [
       "K Glory",
       "Keyz",
       "Flawlessz Stylez",
-      "K"
+      "K",
+      "Tuesday"
     ],
     "officialBill": [
       "K Glory",
       "Keyz",
       "Flawlessz Stylez",
-      "K"
+      "K",
+      "Tuesday"
     ],
     "confirmedMusicalBilling": [
       "K Glory",
       "Keyz",
       "Flawlessz Stylez",
-      "K"
+      "K",
+      "Tuesday"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "concert",
-    "publicDescription": "K Glory, Keyz, Flawlessz Stylez and K perform live at Lady Leo’s Christmas showcase. The party runs until 1 AM Friday.",
-    "description": "K Glory, Keyz, Flawlessz Stylez and K perform live at Lady Leo’s Christmas showcase. The party runs until 1 AM Friday.",
+    "publicDescription": "K Glory, Keyz, Flawlessz Stylez, K and Tuesday perform live at Lady Leo’s Christmas showcase. The party runs until 1 AM Friday.",
+    "description": "K Glory, Keyz, Flawlessz Stylez, K and Tuesday perform live at Lady Leo’s Christmas showcase. The party runs until 1 AM Friday.",
     "officialUrl": "https://www.eventbrite.com/e/lady-leos-3rd-annual-ugly-sweater-party-tickets-2003842374484",
     "status": "scheduled",
     "authority": "official_organizer",
     "confidence": "high",
     "firstSeen": "2026-11-22T13:25:43.793777+00:00",
-    "auditVerified": "2026-11-22",
-    "lastVerified": "2026-11-22T16:47:21.869404+00:00",
+    "auditVerified": "2026-11-30",
+    "lastVerified": "2026-11-30T17:16:30.058492+00:00",
     "image": "assets/events/lady-leo-ugly-sweater-party-newark-2026-12-17-original.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -31194,6 +31210,13 @@
     "imageSource": "Original concert flyer from the artist or organizer",
     "imageSourceUrl": "https://www.instagram.com/p/Dfpjj06pKDS/",
     "sources": [
+      {
+        "name": "Lady Leo announces Tuesday performing in Newark",
+        "url": "https://www.instagram.com/p/DgQ6ZvhmGjO/",
+        "type": "manual_verified",
+        "authority": "official_source",
+        "priority": 120
+      },
       {
         "type": "manual_verified",
         "authority": "official_source",
@@ -31235,7 +31258,8 @@
       "https://www.instagram.com/p/Dfpjj06pKDS/",
       "https://www.instagram.com/p/Df9vO_3uNKH/",
       "https://www.instagram.com/p/Df7MVQOBo0g/",
-      "https://www.instagram.com/p/Df4q2vIswjm/"
+      "https://www.instagram.com/p/Df4q2vIswjm/",
+      "https://www.instagram.com/p/DgQ6ZvhmGjO/"
     ],
     "postalCode": "07105",
     "endTime": "01:00",
@@ -34483,5 +34507,199 @@
     ],
     "lastVerified": "2026-11-30T16:09:31.038419+00:00",
     "auditVerified": "2026-11-30"
+  },
+  {
+    "country": "US",
+    "artists": [],
+    "eventType": "concert",
+    "status": "scheduled",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "imagePosition": "center",
+    "imageType": "event_artwork",
+    "imageOverride": true,
+    "lastVerified": "2026-11-30T17:12:57.310154+00:00",
+    "auditVerified": "2026-11-30",
+    "id": "christmas-revival-patillas-2026-12-12",
+    "title": "Christmas Revival 2026",
+    "startDate": "2026-12-12",
+    "startTime": "17:00",
+    "startDateTime": "2026-12-12T17:00:00-04:00",
+    "timezone": "America/Puerto_Rico",
+    "city": "Patillas",
+    "state": "PR",
+    "venue": "Iglesia HGM (Hunger For God Movement)",
+    "firstSeen": "2026-11-30T16:04:23.341755+00:00",
+    "officialBill": [
+      "Samitto",
+      "Danny D’Leon (DLion Music)",
+      "OvisPR",
+      "Carmencita Figueroa",
+      "Gabriela of Revive"
+    ],
+    "advertisedBilling": [
+      "Samitto",
+      "Danny D’Leon (DLion Music)",
+      "OvisPR",
+      "Carmencita Figueroa",
+      "Gabriela of Revive"
+    ],
+    "confirmedMusicalBilling": [
+      "Samitto",
+      "Danny D’Leon (DLion Music)",
+      "OvisPR",
+      "Carmencita Figueroa",
+      "Gabriela of Revive"
+    ],
+    "hosts": [
+      "Damián Sénquiz"
+    ],
+    "description": "Christian rapper Samitto joins Danny D’Leon (DLion Music), OvisPR, Carmencita Figueroa and Gabriela of Revive for Christmas Revival at Iglesia HGM in Patillas.",
+    "publicDescription": "Christian rapper Samitto joins Danny D’Leon (DLion Music), OvisPR, Carmencita Figueroa and Gabriela of Revive for Christmas Revival at Iglesia HGM in Patillas.",
+    "price": "Free",
+    "lineupExplicit": true,
+    "officialUrl": "https://www.instagram.com/p/DfkeDsyt_BB/",
+    "eventInstagram": "https://www.instagram.com/p/DfkeDsyt_BB/",
+    "organizerInstagram": "https://www.instagram.com/christmasrevival/",
+    "organizer": {
+      "name": "Christmas Revival",
+      "url": "https://www.instagram.com/christmasrevival/"
+    },
+    "image": "assets/events/christmas-revival-patillas-2026-12-12-original.jpg",
+    "imageSource": "Original Christmas Revival concert flyer featuring Samitto",
+    "imageSourceUrl": "https://www.instagram.com/p/DfkeDsyt_BB/",
+    "sources": [
+      {
+        "name": "Christmas Revival concert announcement with Samitto",
+        "url": "https://www.instagram.com/p/DfkeDsyt_BB/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "Christmas Revival artist announcement for Carmencita Figueroa",
+        "url": "https://www.instagram.com/p/DfkeoOltig5/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 129
+      },
+      {
+        "name": "Christmas Revival artist announcement for Gabriela (REVIVE)",
+        "url": "https://www.instagram.com/p/DfkdpG2tLwn/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 129
+      },
+      {
+        "name": "Christmas Revival artist announcement for Danny D’Leon (DLion Music)",
+        "url": "https://www.instagram.com/p/DfkcHfLNj4h/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 129
+      },
+      {
+        "name": "Christmas Revival artist announcement for OvisPR",
+        "url": "https://www.instagram.com/p/Dfkab5XNCk4/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 129
+      },
+      {
+        "name": "Christmas Revival artist announcement for Damián Sénquiz (host)",
+        "url": "https://www.instagram.com/p/DflWaOaNE6P/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 129
+      }
+    ],
+    "sourceEventIds": [
+      "christmas-revival-patillas-2026-12-12",
+      "https://www.instagram.com/p/DfkeDsyt_BB/",
+      "https://www.instagram.com/p/DfkeoOltig5/",
+      "https://www.instagram.com/p/DfkdpG2tLwn/",
+      "https://www.instagram.com/p/DfkcHfLNj4h/",
+      "https://www.instagram.com/p/Dfkab5XNCk4/",
+      "https://www.instagram.com/p/DflWaOaNE6P/"
+    ]
+  },
+  {
+    "country": "US",
+    "artists": [],
+    "eventType": "concert",
+    "status": "scheduled",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "imagePosition": "center",
+    "imageType": "event_artwork",
+    "imageOverride": true,
+    "lastVerified": "2026-11-30T17:12:57.310154+00:00",
+    "auditVerified": "2026-11-30",
+    "id": "kingdom-takeover-jacksonville-2026-12-31",
+    "title": "Kingdom Takeover 2027",
+    "startDate": "2026-12-31",
+    "endDate": "2026-12-31",
+    "startTime": "15:00",
+    "endTime": "18:30",
+    "startDateTime": "2026-12-31T15:00:00-05:00",
+    "endDateTime": "2026-12-31T18:30:00-05:00",
+    "timezone": "America/New_York",
+    "city": "Jacksonville",
+    "state": "FL",
+    "postalCode": "32209",
+    "address": "1405 West State Street",
+    "venue": "1405 West State Street",
+    "firstSeen": "2026-11-30T16:10:50.881242+00:00",
+    "officialBill": [],
+    "advertisedBilling": [],
+    "confirmedMusicalBilling": [],
+    "hosts": [
+      "Mizz Purdie"
+    ],
+    "description": "Jacksonville’s free youth concert features live gospel hip hop and R&B. Mizz Purdie hosts, Brother Goosby speaks and DJ Musicman of Duval County is the DJ. The organizer has yet to announce the performing artists.",
+    "publicDescription": "Jacksonville’s free youth concert features live gospel hip hop and R&B. Mizz Purdie hosts, Brother Goosby speaks and DJ Musicman of Duval County is the DJ. The organizer has yet to announce the performing artists.",
+    "ageRestriction": "All ages",
+    "price": {
+      "label": "Free",
+      "amount": 0,
+      "currency": "USD",
+      "includesAllFeesConfirmed": true,
+      "verifiedUrl": "https://www.eventbrite.com/e/youth-takeover-hip-hop-and-gospel-concert-tickets-2005583985690"
+    },
+    "lineupExplicit": false,
+    "officialUrl": "https://www.eventbrite.com/e/youth-takeover-hip-hop-and-gospel-concert-tickets-2005583985690",
+    "ticketUrl": "https://www.eventbrite.com/e/youth-takeover-hip-hop-and-gospel-concert-tickets-2005583985690",
+    "ticketUrlVerified": true,
+    "organizer": {
+      "name": "April Purdie",
+      "url": "https://www.eventbrite.com/o/april-purdie-31237970775"
+    },
+    "image": "assets/events/kingdom-takeover-jacksonville-2026-12-31-original.png",
+    "imageSource": "Original Kingdom Takeover 2027 concert flyer from the organizer",
+    "imageSourceUrl": "https://www.eventbrite.com/e/youth-takeover-hip-hop-and-gospel-concert-tickets-2005583985690",
+    "sources": [
+      {
+        "name": "April Purdie concert announcement and registration",
+        "url": "https://www.eventbrite.com/e/youth-takeover-hip-hop-and-gospel-concert-tickets-2005583985690",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "Kingdom Takeover original flyer",
+        "url": "https://cdn.evbuc.com/images/1198849050/476253104549/1/original.20261129-025947",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 129
+      }
+    ],
+    "sourceEventIds": [
+      "kingdom-takeover-jacksonville-2026-12-31",
+      "eventbrite:2005583985690",
+      "https://www.eventbrite.com/e/youth-takeover-hip-hop-and-gospel-concert-tickets-2005583985690"
+    ]
   }
 ]

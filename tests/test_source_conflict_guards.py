@@ -42,12 +42,35 @@ class SourceConflictGuards(unittest.TestCase):
         self.assertEqual(calgary['organizer']['name'],'Music Calgary')
         self.assertNotIn('11:00 PM',calgary['publicDescription'])
     def test_disputed_venue_does_not_become_schema_fact(self):
-        item=self.reviewed('hhwg-christmas'); result=enrich(self.stale(item),[item]);norm=normalize(result)
+        item=copy.deepcopy(self.reviewed('hhwg-christmas'))
+        item['corrections']=[c for c in item['corrections'] if c['reviewedAt']=='2026-11-05']
+        result=enrich(self.stale(item),[item]);norm=normalize(result)
         self.assertEqual(norm['venueLabel'],'Venue not confirmed');self.assertFalse(norm['address']);self.assertFalse(norm['postalCode'])
         rendered=detail_transform(fixture(),norm)
         schema=next(event_schemas(schema_blocks(rendered)[0][1]))
         self.assertNotIn('name',schema['location']);self.assertNotIn('streetAddress',schema['location']['address'])
         self.assertIn('register through Eventbrite for the giveaways',result['price'])
+    def test_royse_city_confirmed_church_and_conflicting_times_survive_refresh(self):
+        item = self.reviewed('hhwg-christmas')
+        original, venue, times = item['corrections']
+        for prior in (original['expected'], original['facts']):
+            stale = dict(id=item['id'], startDate=item['startDate'], city=item['city'],
+                         state=item['state'], country=item['country'], **prior, **times['expected'])
+            result = enrich(stale, [item])
+            norm = normalize(result)
+            self.assertEqual(enrich(result, [item]), result)
+            self.assertEqual(norm['schemaStartDate'], '2026-12-12')
+            self.assertEqual(norm['venueLabel'], 'New Hope Baptist Church')
+            self.assertEqual(norm['address'], '801 E. Old Greenville Rd')
+            self.assertEqual(norm['postalCode'], '75189')
+            self.assertIn('2 PM', result['publicNotice'])
+            self.assertIn('4 PM', result['publicNotice'])
+            self.assertIn('5 PM', result['publicNotice'])
+            rendered = detail_transform(fixture(), norm)
+            schema = next(event_schemas(schema_blocks(rendered)[0][1]))
+            self.assertEqual(schema['startDate'], '2026-12-12')
+            self.assertEqual(schema['location']['address']['streetAddress'], '801 E. Old Greenville Rd')
+
     def test_artist_published_rsvp_location_restored_without_inventing_walk_in_access(self):
         # Exercise the November 5 scheduled-show source conflict. The live
         # registry also contains the later, authorized postponement correction,
