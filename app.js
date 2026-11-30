@@ -7150,8 +7150,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/3tD1ogFDTnbb6c1XefyW6b",
     "youtubeProfile": "https://www.youtube.com/channel/UCd0oQXXYUjufcNw4-4vRCKw",
     "officialImageSource": "https://www.instagram.com/isaiahflames/",
-    "imageUrl": "assets/artists/isaiah-flames-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/isaiah-flames-portrait-0a073a54ea.jpg",
+    "imagePosition": "32% 38%",
     "sourceRegistryVerified": true
   },
   "damac": {
@@ -7399,8 +7399,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/7EzKSVPrDUczW9HUFSZ2O9",
     "youtubeProfile": "https://www.youtube.com/channel/UCISWewVosamUanyCBv-6IWQ",
     "officialImageSource": "https://www.instagram.com/k.cartel94/",
-    "imageUrl": "assets/artists/k-cartel-official-profile-nov30.jpg",
-    "imagePosition": "48% 32%",
+    "imageUrl": "assets/artists/k-cartel-portrait-45e628d6f8.jpg",
+    "imagePosition": "58% 41%",
     "sourceRegistryVerified": true
   },
   "saint rj": {
@@ -7573,8 +7573,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/1LKRJxvsasCK6HSAFUUAXP",
     "youtubeProfile": "https://www.youtube.com/@joshuakriese4604",
     "officialImageSource": "https://www.instagram.com/joshuakriesemusic/",
-    "imageUrl": "assets/artists/joshua-kriese-official-profile-nov30.jpg",
-    "imagePosition": "26% 38%",
+    "imageUrl": "assets/artists/joshua-kriese-portrait-3668eabeb9.jpg",
+    "imagePosition": "48% 39%",
     "sourceRegistryVerified": true
   },
   "zono": {
@@ -14812,8 +14812,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/3tD1ogFDTnbb6c1XefyW6b",
     "youtubeProfile": "https://www.youtube.com/channel/UCd0oQXXYUjufcNw4-4vRCKw",
     "officialImageSource": "https://www.instagram.com/isaiahflames/",
-    "imageUrl": "assets/artists/isaiah-flames-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/isaiah-flames-portrait-0a073a54ea.jpg",
+    "imagePosition": "32% 38%",
     "sourceRegistryVerified": true
   },
   "damac": {
@@ -15061,8 +15061,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/7EzKSVPrDUczW9HUFSZ2O9",
     "youtubeProfile": "https://www.youtube.com/channel/UCISWewVosamUanyCBv-6IWQ",
     "officialImageSource": "https://www.instagram.com/k.cartel94/",
-    "imageUrl": "assets/artists/k-cartel-official-profile-nov30.jpg",
-    "imagePosition": "48% 32%",
+    "imageUrl": "assets/artists/k-cartel-portrait-45e628d6f8.jpg",
+    "imagePosition": "58% 41%",
     "sourceRegistryVerified": true
   },
   "saint rj": {
@@ -15235,8 +15235,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/1LKRJxvsasCK6HSAFUUAXP",
     "youtubeProfile": "https://www.youtube.com/@joshuakriese4604",
     "officialImageSource": "https://www.instagram.com/joshuakriesemusic/",
-    "imageUrl": "assets/artists/joshua-kriese-official-profile-nov30.jpg",
-    "imagePosition": "26% 38%",
+    "imageUrl": "assets/artists/joshua-kriese-portrait-3668eabeb9.jpg",
+    "imagePosition": "48% 39%",
     "sourceRegistryVerified": true
   },
   "zono": {
@@ -17685,8 +17685,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "isaiah flames": {
-    "imageUrl": "assets/artists/isaiah-flames-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%"
+    "imageUrl": "assets/artists/isaiah-flames-portrait-0a073a54ea.jpg",
+    "imagePosition": "32% 38%"
   },
   "damac": {
     "imageUrl": "assets/artists/damac-official-profile-nov30.jpg",
@@ -17757,8 +17757,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "52% 50%"
   },
   "k. cartel": {
-    "imageUrl": "assets/artists/k-cartel-official-profile-nov30.jpg",
-    "imagePosition": "48% 32%"
+    "imageUrl": "assets/artists/k-cartel-portrait-45e628d6f8.jpg",
+    "imagePosition": "58% 41%"
   },
   "saint rj": {
     "imageUrl": "assets/artists/saint-rj-official-profile-nov30.jpg",
@@ -17809,8 +17809,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "joshua kriese": {
-    "imageUrl": "assets/artists/joshua-kriese-official-profile-nov30.jpg",
-    "imagePosition": "26% 38%"
+    "imageUrl": "assets/artists/joshua-kriese-portrait-3668eabeb9.jpg",
+    "imagePosition": "48% 39%"
   },
   "zono": {
     "imageUrl": "assets/artists/zono-official-profile-nov30.jpg",
