@@ -159,7 +159,7 @@ def framing_css(slug: str) -> str:
         name_size = frame['nameSize']
         if not math.isfinite(name_size) or not 1 <= name_size <= 12:
             raise ValueError(f'Invalid artist name size: {slug}/{view}')
-        name_css = f'''
+        hero_css = f'''
   body .kc-rd-profile-hero {{ container-type: inline-size; }}
   body .kc-rd-profile-name {{
     left: {inset}px; right: {inset}px; bottom: {inset}px; max-width: calc(100% - {2 * inset}px);
@@ -169,13 +169,13 @@ def framing_css(slug: str) -> str:
   }}'''
         if frame.get('priorityName'):
             # Supersede an older artist-specific rule from the pinned design.
-            name_css += f'''
+            hero_css += f'''
   body .kc-rd-profile-hero #kc-rd-artist-name {{ font-size: clamp(18px, {name_size}cqw, {largest}px); }}'''
         if frame.get('nameBelow'):
-            name_css += f'''
+            hero_css += f'''
   body .kc-rd-profile-name {{ position: relative; inset: auto; max-width: none; padding: {inset}px; }}'''
         if frame.get('nameOnly'):
-            parts.append(f'@media ({query}) {{' + name_css + '\n}')
+            parts.append(f'@media ({query}) {{' + hero_css + '\n}')
             continue
         x, y, width, height = frame['window']
         ratio = frame['ratio']
@@ -186,6 +186,11 @@ def framing_css(slug: str) -> str:
                 0 <= x <= 1 - width + .000002 and 0 <= y <= 1 - height + .000002 and
                 .5 <= ratio <= 2 and 1 <= brightness <= 1.2):
             raise ValueError(f'Invalid artist framing: {slug}/{view}')
+        if entry.get('limitToNativeWidth'):
+            # The visible crop can be smaller than the original portrait.
+            native_width = math.floor(PORTRAITS[entry['artist']]['width'] * width)
+            hero_css += f'''
+  body .kc-rd-profile-hero {{ max-width: {native_width}px; margin-inline: auto; }}'''
         parts.append(f'''@media ({query}) {{
   body .kc-rd-profile-visual {{ aspect-ratio: {ratio:.8f}; background: #160c09; }}
   body .kc-rd-profile-visual img {{
@@ -197,7 +202,7 @@ def framing_css(slug: str) -> str:
   body .kc-rd-profile-visual::after {{
     height: 24%; background: linear-gradient(to bottom, transparent, rgba(5,5,5,.65));
   }}
-{name_css}
+{hero_css}
 }}''')
     return '\n'.join(parts)
 

@@ -9920,7 +9920,8 @@
         1
       ],
       "ratio": 1.0,
-      "nameSize": 5.6
+      "nameSize": 5.6,
+      "nameBelow": true
     },
     "mobile": {
       "window": [
@@ -9930,8 +9931,10 @@
         1
       ],
       "ratio": 1.0,
-      "nameSize": 8.6
-    }
+      "nameSize": 8.6,
+      "nameBelow": true
+    },
+    "limitToNativeWidth": true
   },
   "damac": {
     "artist": "Damac",
@@ -10362,7 +10365,7 @@
   },
   "k-cartel": {
     "artist": "K. Cartel",
-    "imageSha256": "6188b8eb62a4e1dd958baffab5a361de143bdb7251a1c88d83589d330ac35fdd",
+    "imageSha256": "a8c6486002d00480ed9ec7010a29dc0f16c04a9e2fae3b3083840a62a5999b11",
     "reason": "Framing reviewed for the selected official artist portrait.",
     "desktop": {
       "window": [
@@ -10383,7 +10386,8 @@
       ],
       "ratio": 1.0,
       "nameSize": 8.6
-    }
+    },
+    "limitToNativeWidth": true
   },
   "saint-rj": {
     "artist": "SAINT RJ",

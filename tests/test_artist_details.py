@@ -127,6 +127,18 @@ class ArtistDetailsTests(unittest.TestCase):
             self.assertIn('.kc-rd-profile-name', css)
             self.assertNotIn('.kc-rd-profile-visual', css)
 
+    def test_native_width_limit_uses_the_visible_crop_only_when_requested(self):
+        frame = {'artist': 'Example', 'limitToNativeWidth': True,
+                 'desktop': {'window': [0, 0, .75, 1], 'ratio': .75, 'nameSize': 5},
+                 'mobile': {'window': [0, 0, 1, 1], 'ratio': 1, 'nameSize': 5}}
+        with patch.dict(details.PROFILE_FRAMING, {'example': frame}), patch.dict(
+                details.PORTRAITS, {'Example': {'width': 800}}):
+            css = details.framing_css('example')
+            self.assertIn('.kc-rd-profile-hero { max-width: 600px;', css)
+            self.assertIn('.kc-rd-profile-hero { max-width: 800px;', css)
+            del frame['limitToNativeWidth']
+            self.assertNotIn('.kc-rd-profile-hero { max-width:', details.framing_css('example'))
+
     def test_invalid_framing_is_rejected_before_publication(self):
         for window in ([0, 0, 0, 1], [0, float('nan'), 1, 1],
                        [-.1, 0, 1, 1], [0, -.1, 1, 1],

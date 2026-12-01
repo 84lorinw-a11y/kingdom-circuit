@@ -7399,7 +7399,7 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/7EzKSVPrDUczW9HUFSZ2O9",
     "youtubeProfile": "https://www.youtube.com/channel/UCISWewVosamUanyCBv-6IWQ",
     "officialImageSource": "https://www.instagram.com/k.cartel94/",
-    "imageUrl": "assets/artists/k-cartel-portrait-6188b8eb62.png",
+    "imageUrl": "assets/artists/k-cartel-portrait-a8c6486002.jpg",
     "imagePosition": "50% 50%",
     "sourceRegistryVerified": true
   },
@@ -15061,7 +15061,7 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/7EzKSVPrDUczW9HUFSZ2O9",
     "youtubeProfile": "https://www.youtube.com/channel/UCISWewVosamUanyCBv-6IWQ",
     "officialImageSource": "https://www.instagram.com/k.cartel94/",
-    "imageUrl": "assets/artists/k-cartel-portrait-6188b8eb62.png",
+    "imageUrl": "assets/artists/k-cartel-portrait-a8c6486002.jpg",
     "imagePosition": "50% 50%",
     "sourceRegistryVerified": true
   },
@@ -17757,7 +17757,7 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "52% 50%"
   },
   "k. cartel": {
-    "imageUrl": "assets/artists/k-cartel-portrait-6188b8eb62.png",
+    "imageUrl": "assets/artists/k-cartel-portrait-a8c6486002.jpg",
     "imagePosition": "50% 50%"
   },
   "saint rj": {

@@ -11,8 +11,9 @@ from urllib.parse import urlsplit
 
 from mobile_discovery import Document, replace_spans
 
-CROPS = json.loads((Path(__file__).resolve().parents[1] /
-                    'config/artist-thumbnail-framing.json').read_text())
+CONFIG = Path(__file__).resolve().parents[1] / 'config'
+CROPS = json.loads((CONFIG / 'artist-thumbnail-framing.json').read_text())
+PROFILE_FRAMES = json.loads((CONFIG / 'artist-profile-framing.json').read_text())
 
 
 def frame_portrait(image, slug):
@@ -24,11 +25,18 @@ def frame_portrait(image, slug):
     if (Path(urlsplit(attrs.get('src', '')).path).name != asset
             or attrs.get('width') != str(width) or attrs.get('height') != str(height)):
         return image
+    properties = {'object-position', 'transform', 'transform-origin'}
+    limit_size = PROFILE_FRAMES.get(slug, {}).get('limitToNativeWidth', False)
+    if limit_size:
+        properties.update({'max-width', 'max-height', 'margin'})
     declarations = [s.strip() for s in attrs.get('style', '').split(';')
-                    if s.strip() and s.partition(':')[0].strip() not in
-                    ('object-position', 'transform', 'transform-origin')]
+                    if s.strip() and s.partition(':')[0].strip() not in properties]
     declarations += [f'object-position:{position}', f'transform:scale({scale})',
                      f'transform-origin:{origin}']
+    if limit_size:
+        # Artist cards use a square crop, even when the original is rectangular.
+        side = int(min(width, height) / scale)
+        declarations += [f'max-width:{side}px!important', f'max-height:{side}px!important', 'margin:auto']
     style = 'style="' + escape(';'.join(declarations), quote=True) + '"'
     if 'style' in attrs:
         return re.sub(r'style="[^"]*"', lambda _: style, image, count=1)

@@ -1,6 +1,7 @@
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from artist_thumbnail_framing import CROPS, frame_directory
@@ -37,6 +38,19 @@ class ArtistThumbnailTests(unittest.TestCase):
     def test_replacement_photo_does_not_inherit_old_crop(self):
         source = self.directory('new-photo.webp')
         self.assertEqual(frame_directory(source), source)
+
+    def test_small_native_portrait_is_centered_at_its_actual_size(self):
+        slug = 'kaden-jordan'
+        asset = 'small-w150.webp'
+        with patch.dict(CROPS, {slug: [asset, 150, 150, 'center', 1, 'center']}), patch.dict(
+                'artist_thumbnail_framing.PROFILE_FRAMES', {slug: {'limitToNativeWidth': True}}):
+            after = frame_directory(self.directory())
+            self.assertEqual(frame_directory(after), after)
+            style = Document(after).one(lambda n: n.tag == 'img').attrs['style']
+            for rule in ('max-width:150px!important', 'max-height:150px!important', 'margin:auto'):
+                self.assertIn(rule, style)
+            stale = self.directory('other-w150.webp')
+            self.assertEqual(frame_directory(stale), stale)
 
     def test_reviewed_configuration_is_bounded(self):
         for slug, (asset, width, height, position, scale, origin) in CROPS.items():
