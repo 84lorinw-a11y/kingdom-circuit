@@ -52050,8 +52050,8 @@
         "musicConfirmed": true,
         "liveCHHMusicalPerformanceConfirmed": true,
         "eventType": "concert",
-        "publicDescription": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need.",
-        "description": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need.",
+        "publicDescription": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need. The event runs from 7 to 10 PM Central. Admission is free with RSVP.",
+        "description": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need. The event runs from 7 to 10 PM Central. Admission is free with RSVP.",
         "price": "Free with RSVP.",
         "officialUrl": "https://www.instagram.com/p/DgDE_OJxEyb/",
         "status": "scheduled",
@@ -52078,15 +52078,28 @@
             "name": "The Kickback Texas Tour concert flyer",
             "url": "https://www.instagram.com/p/DgDE_OJxEyb/",
             "priority": 125
+          },
+          {
+            "name": "Organizer ticket page, free RSVP and event schedule",
+            "url": "https://www.eventbrite.com/e/the-kickback-tickets-2005399264183",
+            "type": "manual_verified",
+            "authority": "official_organizer",
+            "priority": 130
           }
         ],
         "sourceEventIds": [
-          "https://www.instagram.com/p/DgDE_OJxEyb/"
+          "https://www.instagram.com/p/DgDE_OJxEyb/",
+          "eventbrite:2005399264183",
+          "https://www.eventbrite.com/e/the-kickback-tickets-2005399264183"
         ],
         "hosts": [
           "J. Harvey"
         ],
-        "headliner": "Lil Luke Sanchez"
+        "headliner": "Lil Luke Sanchez",
+        "endTime": "22:00",
+        "endDateTime": "2026-12-12T22:00:00-06:00",
+        "ticketUrl": "https://www.eventbrite.com/e/the-kickback-tickets-2005399264183",
+        "ticketUrlVerified": true
       }
     },
     {

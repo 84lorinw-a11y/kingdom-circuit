@@ -21687,8 +21687,8 @@
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "concert",
-    "publicDescription": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need.",
-    "description": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need.",
+    "publicDescription": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need. The event runs from 7 to 10 PM Central. Admission is free with RSVP.",
+    "description": "Lil Luke Sanchez headlines this Christian rap concert and toy drive. J. Harvey hosts, and donated toys go to children in need. The event runs from 7 to 10 PM Central. Admission is free with RSVP.",
     "price": "Free with RSVP.",
     "officialUrl": "https://www.instagram.com/p/DgDE_OJxEyb/",
     "status": "scheduled",
@@ -21715,15 +21715,28 @@
         "name": "The Kickback Texas Tour concert flyer",
         "url": "https://www.instagram.com/p/DgDE_OJxEyb/",
         "priority": 125
+      },
+      {
+        "name": "Organizer ticket page, free RSVP and event schedule",
+        "url": "https://www.eventbrite.com/e/the-kickback-tickets-2005399264183",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
       }
     ],
     "sourceEventIds": [
-      "https://www.instagram.com/p/DgDE_OJxEyb/"
+      "https://www.instagram.com/p/DgDE_OJxEyb/",
+      "eventbrite:2005399264183",
+      "https://www.eventbrite.com/e/the-kickback-tickets-2005399264183"
     ],
     "hosts": [
       "J. Harvey"
     ],
-    "headliner": "Lil Luke Sanchez"
+    "headliner": "Lil Luke Sanchez",
+    "endTime": "22:00",
+    "endDateTime": "2026-12-12T22:00:00-06:00",
+    "ticketUrl": "https://www.eventbrite.com/e/the-kickback-tickets-2005399264183",
+    "ticketUrlVerified": true
   },
   {
     "id": "vigilia-27-grapevine-2026-12-31",
@@ -24569,6 +24582,326 @@
       "https://posh.vip/e/barabbas-is-free-the-live-experience",
       "https://www.instagram.com/p/DgQf3yvBpDH/",
       "https://www.bandsintown.com/e/109215609-iambarabbas-at-one-powerhouse-studios"
+    ]
+  },
+  {
+    "id": "kingdom-builder-christmas-austin-2026-12-11",
+    "title": "Kingdom Builder Christmas",
+    "startDate": "2026-12-11",
+    "startTime": "18:30",
+    "startDateTime": "2026-12-11T18:30:00-06:00",
+    "timezone": "America/Chicago",
+    "venue": "Anderson Mill Baptist Church",
+    "address": "10633 Lake Creek Parkway",
+    "postalCode": "78750",
+    "city": "Austin",
+    "state": "TX",
+    "country": "US",
+    "artists": [
+      "Victis 2.0",
+      "Sydney Love",
+      "Worship Society"
+    ],
+    "officialBill": [
+      "Victis 2.0",
+      "Sydney Love",
+      "Worship Society"
+    ],
+    "advertisedBilling": [
+      "Victis 2.0",
+      "Sydney Love",
+      "Worship Society"
+    ],
+    "confirmedMusicalBilling": [
+      "Victis 2.0",
+      "Sydney Love",
+      "Worship Society"
+    ],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "eventType": "concert",
+    "status": "scheduled",
+    "description": "Victis 2.0, Sydney Love and Worship Society perform at this Christmas toy drive honoring Pastor Dre L.O.C. Admission and food are free.",
+    "publicDescription": "Victis 2.0, Sydney Love and Worship Society perform at this Christmas toy drive honoring Pastor Dre L.O.C. Admission and food are free.",
+    "officialUrl": "https://www.instagram.com/p/DgV6gn7o4fH/",
+    "image": "assets/events/kingdom-builder-christmas-austin-2026-12-11.webp",
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "imageOverride": true,
+    "imageSource": "CHH Austin performance flyer featuring Victis 2.0",
+    "imageSourceUrl": "https://www.instagram.com/p/DgV6gn7o4fH/",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "firstSeen": "2026-11-30T14:11:29.358285+00:00",
+    "lastVerified": "2026-12-01T20:19:21.333212+00:00",
+    "auditVerified": "2026-12-01",
+    "price": {
+      "label": "Free admission",
+      "amount": 0,
+      "currency": "USD",
+      "verifiedUrl": "https://www.instagram.com/p/DgV6gn7o4fH/",
+      "includesAllFeesConfirmed": true
+    },
+    "detailImageLayout": "portrait",
+    "eventInstagram": "https://www.instagram.com/p/DgV6gn7o4fH/",
+    "organizer": {
+      "name": "CHH Austin",
+      "url": "https://www.instagram.com/chhaustin/"
+    },
+    "sources": [
+      {
+        "name": "CHH Austin announces Victis 2.0",
+        "url": "https://www.instagram.com/p/DgV6gn7o4fH/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "CHH Austin announces Sydney Love",
+        "url": "https://www.instagram.com/p/DgSay3Cm8yk/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "CHH Austin announces Worship Society",
+        "url": "https://www.instagram.com/p/DgPsg6Dm6sy/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "CHH Austin names Pastor Dre L.O.C. as honoree",
+        "url": "https://www.instagram.com/p/DgXa6XWG5M1/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      }
+    ],
+    "sourceEventIds": [
+      "kingdom-builder-christmas-austin-2026-12-11",
+      "instagram:DgV6gn7o4fH",
+      "https://www.instagram.com/p/DgV6gn7o4fH/"
+    ]
+  },
+  {
+    "id": "friendsmas-atlanta-2026-12-13",
+    "title": "Friendsmas | Christ, Community & Celebration",
+    "startDate": "2026-12-13",
+    "startTime": "15:00",
+    "startDateTime": "2026-12-13T15:00:00-05:00",
+    "timezone": "America/New_York",
+    "venue": "1643 Donald Lee Hollowell Pkwy NW",
+    "address": "1643 Donald Lee Hollowell Parkway NW",
+    "postalCode": "30318",
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "US",
+    "artists": [
+      "Taylented",
+      "Justin Radford",
+      "Alayah Barbee"
+    ],
+    "officialBill": [
+      "Taylented",
+      "Justin Radford",
+      "Alayah Barbee"
+    ],
+    "advertisedBilling": [
+      "Taylented",
+      "Justin Radford",
+      "Alayah Barbee"
+    ],
+    "confirmedMusicalBilling": [
+      "Taylented",
+      "Justin Radford",
+      "Alayah Barbee"
+    ],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "eventType": "concert",
+    "status": "scheduled",
+    "description": "Good Company and P.A.W. Kids present live music from Taylented, Justin Radford and Alayah Barbee. The Christmas gathering includes a community dinner, a toy drive, karaoke and an open mic. Doors open at 2:45 PM. The event runs from 3 to 6 PM Eastern.",
+    "publicDescription": "Good Company and P.A.W. Kids present live music from Taylented, Justin Radford and Alayah Barbee. The Christmas gathering includes a community dinner, a toy drive, karaoke and an open mic. Doors open at 2:45 PM. The event runs from 3 to 6 PM Eastern.",
+    "officialUrl": "https://www.eventbrite.com/e/friendsmas-christ-community-celebration-tickets-2005174660387",
+    "image": "assets/events/friendsmas-atlanta-2026-12-13.png",
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "imageOverride": true,
+    "imageSource": "Original Friendsmas artwork from the organizer ticket page",
+    "imageSourceUrl": "https://www.eventbrite.com/e/friendsmas-christ-community-celebration-tickets-2005174660387",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "firstSeen": "2026-12-01T14:08:27.982719+00:00",
+    "lastVerified": "2026-12-01T20:19:21.333212+00:00",
+    "auditVerified": "2026-12-01",
+    "doorsTime": "14:45",
+    "endTime": "18:00",
+    "endDateTime": "2026-12-13T18:00:00-05:00",
+    "ageRestriction": "All ages",
+    "price": {
+      "label": "Free RSVP",
+      "amount": 0,
+      "currency": "USD",
+      "verifiedUrl": "https://www.eventbrite.com/e/friendsmas-christ-community-celebration-tickets-2005174660387",
+      "includesAllFeesConfirmed": true
+    },
+    "ticketUrl": "https://www.eventbrite.com/e/friendsmas-christ-community-celebration-tickets-2005174660387",
+    "ticketUrlVerified": true,
+    "organizer": {
+      "name": "Justin Radford",
+      "url": "https://www.eventbrite.com/o/justin-radford-122008163301"
+    },
+    "hosts": [
+      "Good Company",
+      "P.A.W. Kids"
+    ],
+    "eventInstagram": "https://www.instagram.com/p/DgAg-ugxXKr/",
+    "sources": [
+      {
+        "name": "Friendsmas organizer registration and schedule",
+        "url": "https://www.eventbrite.com/e/friendsmas-christ-community-celebration-tickets-2005174660387",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "Good Company event announcement",
+        "url": "https://www.instagram.com/p/DgAg-ugxXKr/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Taylented performance announcement",
+        "url": "https://www.instagram.com/p/DgYbjxfpuMQ/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 125
+      },
+      {
+        "name": "Justin Radford performance announcement",
+        "url": "https://www.instagram.com/p/DgYCSq9uayD/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Alayah Barbee performance announcement",
+        "url": "https://www.instagram.com/p/DgYsIm9NJeM/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      }
+    ],
+    "sourceEventIds": [
+      "friendsmas-atlanta-2026-12-13",
+      "eventbrite:2005174660387",
+      "https://www.eventbrite.com/e/friendsmas-christ-community-celebration-tickets-2005174660387",
+      "https://www.instagram.com/p/DgAg-ugxXKr/"
+    ]
+  },
+  {
+    "id": "wont-he-do-it-el-paso-2027-02-19",
+    "title": "Won’t He Do It! ANCHOR Young Adults Conference",
+    "startDate": "2027-02-19",
+    "startTime": "18:00",
+    "startDateTime": "2027-02-19T18:00:00-07:00",
+    "timezone": "America/Denver",
+    "venue": "LIFEchurch El Paso",
+    "address": "1580 Joe Battle Boulevard",
+    "postalCode": "79936",
+    "city": "El Paso",
+    "state": "TX",
+    "country": "US",
+    "artists": [
+      "1K Phew"
+    ],
+    "officialBill": [
+      "1K Phew"
+    ],
+    "advertisedBilling": [
+      "1K Phew"
+    ],
+    "confirmedMusicalBilling": [
+      "1K Phew"
+    ],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "eventType": "conference",
+    "status": "scheduled",
+    "description": "1K Phew is the special guest artist for this two day conference at LIFEchurch El Paso, hosted by ANCHOR Young Adults and Pastor Luii Braun. Friday’s session runs from 6 to 9 PM Mountain. Organizers have yet to announce which day or time 1K Phew performs.",
+    "publicDescription": "1K Phew is the special guest artist for this two day conference at LIFEchurch El Paso, hosted by ANCHOR Young Adults and Pastor Luii Braun. Friday’s session runs from 6 to 9 PM Mountain. Organizers have yet to announce which day or time 1K Phew performs.",
+    "officialUrl": "https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524",
+    "image": "assets/events/wont-he-do-it-el-paso-2027-02-19.png",
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "imageOverride": true,
+    "imageSource": "Original ANCHOR conference flyer from LIFEchurch El Paso",
+    "imageSourceUrl": "https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "firstSeen": "2026-12-01T19:25:37.362658+00:00",
+    "lastVerified": "2026-12-01T20:19:21.333212+00:00",
+    "auditVerified": "2026-12-01",
+    "endDate": "2027-02-20",
+    "hosts": [
+      "ANCHOR Young Adults",
+      "Pastor Luii Braun"
+    ],
+    "ticketUrl": "https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524",
+    "ticketUrlVerified": true,
+    "organizer": {
+      "name": "LIFEchurch El Paso",
+      "url": "https://lifechurchelpaso.com/young-adultlife"
+    },
+    "ageRestriction": "All ages",
+    "price": {
+      "label": "Tickets listed at $23.18",
+      "amount": 23.18,
+      "currency": "USD",
+      "verifiedUrl": "https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524"
+    },
+    "scheduleDetails": [
+      {
+        "label": "Friday session",
+        "text": "February 19 from 6 to 9 PM Mountain."
+      },
+      {
+        "label": "Artist schedule",
+        "text": "1K Phew is billed for the weekend. His performance day and time have yet to be announced."
+      }
+    ],
+    "sources": [
+      {
+        "name": "LIFEchurch conference registration and announcement",
+        "url": "https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "ANCHOR Young Adults at LIFEchurch El Paso",
+        "url": "https://lifechurchelpaso.com/young-adultlife",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Official conference flyer featuring 1K Phew",
+        "url": "https://cdn.evbuc.com/images/1198351430/541072365309/1/original.20261119-210741",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      }
+    ],
+    "sourceEventIds": [
+      "wont-he-do-it-el-paso-2027-02-19",
+      "eventbrite:2005103827524",
+      "https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524"
     ]
   }
 ]
