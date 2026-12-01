@@ -13,7 +13,7 @@ import math
 from pathlib import Path
 import re
 import shutil
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 from artist_portraits import local_asset
 from artist_thumbnail_framing import frame_directory
 
@@ -86,7 +86,7 @@ MOBILE_FRAMING = {
 FRAMING_PATH = Path(__file__).resolve().parents[1] / 'config/artist-profile-framing.json'
 PROFILE_FRAMING = json.loads(FRAMING_PATH.read_text())
 PORTRAITS = json.loads((FRAMING_PATH.parent / 'artist-portraits.json').read_text())
-ORIGINAL_PICTURE = re.compile(r'<picture data-kc-desktop-original><source\b[^>]*>(<img\b[^>]*>)</picture>')
+ORIGINAL_PICTURE = re.compile(r'<picture data-kc-(?:desktop|profile)-original><source\b[^>]*>(<img\b[^>]*>)</picture>')
 PROFILE_IMAGE = re.compile(r'<img\b(?=[^>]*class="[^"]*\bkc-rd-profile-img\b)[^>]*>')
 
 
@@ -129,30 +129,51 @@ def responsive_crop_sizes(source: str, slug: str) -> str:
     return source
 
 
-def desktop_original(source: str, slug: str, site: Path, base: str) -> str:
-    """Keep mobile's responsive image; avoid another lossy encode on desktop."""
+def profile_original(source: str, slug: str, site: Path, base: str) -> str:
+    """Select the pinned original wherever the artist's framing calls for it."""
     entry = PROFILE_FRAMING.get(slug, {})
-    frame = entry.get('desktop', {})
-    portrait = frame.get('portrait')
+    portrait = entry.get('profilePortrait')
     if portrait:
         asset = local_asset(site, portrait['asset'])
         digest = portrait['sha256']
-    elif frame.get('originalSource'):
+        scope = 'profile'
+        attributes = f'width="{portrait["width"]}" height="{portrait["height"]}"'
+    elif entry.get('desktop', {}).get('originalSource'):
         portrait = PORTRAITS[entry['artist']]
         asset = site / portrait['asset']
         digest = entry['imageSha256']
+        scope = 'desktop'
+        attributes = 'media="(min-width: 721px)"'
     else:
         return source
     if hashlib.sha256(asset.read_bytes()).hexdigest() != digest:
-        raise ValueError(f'Original desktop portrait changed: {slug}')
+        raise ValueError(f'Original {scope} portrait changed: {slug}')
     source = ORIGINAL_PICTURE.sub(lambda m: m.group(1), source)
     url = html.escape(base + portrait['asset'], quote=True)
     source, count = PROFILE_IMAGE.subn(lambda m: (
-        '<picture data-kc-desktop-original>'
-        f'<source media="(min-width: 721px)" srcset="{url}">'
+        f'<picture data-kc-{scope}-original>'
+        f'<source {attributes} srcset="{url}">'
         + m.group(0) + '</picture>'), source)
     if count != 1:
         raise ValueError(f'Expected one profile portrait: {slug}')
+    if scope == 'profile':
+        target = base + portrait['asset']
+        def update_meta(match):
+            tag = match.group(0)
+            if (attr(tag, 'property') or attr(tag, 'name')) not in ('og:image', 'twitter:image'):
+                return tag
+            url = html.escape(urljoin(attr(tag, 'content'), target), quote=True)
+            return re.sub(r'\bcontent="[^"]*"', lambda _: f'content="{url}"', tag)
+
+        def update_schema(match):
+            record = json.loads(match.group(2))
+            if isinstance(record, dict) and record.get('@type') == 'MusicGroup' and record.get('name') == entry['artist']:
+                record['image'] = urljoin(record['url'], target)
+                return match.group(1) + json.dumps(record, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>'
+            return match.group(0)
+
+        source = re.sub(r'<meta\b[^>]+>', update_meta, source)
+        source = re.sub(r'(<script\b[^>]*type="application/ld\+json"[^>]*>)(.*?)</script>', update_schema, source, flags=re.S)
     return source
 
 
@@ -196,7 +217,7 @@ def framing_css(slug: str) -> str:
             raise ValueError(f'Invalid artist framing: {slug}/{view}')
         if entry.get('limitToNativeWidth') or 'maxWidth' in frame:
             # The visible crop can be smaller than the original portrait.
-            image = frame.get('portrait') or PORTRAITS[entry['artist']]
+            image = entry.get('profilePortrait') or PORTRAITS[entry['artist']]
             native_width = math.floor(image['width'] * width)
             max_width = frame.get('maxWidth', native_width)
             if type(max_width) is not int or max_width <= 0:
@@ -330,7 +351,7 @@ def enrich_row(row: str, site: Path, base: str, *, next_show=False) -> str:
 
 def render_profile(site: Path, profile: Path, source: str, base: str) -> str:
     source = responsive_crop_sizes(source, profile.parent.name)
-    source = desktop_original(source, profile.parent.name, site, base)
+    source = profile_original(source, profile.parent.name, site, base)
     name = profile_name(source)
     source = ROW.sub(lambda m: enrich_row(m.group(0), site, base), source)
     source = NEXT.sub(lambda m: enrich_row(m.group(0), site, base, next_show=True), source)
@@ -402,8 +423,8 @@ def check(site: Path, base: str = BASE) -> dict:
             failures.append(f'{profile}: approved artist framing missing or changed')
         if responsive_crop_sizes(source, profile.parent.name) != source:
             failures.append(f'{profile}: responsive crop sizes missing or changed')
-        if desktop_original(source, profile.parent.name, site, base) != source:
-            failures.append(f'{profile}: original desktop portrait missing or changed')
+        if profile_original(source, profile.parent.name, site, base) != source:
+            failures.append(f'{profile}: original portrait missing or changed')
     if not counts['profiles']:
         failures.append('No artist profiles found')
     manifest = site / 'assets/live-redesign-manifest.json'

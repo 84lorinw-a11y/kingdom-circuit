@@ -86,14 +86,14 @@ class ArtistDetailsTests(unittest.TestCase):
                      'desktop': {'originalSource': True}}
             with patch.dict(details.PROFILE_FRAMING, {'example': entry}), patch.dict(
                     details.PORTRAITS, {'Artist': {'asset': 'photo.jpg'}}):
-                after = details.desktop_original(image, 'example', site, '/')
+                after = details.profile_original(image, 'example', site, '/')
                 self.assertIn('<source media="(min-width: 721px)" srcset="/photo.jpg">', after)
                 self.assertIn(image, after)
-                self.assertEqual(details.desktop_original(after, 'example', site, '/'), after)
-                self.assertEqual(details.desktop_original(image, 'unconfigured', site, '/'), image)
+                self.assertEqual(details.profile_original(after, 'example', site, '/'), after)
+                self.assertEqual(details.profile_original(image, 'unconfigured', site, '/'), image)
                 (site / 'photo.jpg').write_bytes(b'unapproved replacement')
                 with self.assertRaises(ValueError):
-                    details.desktop_original(image, 'example', site, '/')
+                    details.profile_original(image, 'example', site, '/')
 
     def test_profile_windows_preserve_original_image_proportions(self):
         portraits = json.loads((ROOT / 'config/artist-portraits.json').read_text())
@@ -112,29 +112,40 @@ class ArtistDetailsTests(unittest.TestCase):
                     self.assertLessEqual(x + width, 1.000002)
                     self.assertLessEqual(y + height, 1.000002)
                     displayed_ratio = frame['ratio'] * height / width
-                    image = frame.get('portrait') or portrait
+                    image = entry.get('profilePortrait') or portrait
                     self.assertAlmostEqual(displayed_ratio, image['width'] / image['height'], places=5)
 
-    def test_isaiah_desktop_uses_verified_studio_image_and_mobile_keeps_approved_portrait(self):
+    def test_isaiah_studio_portrait_is_selected_on_all_devices_and_replaces_previous_markup(self):
         slug = 'isaiah-flames'
-        alternate = details.PROFILE_FRAMING[slug]['desktop']['portrait']
+        alternate = details.PROFILE_FRAMING[slug]['profilePortrait']
         image = '<img class="kc-rd-profile-img" src="orange.webp" srcset="orange.webp 150w" alt="Isaiah Flames">'
-        result = details.desktop_original(image, slug, ROOT, '/preview/')
-        self.assertIn(f'<source media="(min-width: 721px)" srcset="/preview/{alternate["asset"]}">', result)
+        meta = ('<meta property="og:image" content="https://example.org/orange.webp">'
+                '<meta content="https://example.org/orange.webp" name="twitter:image">'
+                '<meta property="og:title" content="Isaiah Flames">')
+        schema = {'@type': 'MusicGroup', 'name': 'Isaiah Flames',
+                  'url': 'https://example.org/preview/artists/isaiah-flames/', 'image': 'orange.webp'}
+        head = meta + '<script type="application/ld+json">' + json.dumps(schema) + '</script>'
+        previous = '<picture data-kc-desktop-original><source media="(min-width: 721px)" srcset="old.jpg">' + image + '</picture>'
+        result = details.profile_original(head + image, slug, ROOT, '/preview/')
+        url = '/preview/' + alternate['asset']
+        self.assertIn(f'<picture data-kc-profile-original><source width="1290" height="1291" srcset="{url}">', result)
         self.assertIn(image, result)
-        self.assertEqual(details.desktop_original(result, slug, ROOT, '/preview/'), result)
+        self.assertEqual(result.count('https://example.org' + url), 3)
+        self.assertIn('<meta property="og:title" content="Isaiah Flames">', result)
+        self.assertEqual(details.profile_original(head + previous, slug, ROOT, '/preview/'), result)
+        self.assertEqual(details.profile_original(result, slug, ROOT, '/preview/'), result)
         from artist_portraits import decode_image
         self.assertEqual(decode_image(ROOT / alternate['asset']), (alternate['width'], alternate['height']))
         desktop_css, mobile_css = details.framing_css(slug).split('@media (max-width: 720px)')
         self.assertIn('max-width: 600px;', desktop_css)
-        self.assertIn('max-width: 150px;', mobile_css)
+        self.assertIn('max-width: 420px;', mobile_css)
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp)
             wrong = site / alternate['asset']
             wrong.parent.mkdir(parents=True)
             wrong.write_bytes(b'replacement')
-            with self.assertRaisesRegex(ValueError, 'Original desktop portrait changed'):
-                details.desktop_original(image, slug, site, '/')
+            with self.assertRaisesRegex(ValueError, 'Original profile portrait changed'):
+                details.profile_original(image, slug, site, '/')
 
     def test_kevin_mobile_and_unconfigured_profiles_keep_existing_framing(self):
         css = details.framing_css('kevin-kc-campbell')
