@@ -49197,8 +49197,8 @@
         "confidence": "high",
         "authority": "official_event",
         "firstSeen": "2026-10-23T22:33:46.736976Z",
-        "lastVerified": "2026-10-23T22:33:46.736976Z",
-        "auditVerified": "2026-10-23",
+        "lastVerified": "2026-12-01T18:37:40.994480+00:00",
+        "auditVerified": "2026-12-01",
         "editorialBatch": "2026-10-23-full-roster-audit",
         "imageType": "event_artwork",
         "imagePosition": "center",
@@ -49218,15 +49218,18 @@
         "city": "Orlando",
         "state": "FL",
         "artists": [
-          "Tommy Royale"
+          "Tommy Royale",
+          "DJ CAM"
         ],
         "advertisedBilling": [
-          "Tommy Royale"
+          "Tommy Royale",
+          "Cash Cortes",
+          "DJ CAM"
         ],
         "officialUrl": "https://events.humanitix.com/cars-and-christ-orlando",
-        "image": "assets/events/tommy-royale-agenda-oct23-2026.jpg",
-        "imageSource": "Tommy Royale official agenda confirms this date",
-        "imageSourceUrl": "https://www.instagram.com/p/De2aUdYRBh0/",
+        "image": "assets/events/cars-and-christ-orlando-2026-12-05-concert.jpg",
+        "imageSource": "Official Orlando concert flyer from America Shall Be Saved and The Sound Systems",
+        "imageSourceUrl": "https://www.instagram.com/p/DgaN_ExiWmq/",
         "sourceName": "Tommy Royale official agenda and organizer registration",
         "sources": [
           {
@@ -49242,16 +49245,25 @@
             "type": "manual_verified",
             "authority": "official_event",
             "priority": 115
+          },
+          {
+            "name": "America Shall Be Saved and The Sound Systems concert lineup and flyer",
+            "url": "https://www.instagram.com/p/DgaN_ExiWmq/",
+            "type": "manual_verified",
+            "authority": "official_organizer",
+            "priority": 120
           }
         ],
         "price": "Free registration",
-        "publicDescription": "Tommy Royale joins Cars & Christ Orlando at Dezerland Park, a family-friendly gathering with live music, cars, food and ministry. The event runs 5–9 PM. Reserve a free ticket through the official page; Tommy’s set time is not announced.",
+        "publicDescription": "Tommy Royale, Cash Cortes and DJ CAM perform at Dezerland Park. The free event runs from 5 to 9 PM Eastern, with live music from 6 to 9 PM and additional guests to be announced.",
         "notes": "Owner supplied Tommy Royale Agenda 2026, which explicitly lists December 5 Cars & Christ Orlando. Humanitix corroborates date, venue and 5–9 PM EST. Use the artist’s real agenda artwork while a specific performer flyer is unavailable; do not infer other tour members or other agenda dates with unclear years.",
         "endDate": "2026-12-05",
         "startDateTime": "2026-12-05T17:00:00-05:00",
         "endDateTime": "2026-12-05T21:00:00-05:00",
         "officialBill": [
-          "Tommy Royale"
+          "Tommy Royale",
+          "Cash Cortes",
+          "DJ CAM"
         ],
         "organizer": {
           "name": "Cars & Christ Inc."
@@ -49259,7 +49271,17 @@
         "venueUrl": "https://dezerlandpark.com/",
         "venueInstagram": "https://www.instagram.com/dezerlandparkorlandoofficial/",
         "organizerWebsite": "https://carschrist.com/",
-        "organizerInstagram": "https://www.instagram.com/carsnchristt/"
+        "organizerInstagram": "https://www.instagram.com/carsnchristt/",
+        "confirmedMusicalBilling": [
+          "Tommy Royale",
+          "Cash Cortes",
+          "DJ CAM"
+        ],
+        "description": "Tommy Royale, Cash Cortes and DJ CAM perform at Dezerland Park. The free event runs from 5 to 9 PM Eastern, with live music from 6 to 9 PM and additional guests to be announced.",
+        "publicNotice": "Free registration lists the event from 5 to 9 PM Eastern. The concert announcement lists live music from 6 to 9 PM Eastern.",
+        "sourceEventIds": [
+          "https://www.instagram.com/p/DgaN_ExiWmq/"
+        ]
       }
     },
     {
@@ -58109,13 +58131,14 @@
         "authority": "official_organizer",
         "confidence": "high",
         "firstSeen": "2026-11-22T13:26:39.217901+00:00",
-        "auditVerified": "2026-11-22",
-        "lastVerified": "2026-11-22T16:47:34.979228+00:00",
+        "auditVerified": "2026-12-01",
+        "lastVerified": "2026-12-01T18:37:40.994480+00:00",
         "sourceEventIds": [
           "https://www.canvcog.com/events/2027/1/15/west-coast-winterfest",
           "https://brushfire.com/californianevadacogstateoffice/conference/640601",
           "https://www.instagram.com/p/DfSMPbduO20/",
-          "https://freechapel.org/oc"
+          "https://freechapel.org/oc",
+          "https://www.instagram.com/p/DgVrRanhiXw/"
         ],
         "sources": [
           {
@@ -58145,21 +58168,29 @@
             "name": "Venue address",
             "url": "https://freechapel.org/oc",
             "priority": 110
+          },
+          {
+            "name": "West Coast Winterfest full lineup announcement",
+            "url": "https://www.instagram.com/p/DgVrRanhiXw/",
+            "type": "manual_verified",
+            "authority": "official_event",
+            "priority": 118
           }
         ],
-        "image": "assets/events/west-coast-winterfest-irvine-2027-01-15-original.jpg",
+        "image": "assets/events/west-coast-winterfest-irvine-2027-lineup.jpg",
         "imageType": "event_artwork",
         "imagePosition": "center",
         "imageOverride": true,
-        "imageSource": "Original conference flyer from California/Nevada Church of God",
-        "imageSourceUrl": "https://static1.squarespace.com/static/5565f026e4b09e7320b0001e/57f90d35b8a79bc648c3490d/6ae34f680360c71838cd710b/1793726470094/WestCoastSlide.jpg?format=1500w",
+        "imageSource": "West Coast Winterfest lineup flyer shared by Josh Jamison",
+        "imageSourceUrl": "https://www.instagram.com/p/DgVrRanhiXw/",
         "speakers": [
           "Jason Lozano",
           "Brian Hall",
           "Dylan Hancock",
           "Jason Bonilla"
         ],
-        "price": "Early registration is $109 through December 5. Standard registration is $119 through January 10. Late registration is $129."
+        "price": "Early registration is $109 through December 5. Standard registration is $119 through January 10. Late registration is $129.",
+        "detailImageLayout": "portrait"
       }
     },
     {

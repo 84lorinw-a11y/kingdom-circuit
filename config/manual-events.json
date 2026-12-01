@@ -16801,8 +16801,8 @@
     "confidence": "high",
     "authority": "official_event",
     "firstSeen": "2026-10-23T22:33:46.736976Z",
-    "lastVerified": "2026-10-23T22:33:46.736976Z",
-    "auditVerified": "2026-10-23",
+    "lastVerified": "2026-12-01T18:37:40.994480+00:00",
+    "auditVerified": "2026-12-01",
     "editorialBatch": "2026-10-23-full-roster-audit",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -16822,15 +16822,18 @@
     "city": "Orlando",
     "state": "FL",
     "artists": [
-      "Tommy Royale"
+      "Tommy Royale",
+      "DJ CAM"
     ],
     "advertisedBilling": [
-      "Tommy Royale"
+      "Tommy Royale",
+      "Cash Cortes",
+      "DJ CAM"
     ],
     "officialUrl": "https://events.humanitix.com/cars-and-christ-orlando",
-    "image": "assets/events/tommy-royale-agenda-oct23-2026.jpg",
-    "imageSource": "Tommy Royale official agenda confirms this date",
-    "imageSourceUrl": "https://www.instagram.com/p/De2aUdYRBh0/",
+    "image": "assets/events/cars-and-christ-orlando-2026-12-05-concert.jpg",
+    "imageSource": "Official Orlando concert flyer from America Shall Be Saved and The Sound Systems",
+    "imageSourceUrl": "https://www.instagram.com/p/DgaN_ExiWmq/",
     "sourceName": "Tommy Royale official agenda and organizer registration",
     "sources": [
       {
@@ -16846,16 +16849,35 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 115
+      },
+      {
+        "name": "America Shall Be Saved and The Sound Systems concert lineup and flyer",
+        "url": "https://www.instagram.com/p/DgaN_ExiWmq/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 120
       }
     ],
     "price": "Free registration",
-    "publicDescription": "Tommy Royale joins Cars & Christ Orlando at Dezerland Park, a family-friendly gathering with live music, cars, food and ministry. The event runs 5–9 PM. Reserve a free ticket through the official page; Tommy’s set time is not announced.",
+    "publicDescription": "Tommy Royale, Cash Cortes and DJ CAM perform at Dezerland Park. The free event runs from 5 to 9 PM Eastern, with live music from 6 to 9 PM and additional guests to be announced.",
     "notes": "Owner supplied Tommy Royale Agenda 2026, which explicitly lists December 5 Cars & Christ Orlando. Humanitix corroborates date, venue and 5–9 PM EST. Use the artist’s real agenda artwork while a specific performer flyer is unavailable; do not infer other tour members or other agenda dates with unclear years.",
     "endDate": "2026-12-05",
     "startDateTime": "2026-12-05T17:00:00-05:00",
     "endDateTime": "2026-12-05T21:00:00-05:00",
     "officialBill": [
-      "Tommy Royale"
+      "Tommy Royale",
+      "Cash Cortes",
+      "DJ CAM"
+    ],
+    "confirmedMusicalBilling": [
+      "Tommy Royale",
+      "Cash Cortes",
+      "DJ CAM"
+    ],
+    "description": "Tommy Royale, Cash Cortes and DJ CAM perform at Dezerland Park. The free event runs from 5 to 9 PM Eastern, with live music from 6 to 9 PM and additional guests to be announced.",
+    "publicNotice": "Free registration lists the event from 5 to 9 PM Eastern. The concert announcement lists live music from 6 to 9 PM Eastern.",
+    "sourceEventIds": [
+      "https://www.instagram.com/p/DgaN_ExiWmq/"
     ]
   },
   {
@@ -31336,13 +31358,14 @@
     "authority": "official_organizer",
     "confidence": "high",
     "firstSeen": "2026-11-22T13:26:39.217901+00:00",
-    "auditVerified": "2026-11-22",
-    "lastVerified": "2026-11-22T16:47:34.979228+00:00",
+    "auditVerified": "2026-12-01",
+    "lastVerified": "2026-12-01T18:37:40.994480+00:00",
     "sourceEventIds": [
       "https://www.canvcog.com/events/2027/1/15/west-coast-winterfest",
       "https://brushfire.com/californianevadacogstateoffice/conference/640601",
       "https://www.instagram.com/p/DfSMPbduO20/",
-      "https://freechapel.org/oc"
+      "https://freechapel.org/oc",
+      "https://www.instagram.com/p/DgVrRanhiXw/"
     ],
     "sources": [
       {
@@ -31372,21 +31395,29 @@
         "name": "Venue address",
         "url": "https://freechapel.org/oc",
         "priority": 110
+      },
+      {
+        "name": "West Coast Winterfest full lineup announcement",
+        "url": "https://www.instagram.com/p/DgVrRanhiXw/",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 118
       }
     ],
-    "image": "assets/events/west-coast-winterfest-irvine-2027-01-15-original.jpg",
+    "image": "assets/events/west-coast-winterfest-irvine-2027-lineup.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
-    "imageSource": "Original conference flyer from California/Nevada Church of God",
-    "imageSourceUrl": "https://static1.squarespace.com/static/5565f026e4b09e7320b0001e/57f90d35b8a79bc648c3490d/6ae34f680360c71838cd710b/1793726470094/WestCoastSlide.jpg?format=1500w",
+    "imageSource": "West Coast Winterfest lineup flyer shared by Josh Jamison",
+    "imageSourceUrl": "https://www.instagram.com/p/DgVrRanhiXw/",
     "speakers": [
       "Jason Lozano",
       "Brian Hall",
       "Dylan Hancock",
       "Jason Bonilla"
     ],
-    "price": "Early registration is $109 through December 5. Standard registration is $119 through January 10. Late registration is $129."
+    "price": "Early registration is $109 through December 5. Standard registration is $119 through January 10. Late registration is $129.",
+    "detailImageLayout": "portrait"
   },
   {
     "id": "the-gathering-newport-news-2027-01-16",
@@ -34960,6 +34991,208 @@
       "https://posh.vip/e/barabbas-is-free-the-live-experience",
       "https://www.instagram.com/p/DgQf3yvBpDH/",
       "https://www.bandsintown.com/e/109215609-iambarabbas-at-one-powerhouse-studios"
+    ]
+  },
+  {
+    "id": "city-life-christmas-party-and-concert-willmar-2026-12-19",
+    "title": "City Life Christmas Party and Concert",
+    "startDate": "2026-12-19",
+    "startTime": "17:00",
+    "startDateTime": "2026-12-19T17:00:00-06:00",
+    "timezone": "America/Chicago",
+    "venue": "First Street Warehouse",
+    "address": "106 Litchfield Avenue SW",
+    "city": "Willmar",
+    "state": "MN",
+    "postalCode": "56201",
+    "country": "US",
+    "artists": [
+      "Kaboose"
+    ],
+    "officialBill": [
+      "Kaboose",
+      "HXRRY"
+    ],
+    "advertisedBilling": [
+      "Kaboose",
+      "HXRRY"
+    ],
+    "confirmedMusicalBilling": [
+      "Kaboose",
+      "HXRRY"
+    ],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "eventType": "concert",
+    "status": "scheduled",
+    "description": "City Life Willmar presents a Christmas party and concert featuring Kaboose and HXRRY at First Street Warehouse.",
+    "publicDescription": "City Life Willmar presents a Christmas party and concert featuring Kaboose and HXRRY at First Street Warehouse.",
+    "officialUrl": "https://www.instagram.com/p/DganrxnhP4S/",
+    "organizer": {
+      "name": "City Life Willmar",
+      "url": "https://www.instagram.com/citylifewillmar/"
+    },
+    "image": "assets/events/city-life-christmas-party-and-concert-willmar-2026-12-19-original.jpg",
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "imageOverride": true,
+    "imageSource": "Original concert flyer from City Life Willmar",
+    "imageSourceUrl": "https://www.instagram.com/p/DganrxnhP4S/",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "lastVerified": "2026-12-01T18:35:14.133053+00:00",
+    "auditVerified": "2026-12-01",
+    "firstSeen": "2026-12-01T18:32:55.346342+00:00",
+    "sources": [
+      {
+        "name": "City Life Willmar concert announcement and original artwork",
+        "url": "https://www.instagram.com/p/DganrxnhP4S/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 130
+      },
+      {
+        "name": "City Life Willmar organizer",
+        "url": "https://www.instagram.com/citylifewillmar/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 120
+      }
+    ],
+    "sourceEventIds": [
+      "city-life-christmas-party-and-concert-willmar-2026-12-19",
+      "instagram:DganrxnhP4S",
+      "https://www.instagram.com/p/DganrxnhP4S/"
+    ]
+  },
+  {
+    "id": "alive-music-festival-mineral-city-2027-07-15",
+    "title": "Alive Music Festival 2027",
+    "startDate": "2027-07-15",
+    "endDate": "2027-07-17",
+    "startTime": "",
+    "doorsTime": "09:00",
+    "timezone": "America/New_York",
+    "venue": "Atwood Lake Park",
+    "address": "9500 Lakeview Rd",
+    "city": "Mineral City",
+    "state": "OH",
+    "postalCode": "44656",
+    "country": "US",
+    "artists": [
+      "Alex Jean"
+    ],
+    "officialBill": [
+      "for KING + COUNTRY",
+      "Alex Jean"
+    ],
+    "advertisedBilling": [
+      "for KING + COUNTRY",
+      "Alex Jean"
+    ],
+    "confirmedMusicalBilling": [
+      "for KING + COUNTRY",
+      "Alex Jean"
+    ],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "eventType": "festival",
+    "status": "scheduled",
+    "description": "Alex Jean headlines the Next Gen Stage on Thursday, July 15 and performs on the Main Stage on Friday, July 16. The festival also bills for KING + COUNTRY on the Main Stage on Thursday. Alive runs through Saturday at Atwood Lake Park.",
+    "publicDescription": "Alex Jean headlines the Next Gen Stage on Thursday, July 15 and performs on the Main Stage on Friday, July 16. The festival also bills for KING + COUNTRY on the Main Stage on Thursday. Alive runs through Saturday at Atwood Lake Park.",
+    "scheduleDetails": [
+      {
+        "label": "Thursday, July 15",
+        "text": "Alex Jean headlines the Next Gen Stage. for KING + COUNTRY performs on the Main Stage."
+      },
+      {
+        "label": "Friday, July 16",
+        "text": "Alex Jean performs on the Main Stage."
+      },
+      {
+        "label": "Entry",
+        "text": "The Welcome Center opens at 9 AM Eastern each day. Artist set times have yet to be announced."
+      }
+    ],
+    "price": "Through December 31, 2026, one day admission is $58 and a three day pass is $158, including processing fees. Children ages 4 and younger enter free.",
+    "ageRestriction": "All ages",
+    "officialUrl": "https://www.alive.org/lineup/",
+    "ticketUrl": "https://brushfire.com/alive/alive2027/636013/tickets",
+    "ticketUrlVerified": true,
+    "organizer": {
+      "name": "Alive Music Festival",
+      "url": "https://www.alive.org/"
+    },
+    "image": "assets/events/alive-music-festival-alex-jean-2027-original.jpg",
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "imageOverride": true,
+    "detailImageLayout": "portrait",
+    "imageSource": "Alive Music Festival official Alex Jean announcement",
+    "imageSourceUrl": "https://www.instagram.com/p/DgX5CzbpVCQ/",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "lastVerified": "2026-12-01T18:35:30.206773+00:00",
+    "auditVerified": "2026-12-01",
+    "firstSeen": "2026-12-01T18:32:52.712912+00:00",
+    "sources": [
+      {
+        "name": "Alive Music Festival artist lineup",
+        "url": "https://www.alive.org/lineup/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 130
+      },
+      {
+        "name": "Alex Jean performance days and stages",
+        "url": "https://www.alive.org/lineup/alex-jean/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 129
+      },
+      {
+        "name": "Official festival announcement and original Alex Jean artwork",
+        "url": "https://www.instagram.com/p/DgX5CzbpVCQ/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 128
+      },
+      {
+        "name": "Alive festival dates and gate opening",
+        "url": "https://support.alive.org/knowledge-base/when-is-alive/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 127
+      },
+      {
+        "name": "Festival address and directions",
+        "url": "https://support.alive.org/knowledge-base/directions/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 126
+      },
+      {
+        "name": "Festival admission options",
+        "url": "https://www.alive.org/tickets/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 125
+      },
+      {
+        "name": "Official Alive 2027 ticket purchase",
+        "url": "https://brushfire.com/alive/alive2027/636013/tickets",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 124
+      }
+    ],
+    "sourceEventIds": [
+      "alive-music-festival-mineral-city-2027-07-15",
+      "https://www.instagram.com/p/DgX5CzbpVCQ/",
+      "https://www.alive.org/lineup/alex-jean/",
+      "https://brushfire.com/alive/alive2027/636013/tickets"
     ]
   }
 ]
