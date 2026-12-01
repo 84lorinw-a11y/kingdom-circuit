@@ -112,7 +112,29 @@ class ArtistDetailsTests(unittest.TestCase):
                     self.assertLessEqual(x + width, 1.000002)
                     self.assertLessEqual(y + height, 1.000002)
                     displayed_ratio = frame['ratio'] * height / width
-                    self.assertAlmostEqual(displayed_ratio, portrait['width'] / portrait['height'], places=5)
+                    image = frame.get('portrait') or portrait
+                    self.assertAlmostEqual(displayed_ratio, image['width'] / image['height'], places=5)
+
+    def test_isaiah_desktop_uses_verified_studio_image_and_mobile_keeps_approved_portrait(self):
+        slug = 'isaiah-flames'
+        alternate = details.PROFILE_FRAMING[slug]['desktop']['portrait']
+        image = '<img class="kc-rd-profile-img" src="orange.webp" srcset="orange.webp 150w" alt="Isaiah Flames">'
+        result = details.desktop_original(image, slug, ROOT, '/preview/')
+        self.assertIn(f'<source media="(min-width: 721px)" srcset="/preview/{alternate["asset"]}">', result)
+        self.assertIn(image, result)
+        self.assertEqual(details.desktop_original(result, slug, ROOT, '/preview/'), result)
+        from artist_portraits import decode_image
+        self.assertEqual(decode_image(ROOT / alternate['asset']), (alternate['width'], alternate['height']))
+        desktop_css, mobile_css = details.framing_css(slug).split('@media (max-width: 720px)')
+        self.assertIn('max-width: 600px;', desktop_css)
+        self.assertIn('max-width: 150px;', mobile_css)
+        with tempfile.TemporaryDirectory() as temp:
+            site = Path(temp)
+            wrong = site / alternate['asset']
+            wrong.parent.mkdir(parents=True)
+            wrong.write_bytes(b'replacement')
+            with self.assertRaisesRegex(ValueError, 'Original desktop portrait changed'):
+                details.desktop_original(image, slug, site, '/')
 
     def test_kevin_mobile_and_unconfigured_profiles_keep_existing_framing(self):
         css = details.framing_css('kevin-kc-campbell')

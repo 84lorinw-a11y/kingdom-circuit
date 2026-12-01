@@ -14,6 +14,7 @@ from pathlib import Path
 import re
 import shutil
 from urllib.parse import unquote, urlsplit
+from artist_portraits import local_asset
 from artist_thumbnail_framing import frame_directory
 
 BASE = "/"
@@ -131,11 +132,18 @@ def responsive_crop_sizes(source: str, slug: str) -> str:
 def desktop_original(source: str, slug: str, site: Path, base: str) -> str:
     """Keep mobile's responsive image; avoid another lossy encode on desktop."""
     entry = PROFILE_FRAMING.get(slug, {})
-    if not entry.get('desktop', {}).get('originalSource'):
+    frame = entry.get('desktop', {})
+    portrait = frame.get('portrait')
+    if portrait:
+        asset = local_asset(site, portrait['asset'])
+        digest = portrait['sha256']
+    elif frame.get('originalSource'):
+        portrait = PORTRAITS[entry['artist']]
+        asset = site / portrait['asset']
+        digest = entry['imageSha256']
+    else:
         return source
-    portrait = PORTRAITS[entry['artist']]
-    asset = site / portrait['asset']
-    if hashlib.sha256(asset.read_bytes()).hexdigest() != entry['imageSha256']:
+    if hashlib.sha256(asset.read_bytes()).hexdigest() != digest:
         raise ValueError(f'Original desktop portrait changed: {slug}')
     source = ORIGINAL_PICTURE.sub(lambda m: m.group(1), source)
     url = html.escape(base + portrait['asset'], quote=True)
@@ -186,11 +194,15 @@ def framing_css(slug: str) -> str:
                 0 <= x <= 1 - width + .000002 and 0 <= y <= 1 - height + .000002 and
                 .5 <= ratio <= 2 and 1 <= brightness <= 1.2):
             raise ValueError(f'Invalid artist framing: {slug}/{view}')
-        if entry.get('limitToNativeWidth'):
+        if entry.get('limitToNativeWidth') or 'maxWidth' in frame:
             # The visible crop can be smaller than the original portrait.
-            native_width = math.floor(PORTRAITS[entry['artist']]['width'] * width)
+            image = frame.get('portrait') or PORTRAITS[entry['artist']]
+            native_width = math.floor(image['width'] * width)
+            max_width = frame.get('maxWidth', native_width)
+            if type(max_width) is not int or max_width <= 0:
+                raise ValueError(f'Invalid artist display width: {slug}/{view}')
             hero_css += f'''
-  body .kc-rd-profile-hero {{ max-width: {native_width}px; margin-inline: auto; }}'''
+  body .kc-rd-profile-hero {{ max-width: {min(max_width, native_width)}px; margin-inline: auto; }}'''
         parts.append(f'''@media ({query}) {{
   body .kc-rd-profile-visual {{ aspect-ratio: {ratio:.8f}; background: #160c09; }}
   body .kc-rd-profile-visual img {{
