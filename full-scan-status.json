@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-11-30T11:41:14Z",
-  "artistsChecked": 447,
+  "generatedAt": "2026-12-01T11:44:16Z",
+  "artistsChecked": 531,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
   "festivalCandidates": 0,
   "bandsintown": {
     "discoveryMode": "structured_rest",
     "status": "ok",
-    "artistsAttempted": 447,
-    "resolved": 266,
-    "rawUpcomingUSRows": 52,
+    "artistsAttempted": 531,
+    "resolved": 301,
+    "rawUpcomingUSRows": 53,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 53,
+    "rawUpcomingRows": 54,
     "newEventsPublished": 13,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
   "songkick": {
-    "artistsAttempted": 447,
+    "artistsAttempted": 531,
     "resolved": 0,
-    "blockedByRobots": 447,
+    "blockedByRobots": 531,
     "eventsFound": 0
   },
   "sourceStatusCounts": {
-    "delegated_to_structured_rest": 447,
-    "blocked_by_robots": 452,
-    "no_events": 618,
-    "failed": 11
+    "delegated_to_structured_rest": 531,
+    "blocked_by_robots": 538,
+    "no_events": 721,
+    "failed": 12
   },
   "newEvents": [],
   "sourceResults": [
@@ -306,8 +306,9 @@
       "artist": "Trip Lee",
       "source": "official website",
       "url": "https://builttobrag.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://builttobrag.com/: The read operation timed out"
     },
     {
       "artist": "Trip Lee",
@@ -3477,9 +3478,8 @@
       "artist": "BigBreeze",
       "source": "official website",
       "url": "https://mokbpresents.com/artist/bigbreeze/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://mokbpresents.com/artist/bigbreeze/: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "BigBreeze",
@@ -3530,8 +3530,9 @@
       "artist": "Nathan Davis Jr.",
       "source": "official website",
       "url": "https://www.iamndj.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.iamndj.com/: <urlopen error [Errno -2] Name or service not known>"
     },
     {
       "artist": "Nathan Davis Jr.",
@@ -9840,6 +9841,1756 @@
       "artist": "J68",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/0iiyE0CcR79UqyfBI61xH5",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lyrical Levite",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lyrical Levite",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lyrical Levite",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3Y9TVe9CzUf8ZYyo2jrGfg",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "BIG FIL",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "BIG FIL",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "BIG FIL",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3Z9WkQI6AWxDCHBFeA9FDF",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "WXLF",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "WXLF",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "WXLF",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/7qznACJ6acDAbx0LV39BrM",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "IAMBARABBAS",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "IAMBARABBAS",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "IAMBARABBAS",
+      "source": "official website",
+      "url": "https://links.dimensions.fm/IAMBARABBAS",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "IAMBARABBAS",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4ccNqx9lakDugmQkY61ZV0",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King James Version",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King James Version",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King James Version",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4C8dOSecawb6M8V22vBsMW",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "just stevie",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "just stevie",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "just stevie",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4uZKt4YpMiNqdnAQJttNO2",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Isaiah Flames",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Isaiah Flames",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Isaiah Flames",
+      "source": "official website",
+      "url": "https://solo.to/isaiahflames",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Isaiah Flames",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3tD1ogFDTnbb6c1XefyW6b",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Damac",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Damac",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Damac",
+      "source": "official website",
+      "url": "https://iamdamac.com/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Damac",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/2Yo1GTUILi8K6UKntxEgRT",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "LnT",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "LnT",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "LnT",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/2PVlFoSBz6dQAy4HB5rc3C",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lowkey Christian Rapper",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lowkey Christian Rapper",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lowkey Christian Rapper",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/0iW0ofqmex59hlKSDJyuja",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Anewmefr",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Anewmefr",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Anewmefr",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3p61lmfWMj8mLmq2FhAs0N",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jah Heer",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jah Heer",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jah Heer",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/7t7c2HsZbePsrHjo7uZhmg",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Da Representa",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Da Representa",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Da Representa",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4z36b3W9ZTOErWKuZiewc6",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King Chav",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King Chav",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King Chav",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1e5ZIHiMERAHN9fsK3sdGt",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King Kami",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King Kami",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "King Kami",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/21wYAV0oXUhRUvSTUdDGW9",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "iNTELLECT",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "iNTELLECT",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "iNTELLECT",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/0QHayCOHLgGE7vWBHXwCYl",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "ILISH",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "ILISH",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "ILISH",
+      "source": "official website",
+      "url": "https://temple.groover.co/ilish",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "ILISH",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/0k9MEyUMyo7Tx0F1C1cnCi",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "E BELL",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "E BELL",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "E BELL",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/58Ia3x7gbkNZcsBYwjAopg",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lu Bennett",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lu Bennett",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lu Bennett",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6u46KDA8iBu0djrx4Py06D",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "2Timothy",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "2Timothy",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "2Timothy",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/29mV0acTuQF9Uq7Xz3cyCT",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JM3",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JM3",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JM3",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3ECkDrnMbXt17Qy0vo2n5u",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Hi-Lite Real",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Hi-Lite Real",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Hi-Lite Real",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6vPumfxgVt9IdhyXptKZut",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Habibi Matt",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Habibi Matt",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Habibi Matt",
+      "source": "official website",
+      "url": "https://dot.cards/habibimatt",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Habibi Matt",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1OhjmZIrRukqn2Cs4IgFHw",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Justin Martyr",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Justin Martyr",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Justin Martyr",
+      "source": "official website",
+      "url": "https://justinmartyr305.com/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Justin Martyr",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3yZW8nZcCL3kVKxSIhePnN",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "K. Cartel",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "K. Cartel",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "K. Cartel",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/7EzKSVPrDUczW9HUFSZ2O9",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "SAINT RJ",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "SAINT RJ",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "SAINT RJ",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/0J6IrUfdXgS0wLFbdl4FHL",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Crash Muzic",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Crash Muzic",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Crash Muzic",
+      "source": "official website",
+      "url": "https://dot.cards/crashmuzic",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Crash Muzic",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/48IiDIE9tG5dCcQeMCGciR",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "NoaJ",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "NoaJ",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "NoaJ",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1KH02CaqmWORQo8MX5Oe72",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Yasherr",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Yasherr",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Yasherr",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/33vROnT1py2qjJtm1x9F7b",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "A-Dub White",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "A-Dub White",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "A-Dub White",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/0fIrICgUetNRbRQxq3yxyZ",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Christ Saved JV",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Christ Saved JV",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Christ Saved JV",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/0FkvFScOjWj4cIdFAyvXit",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "YungSoloman",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "YungSoloman",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "YungSoloman",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/2xKh5GgCyU69iqv8jJbvai",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Zae Ortiz",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Zae Ortiz",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Zae Ortiz",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1SdnwUpeirigAeSNZHrgk2",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "J.Fieldz",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "J.Fieldz",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "J.Fieldz",
+      "source": "official website",
+      "url": "https://j-fieldz-godreal.merlin.site/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "J.Fieldz",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6xFT0oh4WNBe6ZGPXBNKIn",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lil Raskull",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lil Raskull",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Lil Raskull",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6KFJVusHfTxj8S9YNwcVFh",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Dedge P",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Dedge P",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Dedge P",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/2F9mrgpHWPED2jbZUyrxsl",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Cadence",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Cadence",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Cadence",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4U0DbdtB3OEmfTVmt7hCy5",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Joshua Kriese",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Joshua Kriese",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Joshua Kriese",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1LKRJxvsasCK6HSAFUUAXP",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Zono",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Zono",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Zono",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3ISkgA3f7UOgAHdheH0jjp",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Malachi Divine",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Malachi Divine",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Malachi Divine",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1cKNjFhBc9tOQq5yypJ3H8",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JustMic",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JustMic",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JustMic",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/7LDCp9kNRVBADjpfj5AKXV",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Sincere Truth",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Sincere Truth",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Sincere Truth",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/69BpVvDzUlOuFsYeij2hcw",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "peace2irin",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "peace2irin",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "peace2irin",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6ymTy9o52mY8r7J3udg1bI",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "TruthWon",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "TruthWon",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "TruthWon",
+      "source": "official website",
+      "url": "https://truthwonmusic.com/",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "TruthWon",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6Cii0IUiNPcqCzG9jqKi45",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Blayne",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Blayne",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Blayne",
+      "source": "official website",
+      "url": "https://movetheword.com/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Blayne",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6CSidgbYAG32NRxvkc2IUE",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Profound Artist",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Profound Artist",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Profound Artist",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/77E86szHcviDnptD7VFk15",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "RaJan Monroe",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "RaJan Monroe",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "RaJan Monroe",
+      "source": "official website",
+      "url": "https://www.rajanmonroe.com/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "RaJan Monroe",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/0oF0QUoqa0NGRgXTNtFtkT",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Reborn tha Rebizzle",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Reborn tha Rebizzle",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Reborn tha Rebizzle",
+      "source": "official website",
+      "url": "https://reborntharebizzle.com/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Reborn tha Rebizzle",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/74r0Wk6h3tijwBaePkiHtc",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "YoshuaTheMessenger",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "YoshuaTheMessenger",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "YoshuaTheMessenger",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/77K2MrAJV9HbLqhcr575xz",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "MVRCO",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "MVRCO",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "MVRCO",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6w2hGCpCugtppYFoMKKNo1",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "FEARLESS4REAL",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "FEARLESS4REAL",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "FEARLESS4REAL",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1gRU10OI7HauiKm6voTOiD",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Issa Rebel",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Issa Rebel",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Issa Rebel",
+      "source": "official website",
+      "url": "https://hyperfollow.com/issarebel",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Issa Rebel",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/5uR1RUC8KGcbblIj8CAmy5",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "33EDD",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "33EDD",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "33EDD",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4GwMYa8dxwXAaQ3c59dIKU",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Mendo",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Mendo",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Mendo",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/5L5927NeroO4rvmaCMt6cd",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "The Minista",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "The Minista",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "The Minista",
+      "source": "official website",
+      "url": "https://www.therealminista.com/music",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "The Minista",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/2KKVLIpiTPIBtvAyH3mBLm",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jefedapreacher",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jefedapreacher",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jefedapreacher",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3qzejDKyNIauU5XErqBYo9",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Sean Campbell",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Sean Campbell",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Sean Campbell",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/5NYY0rt4N8AfPk68vIpaJD",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Juel Anthony",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Juel Anthony",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Juel Anthony",
+      "source": "official website",
+      "url": "https://dot.cards/juel_anthony",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Juel Anthony",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/281M2izI9HKZFG85Yct2Pt",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Prince Petey",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Prince Petey",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Prince Petey",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3GhkdobHbdQNILwqRA6bi6",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JoDavSco",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JoDavSco",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JoDavSco",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/2fVmmRrkulMNHGHdRUWL9a",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Hope Deala",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Hope Deala",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Hope Deala",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4JjwLV6hLbIQJe1JLu2LtQ",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Foreword Nation",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Foreword Nation",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Foreword Nation",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/5BafD5HEM3dmiJeB3hwJqp",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Dame Minor",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Dame Minor",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Dame Minor",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3uuzeXwjIwrrWf0DorH6W8",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Ambassador Ox",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Ambassador Ox",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Ambassador Ox",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/59I5oKFqJ4pJM76KYaRsmG",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Ray2k",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Ray2k",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Ray2k",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1ReSG3j0qRPd8HGAW9kJhL",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jerrell Golden",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jerrell Golden",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Jerrell Golden",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/74BjgthM077QLUIbTUt8Gt",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Kingdom Key",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Kingdom Key",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Kingdom Key",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3tPHiby4GtYtGPAV0jEOff",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "LIKTHEARTIST",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "LIKTHEARTIST",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "LIKTHEARTIST",
+      "source": "official website",
+      "url": "https://4himibreathe.univer.se/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "LIKTHEARTIST",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1polg13QKovBdBa2YNCCDG",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "GODBL3SS",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "GODBL3SS",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "GODBL3SS",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/68TUGbuvxtKWwtejelzqXU",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Holy YDFC",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Holy YDFC",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Holy YDFC",
+      "source": "official website",
+      "url": "https://holyydfc.com/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Holy YDFC",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3aoPMJ35Ar6cVRjPYeK5Le",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "WARD",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "WARD",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "WARD",
+      "source": "official website",
+      "url": "https://www.wardraps.com/",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "WARD",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/6GHsql1Kd2Ka20UpEOLnnV",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Proclaim",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Proclaim",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Proclaim",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1bGigIUVE2lV2ie6pJahNB",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Anomilli",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Anomilli",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Anomilli",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/16CvL1IzMtD70aXGuC477Z",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "eCsiLe",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "eCsiLe",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "eCsiLe",
+      "source": "official website",
+      "url": "https://ecsile.wixsite.com/ecsileofficial",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "eCsiLe",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4HOA8p14q1q4CmZq0WGnmd",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "G.G.G.",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "G.G.G.",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "G.G.G.",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3glO2j3nkkcpmbYkwkuKYe",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Tiburon Tha Rapper",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Tiburon Tha Rapper",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Tiburon Tha Rapper",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3OFmbcu6XJvfJU9swfUlCV",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Byron Tobias",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Byron Tobias",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Byron Tobias",
+      "source": "official website",
+      "url": "https://link.me/btobiasmusic",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Byron Tobias",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/3VdsNhPfilbU7y5C0tOhVR",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Teibo",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Teibo",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Teibo",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/1WuOSoxtiCdfii3ZJkry5J",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Crusif",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Crusif",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Crusif",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/2jfAujJgnKRl4j22DM5SBH",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Oryan Latin",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Oryan Latin",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "Oryan Latin",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/44zS4Jcdppgy4P4BdRjNen",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JusJames",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JusJames",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JusJames",
+      "source": "official website",
+      "url": "https://link.me/jusjames916",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JusJames",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/7AGILPHsAft2UTAGpvAyDW",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "D.I.D.A.C.T.I.C.",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "D.I.D.A.C.T.I.C.",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "D.I.D.A.C.T.I.C.",
+      "source": "official website",
+      "url": "https://hyperfollow.com/didactic",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "D.I.D.A.C.T.I.C.",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4cnMKWuCf9DZ5lBCJx4qnt",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JDaven",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JDaven",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": "JDaven",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/4d2eR5QHMVJV9magIR9jLd",
+      "status": "no_events",
+      "eventsFound": 0
+    },
+    {
+      "artist": ".Fable.",
+      "source": "Bandsintown",
+      "status": "delegated_to_structured_rest",
+      "eventsFound": 0
+    },
+    {
+      "artist": ".Fable.",
+      "source": "Songkick",
+      "status": "blocked_by_robots",
+      "eventsFound": 0
+    },
+    {
+      "artist": ".Fable.",
+      "source": "Spotify profile",
+      "url": "https://open.spotify.com/artist/5BdsaqmMJfWUModvWg09LL",
       "status": "no_events",
       "eventsFound": 0
     }

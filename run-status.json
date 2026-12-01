@@ -1,26 +1,26 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-11-30T11:19:23Z",
-  "lastSuccessfulUpdate": "2026-11-30T11:19:23Z",
+  "lastAttempt": "2026-12-01T11:18:27Z",
+  "lastSuccessfulUpdate": "2026-12-01T11:18:27Z",
   "eventsPublished": 210,
-  "candidatesCollected": 418,
-  "artistsConfigured": 447,
+  "candidatesCollected": 417,
+  "artistsConfigured": 531,
   "artistsByPriority": {
     "priority1": 115,
-    "priority2": 151,
-    "priority3": 171
+    "priority2": 209,
+    "priority3": 197
   },
   "ticketmasterArtistsEnabled": 196,
-  "socialSearchArtistsEnabled": 402,
-  "freeTextAliasesProtected": 313,
+  "socialSearchArtistsEnabled": 486,
+  "freeTextAliasesProtected": 405,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 28,
+  "officialEventsFound": 24,
   "ticketmasterEventsFound": 8,
-  "instagramArtistsConfigured": 402,
-  "instagramQueriesRun": 404,
-  "instagramQueriesAttempted": 402,
-  "instagramResultsFound": 0,
+  "instagramArtistsConfigured": 486,
+  "instagramQueriesRun": 488,
+  "instagramQueriesAttempted": 486,
+  "instagramResultsFound": 1,
   "instagramEventsFound": 0,
   "instagramCandidates": [
     {
@@ -46,10 +46,20 @@
       "state": "",
       "score": 2,
       "reason": "the known post was not publicly indexed with enough event details"
+    },
+    {
+      "url": "https://www.instagram.com/p/DgYb37YCNHm/",
+      "title": "️ ️ | New : Sara Boustany is joining “Martha ... - Instagram",
+      "artists": [],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 0,
+      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
-  "sourcesChecked": 525,
+  "sourcesChecked": 609,
   "unmatchedArtists": [
     "Scootie Wop",
     "Mike Malagies",
@@ -406,12 +416,12 @@
     {
       "name": "ChristianHits consolidated show feed",
       "status": "ok",
-      "eventsFound": 2
+      "eventsFound": 0
     },
     {
       "name": "ChristianHits festival directory",
       "status": "ok",
-      "eventsFound": 2
+      "eventsFound": 0
     },
     {
       "name": "Konnect Concert Series - Space City Church",
@@ -592,8 +602,8 @@
       "name": "Instagram public announcement scan",
       "status": "ok",
       "eventsFound": 0,
-      "artistsChecked": 402,
-      "queriesRun": 404
+      "artistsChecked": 486,
+      "queriesRun": 488
     }
   ],
   "warningCount": 20,
@@ -625,5 +635,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-01T08:48:47Z"
+  "artistWebsiteMergeAt": "2026-12-01T11:48:10Z"
 }
