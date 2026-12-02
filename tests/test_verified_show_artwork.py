@@ -11,6 +11,26 @@ import apply_verified_show_artwork as artwork
 
 
 class VerifiedShowArtworkTests(unittest.TestCase):
+    def test_philadelphia_ticketmaster_import_keeps_reviewed_concert_and_billing(self):
+        from build_seo_site import event_path, merge_events
+        reviewed = dict(id="bandsintown:109165412", title="Alex Jean at Underground Arts",
+                        venue="Underground Arts", city="Philadelphia", state="PA", country="US",
+                        startDate="2026-12-27", startTime="20:00", doorsTime="19:00",
+                        artists=["Alex Jean"], advertisedBilling=["Alex Jean", "Reece"],
+                        firstSeen="2026-11-17")
+        ticket = dict(id="ticketmaster:Z7r9jZ1AAANq6", title="Alex Jean - Ages 21+",
+                      venue=reviewed["venue"], city=reviewed["city"], state="PA", country="US",
+                      startDate=reviewed["startDate"], startTime="20:00", artists=["Alex Jean"],
+                      firstSeen="2026-12-02")
+        ticket_path = event_path(ticket)
+        feeds = {"events.json": [ticket], "supplemental-events.json": [copy.deepcopy(reviewed)]}
+        self.assertEqual(1, artwork.reconcile_provider_duplicates(feeds))
+        show, = merge_events(*feeds.values())
+        for field in ("id", "title", "firstSeen", "doorsTime", "advertisedBilling"):
+            self.assertEqual(reviewed[field], show[field], field)
+        self.assertIn(ticket_path, show["legacyEventPaths"])
+        self.assertEqual(event_path(reviewed), event_path(show))
+
     def unity_orlando_records(self):
         canonical = dict(id='bandsintown:109072940', title='UNITY POP-UP TOUR',
                          startDate='2026-11-14', startTime='11:00',

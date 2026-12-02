@@ -24015,7 +24015,7 @@
     "state": "CT",
     "venue": "DoubleTree by Hilton Stamford",
     "address": "1 First Stamford Place",
-    "postalCode": "06901",
+    "postalCode": "06902",
     "officialUrl": "https://csareg.com/event/northeast-winterfest/",
     "ticketUrl": "https://csareg.com/event/northeast-winterfest/",
     "id": "northeast-winterfest-stamford-2027-01-15",
@@ -24070,6 +24070,13 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 115
+      },
+      {
+        "name": "Hilton venue address",
+        "url": "https://www.hilton.com/en/hotels/bdrsfdt-doubletree-stamford/",
+        "type": "manual_verified",
+        "authority": "official_source",
+        "priority": 115
       }
     ],
     "eventType": "concert",
@@ -24079,8 +24086,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-04",
-    "lastVerified": "2026-11-05T02:44:27Z",
-    "auditVerified": "2026-11-04"
+    "lastVerified": "2026-12-02T14:42:43+00:00",
+    "auditVerified": "2026-12-02"
   },
   {
     "title": "Ozark Winterfest 2027 — EGR",
@@ -30946,41 +30953,49 @@
     "country": "US",
     "artists": [
       "Garko",
+      "Chris Elijah",
       "Keal K",
       "Taylented",
+      "IAMBARABBAS",
       "Ricko!"
     ],
     "advertisedBilling": [
       "Garko",
+      "Chris Elijah",
       "Keal K",
       "Taylented",
+      "IAMBARABBAS",
       "Ricko!"
     ],
     "officialBill": [
       "Garko",
+      "Chris Elijah",
       "Keal K",
       "Taylented",
+      "IAMBARABBAS",
       "Ricko!"
     ],
     "confirmedMusicalBilling": [
       "Garko",
+      "Chris Elijah",
       "Keal K",
       "Taylented",
+      "IAMBARABBAS",
       "Ricko!"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "concert",
-    "publicDescription": "First Congregational Church’s College Ministry and Rep Da King Mag present a Christian hip hop concert at FCC Commons. Garko, Keal K, Taylented and Ricko! are on the bill.",
-    "description": "First Congregational Church’s College Ministry and Rep Da King Mag present a Christian hip hop concert at FCC Commons. Garko, Keal K, Taylented and Ricko! are on the bill.",
+    "publicDescription": "First Congregational Church’s College Ministry and Rep Da King Mag present a Christian hip hop concert at FCC Commons with Garko, Chris Elijah, Keal K, Taylented, IAMBARABBAS and Ricko!",
+    "description": "First Congregational Church’s College Ministry and Rep Da King Mag present a Christian hip hop concert at FCC Commons with Garko, Chris Elijah, Keal K, Taylented, IAMBARABBAS and Ricko!",
     "officialUrl": "https://www.instagram.com/p/Df5xOS2sdYd/",
     "status": "scheduled",
     "authority": "official_organizer",
     "confidence": "high",
     "firstSeen": "2026-11-22T13:26:08.293299+00:00",
-    "auditVerified": "2026-11-22",
-    "lastVerified": "2026-11-22T16:47:21.869404+00:00",
+    "auditVerified": "2026-12-02",
+    "lastVerified": "2026-12-02T14:42:43+00:00",
     "image": "assets/events/lights-on-atlanta-2026-12-02-original.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -31001,18 +31016,49 @@
         "name": "First Congregational Church College Ministry",
         "url": "https://www.instagram.com/firstchurchatl_cm/",
         "priority": 110
+      },
+      {
+        "name": "First Congregational Church tickets",
+        "url": "https://www.eventbrite.com/e/lights-on-a-christian-hip-hop-concert-tickets-2005405172856",
+        "type": "manual_verified",
+        "authority": "official_source",
+        "priority": 115
+      },
+      {
+        "name": "Performer lineup announcement",
+        "url": "https://www.instagram.com/p/DgYVs8fNxk3/",
+        "type": "manual_verified",
+        "authority": "official_source",
+        "priority": 115
+      },
+      {
+        "name": "Taylented admission offer",
+        "url": "https://www.instagram.com/p/DgbOOmBJSjo/",
+        "type": "manual_verified",
+        "authority": "official_source",
+        "priority": 115
+      },
+      {
+        "name": "Garko admission offer",
+        "url": "https://www.instagram.com/p/DgcsYj4RLsn/",
+        "type": "manual_verified",
+        "authority": "official_source",
+        "priority": 115
       }
     ],
     "sourceEventIds": [
       "https://www.instagram.com/p/Df5xOS2sdYd/"
     ],
     "doorsTime": "19:00",
-    "price": "$10 general admission. Free with a current student ID.",
+    "price": "$10 general admission. Use LightsOnTay or LightsOnGarko for $5 admission before fees. Free with a current student ID.",
     "organizer": {
       "name": "First Congregational Church College Ministry and Rep Da King Mag",
       "url": "https://www.instagram.com/p/Df5xOS2sdYd/"
     },
-    "organizerWebsite": "https://www.instagram.com/p/Df5xOS2sdYd/"
+    "organizerWebsite": "https://www.instagram.com/p/Df5xOS2sdYd/",
+    "endTime": "21:00",
+    "endDateTime": "2026-12-02T21:00:00-05:00",
+    "ticketUrl": "https://www.eventbrite.com/e/lights-on-a-christian-hip-hop-concert-tickets-2005405172856"
   },
   {
     "id": "audience-of-one-los-angeles-2026-12-12",
@@ -36222,5 +36268,156 @@
       "verifiedUrl": "https://www.eventbrite.com/e/wyoming-waves-connections-for-the-kingdom-27-tickets-2005549220707",
       "includesAllFeesConfirmed": true
     }
+  },
+  {
+    "id": "jingle-jams-holiday-concert-brooklyn-2026-12-05",
+    "title": "Jingle Jams Holiday Concert",
+    "startDate": "2026-12-05",
+    "doorsTime": "18:00",
+    "timezone": "America/New_York",
+    "venue": "Starr Bar",
+    "address": "214 Starr Street",
+    "postalCode": "11237",
+    "city": "Brooklyn",
+    "state": "NY",
+    "country": "US",
+    "artists": [
+      "7th Psalmist",
+      "Nvious",
+      "Jenelsart",
+      "Fly Billz",
+      "Diceboi Berra",
+      "DellSD",
+      "DJ Twinn"
+    ],
+    "officialBill": [
+      "7th Psalmist",
+      "Nvious",
+      "Jenelsart",
+      "Fly Billz",
+      "Diceboi Berra",
+      "DellSD",
+      "DJ Twinn"
+    ],
+    "advertisedBilling": [
+      "7th Psalmist",
+      "Nvious",
+      "Jenelsart",
+      "Fly Billz",
+      "Diceboi Berra",
+      "DellSD",
+      "DJ Twinn"
+    ],
+    "confirmedMusicalBilling": [
+      "7th Psalmist",
+      "Nvious",
+      "Jenelsart",
+      "Fly Billz",
+      "Diceboi Berra",
+      "DellSD",
+      "DJ Twinn"
+    ],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "eventType": "concert",
+    "status": "scheduled",
+    "description": "Nvious presents his annual holiday concert at Starr Bar and performs songs from his holiday EP. Christian rapper 7th Psalmist joins the bill alongside Jenelsart, Fly Billz, Diceboi Berra and DellSD. DJ Twinn provides the music. Special guests include Lizzy Chanel, @_.jbutta._ and @400hazemoney_. Doors open at 6 PM. Admission is $20.",
+    "publicDescription": "Nvious presents his annual holiday concert at Starr Bar and performs songs from his holiday EP. Christian rapper 7th Psalmist joins the bill alongside Jenelsart, Fly Billz, Diceboi Berra and DellSD. DJ Twinn provides the music. Special guests include Lizzy Chanel, @_.jbutta._ and @400hazemoney_. Doors open at 6 PM. Admission is $20.",
+    "officialUrl": "https://www.instagram.com/p/DfPTTcSC3Ss/",
+    "ticketUrl": "https://posh.vip/e/nvious-presents-jingle-jamsholiday-concert",
+    "ticketUrlVerified": true,
+    "price": {
+      "label": "$20",
+      "amount": 20,
+      "currency": "USD",
+      "verifiedUrl": "https://posh.vip/e/nvious-presents-jingle-jamsholiday-concert"
+    },
+    "organizer": {
+      "name": "Nvious",
+      "url": "https://www.instagram.com/nviousmusic/"
+    },
+    "image": "assets/events/jingle-jams-holiday-concert-brooklyn-2026-12-05.jpg",
+    "imageType": "event_artwork",
+    "imageOverride": true,
+    "imagePosition": "center",
+    "imageSource": "Nvious official Jingle Jams concert artwork",
+    "imageSourceUrl": "https://www.instagram.com/p/DfPTTcSC3Ss/",
+    "detailImageLayout": "portrait",
+    "authority": "official_organizer",
+    "confidence": "high",
+    "firstSeen": "2026-12-01T08:59:55.630761-05:00",
+    "lastVerified": "2026-12-02T14:18:32.779530+00:00",
+    "auditVerified": "2026-12-02",
+    "sources": [
+      {
+        "name": "Nvious concert announcement",
+        "url": "https://www.instagram.com/p/DfPTTcSC3Ss/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 132
+      },
+      {
+        "name": "Organizer tickets",
+        "url": "https://posh.vip/e/nvious-presents-jingle-jamsholiday-concert",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 131
+      },
+      {
+        "name": "7th Psalmist concert announcement",
+        "url": "https://www.instagram.com/p/DgbWiHnJnCy/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 130
+      },
+      {
+        "name": "Nvious concert announcement",
+        "url": "https://www.instagram.com/p/DgQeoLdirMZ/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 129
+      },
+      {
+        "name": "Jenelsart concert announcement",
+        "url": "https://www.instagram.com/p/DgBCR9fJWSS/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 128
+      },
+      {
+        "name": "Fly Billz concert announcement",
+        "url": "https://www.instagram.com/p/DgJuSXjuj6y/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 127
+      },
+      {
+        "name": "Diceboi Berra concert announcement",
+        "url": "https://www.instagram.com/p/DgV2r2FtlMG/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 126
+      },
+      {
+        "name": "DellSD concert announcement",
+        "url": "https://www.instagram.com/p/DgX2PD9ILk-/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 125
+      },
+      {
+        "name": "Lizzy Chanel concert announcement",
+        "url": "https://www.instagram.com/p/DgY3nYrjF_U/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 124
+      }
+    ],
+    "sourceEventIds": [
+      "jingle-jams-holiday-concert-brooklyn-2026-12-05",
+      "https://www.instagram.com/p/DfPTTcSC3Ss/",
+      "https://posh.vip/e/nvious-presents-jingle-jamsholiday-concert"
+    ]
   }
 ]
