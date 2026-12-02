@@ -1566,6 +1566,13 @@
         "type": "bandsintown_rest",
         "authority": "artist_calendar",
         "priority": 74
+      },
+      {
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANq6",
+        "type": "ticketmaster",
+        "authority": "venue_ticket",
+        "priority": 94
       }
     ],
     "confidence": "medium",
@@ -1592,7 +1599,14 @@
     "lineupExplicit": true,
     "publicDescription": "Alex Jean performs with special guest Reece at Underground Arts in Philadelphia.",
     "ticketUrlVerified": true,
-    "auditVerified": "2026-11-30"
+    "auditVerified": "2026-11-30",
+    "firstSeen": "2026-11-17T11:46:00Z",
+    "legacyEventPaths": [
+      "/event/alex-jean-ages-21-2026-12-27-philadelphia-6c0cee/"
+    ],
+    "mergedFromIds": [
+      "ticketmaster:Z7r9jZ1AAANq6"
+    ]
   },
   {
     "id": "manual:alex-jean-sony-hall-new-york-2026-12-28",
