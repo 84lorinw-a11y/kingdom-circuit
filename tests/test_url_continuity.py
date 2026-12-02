@@ -148,6 +148,111 @@ class URLContinuityTests(unittest.TestCase):
         uc.prepare(self.root)
         self.assertEqual(2, len(uc.load(self.root / 'events.json', [])))
 
+    def alex_jean_identity_inputs(self):
+        source = Path(__file__).resolve().parents[1]
+        keep_id = 'bandsintown:109165412'
+        alias_id = 'ticketmaster:Z7r9jZ1AAANq6'
+        accepted = {
+            'id': keep_id, 'title': 'Alex Jean at Underground Arts',
+            'startDate': '2026-12-27', 'startTime': '20:00',
+            'startDateTime': '2026-12-27T20:00:00-05:00',
+            'timezone': 'America/New_York', 'doorsTime': '19:00',
+            'venue': 'Underground Arts', 'address': '1200 Callowhill St',
+            'city': 'Philadelphia', 'state': 'PA', 'country': 'US',
+            'postalCode': '19107', 'ageRestriction': '21+',
+            'artists': ['Alex Jean'], 'advertisedBilling': ['Alex Jean', 'Reece'],
+            'officialBill': ['Alex Jean', 'Reece'], 'supportActs': ['Reece'],
+            'eventType': 'concert', 'status': 'scheduled',
+            'officialUrl': 'https://www.tixr.com/groups/undergroundarts/events/underground-arts-alex-jean-214776',
+            'ticketUrl': 'https://www.tixr.com/groups/undergroundarts/events/underground-arts-alex-jean-214776',
+            'ticketUrlVerified': True,
+            'publicDescription': 'Alex Jean performs with special guest Reece at Underground Arts in Philadelphia.',
+            'image': 'assets/artists/alex-jean-saved.webp',
+            'firstSeen': '2026-11-30T12:00:00Z',
+        }
+        alias = {key: accepted[key] for key in
+                 ('startDate', 'startTime', 'venue', 'city', 'state', 'country', 'artists', 'eventType')}
+        alias.update(id=alias_id, title='Alex Jean - Ages 21+', status='onsale',
+                     officialUrl='https://www.ticketmaster.com/event/Z7r9jZ1AAANq6',
+                     ticketUrl='https://www.ticketmaster.com/event/Z7r9jZ1AAANq6',
+                     image='https://example.org/provider-landscape.jpg',
+                     firstSeen='2026-12-02T08:05:35Z')
+        rules = uc.load(source / uc.RULES_FILE, {})
+        matches = [rule for rule in rules['merges'] if rule['keepId'] == keep_id]
+        self.assertEqual(1, len(matches))
+        rule = matches[0]
+        self.assertIs(True, rule.get('identityOnly'))
+        self.assertEqual([alias_id], rule['aliasIds'])
+        self.assertEqual('/event/alex-jean-at-underground-arts-2026-12-27-philadelphia-4f80d7/',
+                         rule['keepPath'])
+        self.assertEqual([uc.generated_path(alias)], rule['aliasPaths'])
+        state = uc.empty_state()
+        state['events'][keep_id] = {
+            'path': rule['keepPath'], 'sourceIds': [],
+            'event': {key: value for key, value in accepted.items() if key in uc.SNAPSHOT_FIELDS},
+        }
+        return accepted, alias, state, {'merges': matches}
+
+    def test_alex_jean_alias_preserves_reviewed_billing_tickets_and_published_url(self):
+        import build_seo_site as builder
+        accepted, alias, state, rules = self.alex_jean_identity_inputs()
+        rule = rules['merges'][0]
+        history = self.root / 'event-history.json'
+        uc.save(history, {'events': [{'event': accepted,
+                                     'firstSeenOnCalendar': accepted['firstSeen']}]})
+        history_before = history.read_bytes()
+        self.assertFalse(uc.same_performance(accepted, alias))
+        self.write_inputs(primary=[alias], secondary=[accepted], state=state, rules=rules)
+        for attempt in range(2):
+            with self.subTest(attempt=attempt):
+                uc.prepare(self.root)
+                feeds = [uc.load(self.root / name, []) for name in uc.FEEDS]
+                rows = builder.merge_events(*feeds)
+                self.assertEqual(1, len(rows))
+                row = rows[0]
+                for key, value in accepted.items():
+                    self.assertEqual(value, row.get(key), key)
+                self.assertEqual([alias['id']], row['mergedFromIds'])
+                schema = builder.event_schema(row)
+                self.assertEqual(['Alex Jean', 'Reece'], [p['name'] for p in schema['performer']])
+                self.assertEqual(accepted['startDateTime'], schema['startDate'])
+                self.assertEqual(accepted['ticketUrl'], schema['offers']['url'])
+                card = builder.event_card(row, [])
+                self.assertIn('Reece', card)
+                self.assertIn(accepted['ticketUrl'], card)
+                self.assertEqual(history_before, history.read_bytes())
+                prepared = uc.load(self.root / uc.WORK_FILE, {})
+                self.assertEqual(rule['keepPath'], prepared['events'][accepted['id']]['path'])
+                self.assertEqual(rule['keepPath'], prepared['redirects'][rule['aliasPaths'][0]])
+                self.assertNotIn(alias['id'], prepared['events'])
+                self.page(rule['keepPath'], 'Reviewed Alex Jean and Reece concert')
+                uc.finalize(self.root, self.site, today='2026-11-30')
+                redirect = uc.PageFacts(uc.target_file(self.site, rule['aliasPaths'][0]).read_text())
+                self.assertEqual('0; url=' + uc.ORIGIN + rule['keepPath'], redirect.refresh)
+                self.assertEqual(uc.ORIGIN + rule['keepPath'], redirect.canonical)
+                self.assertIn(rule['keepPath'], (self.site / 'sitemap.xml').read_text())
+                self.assertNotIn(rule['aliasPaths'][0], (self.site / 'sitemap.xml').read_text())
+                uc.persist(self.root, self.root / uc.WORK_FILE)
+                uc.save(self.root / 'events.json', [alias])
+                uc.save(self.root / 'supplemental-events.json', [accepted])
+
+    def test_alex_jean_alias_rule_keeps_unreviewed_sessions_separate(self):
+        accepted, alias, state, rules = self.alex_jean_identity_inputs()
+        later = dict(accepted, id='provider:unreviewed-later-session',
+                     startTime='22:00', startDateTime='2026-12-27T22:00:00-05:00')
+        next_day = dict(accepted, id='provider:unreviewed-next-day',
+                        startDate='2026-12-28', startDateTime='2026-12-28T20:00:00-05:00')
+        self.write_inputs(primary=[alias, later, next_day], secondary=[accepted],
+                          state=state, rules=rules)
+        uc.prepare(self.root)
+        rows = uc.load(self.root / 'events.json', [])
+        self.assertEqual({accepted['id'], later['id'], next_day['id']}, {row['id'] for row in rows})
+        for expected in (later, next_day):
+            row = next(row for row in rows if row['id'] == expected['id'])
+            for key, value in expected.items():
+                self.assertEqual(value, row.get(key), key)
+            self.assertNotIn(alias['id'], row.get('mergedFromIds', []))
+
     def test_current_alias_details_replace_stale_registered_details(self):
         self.state['events'][self.event['id']]['sourceIds'] = ['provider:new']
         updated = dict(self.event, id='provider:new', startDate='2026-12-18', status='cancelled')

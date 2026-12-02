@@ -2,6 +2,18 @@
   "version": 1,
   "merges": [
     {
+      "keepId": "bandsintown:109165412",
+      "identityOnly": true,
+      "keepPath": "/event/alex-jean-at-underground-arts-2026-12-27-philadelphia-4f80d7/",
+      "aliasIds": [
+        "ticketmaster:Z7r9jZ1AAANq6"
+      ],
+      "aliasPaths": [
+        "/event/alex-jean-ages-21-2026-12-27-philadelphia-6c0cee/"
+      ],
+      "evidence": "Reviewed December 2, 2026: the incoming Ticketmaster event https://www.ticketmaster.com/event/Z7r9jZ1AAANq6 matches the already reviewed Alex Jean performance on December 27 at 8 PM at Underground Arts, 1200 Callowhill Street, Philadelphia PA. The accepted Bandsintown identity 109165412 and venue ticket page https://www.tixr.com/groups/undergroundarts/events/underground-arts-alex-jean-214776 retain the November 30 reviewed billing with Reece, 7 PM doors, 8 PM Eastern start and admission for ages 21 and older. Preserve the existing canonical URL, discovery history and all reviewed facts. Resolve only this exact provider identity and redirect its generated path; do not import its replacement title, ticket destination, artwork or status. Other dates, sessions and source identities remain separate."
+    },
+    {
       "keepId": "bandsintown:109149445",
       "identityOnly": true,
       "keepPath": "/event/mike-teezy-at-garner-performing-arts-center-2027-02-27-garner-eb6feb/",
