@@ -1012,23 +1012,23 @@
     }
   },
   "latest": {
-    "runId": "46906277023",
+    "runId": "46908218758",
     "attempt": "1",
-    "conclusion": "failure",
+    "conclusion": "cancelled",
     "mode": "dates",
     "day": "2026-12-02",
-    "finishedAt": "2026-12-02T15:06:06.529501+00:00",
+    "finishedAt": "2026-12-02T15:08:30.057997+00:00",
     "stages": {
       "collection": "skipped",
-      "source_save": "success",
-      "build": "failure",
+      "source_save": "skipped",
+      "build": "skipped",
       "deployment": "skipped",
       "live": "skipped",
       "freshness": "skipped"
     },
     "catalogDay": "",
-    "savedSourceSha": "12adf7b920911f8b10c23d32e4f28e01ac61ee8d",
-    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46906277023",
+    "savedSourceSha": "",
+    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46908218758",
     "attemptedCatalogDay": "2026-12-02"
   },
   "completed": {
@@ -1894,23 +1894,23 @@
       "attemptedCatalogDay": "2026-12-02"
     },
     "dates:2026-12-02": {
-      "runId": "46906277023",
+      "runId": "46908218758",
       "attempt": "1",
-      "conclusion": "failure",
+      "conclusion": "cancelled",
       "mode": "dates",
       "day": "2026-12-02",
-      "finishedAt": "2026-12-02T15:06:06.529501+00:00",
+      "finishedAt": "2026-12-02T15:08:30.057997+00:00",
       "stages": {
         "collection": "skipped",
-        "source_save": "success",
-        "build": "failure",
+        "source_save": "skipped",
+        "build": "skipped",
         "deployment": "skipped",
         "live": "skipped",
         "freshness": "skipped"
       },
       "catalogDay": "",
-      "savedSourceSha": "12adf7b920911f8b10c23d32e4f28e01ac61ee8d",
-      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46906277023",
+      "savedSourceSha": "",
+      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/46908218758",
       "attemptedCatalogDay": "2026-12-02"
     }
   }
