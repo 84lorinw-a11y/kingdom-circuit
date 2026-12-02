@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:31:17.352767+00:00",
+  "generatedAt": "2026-12-02T08:18:35.033944+00:00",
   "artistsChecked": 531,
   "artistsResolved": 301,
   "artistsHeldForIdentity": 1,
@@ -10,24 +10,29 @@
       "reason": "provider_identity_review_required"
     }
   ],
-  "rawUpcomingUSRows": 53,
+  "rawUpcomingUSRows": 55,
   "rawUpcomingCARows": 1,
-  "rawUpcomingRows": 54,
-  "duplicatesFiltered": 41,
+  "rawUpcomingRows": 56,
+  "duplicatesFiltered": 42,
   "festivalCandidatesHeld": 0,
   "newNonFestivalShowsPublished": 13,
   "requestErrors": 0,
   "errors": [],
-  "activeNonFestivalBandsintownShows": 15,
+  "activeNonFestivalBandsintownShows": 16,
   "priorBandsintownShows": 13,
   "preservedDueToRequestErrors": 0,
   "preservedCanadianShows": 0,
-  "curatedImageOverridesPreserved": 4,
-  "missingProviderShowsRetained": 2,
+  "curatedImageOverridesPreserved": 3,
+  "missingProviderShowsRetained": 3,
   "missingProviderReview": [
     {
       "id": "bandsintown:109174921",
       "officialUrl": "https://www.bandsintown.com/e/109174921?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+      "reason": "absent_from_current_provider_output_not_confirmed_cancelled"
+    },
+    {
+      "id": "bandsintown:109165412",
+      "officialUrl": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-alex-jean-214776",
       "reason": "absent_from_current_provider_output_not_confirmed_cancelled"
     },
     {
