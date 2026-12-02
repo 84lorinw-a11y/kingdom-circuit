@@ -4869,28 +4869,29 @@
     },
     {
       "id": "manual:center-stage-passion-fest-raleigh-2027-03-20",
-      "startDate": "2027-03-20",
+      "startDate": "2027-05-08",
       "city": "Raleigh",
       "state": "NC",
       "country": "US",
       "expectedVenue": "Vision Church RDU",
       "expectedAddress": "5808 Departure Dr",
-      "facts": {},
+      "facts": {
+        "publicNotice": "Passion Fest moved the festival from March 20 to May 8. The organizer describes the May date as tentative."
+      },
       "sources": [
         {
           "url": "https://givebutter.com/center-stage-2027-dudtjq",
           "reviewedAt": "2026-11-05"
-        }
-      ],
-      "corrections": [
+        },
         {
-          "expected": {
-            "publicNotice": "Lineup to be announced. Outdoor Fan Fest starts at 3 PM; festival doors open at 5 PM."
-          },
-          "facts": {
-            "publicNotice": "The organizer lists March 20 as tentative; the date may change."
-          },
-          "reviewedAt": "2026-11-05"
+          "url": "https://www.instagram.com/p/DgYrGNQRYNe/",
+          "reviewedAt": "2026-12-02",
+          "evidence": "The organizer announces May 8, 2027 in Raleigh."
+        },
+        {
+          "url": "https://givebutter.com/center-stage-2027-dudtjq",
+          "reviewedAt": "2026-12-02",
+          "evidence": "The May edition of the ticket page and poster confirm the date and venue. Calendar 2 PM to 9 PM Eastern; outdoor Fan Fest at 3 PM; indoor festival doors at 5 PM. The organizer describes the date as tentative."
         }
       ]
     },
