@@ -139,7 +139,8 @@ def label_cards(source, root=ROOT):
     doc = Document(source)
     changes = []
     for card in doc.nodes:
-        if 'data-event-card' not in card.attrs:
+        calendar_card = 'data-event-card' in card.attrs
+        if not calendar_card and not card.has('seo-related-card'):
             continue
         fragment = Document(doc.raw(card))
         headings = [n for n in fragment.nodes if n.tag == 'h3']
@@ -151,13 +152,14 @@ def label_cards(source, root=ROOT):
         href = link.attrs['href']
         edits = [(link.opening_end, link.closing_start,
                   esc(display_title(paths[href])))]
-        badges = fragment.one(lambda n: n.has('event-badges'))
-        edits.append((badges.start, badges.end,
-                      '<div class="event-badges"><span class="badge badge-gold">Private Event</span></div>'))
-        footer = fragment.one(lambda n: n.has('event-footer'))
-        edits.append((footer.start, footer.end,
-                      '<div class="event-footer"><p><strong>Not open to the public.</strong></p>'
-                      f'<a class="official-button" href="{esc(href)}">Event details</a></div>'))
+        if calendar_card:
+            badges = fragment.one(lambda n: n.has('event-badges'))
+            edits.append((badges.start, badges.end,
+                          '<div class="event-badges"><span class="badge badge-gold">Private Event</span></div>'))
+            footer = fragment.one(lambda n: n.has('event-footer'))
+            edits.append((footer.start, footer.end,
+                          '<div class="event-footer"><p><strong>Not open to the public.</strong></p>'
+                          f'<a class="official-button" href="{esc(href)}">Event details</a></div>'))
         changes.append((card.start, card.end, replace_spans(fragment.source, edits)))
     return replace_spans(source, changes)
 

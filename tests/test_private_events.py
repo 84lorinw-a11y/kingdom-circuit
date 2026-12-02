@@ -78,6 +78,27 @@ class PrivateEventsTests(unittest.TestCase):
         self.assertIn('href="' + event_path(event) + '"', output)
         self.assertEqual(private.label_cards(output), output)
 
+    def test_private_dates_in_related_cards_keep_their_admission_label(self):
+        from show_title_consistency import expected_titles, page_checks
+        from mobile_discovery import Document
+
+        events = private.records()
+        paths = [event_path(event) for event in events]
+        titles = expected_titles({path: dict(title=event['title'], private=True)
+                                  for path, event in zip(paths, events)})
+        def card(path, title):
+            return (f'<article class="seo-related-card"><p>Fri, Feb 12</p>'
+                    f'<h3><a href="{path}">{title}</a></h3><span>North Canton, OH</span></article>')
+        public_card = card('/event/public-amplify/', 'AMPLIFY')
+        page = '<div class="seo-related-grid">' + public_card + ''.join(
+            card(path, event['title']) for path, event in zip(paths, events)) + '</div>'
+        labeled = private.label_cards(page)
+        self.assertIn(public_card, labeled)
+        for path, event in zip(paths, events):
+            self.assertIn(card(path, private.display_title(event)), labeled)
+        self.assertEqual(private.label_cards(labeled), labeled)
+        self.assertEqual(page_checks(Document(labeled), '/event/other/', titles, {}, False)['errors'], [])
+
     def test_private_title_matches_cards_detail_aliases_and_artist_rows(self):
         from mobile_discovery import Document
         from finalize_artist_details import enrich_row
