@@ -8,6 +8,7 @@ from pathlib import Path
 from apply_sep13_requested_events import UPSERTS as REQUESTED_UPSERTS, apply_requested_repairs
 from apply_sep13_requested_image_hotfix import apply_requested_image_hotfix
 from apply_sep26_requested_lineups import PATCHES as REVIEWED_LINEUPS
+from apply_verified_show_artwork import BY_ID as REVIEWED_ARTWORK, patch_event as apply_reviewed_artwork
 
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT_DATE = "2026-09-13"
@@ -148,6 +149,10 @@ def patch_event(item: dict) -> None:
         if identity == "boise-invasion-2026":
             # This multi-artist show has verified event artwork pinned by the
             # requested-events repair; do not replace it with a portrait.
+            return
+        # Use the organizer's reviewed artwork for this exact show and date.
+        # All other appearances still use the artist's approved portrait crop.
+        if REVIEWED_ARTWORK.get(identity, {}).get("imageType") == "event_artwork" and apply_reviewed_artwork(item):
             return
         item.update({"image": KURTIS_IMAGE, "imageType": "artist", "imagePosition": "50% 4%",
                      "imageOverride": True, "imageSource": "Kurtis Hoppie official website",

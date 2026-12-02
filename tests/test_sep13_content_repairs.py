@@ -12,6 +12,8 @@ SCRIPTS = ROOT / "scripts"
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
+import apply_sep13_content_repairs as repairs
+
 
 class September13ContentRepairTests(unittest.TestCase):
     @classmethod
@@ -61,9 +63,31 @@ class September13ContentRepairTests(unittest.TestCase):
         self.assertTrue(promised)
         self.assertTrue(all(item.get("image") == "assets/events/the-promised-vi-2026-11-20.jpg" for item in promised))
         self.assertTrue(all(item.get("imageType") == "event_artwork" for item in promised))
-        portraits = [item for item in kurtis_events if item not in boise + promised]
-        self.assertTrue(all(item.get("image") == image for item in portraits))
-        self.assertTrue(all(item.get("imagePosition") == "50% 4%" for item in portraits))
+        pins = json.loads((ROOT / "config/verified-show-artwork.json").read_text())
+        flyers = {(pin["id"], pin["startDate"]): pin for pin in pins if pin.get("imageType") == "event_artwork"}
+        for item in kurtis_events:
+            if item in boise:
+                continue
+            key = (item["id"].removeprefix("manual:"), item["startDate"])
+            with self.subTest(event=key):
+                if key in flyers:
+                    self.assertEqual(flyers[key]["image"], item.get("image"))
+                    self.assertEqual("event_artwork", item.get("imageType"))
+                else:
+                    self.assertEqual(image, item.get("image"))
+                    self.assertEqual("50% 4%", item.get("imagePosition"))
+
+    def test_kurtis_festival_flyer_only_applies_to_the_reviewed_occurrence(self):
+        booking = {"id": "manual:wyoming-waves-casper-2027-04-15", "startDate": "2027-04-15",
+                   "artists": ["Kurtis Hoppie"], "image": repairs.KURTIS_IMAGE}
+        for day, image, kind in (
+            ("2027-04-15", "assets/events/wyoming-waves-casper-2027-04-15.jpg", "event_artwork"),
+            ("2027-04-16", repairs.KURTIS_IMAGE, "artist"),
+        ):
+            event = dict(booking, startDate=day)
+            repairs.patch_event(event)
+            self.assertEqual((image, kind), (event["image"], event["imageType"]))
+            self.assertEqual(booking["artists"], event["artists"])
 
     def test_requested_events_are_published(self):
         mike = self.event("mike-malagies-florida-takeover-miami-2026")
