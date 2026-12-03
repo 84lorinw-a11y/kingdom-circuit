@@ -1506,12 +1506,26 @@
       "Altar Ego"
     ],
     "advertisedBilling": [
+      "Redeemed",
+      "Trustie",
+      "Infiltrate",
       "Justo Chalaire",
-      "Bo Fisher"
+      "Bo Fisher",
+      "#Hero",
+      "J.List",
+      "Free Will",
+      "Alexa Michele"
     ],
     "officialBill": [
+      "Redeemed",
+      "Trustie",
+      "Infiltrate",
       "Justo Chalaire",
-      "Bo Fisher"
+      "Bo Fisher",
+      "#Hero",
+      "J.List",
+      "Free Will",
+      "Alexa Michele"
     ],
     "headliner": "Justo Chalaire",
     "eventType": "festival",
@@ -1528,14 +1542,14 @@
     "imageSourceUrl": "https://events.humanitix.com/flowfest",
     "organizer": "Altar Ego",
     "price": "",
-    "publicDescription": "FlowFest brings Christian hip-hop, live music, faith and family activities to Real Life Church in Greenwood. Hosted by Altar Ego, with performances by Justo Chalaire and Bo Fisher. The event runs from 6 PM to 10 PM.",
+    "publicDescription": "Altar Ego hosts FlowFest at Real Life Church in Greenwood from 6 to 10 PM. Redeemed, Trustie, Infiltrate, Justo Chalaire and Bo Fisher of Altar Ego, #Hero, J.List, Free Will and Alexa Michele perform live.",
     "sourceName": "FlowFest official Humanitix listing",
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-10-08T22:49:31Z",
-    "lastVerified": "2026-10-08T22:49:31Z",
-    "auditVerified": "2026-10-08",
-    "notes": "October 8: Bo Fisher directly confirmed December 31 in Greenwood to the site owner. Live Humanitix page and its rendered time datetime attribute confirm December 31, 2026 at 6 PM EST, ending 10 PM the same day. Current description names Justo Chalaire and Bo Fisher, with an unnamed surprise guest. Older search snippets naming REDEEMED and Steven Perez are superseded by the current page; do not add unnamed guests. Altar Ego official Instagram bio confirms Justo Chalaire and Bo Fisher as members. Preserve individual billing on this event and associate verified Bo Fisher and Justo Chalaire profiles; no automatic group alias. October 23: owner verified the separate Altar Ego group profile; associate this date with the duo as well as its two confirmed performers. Keep the advertised individual billing intact; do not globally alias solo appearances to the group.",
+    "lastVerified": "2026-12-03T14:33:29Z",
+    "auditVerified": "2026-12-03",
+    "notes": "October 8: Bo Fisher directly confirmed December 31 in Greenwood to the site owner. Live Humanitix page and its rendered time datetime attribute confirm December 31, 2026 at 6 PM EST, ending 10 PM the same day. Current description names Justo Chalaire and Bo Fisher, with an unnamed surprise guest. Older search snippets naming REDEEMED and Steven Perez are superseded by the current page; do not add unnamed guests. Altar Ego official Instagram bio confirms Justo Chalaire and Bo Fisher as members. Preserve individual billing on this event and associate verified Bo Fisher and Justo Chalaire profiles; no automatic group alias. October 23: owner verified the separate Altar Ego group profile; associate this date with the duo as well as its two confirmed performers. Keep the advertised individual billing intact; do not globally alias solo appearances to the group. December 3: On October 27, organizer Altar Ego explicitly named nine performers, including Redeemed. The artist names supplement the shorter ticket-page description. The November 24 performance post further supports Alexa Michele. The main flyer carries the original event details.",
     "sources": [
       {
         "name": "FlowFest official event",
@@ -1550,7 +1564,37 @@
         "type": "artist_calendar",
         "authority": "artist_calendar",
         "priority": 100
+      },
+      {
+        "name": "Altar Ego official live performance announcement",
+        "url": "https://www.instagram.com/p/DfAaV-NByD5/",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 115
+      },
+      {
+        "name": "FlowFest December 31 performance follow-up",
+        "url": "https://www.instagram.com/p/DgI0VMxhZrv/",
+        "type": "artist_calendar",
+        "authority": "artist_calendar",
+        "priority": 100
       }
+    ],
+    "confirmedMusicalBilling": [
+      "Redeemed",
+      "Trustie",
+      "Infiltrate",
+      "Justo Chalaire",
+      "Bo Fisher",
+      "#Hero",
+      "J.List",
+      "Free Will",
+      "Alexa Michele"
+    ],
+    "sourceEventIds": [
+      "https://events.humanitix.com/flowfest",
+      "https://www.instagram.com/p/DfAaV-NByD5/",
+      "https://www.instagram.com/p/DgI0VMxhZrv/"
     ]
   },
   "ignite-and-unite-tour-jacksonville-2026-11-07": {
