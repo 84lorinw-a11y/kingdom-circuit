@@ -1555,7 +1555,6 @@
     "imageSourceUrl": "https://www.cjemulous.com/event-details/state-youth-conference-w-cj-emulous"
   },
   {
-    "id": "manual:cj-emulous-christlike-christmas-berkeley-2026",
     "title": "Christlike Christmas — CJ Emulous & Miles Minnick",
     "startDate": "2026-12-02",
     "startTime": "18:00",
@@ -1572,10 +1571,16 @@
     "headliner": "CJ Emulous",
     "eventType": "concert",
     "status": "scheduled",
-    "ticketUrl": "https://www.cjemulous.com/event-details/christlike-christmas-w-cj-emulous-miles-minnick",
+    "ticketUrl": "",
     "officialUrl": "https://www.cjemulous.com/event-details/christlike-christmas-w-cj-emulous-miles-minnick",
     "image": "assets/artists/cj-emulous-official-performance-oct10.jpeg",
+    "imageType": "artist",
+    "imagePosition": "50% 30%",
+    "imageOverride": true,
     "price": "",
+    "lineupExplicit": true,
+    "authority": "artist_calendar",
+    "confidence": "high",
     "sourceName": "CJ Emulous official calendar",
     "sources": [
       {
@@ -1586,17 +1591,9 @@
         "priority": 100
       }
     ],
-    "lastVerified": "2026-12-02T08:05:35Z",
-    "confidence": "high",
-    "imageType": "artist",
-    "imagePosition": "50% 30%",
-    "verifiedVersion": 9,
-    "firstSeen": "2026-08-09T00:00:00Z",
-    "imageOverride": true,
-    "lineupExplicit": true,
-    "authority": "artist_calendar",
     "auditVerified": "2026-09-23",
     "notes": "CJ Emulous's official calendar confirms Berkeley on December 2, 2026 at 6:00 PM. Venue remains unpublished.",
+    "id": "manual:cj-emulous-christlike-christmas-berkeley-2026",
     "imageSource": "CJ Emulous official performance gallery",
     "imageSourceUrl": "https://static.wixstatic.com/media/9c331a_f37c062fb676436db0bd59dab1fa8acb~mv2.jpeg",
     "detailImageLayout": "portrait"
@@ -15405,88 +15402,6 @@
     "notes": "Original flyer confirms January 2, 2027, doors 6:30 PM, show 7:15 PM, $15 and 11704 Kingston Pike. Official church location page establishes Knoxville TN37934 postal address for this shared campus. Artist linked ticket form is branded Concord Christian School; exact room or venue name is not announced, so venue is unset. JohnnyD is explicitly a Christian rapper performing live. Adelyn Hawk and The Rev Crew are advertised support; exact musical versus theatrical roles are not established. Full advertised billing remains visible without classifying all support as musicians or creating artist profiles. End time, age restriction, fee inclusion and refunds remain unannounced. Supplied post publication November20 at19:15:05UTC is distinct from the first saved task source read. No earlier occurrence found in full current feeds or prior research ledger."
   },
   {
-    "id": "manual:joe-mission-driven-2026-12-02-folsom",
-    "title": "Mission Driven Advent Experience",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "startTime": "18:00",
-    "timezone": "America/Los_Angeles",
-    "venue": "St. John the Baptist Catholic Church",
-    "city": "Folsom",
-    "state": "CA",
-    "country": "US",
-    "artists": [
-      "Joe Melendrez"
-    ],
-    "advertisedBilling": [
-      "Joe Melendrez"
-    ],
-    "officialBill": [
-      "Joe Melendrez"
-    ],
-    "confirmedMusicalBilling": [
-      "Joe Melendrez"
-    ],
-    "lineupExplicit": true,
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "eventType": "concert",
-    "status": "scheduled",
-    "authority": "official_organizer",
-    "confidence": "high",
-    "firstSeen": "2026-11-21",
-    "lastVerified": "2026-11-21T19:40:12.728113+00:00",
-    "auditVerified": "2026-11-21",
-    "officialUrl": "https://www.folsomcatholic.org/_files/ugd/ca40fa_f758726bd798491cb4ec612ad388d9bc.pdf",
-    "sourceEventIds": [
-      "https://www.folsomcatholic.org/_files/ugd/ca40fa_f758726bd798491cb4ec612ad388d9bc.pdf",
-      "https://www.joemelendrez.com/",
-      "https://www.bandsintown.com/e/109099655-joe-melendrez-at-st.-john-the-baptist-catholic-church"
-    ],
-    "sources": [
-      {
-        "name": "Official show details",
-        "url": "https://www.folsomcatholic.org/_files/ugd/ca40fa_f758726bd798491cb4ec612ad388d9bc.pdf",
-        "type": "manual_verified",
-        "authority": "official_source",
-        "priority": 125
-      },
-      {
-        "name": "Supporting source",
-        "url": "https://www.joemelendrez.com/",
-        "type": "manual_verified",
-        "authority": "official_source",
-        "priority": 110
-      },
-      {
-        "name": "Artist event listing",
-        "url": "https://www.bandsintown.com/e/109099655-joe-melendrez-at-st.-john-the-baptist-catholic-church",
-        "type": "manual_verified",
-        "authority": "official_artist",
-        "priority": 110
-      }
-    ],
-    "address": "307 Montrose Drive",
-    "price": "Free",
-    "admissionRestriction": "Open to everyone",
-    "organizer": {
-      "name": "St. John the Baptist Catholic Church",
-      "url": "https://www.folsomcatholic.org/"
-    },
-    "publicDescription": "Joe Melendrez brings live music to the Mission Driven Advent Experience at St. John the Baptist Catholic Church. Admission is free and everyone is welcome.",
-    "image": "assets/events/joe-mission-driven-2026-12-02-folsom-original.png",
-    "imageType": "event_artwork",
-    "imagePosition": "center",
-    "imageOverride": true,
-    "imageSource": "Complete parish flyer rendered from the original PDF",
-    "imageSourceUrl": "https://www.folsomcatholic.org/_files/ugd/ca40fa_f758726bd798491cb4ec612ad388d9bc.pdf",
-    "headliner": "Joe Melendrez",
-    "organizerWebsite": "https://www.folsomcatholic.org/",
-    "description": "Joe Melendrez brings live music to the Mission Driven Advent Experience at St. John the Baptist Catholic Church. Admission is free and everyone is welcome.",
-    "startDateTime": "2026-12-02T18:00:00-08:00",
-    "postalCode": "95630"
-  },
-  {
     "id": "manual:joe-mission-driven-2026-12-03-rancho-cordova",
     "title": "Mission Driven Advent Experience",
     "startDate": "2026-12-03",
@@ -16668,128 +16583,6 @@
     },
     "organizerWebsite": "https://www.eventbrite.com/o/motion-city-music-festival-80642089633",
     "venueUrl": "https://www.redeeminglovechurch.com/"
-  },
-  {
-    "id": "manual:lights-on-atlanta-2026-12-02",
-    "title": "LIGHTS ON",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "startTime": "19:30",
-    "timezone": "America/New_York",
-    "startDateTime": "2026-12-02T19:30:00-05:00",
-    "venue": "FCC Commons",
-    "address": "125 Ellis St NE",
-    "city": "Atlanta",
-    "state": "GA",
-    "country": "US",
-    "artists": [
-      "Garko",
-      "Chris Elijah",
-      "Keal K",
-      "Taylented",
-      "IAMBARABBAS",
-      "Ricko!"
-    ],
-    "advertisedBilling": [
-      "Garko",
-      "Chris Elijah",
-      "Keal K",
-      "Taylented",
-      "IAMBARABBAS",
-      "Ricko!"
-    ],
-    "officialBill": [
-      "Garko",
-      "Chris Elijah",
-      "Keal K",
-      "Taylented",
-      "IAMBARABBAS",
-      "Ricko!"
-    ],
-    "confirmedMusicalBilling": [
-      "Garko",
-      "Chris Elijah",
-      "Keal K",
-      "Taylented",
-      "IAMBARABBAS",
-      "Ricko!"
-    ],
-    "lineupExplicit": true,
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "eventType": "concert",
-    "publicDescription": "First Congregational Church’s College Ministry and Rep Da King Mag present a Christian hip hop concert at FCC Commons with Garko, Chris Elijah, Keal K, Taylented, IAMBARABBAS and Ricko!",
-    "description": "First Congregational Church’s College Ministry and Rep Da King Mag present a Christian hip hop concert at FCC Commons with Garko, Chris Elijah, Keal K, Taylented, IAMBARABBAS and Ricko!",
-    "officialUrl": "https://www.instagram.com/p/Df5xOS2sdYd/",
-    "status": "scheduled",
-    "authority": "official_organizer",
-    "confidence": "high",
-    "firstSeen": "2026-11-22T13:26:08.293299+00:00",
-    "auditVerified": "2026-12-02",
-    "lastVerified": "2026-12-02T14:42:43+00:00",
-    "image": "assets/events/lights-on-atlanta-2026-12-02-original.jpg",
-    "imageType": "event_artwork",
-    "imagePosition": "center",
-    "imageOverride": true,
-    "imageSource": "Original concert flyer from the artist or organizer",
-    "imageSourceUrl": "https://www.instagram.com/p/Df5xOS2sdYd/",
-    "sources": [
-      {
-        "type": "manual_verified",
-        "authority": "official_source",
-        "name": "Organizer and performer announcement",
-        "url": "https://www.instagram.com/p/Df5xOS2sdYd/",
-        "priority": 125
-      },
-      {
-        "type": "manual_verified",
-        "authority": "official_source",
-        "name": "First Congregational Church College Ministry",
-        "url": "https://www.instagram.com/firstchurchatl_cm/",
-        "priority": 110
-      },
-      {
-        "name": "First Congregational Church tickets",
-        "url": "https://www.eventbrite.com/e/lights-on-a-christian-hip-hop-concert-tickets-2005405172856",
-        "type": "manual_verified",
-        "authority": "official_source",
-        "priority": 115
-      },
-      {
-        "name": "Performer lineup announcement",
-        "url": "https://www.instagram.com/p/DgYVs8fNxk3/",
-        "type": "manual_verified",
-        "authority": "official_source",
-        "priority": 115
-      },
-      {
-        "name": "Taylented admission offer",
-        "url": "https://www.instagram.com/p/DgbOOmBJSjo/",
-        "type": "manual_verified",
-        "authority": "official_source",
-        "priority": 115
-      },
-      {
-        "name": "Garko admission offer",
-        "url": "https://www.instagram.com/p/DgcsYj4RLsn/",
-        "type": "manual_verified",
-        "authority": "official_source",
-        "priority": 115
-      }
-    ],
-    "sourceEventIds": [
-      "https://www.instagram.com/p/Df5xOS2sdYd/"
-    ],
-    "doorsTime": "19:00",
-    "price": "$10 general admission. Use LightsOnTay or LightsOnGarko for $5 admission before fees. Free with a current student ID.",
-    "organizer": {
-      "name": "First Congregational Church College Ministry and Rep Da King Mag",
-      "url": "https://www.instagram.com/p/Df5xOS2sdYd/"
-    },
-    "organizerWebsite": "https://www.instagram.com/p/Df5xOS2sdYd/",
-    "endTime": "21:00",
-    "endDateTime": "2026-12-02T21:00:00-05:00",
-    "ticketUrl": "https://www.eventbrite.com/e/lights-on-a-christian-hip-hop-concert-tickets-2005405172856"
   },
   {
     "id": "manual:audience-of-one-los-angeles-2026-12-12",
