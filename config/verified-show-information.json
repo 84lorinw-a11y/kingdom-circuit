@@ -1733,7 +1733,8 @@
         "ageRestriction": "All ages",
         "publicDescription": "Kelo Cho and special guests lead a family-friendly evening of worship and music celebrating the birth of Jesus and keeping the Christmas season centered on Christ.",
         "refundPolicy": "The event’s ticket listing states that refunds are not available.",
-        "accessibility": "The venue states that it is accessible. Guests needing assistance should contact management in advance at 904-388-3179."
+        "accessibility": "The venue states that it is accessible. Guests needing assistance should contact management in advance at 904-388-3179.",
+        "endTime": "22:00"
       },
       "sources": [
         {
@@ -1772,6 +1773,15 @@
           "url": "https://murrayhilltheatre.com/faq/",
           "evidence": "General venue visitor information; do not infer doors or artist start.",
           "reviewedAt": "2026-11-06"
+        },
+        {
+          "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/745/888/compressed/open-uri20260826-892-nepagc.jpg",
+          "fields": [
+            "endTime"
+          ],
+          "quoteOrSummary": "The venue flyer lists doors at 6:30 PM and show hours of 7–10 PM. The organizer ticket confirms the show ends at 10 PM Eastern.",
+          "reviewedAt": "2026-12-03",
+          "confidence": "high"
         }
       ],
       "expectedVenue": "Murray Hill Theatre",
