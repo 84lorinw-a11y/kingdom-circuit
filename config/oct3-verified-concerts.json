@@ -26769,7 +26769,7 @@
     "eventType": "conference",
     "status": "scheduled",
     "ageRestriction": "Students in grade 6 through age 22 and ministry leaders",
-    "price": "",
+    "price": "$65 individual student conference registration",
     "ticketUrl": "https://brushfire.com/loveisred/2027/628582/details",
     "ticketUrlVerified": true,
     "officialUrl": "https://www.loveisred.net/",
@@ -26785,6 +26785,10 @@
       {
         "label": "Registration",
         "text": "Advance registration is required for students in grade 6 through age 22 and ministry leaders."
+      },
+      {
+        "label": "Conference passes",
+        "text": "The organizer lists $65 for an individual student pass, $50 per student for groups of 10 or more, and $45 for Leadership Collective. These prices cover conference registration."
       }
     ],
     "organizer": {
@@ -26855,6 +26859,20 @@
       {
         "name": "Faith Family Church campus address",
         "url": "https://www.faithfamilyoh.com/im-new",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Official 2027 student registration guide",
+        "url": "https://public.3.basecamp.com/p/GpTXp6aKsU3YvuYE1mHYVRMw/upload/download/LIR%202027%20Parent%20Guide.pdf#page=10",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Official 2027 ministry leader registration guide",
+        "url": "https://public.app.basecamp.com/p/PkB3FfeUKtCsRszLXomtAdAc/upload/download/LIR%202027%20Leader%20Guide.pdf#page=9",
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 125
