@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:31:23Z",
+  "generatedAt": "2026-12-03T11:43:39Z",
   "artistsChecked": 531,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -24,8 +24,8 @@
   },
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 531,
-    "blocked_by_robots": 537,
-    "no_events": 724,
+    "blocked_by_robots": 538,
+    "no_events": 723,
     "failed": 10
   },
   "newEvents": [],
@@ -9758,8 +9758,9 @@
       "artist": "Mynista",
       "source": "official website",
       "url": "https://www.mynista.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.mynista.com/: HTTP Error 403: Forbidden"
     },
     {
       "artist": "Mynista",
@@ -9978,7 +9979,7 @@
       "artist": "Isaiah Flames",
       "source": "official website",
       "url": "https://solo.to/isaiahflames",
-      "status": "no_events",
+      "status": "blocked_by_robots",
       "eventsFound": 0
     },
     {
@@ -11178,9 +11179,8 @@
       "artist": "Ray2k",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/1ReSG3j0qRPd8HGAW9kJhL",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/1ReSG3j0qRPd8HGAW9kJhL: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Jerrell Golden",
