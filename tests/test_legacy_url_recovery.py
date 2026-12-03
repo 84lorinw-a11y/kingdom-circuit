@@ -9,9 +9,18 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import url_continuity as uc
+from catalog_removals import misattributed_event
 
 
 class LegacyURLRecoveryTests(unittest.TestCase):
+    def test_rejected_provider_identity_stays_out_of_archives_without_excluding_artist(self):
+        event = {'id': 'bandsintown:1040008273', 'artists': ['Stixx aka Conejo'],
+                 'startDate': '2026-10-15', 'city': 'Miami', 'state': 'FL'}
+        self.assertTrue(misattributed_event(event))
+        self.assertTrue(misattributed_event(dict(event, id='manual:bandsintown:1040008273')))
+        self.assertTrue(misattributed_event(dict(event, id='other-source', bandsintownEventId='1040008273')))
+        self.assertFalse(misattributed_event(dict(event, id='new-verified-booking', startDate='2027-01-15')))
+
     def test_reviewed_urls_survive_two_clean_rebuilds_without_changing_feeds(self):
         expectations = uc.load(ROOT / 'tests/fixtures/legacy-url-recovery.json', [])
         self.assertEqual(69, len(expectations))

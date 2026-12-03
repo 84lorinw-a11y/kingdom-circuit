@@ -41,6 +41,12 @@ def removed_artist(name):
 
 
 def misattributed_event(event):
+    # The owner already rejected this Miami provider match in the Stixx
+    # removal workflow. Apply that decision to archive rendering too, so a
+    # clean rebuild cannot recreate the page or links to the wrong performer.
+    if (str(event.get('id') or '').removeprefix('manual:') == 'bandsintown:1040008273'
+            or str(event.get('bandsintownEventId') or '') == '1040008273'):
+        return True
     # November 20: this exact Dallas booking is the local rock quartet,
     # not the Christian rap duo. Retain raw history and other GRITS shows.
     if event.get("startDate") == "2026-12-16":
