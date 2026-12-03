@@ -27,7 +27,8 @@ class LocalConcertDateTests(unittest.TestCase):
         expected = {
             'title': 'Scootie Wop @ MATCH - Midtown Arts and Theater Center Houston',
             'venue': 'Match Midtown Arts & Theater Center Houston',
-            'ticketUrl': '', 'ticketUrlVerified': False,
+            'ticketUrl': 'https://www.eventbrite.com/e/chh-matters-with-scootie-wop-tickets-2002800244445',
+            'ticketUrlVerified': True, 'ageRestriction': 'All ages',
             'organizer': {'name': 'APTITUDE'}, 'postalCode': '77002',
             'venueUrl': 'https://matchouston.org/',
             'venueInstagram': 'https://www.instagram.com/matchouston/',

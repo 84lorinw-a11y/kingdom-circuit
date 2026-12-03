@@ -6726,8 +6726,10 @@
         "organizer": {
           "name": "APTITUDE"
         },
-        "ticketUrlVerified": false,
-        "postalCode": "77002"
+        "ticketUrlVerified": true,
+        "postalCode": "77002",
+        "ticketUrl": "https://www.eventbrite.com/e/chh-matters-with-scootie-wop-tickets-2002800244445",
+        "ageRestriction": "All ages"
       },
       "sources": [
         {
@@ -6764,6 +6766,17 @@
           "quoteOrSummary": "Rescheduling post inaccessiblelogin; existing approvedMay1,2027date andcanonicalidentity preserved.",
           "reviewedAt": "2026-11-05",
           "confidence": "high"
+        },
+        {
+          "url": "https://www.eventbrite.com/e/chh-matters-with-scootie-wop-tickets-2002800244445",
+          "reviewedAt": "2026-12-03",
+          "fields": [
+            "ticketUrl",
+            "ticketUrlVerified",
+            "ageRestriction"
+          ],
+          "quoteOrSummary": "APTITUDE now lists the rescheduled May 1, 2027 show at 6 PM at MATCH in Houston, names Scootie Wop as headliner, admits all ages, and offers tickets for sale.",
+          "confidence": "high"
         }
       ],
       "corrections": [
@@ -6785,6 +6798,18 @@
           },
           "reviewedAt": "2026-11-05",
           "reason": "Fresh official-source follow-up resolves or supplements previously unknown facts."
+        },
+        {
+          "expected": {
+            "ticketUrl": "",
+            "ticketUrlVerified": false
+          },
+          "facts": {
+            "ticketUrl": "https://www.eventbrite.com/e/chh-matters-with-scootie-wop-tickets-2002800244445",
+            "ticketUrlVerified": true
+          },
+          "reviewedAt": "2026-12-03",
+          "reason": "Direct organizer ticketing now matches the rescheduled occurrence."
         }
       ]
     },

@@ -4421,7 +4421,7 @@
     "headliner": "Scootie Wop",
     "eventType": "concert",
     "status": "rescheduled",
-    "ticketUrl": "",
+    "ticketUrl": "https://www.eventbrite.com/e/chh-matters-with-scootie-wop-tickets-2002800244445",
     "officialUrl": "https://www.instagram.com/p/DfTOHOODGjO/",
     "image": "assets/events/scootie-wop-chh-matters-rescheduled-2027-05-01.jpg",
     "price": "",
@@ -4433,6 +4433,13 @@
         "type": "manual_verified",
         "authority": "organizer",
         "priority": 115
+      },
+      {
+        "name": "APTITUDE official ticket listing",
+        "url": "https://www.eventbrite.com/e/chh-matters-with-scootie-wop-tickets-2002800244445",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
       }
     ],
     "lastVerified": "2026-12-03T11:19:20Z",
@@ -4463,11 +4470,12 @@
       "name": "APTITUDE"
     },
     "postalCode": "77002",
-    "ticketUrlVerified": false,
+    "ticketUrlVerified": true,
     "venueUrl": "https://matchouston.org/",
     "venueInstagram": "https://www.instagram.com/matchouston/",
     "organizerWebsite": "https://www.weareaptitude.org/",
-    "organizerInstagram": "https://www.instagram.com/weareaptitude/"
+    "organizerInstagram": "https://www.instagram.com/weareaptitude/",
+    "ageRestriction": "All ages"
   },
   {
     "id": "manual:rural-music-festival-2027",
