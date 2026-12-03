@@ -435,6 +435,8 @@ def restore_event(site, path, event, today, *, session_review=False):
     elif status == 'postponed': notice = 'This event was postponed. A new date has not been confirmed here.'
     elif day and day < today: notice = 'This date has passed. These recorded details are retained for reference.'
     else: notice = 'This previously listed show is no longer in our current calendar. Confirm its status with the organizer.'
+    if event.get('locationUnconfirmed') or 'location-tbd' in path:
+        notice += ' The location was not confirmed in this original listing.'
     details = [(label, event.get(key)) for label, key in [('Recorded date', 'startDate'), ('Listed start time', 'startTime'), ('Venue', 'venue'), ('City', 'city'), ('State / region', 'state')]]
     body = '<p><strong>' + notice + '</strong></p><dl>'
     body += ''.join(f'<dt>{label}</dt><dd>{esc(str(value))}</dd>' for label, value in details if value)
@@ -521,10 +523,11 @@ def recover_reviewed_history(root, state, rules):
 
 
 def calendar_robots(path, text):
-    """Apply shared eligibility only to artist/state and city calendars."""
+    """Keep restored calendars and unresolved locations under shared eligibility."""
     from finalize_seo_indexing_core import classify
     indexable, reason = classify(path, text)
-    if reason in ('artist-state', 'empty-artist-state', 'city', 'empty-city'):
+    if reason in ('artist-state', 'empty-artist-state', 'city', 'empty-city',
+                  'event-location-tbd', 'location-tbd'):
         return 'index,follow' if indexable else 'noindex,follow'
     return None
 
