@@ -70,6 +70,18 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
                     self.assertTrue(removed_event(row))
                     self.assertFalse(removed_event({**row, 'startDate': '2027-02-21'}))
 
+    def test_winterslam_keeps_the_evening_show_with_the_same_halftime_artists(self):
+        day = {'id': 'winterslam-toyalove-2026-12-05', 'startDate': '2026-12-05',
+               'artists': ['DKG Kie', 'Yung Kriss']}
+        self.assertTrue(removed_event(day))
+        self.assertTrue(removed_event({**day, 'id': 'manual:' + day['id']}))
+        self.assertTrue(removed_event({**day, 'id': 'provider:day',
+                                       'officialUrl': 'https://www.instagram.com/p/Df0kxhHDe0S/?ref=ig'}))
+        evening = {**day, 'id': 'manual:winterslam-sneakerball-morrow-2026-12-05',
+                   'city': 'Morrow', 'officialUrl': 'https://posh.vip/e/winterslam-sneakerball-'}
+        self.assertFalse(removed_event(evening))
+        self.assertFalse(removed_event({**day, 'startDate': '2027-12-05'}))
+
     def test_dates_and_other_same_artist_performances_remain_eligible(self):
         for event in self.rejected():
             self.assertFalse(removed_event({**event, 'startDate': '2027-11-11'}))

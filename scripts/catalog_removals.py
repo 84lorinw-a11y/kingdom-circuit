@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 REMOVED_ARTISTS = {"jay kalyl", "propaganda"}
 REVIEW_FILE = Path(__file__).resolve().parents[1] / "config/review-held-events.json"
 LOCATION_REVIEW_ID = "official:023c040d4ea33e120949"
-# November 7 owner decisions are occurrence-specific, not artist removals.
+# Owner decisions below apply to individual performances.
 # Retain the source snapshots and rationale in config/review-held-events.json.
 OWNER_REJECTED_OCCURRENCES = {
     "2026-11-11": {
@@ -22,6 +22,11 @@ OWNER_REJECTED_OCCURRENCES = {
     },
     "2026-11-15": {
         "urls": {("merrymancenter.org", "/events/b-shoc")},
+        "bandsintown_ids": set(),
+    },
+    "2026-12-05": {
+        "event_ids": {"winterslam-toyalove-2026-12-05"},
+        "urls": {("instagram.com", "/p/Df0kxhHDe0S")},
         "bandsintown_ids": set(),
     },
     "2027-02-20": {
@@ -103,6 +108,8 @@ def owner_rejected_occurrence(event):
         return False
     provider_ids = reviewed["bandsintown_ids"]
     event_id = str(event.get("id") or "").removeprefix("manual:")
+    if event_id in reviewed.get("event_ids", ()):
+        return True
     if (event_id in {"bandsintown:" + value for value in provider_ids}
             or str(event.get("bandsintownEventId") or "") in provider_ids):
         return True
