@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-03T11:19:20Z",
-  "lastSuccessfulUpdate": "2026-12-03T11:19:20Z",
+  "lastAttempt": "2026-12-04T11:19:36Z",
+  "lastSuccessfulUpdate": "2026-12-04T11:19:36Z",
   "eventsPublished": 227,
-  "candidatesCollected": 436,
+  "candidatesCollected": 441,
   "artistsConfigured": 531,
   "artistsByPriority": {
     "priority1": 115,
@@ -49,7 +49,7 @@
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
-  "sourcesChecked": 609,
+  "sourcesChecked": 608,
   "unmatchedArtists": [
     "Scootie Wop",
     "Mike Malagies",
@@ -280,7 +280,7 @@
     },
     {
       "name": "TPR - Forrest Frank Jesus Generation Tour",
-      "status": "ok",
+      "status": "warning",
       "eventsFound": 0
     },
     {
@@ -596,11 +596,12 @@
       "queriesRun": 488
     }
   ],
-  "warningCount": 20,
+  "warningCount": 21,
   "errorCount": 0,
   "warnings": [
     "Holy Smoke official festival: Unable to retrieve https://indietribe.us/products/holy-smoke-2026: HTTP Error 404: Not Found",
     "Uprise Festival official 2026 page: Unable to retrieve https://www.uprisefest.com/uprise-2026: HTTP Error 404: Not Found",
+    "TPR - Forrest Frank Jesus Generation Tour: Unable to retrieve https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour: HTTP Error 404: Not Found",
     "Mike Malagies official events: Unable to retrieve https://www.mikemalagiesofficial.com/event-list: HTTP Error 404: Not Found",
     "NF Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/11969355-nf: HTTP Error 403: Forbidden",
     "Mike Malagies Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/15593996-mike-malagies: HTTP Error 403: Forbidden",
@@ -625,5 +626,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-04T08:49:21Z"
+  "artistWebsiteMergeAt": "2026-12-04T11:53:41Z"
 }

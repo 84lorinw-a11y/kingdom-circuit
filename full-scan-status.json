@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:43:39Z",
+  "generatedAt": "2026-12-04T11:46:55Z",
   "artistsChecked": 531,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 531,
     "resolved": 301,
-    "rawUpcomingUSRows": 55,
+    "rawUpcomingUSRows": 56,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 56,
-    "newEventsPublished": 13,
+    "rawUpcomingRows": 57,
+    "newEventsPublished": 14,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -3531,7 +3531,7 @@
       "url": "https://www.iamndj.com/",
       "status": "failed",
       "eventsFound": 0,
-      "error": "Unable to retrieve https://www.iamndj.com/: <urlopen error [Errno -2] Name or service not known>"
+      "error": "Unable to retrieve https://www.iamndj.com/: <urlopen error [Errno 111] Connection refused>"
     },
     {
       "artist": "Nathan Davis Jr.",
