@@ -17,7 +17,7 @@ NON_TEXT_SUFFIXES = IMAGE_SUFFIXES.difference({'.svg'}) | {
 INVENTORIES = {'assets/optimized/manifest.json', 'publication-manifest.json', 'url-continuity-manifest.json'}
 EXTENSIONS = r'(?:jpe?g|png|gif|webp|avif|svg|ico|bmp|tiff?)'
 ORIGINAL = re.compile(r'(?<![\w.-])(assets/events/[^/\\"\'`<>?#\r\n]+?\.' + EXTENSIONS + r')(?=$|[^\w.])', re.I)
-BASENAME = re.compile(r'[\w.@+~-]+\.' + EXTENSIONS + r'(?![\w.])', re.I)
+BASENAME = re.compile(r'(?<![\w.@+~-])[\w.@+~-]+\.' + EXTENSIONS + r'(?![\w.])', re.I)
 VARIANT = re.compile(r'(?<![a-f\d])([a-f\d]{24})-w\d+\.webp\b')
 DIGEST = re.compile(r'(?<![a-f\d])([a-f\d]{24})(?![a-f\d])')
 

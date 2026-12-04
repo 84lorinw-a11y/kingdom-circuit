@@ -93,9 +93,9 @@ class ArchivedArtworkTests(unittest.TestCase):
             self.prune([old])
         self.assertTrue((self.site / old).is_file())
 
-    def test_approved_orphans_have_exact_digests(self):
+    def test_reviewed_retired_originals_have_exact_digests(self):
         approved = json.loads(DEFAULT_RETIRED.read_text())
-        self.assertEqual(len(approved), 56)
+        self.assertEqual(len(approved), 69)
         for digest in approved.values():
             self.assertRegex(digest, '^[a-f0-9]{64}$')
 
