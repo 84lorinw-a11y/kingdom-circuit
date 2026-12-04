@@ -11156,26 +11156,27 @@
   },
   "jefedapreacher": {
     "artist": "Jefedapreacher",
-    "imageSha256": "bc0df9d9654faf0855ec5588f5a5179a03ddee3e1311997ef3f4d103ed935f16",
-    "reason": "Framing reviewed for the selected official artist portrait.",
+    "imageSha256": "ec848990e9ee52786a33891fc03ae61817b5eb918eedacdc845f034eaed50db1",
+    "responsiveCrop": true,
+    "reason": "Frame the owner-supplied portrait around the face and shoulders with clear headroom.",
     "desktop": {
       "window": [
-        0,
-        0,
-        1,
-        1
+        0.18560606,
+        0.17676768,
+        0.62121212,
+        0.41414141
       ],
-      "ratio": 1.0,
+      "ratio": 1,
       "nameSize": 5.6
     },
     "mobile": {
       "window": [
-        0,
-        0,
-        1,
-        1
+        0.23560606,
+        0.18585859,
+        0.52272727,
+        0.34848485
       ],
-      "ratio": 1.0,
+      "ratio": 1,
       "nameSize": 8.6
     }
   },
