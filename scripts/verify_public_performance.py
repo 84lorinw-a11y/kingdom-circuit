@@ -251,6 +251,8 @@ def audit_artifact_capacity(
     site: Path,
     warning_bytes: int = ARTIFACT_WARNING_BYTES,
     max_bytes: int = MAX_ARTIFACT_BYTES,
+    *,
+    before_archive_cleanup: bool = False,
 ) -> dict[str, object]:
     """Measure every published file without following links or reading its data.
 
@@ -291,7 +293,11 @@ def audit_artifact_capacity(
                 files += 1
                 total_bytes += info.st_size
     if total_bytes > max_bytes:
-        errors.append(f"artifact: {total_bytes} bytes exceed publication capacity of {max_bytes}")
+        if before_archive_cleanup:
+            warnings.append(f"staged site: {total_bytes} bytes before archive artwork removal; "
+                            f"final publication capacity is {max_bytes}")
+        else:
+            errors.append(f"artifact: {total_bytes} bytes exceed publication capacity of {max_bytes}")
     elif total_bytes >= warning_bytes:
         warnings.append(
             f"artifact: {total_bytes} bytes have reached the capacity warning of {warning_bytes}; "
@@ -318,6 +324,8 @@ def verify(
     max_homepage_remotes: Optional[int],
     max_variant_bytes: int,
     max_total_optimized_bytes: Optional[int] = None,
+    *,
+    before_archive_cleanup: bool = False,
 ) -> tuple[list[str], list[str], dict[str, object]]:
     errors: list[str] = []
     warnings: list[str] = []
@@ -601,7 +609,7 @@ def verify(
             f"{optimized_total_bytes} exceed limit of {max_total_optimized_bytes}"
         )
 
-    capacity = audit_artifact_capacity(site)
+    capacity = audit_artifact_capacity(site, before_archive_cleanup=before_archive_cleanup)
     errors.extend(capacity["errors"])
     warnings.extend(capacity["warnings"])
 
@@ -667,6 +675,10 @@ def arguments(argv: Optional[list[str]] = None) -> argparse.Namespace:
         help=("Optional additional ceiling for the optimized library. By default "
               "the complete artifact capacity is checked, while every variant keeps its size limit."),
     )
+    parser.add_argument(
+        "--before-archive-cleanup", action="store_true",
+        help="Report the intermediate byte count before the final publication audit enforces capacity.",
+    )
     args = parser.parse_args(argv)
     if not 0 <= args.min_optimized_source_percent <= 100:
         parser.error("--min-optimized-source-percent must be between 0 and 100")
@@ -700,6 +712,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         args.max_homepage_remotes,
         args.max_variant_bytes,
         args.max_total_optimized_bytes,
+        before_archive_cleanup=args.before_archive_cleanup,
     )
     for message in warnings[:50]:
         print(f"warning: {message}", file=sys.stderr)

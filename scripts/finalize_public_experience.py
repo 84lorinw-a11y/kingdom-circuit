@@ -233,9 +233,12 @@ def finalize_public_experience(site: Path) -> dict[str, Any]:
             + "; ".join(ux_failures[:20])
         )
 
-    performance_status = verify_public_performance.main(
-        [str(site), "--base", PUBLIC_BASE, "--origin", PUBLIC_ORIGIN]
-    )
+    performance_args = [str(site), "--base", PUBLIC_BASE, "--origin", PUBLIC_ORIGIN]
+    if is_production_workflow():
+        # This tree still includes source flyers needed by later presentation passes.
+        # publication_audit checks the complete cleaned tree immediately before upload.
+        performance_args.append("--before-archive-cleanup")
+    performance_status = verify_public_performance.main(performance_args)
     if performance_status:
         raise RuntimeError(
             f"Production performance verification failed with status {performance_status}"

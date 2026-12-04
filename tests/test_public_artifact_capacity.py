@@ -94,6 +94,16 @@ class PublicArtifactCapacityTests(unittest.TestCase):
         self.assertEqual('failed', result['status'])
         self.assertIn('1001 bytes', result['errors'][0])
 
+    def test_only_final_tree_enforces_bytes_and_staging_still_rejects_links(self):
+        original = self.sized_file('past-flyer.png', 1001)
+        staged = performance.audit_artifact_capacity(self.site, 600, 1000, before_archive_cleanup=True)
+        self.assertEqual('warning', staged['status'])
+        self.assertEqual(1001, staged['bytes'])
+        self.assertEqual('failed', performance.audit_artifact_capacity(self.site, 600, 1000)['status'])
+        (self.site / 'unsafe').symlink_to(original)
+        self.assertEqual('failed', performance.audit_artifact_capacity(
+            self.site, 600, 1000, before_archive_cleanup=True)['status'])
+
     def test_default_hosting_capacity_keeps_headroom_below_one_gigabyte(self):
         self.assertEqual(750_000_000, performance.ARTIFACT_WARNING_BYTES)
         self.assertEqual(900_000_000, performance.MAX_ARTIFACT_BYTES)

@@ -588,6 +588,33 @@ def remove_expired_ticket_offers(site, state, history, today):
     return {'changedPages': changed_pages, 'expiredEventPaths': sorted(expired_paths)}
 
 
+def publish_text_archives(site, expired_paths):
+    """Retire show artwork only after the current catalog and redirects are final."""
+    from archive_artwork_assets import artwork_references, prune_archived_artwork
+    from archive_text_pages import text_only_archive_html
+    from history_navigation import ARCHIVE
+
+    originals, variants = set(), set()
+    changed = 0
+    for path in [*expired_paths, ARCHIVE]:
+        page = target_file(site, path)
+        if not page.is_file():
+            continue
+        original = page.read_text()
+        updated = text_only_archive_html(original)
+        if original == updated:
+            continue
+        old_originals, old_variants = artwork_references(original)
+        kept_originals, kept_variants = artwork_references(updated)
+        originals.update(old_originals - kept_originals)
+        variants.update(old_variants - kept_variants)
+        page.write_text(updated)
+        changed += 1
+    # A shared tour flyer or artist portrait can still be referenced elsewhere.
+    # Resolve those uses against the finished site before dropping any files.
+    return {'changedPages': changed, **prune_archived_artwork(site, originals, variants)}
+
+
 def finalize(root, site, today=None):
     today = today or catalog_date().isoformat()
     # Build overlays copy source trees; these registries are never public assets.
@@ -730,6 +757,7 @@ def finalize(root, site, today=None):
     expired_offers = remove_expired_ticket_offers(site, state, history, today)
     from history_navigation import connect
     connect(root, site, state, history, today)
+    archive_artwork = publish_text_archives(site, expired_offers['expiredEventPaths'])
     from finalize_seo_indexing_core import set_robots
     sitemap = ET.Element('urlset', xmlns=NS['s'])
     dated = 0
@@ -770,10 +798,13 @@ def finalize(root, site, today=None):
                'expiredEventPaths': expired_offers['expiredEventPaths']}
     save(site / 'url-continuity-manifest.json', receipt)
     verify(site)
-    return {'redirects': len(redirects), 'canonicalPages': len(sitemap), 'datedPages': dated}
+    return {'redirects': len(redirects), 'canonicalPages': len(sitemap), 'datedPages': dated,
+            'archiveArtwork': archive_artwork}
 
 
 def verify(site):
+    from archive_text_pages import text_only_archive_html
+
     for internal in (STATE_FILE, RULES_FILE, WORK_FILE):
         if (site / internal).exists(): raise ValueError(f'Internal URL registry was published: {internal}')
     receipt = load(site / 'url-continuity-manifest.json', {})
@@ -794,8 +825,11 @@ def verify(site):
         file = target_file(site, path)
         if not file.is_file():
             raise ValueError(f'Missing verified past event page: {path}')
-        if has_event_offer(PageFacts(file.read_text()).schemas):
+        raw = file.read_text()
+        if has_event_offer(PageFacts(raw).schemas):
             raise ValueError(f'Expired event retains ticket Offer markup: {path}')
+        if text_only_archive_html(raw) != raw:
+            raise ValueError(f'Expired event retains artwork: {path}')
     redirects = receipt.get('redirects', {})
     if redirects != flatten_redirects(redirects): raise ValueError('Redirect chains remain')
     urls = {}
