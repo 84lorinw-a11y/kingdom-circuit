@@ -1674,7 +1674,14 @@
       "facts": {
         "organizer": {
           "name": "The Worship Wawa"
-        }
+        },
+        "startTime": "19:30",
+        "endTime": "22:00",
+        "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM.",
+        "publicDescription": "JIMMY ROCK headlines The Worship Wawa’s Christmas worship rave in Miami. Opening DJs are also scheduled.",
+        "ageRestriction": "18+ for the worship rave",
+        "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes",
+        "ticketUrlVerified": true
       },
       "corrections": [
         {
@@ -1685,10 +1692,18 @@
             "postalCode": "33132"
           },
           "facts": {
-            "startTime": "",
+            "startTime": "19:30",
             "venue": "Venue not confirmed",
             "address": "",
             "postalCode": ""
+          }
+        },
+        {
+          "expected": {
+            "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/?full-items=yes"
+          },
+          "facts": {
+            "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes"
           }
         }
       ],
@@ -1716,6 +1731,22 @@
           "evidence": "Exact Dec. 18 Jimmy Rock event page identifies The Worship Wawa, lists its ticket checkout and organizer contact, and explicitly says venue and times will be announced.",
           "receipt": "root-source-receipts/4a0576f47c76a7.json",
           "reviewedAt": "2026-11-06"
+        },
+        {
+          "url": "https://theworshipwawa.com/jinglebellrock/",
+          "fields": [
+            "startTime",
+            "endTime",
+            "venue",
+            "scheduleNote",
+            "publicDescription",
+            "ageRestriction",
+            "ticketUrl",
+            "ticketUrlVerified"
+          ],
+          "quoteOrSummary": "The December schedule distinguishes an all-ages family event from 5 to 7 PM and the 18+ worship rave from 7:30 to 10 PM. JIMMY ROCK is the main set, opening DJs are unnamed and the venue is still being finalized. The page links the event-specific FareHarbor item.",
+          "reviewedAt": "2026-12-04",
+          "confidence": "high"
         }
       ]
     },

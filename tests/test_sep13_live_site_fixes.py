@@ -81,7 +81,10 @@ class September13LiveSiteFixTests(unittest.TestCase):
             self.assertEqual("2026-09-18", event.get("previousStartDate"))
             self.assertEqual("rescheduled", event.get("status"))
             self.assertEqual("Weather", event.get("rescheduleReason"))
-            self.assertEqual(instagram, event.get("officialUrl"))
+            self.assertEqual("https://theworshipwawa.com/jinglebellrock/", event.get("officialUrl"))
+            self.assertEqual("19:30", event.get("startTime"))
+            self.assertEqual("22:00", event.get("endTime"))
+            self.assertEqual("Venue not confirmed", event.get("venue"))
             self.assertIn(old_path, event.get("legacyEventPaths") or [])
             self.assertIn(
                 instagram,

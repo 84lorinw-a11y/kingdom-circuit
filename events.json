@@ -2404,9 +2404,9 @@
   },
   {
     "id": "manual:jimmy-rock-worship-wawa-miami-2026",
-    "title": "JIMMY ROCK'S Rave & Worship — The Worship Wawa",
+    "title": "Jingle Bell Rock with Jimmy Rock",
     "startDate": "2026-12-18",
-    "startTime": "",
+    "startTime": "19:30",
     "timezone": "America/New_York",
     "venue": "Venue not confirmed",
     "address": "",
@@ -2417,34 +2417,41 @@
       "JIMMY ROCK"
     ],
     "headliner": "JIMMY ROCK",
-    "eventType": "party_bus",
+    "eventType": "concert",
     "status": "rescheduled",
-    "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/?full-items=yes",
-    "officialUrl": "https://www.instagram.com/p/DdXLDe-BpRK/",
+    "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes",
+    "officialUrl": "https://theworshipwawa.com/jinglebellrock/",
     "image": "assets/artists/jimmy-rock-primary.webp",
     "price": "",
-    "sourceName": "Official Instagram postponement announcement",
+    "sourceName": "The Worship Wawa official event schedule",
     "sources": [
       {
-        "name": "Official Instagram postponement announcement",
-        "url": "https://www.instagram.com/p/DdXLDe-BpRK/",
+        "name": "The Worship Wawa official event schedule",
+        "url": "https://theworshipwawa.com/jinglebellrock/",
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 112
       },
       {
         "name": "Official ticket / RSVP",
-        "url": "https://fareharbor.com/embeds/book/theworshipwawa/?full-items=yes",
+        "url": "https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes",
         "type": "manual_verified",
         "authority": "venue_ticket",
         "priority": 94
       },
       {
-        "name": "Current December 18 organizer page; venue and times pending",
-        "url": "https://theworshipwawa.com/jinglebellrock/",
+        "name": "Official weather postponement announcement",
+        "url": "https://www.instagram.com/p/DdXLDe-BpRK/",
         "type": "manual_verified",
         "authority": "official_event",
-        "priority": 100
+        "priority": 112
+      },
+      {
+        "name": "The Worship Wawa December program announcement",
+        "url": "https://www.instagram.com/p/DgdQ_8bG-9j/",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 112
       },
       {
         "name": "The Worship Wawa official event page",
@@ -2470,13 +2477,14 @@
     "imageOverride": true,
     "lineupExplicit": true,
     "authority": "official_event",
-    "auditVerified": "2026-11-06",
-    "notes": "Originally scheduled for September 18, 2026; postponed due to weather and rescheduled for December 18, 2026 per the official Instagram announcement. The organizer's current December 18 page confirms Miami but says the venue and times will be announced. Earlier pickup and ride-time details are not confirmed for the rescheduled event.",
+    "auditVerified": "2026-12-04",
+    "notes": "Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18. The organizer lists JIMMY ROCK as the main set. The venue and individual set times are pending.",
     "postalCode": "",
     "previousStartDate": "2026-09-18",
     "rescheduleReason": "Weather",
     "legacyEventPaths": [
-      "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-09-18-miami-17834a/"
+      "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-09-18-miami-17834a/",
+      "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-12-18-miami-17834a/"
     ],
     "imageSource": "Previously approved JIMMY ROCK photo",
     "imageSourceUrl": "https://www.jimmyrock.com/",
@@ -2485,7 +2493,12 @@
       "name": "The Worship Wawa"
     },
     "organizerWebsite": "https://theworshipwawa.com/",
-    "organizerInstagram": "https://www.instagram.com/theworshipwawa/"
+    "organizerInstagram": "https://www.instagram.com/theworshipwawa/",
+    "endTime": "22:00",
+    "ticketUrlVerified": true,
+    "ageRestriction": "18+ for the worship rave",
+    "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM.",
+    "publicDescription": "JIMMY ROCK headlines The Worship Wawa’s Christmas worship rave in Miami. Opening DJs are also scheduled."
   },
   {
     "id": "manual:kelo-worship-after-christmas-jacksonville-2026",
