@@ -4377,7 +4377,8 @@
       "expectedVenue": "Diamondback Music Hall",
       "expectedAddress": "49345 S Interstate 94 Service Dr",
       "facts": {
-        "publicDescription": "Pinnacle Events Group and Diamondback Music Hall present KB in concert, with Christian hip-hop centered on faith, hope and purpose."
+        "publicDescription": "Pinnacle Events Group and Diamondback Music Hall present KB in concert, with Christian hip-hop centered on faith, hope and purpose.",
+        "publicNotice": "Please confirm the December 4 schedule with Diamondback Music Hall before traveling. The venue lists KB with Skema Boy at 7:30 PM and also advertises an 8 PM line dance event at the same address on December 4."
       },
       "sources": [
         {
@@ -4393,6 +4394,21 @@
           "access": "Web extraction; indexed last week",
           "excerpt": "Pinnacle Events Group and Diamondback Music Hall proudly present KB LIVE!!",
           "reviewedAt": "2026-11-06"
+        },
+        {
+          "url": "https://www.diamondbackmusichall.com/kb/",
+          "reviewedAt": "2026-12-04",
+          "excerpt": "Venue’s concert page lists KB at 7:30 PM with Skema Boy."
+        },
+        {
+          "url": "https://www.diamondbackmusichall.com/tm-event/line-dance-night-w-dj-freebird/",
+          "reviewedAt": "2026-12-04",
+          "excerpt": "Venue calendar also bills an evening line dance event on December 4."
+        },
+        {
+          "url": "https://www.instagram.com/p/DghuCafByV-/",
+          "reviewedAt": "2026-12-04",
+          "excerpt": "Venue’s December 4 announcement gives DJ Freebird doors at 8 PM at the same address."
         }
       ],
       "corrections": [

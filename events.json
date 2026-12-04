@@ -1712,6 +1712,13 @@
         "type": "bandsintown",
         "authority": "artist_calendar",
         "priority": 100
+      },
+      {
+        "name": "Venue’s same-night scheduling notice",
+        "url": "https://www.instagram.com/p/DghuCafByV-/",
+        "type": "manual_verified",
+        "authority": "official_venue",
+        "priority": 118
       }
     ],
     "publicDescription": "Pinnacle Events Group and Diamondback Music Hall present KB in concert, with Christian hip-hop centered on faith, hope and purpose.",
@@ -1719,7 +1726,8 @@
     "venueInstagram": "https://www.instagram.com/diamondbackmusichall/",
     "organizerWebsite": "https://www.diamondbackmusichall.com/",
     "organizerInstagram": "https://www.instagram.com/diamondbackmusichall/",
-    "organizerLinkName": "Diamondback Music Hall"
+    "organizerLinkName": "Diamondback Music Hall",
+    "publicNotice": "Please confirm the December 4 schedule with Diamondback Music Hall before traveling. The venue lists KB with Skema Boy at 7:30 PM and also advertises an 8 PM line dance event at the same address on December 4."
   },
   {
     "id": "manual:egr-2026-12-05-big-bear-lake-ca",
@@ -18551,6 +18559,7 @@
       "Big Nuni",
       "90Rackss",
       "Jay Don DaDa",
+      "DRIFT",
       "DJ Priince Cannon"
     ],
     "advertisedBilling": [
@@ -18562,6 +18571,7 @@
       "Big Nuni",
       "90Rackss",
       "Jay Don DaDa",
+      "DRIFT",
       "DJ Priince Cannon"
     ],
     "confirmedMusicalBilling": [
@@ -18573,14 +18583,15 @@
       "Big Nuni",
       "90Rackss",
       "Jay Don DaDa",
+      "DRIFT",
       "DJ Priince Cannon"
     ],
     "doorsTime": "",
-    "publicDescription": "Christian rapper K Glory joins Newark artists at Respect The Mic’s live showcase, with music by DJ Priince Cannon.",
+    "publicDescription": "Christian rapper K Glory and East Orange rapper DRIFT join the bill for Respect The Mic’s live Newark showcase. DJ Priince Cannon provides the music.",
     "publicNotice": "Free admission. The program also includes music industry panels and giveaways.",
     "id": "manual:holiday-sounds-of-newark-2026-12-12",
-    "lastVerified": "2026-11-26T19:58:30.450145+00:00",
-    "auditVerified": "2026-11-26",
+    "lastVerified": "2026-12-04T14:18:11+00:00",
+    "auditVerified": "2026-12-04",
     "confidence": "high",
     "authority": "official_organizer",
     "status": "scheduled",
@@ -18595,7 +18606,7 @@
     "imageOverride": true,
     "imageSource": "Original event flyer from the venue",
     "imageSourceUrl": "https://www.instagram.com/p/DgHE0xKNDZS/",
-    "description": "Christian rapper K Glory joins Newark artists at Respect The Mic’s live showcase, with music by DJ Priince Cannon.",
+    "description": "Christian rapper K Glory and East Orange rapper DRIFT join the bill for Respect The Mic’s live Newark showcase. DJ Priince Cannon provides the music.",
     "sourceEventIds": [
       "holiday-sounds-of-newark-2026-12-12",
       "https://www.instagram.com/p/DgHE0xKNDZS/",
@@ -18607,7 +18618,8 @@
       "https://www.instagram.com/p/DgMH6-ppnwG/",
       "https://www.instagram.com/p/DgMA14wplQV/",
       "https://www.instagram.com/p/DgL7yA5vszq/",
-      "https://www.instagram.com/p/DgL9RpKvEK2/"
+      "https://www.instagram.com/p/DgL9RpKvEK2/",
+      "https://www.instagram.com/p/DgXn0l5xDw7/"
     ],
     "sources": [
       {
@@ -18678,6 +18690,13 @@
         "url": "https://www.instagram.com/p/DgL9RpKvEK2/",
         "type": "manual_verified",
         "authority": "official_venue",
+        "priority": 122
+      },
+      {
+        "name": "Respect The Mic announces DRIFT live",
+        "url": "https://www.instagram.com/p/DgXn0l5xDw7/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
         "priority": 122
       }
     ],
@@ -21350,31 +21369,41 @@
     ],
     "officialBill": [
       "for KING + COUNTRY",
-      "Alex Jean"
+      "Alex Jean",
+      "DOE",
+      "Joe L Barnes"
     ],
     "advertisedBilling": [
       "for KING + COUNTRY",
-      "Alex Jean"
+      "Alex Jean",
+      "DOE",
+      "Joe L Barnes"
     ],
     "confirmedMusicalBilling": [
       "for KING + COUNTRY",
-      "Alex Jean"
+      "Alex Jean",
+      "DOE",
+      "Joe L Barnes"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "festival",
     "status": "scheduled",
-    "description": "Alex Jean headlines the Next Gen Stage on Thursday, July 15 and performs on the Main Stage on Friday, July 16. The festival also bills for KING + COUNTRY on the Main Stage on Thursday. Alive runs through Saturday at Atwood Lake Park.",
-    "publicDescription": "Alex Jean headlines the Next Gen Stage on Thursday, July 15 and performs on the Main Stage on Friday, July 16. The festival also bills for KING + COUNTRY on the Main Stage on Thursday. Alive runs through Saturday at Atwood Lake Park.",
+    "description": "Alex Jean headlines the Next Gen Stage on Thursday, July 15 and performs on the Main Stage on Friday, July 16. On Thursday, for KING + COUNTRY plays the Main Stage and DOE plays the Woods Stage. Joe L Barnes headlines the Woods Stage on Saturday, July 17.",
+    "publicDescription": "Alex Jean headlines the Next Gen Stage on Thursday, July 15 and performs on the Main Stage on Friday, July 16. On Thursday, for KING + COUNTRY plays the Main Stage and DOE plays the Woods Stage. Joe L Barnes headlines the Woods Stage on Saturday, July 17.",
     "scheduleDetails": [
       {
         "label": "Thursday, July 15",
-        "text": "Alex Jean headlines the Next Gen Stage. for KING + COUNTRY performs on the Main Stage."
+        "text": "Alex Jean headlines the Next Gen Stage, for KING + COUNTRY plays the Main Stage, and DOE performs on the Woods Stage."
       },
       {
         "label": "Friday, July 16",
         "text": "Alex Jean performs on the Main Stage."
+      },
+      {
+        "label": "Saturday, July 17",
+        "text": "Joe L Barnes headlines the Woods Stage."
       },
       {
         "label": "Entry",
@@ -21399,8 +21428,8 @@
     "imageSourceUrl": "https://www.instagram.com/p/DgX5CzbpVCQ/",
     "authority": "official_organizer",
     "confidence": "high",
-    "lastVerified": "2026-12-01T18:35:30.206773+00:00",
-    "auditVerified": "2026-12-01",
+    "lastVerified": "2026-12-04T14:18:11+00:00",
+    "auditVerified": "2026-12-04",
     "firstSeen": "2026-12-01T18:32:52.712912+00:00",
     "sources": [
       {
@@ -21451,13 +21480,37 @@
         "authority": "official_organizer",
         "type": "manual_verified",
         "priority": 124
+      },
+      {
+        "name": "Alive festival schedule for DOE",
+        "url": "https://www.alive.org/lineup/doe",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 122
+      },
+      {
+        "name": "Alive festival schedule for Joe L Barnes",
+        "url": "https://www.alive.org/lineup/joe-l-barnes",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 122
+      },
+      {
+        "name": "Woods Stage headliner announcement",
+        "url": "https://www.instagram.com/p/DggJy_eJTDN/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 122
       }
     ],
     "sourceEventIds": [
       "alive-music-festival-mineral-city-2027-07-15",
       "https://www.instagram.com/p/DgX5CzbpVCQ/",
       "https://www.alive.org/lineup/alex-jean/",
-      "https://brushfire.com/alive/alive2027/636013/tickets"
+      "https://brushfire.com/alive/alive2027/636013/tickets",
+      "https://www.alive.org/lineup/doe",
+      "https://www.alive.org/lineup/joe-l-barnes",
+      "https://www.instagram.com/p/DggJy_eJTDN/"
     ]
   },
   {
