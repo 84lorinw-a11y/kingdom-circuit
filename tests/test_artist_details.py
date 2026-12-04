@@ -115,37 +115,45 @@ class ArtistDetailsTests(unittest.TestCase):
                     image = entry.get('profilePortrait') or portrait
                     self.assertAlmostEqual(displayed_ratio, image['width'] / image['height'], places=5)
 
-    def test_isaiah_studio_portrait_is_selected_on_all_devices_and_replaces_previous_markup(self):
-        slug = 'isaiah-flames'
-        alternate = details.PROFILE_FRAMING[slug]['profilePortrait']
-        image = '<img class="kc-rd-profile-img" src="orange.webp" srcset="orange.webp 150w" alt="Isaiah Flames">'
-        meta = ('<meta property="og:image" content="https://example.org/orange.webp">'
-                '<meta content="https://example.org/orange.webp" name="twitter:image">'
-                '<meta property="og:title" content="Isaiah Flames">')
-        schema = {'@type': 'MusicGroup', 'name': 'Isaiah Flames',
-                  'url': 'https://example.org/preview/artists/isaiah-flames/', 'image': 'orange.webp'}
-        head = meta + '<script type="application/ld+json">' + json.dumps(schema) + '</script>'
-        previous = '<picture data-kc-desktop-original><source media="(min-width: 721px)" srcset="old.jpg">' + image + '</picture>'
-        result = details.profile_original(head + image, slug, ROOT, '/preview/')
-        url = '/preview/' + alternate['asset']
-        self.assertIn(f'<picture data-kc-profile-original><source width="1290" height="1291" srcset="{url}">', result)
-        self.assertIn(image, result)
-        self.assertEqual(result.count('https://example.org' + url), 3)
-        self.assertIn('<meta property="og:title" content="Isaiah Flames">', result)
-        self.assertEqual(details.profile_original(head + previous, slug, ROOT, '/preview/'), result)
-        self.assertEqual(details.profile_original(result, slug, ROOT, '/preview/'), result)
+    def test_alternate_profile_portrait_updates_all_devices_and_previous_markup(self):
+        from PIL import Image
         from artist_portraits import decode_image
-        self.assertEqual(decode_image(ROOT / alternate['asset']), (alternate['width'], alternate['height']))
-        desktop_css, mobile_css = details.framing_css(slug).split('@media (max-width: 720px)')
-        self.assertIn('max-width: 600px;', desktop_css)
-        self.assertIn('max-width: 420px;', mobile_css)
+
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp)
-            wrong = site / alternate['asset']
-            wrong.parent.mkdir(parents=True)
-            wrong.write_bytes(b'replacement')
-            with self.assertRaisesRegex(ValueError, 'Original profile portrait changed'):
-                details.profile_original(image, slug, site, '/')
+            (site / 'assets').mkdir()
+            file = site / 'assets/alternate.jpg'
+            Image.new('RGB', (800, 801), 'navy').save(file)
+            width, height = decode_image(file)
+            alternate = {'asset': 'assets/alternate.jpg', 'width': width, 'height': height,
+                         'sha256': hashlib.sha256(file.read_bytes()).hexdigest()}
+            frame = {'window': [0, 0, 1, 1], 'ratio': width / height, 'nameSize': 6}
+            entry = {'artist': 'Example', 'profilePortrait': alternate, 'limitToNativeWidth': True,
+                     'desktop': dict(frame, maxWidth=600), 'mobile': dict(frame, maxWidth=420)}
+            image = '<img class="kc-rd-profile-img" src="thumb.webp" srcset="thumb.webp 150w" alt="Example">'
+            meta = ('<meta property="og:image" content="https://example.org/thumb.webp">'
+                    '<meta content="https://example.org/thumb.webp" name="twitter:image">'
+                    '<meta property="og:title" content="Example">')
+            schema = {'@type': 'MusicGroup', 'name': 'Example',
+                      'url': 'https://example.org/preview/artists/example/', 'image': 'thumb.webp'}
+            head = meta + '<script type="application/ld+json">' + json.dumps(schema) + '</script>'
+            previous = ('<picture data-kc-desktop-original>'
+                        '<source media="(min-width: 721px)" srcset="old.jpg">' + image + '</picture>')
+            with patch.dict(details.PROFILE_FRAMING, {'example': entry}):
+                result = details.profile_original(head + image, 'example', site, '/preview/')
+                self.assertIn('<picture data-kc-profile-original><source width="800" height="801" '
+                              'srcset="/preview/assets/alternate.jpg">', result)
+                self.assertIn(image, result)
+                self.assertEqual(result.count('https://example.org/preview/assets/alternate.jpg'), 3)
+                self.assertIn('<meta property="og:title" content="Example">', result)
+                self.assertEqual(details.profile_original(head + previous, 'example', site, '/preview/'), result)
+                self.assertEqual(details.profile_original(result, 'example', site, '/preview/'), result)
+                desktop, mobile = details.framing_css('example').split('@media (max-width: 720px)')
+                self.assertIn('max-width: 600px;', desktop)
+                self.assertIn('max-width: 420px;', mobile)
+                file.write_bytes(b'replacement')
+                with self.assertRaisesRegex(ValueError, 'Original profile portrait changed'):
+                    details.profile_original(image, 'example', site, '/')
 
     def test_kevin_mobile_and_unconfigured_profiles_keep_existing_framing(self):
         css = details.framing_css('kevin-kc-campbell')
