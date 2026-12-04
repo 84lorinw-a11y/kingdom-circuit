@@ -7150,8 +7150,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/3tD1ogFDTnbb6c1XefyW6b",
     "youtubeProfile": "https://www.youtube.com/channel/UCd0oQXXYUjufcNw4-4vRCKw",
     "officialImageSource": "https://www.instagram.com/isaiahflames/",
-    "imageUrl": "assets/artists/isaiah-flames-portrait-277b80ae99.png",
-    "imagePosition": "50% 50%",
+    "imageUrl": "assets/artists/isaiah-flames-selected-dec4.jpg",
+    "imagePosition": "50% 30%",
     "sourceRegistryVerified": true
   },
   "damac": {
@@ -7532,7 +7532,7 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/6KFJVusHfTxj8S9YNwcVFh",
     "youtubeProfile": "https://www.youtube.com/channel/UCGhTktCWsoJIOOQ8Q5byywQ",
     "officialImageSource": "https://www.instagram.com/lilraskull/",
-    "imageUrl": "assets/artists/lil-raskull-official-profile-nov30.jpg",
+    "imageUrl": "assets/artists/lil-raskull-selected-dec4.jpg",
     "imagePosition": "50% 30%",
     "sourceRegistryVerified": true
   },
@@ -14812,8 +14812,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/3tD1ogFDTnbb6c1XefyW6b",
     "youtubeProfile": "https://www.youtube.com/channel/UCd0oQXXYUjufcNw4-4vRCKw",
     "officialImageSource": "https://www.instagram.com/isaiahflames/",
-    "imageUrl": "assets/artists/isaiah-flames-portrait-277b80ae99.png",
-    "imagePosition": "50% 50%",
+    "imageUrl": "assets/artists/isaiah-flames-selected-dec4.jpg",
+    "imagePosition": "50% 30%",
     "sourceRegistryVerified": true
   },
   "damac": {
@@ -15194,7 +15194,7 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/6KFJVusHfTxj8S9YNwcVFh",
     "youtubeProfile": "https://www.youtube.com/channel/UCGhTktCWsoJIOOQ8Q5byywQ",
     "officialImageSource": "https://www.instagram.com/lilraskull/",
-    "imageUrl": "assets/artists/lil-raskull-official-profile-nov30.jpg",
+    "imageUrl": "assets/artists/lil-raskull-selected-dec4.jpg",
     "imagePosition": "50% 30%",
     "sourceRegistryVerified": true
   },
@@ -17685,8 +17685,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "isaiah flames": {
-    "imageUrl": "assets/artists/isaiah-flames-portrait-277b80ae99.png",
-    "imagePosition": "50% 50%"
+    "imageUrl": "assets/artists/isaiah-flames-selected-dec4.jpg",
+    "imagePosition": "50% 30%"
   },
   "damac": {
     "imageUrl": "assets/artists/damac-official-profile-nov30.jpg",
@@ -17797,7 +17797,7 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "lil raskull": {
-    "imageUrl": "assets/artists/lil-raskull-official-profile-nov30.jpg",
+    "imageUrl": "assets/artists/lil-raskull-selected-dec4.jpg",
     "imagePosition": "50% 30%"
   },
   "dedge p": {
