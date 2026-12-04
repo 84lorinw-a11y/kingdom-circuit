@@ -24,9 +24,37 @@ OWNER_REJECTED_OCCURRENCES = {
         "urls": {("merrymancenter.org", "/events/b-shoc")},
         "bandsintown_ids": set(),
     },
+    "2026-12-04": {
+        "event_ids": {"noche-de-adoracion-laredo-2026-12-04"},
+        "urls": {("envivoticket.com", "/event/noche-adoracion-laredo")},
+        "bandsintown_ids": set(),
+    },
     "2026-12-05": {
-        "event_ids": {"winterslam-toyalove-2026-12-05"},
-        "urls": {("instagram.com", "/p/Df0kxhHDe0S")},
+        "event_ids": {
+            "winterslam-toyalove-2026-12-05",
+            "christmas-music-fest-juncos-2026-12-05",
+            "noche-de-adoracion-san-antonio-2026-12-05",
+        },
+        "urls": {
+            ("instagram.com", "/p/Df0kxhHDe0S"),
+            ("instagram.com", "/p/DgQkM0Rh91J"),
+            ("envivoticket.com", "/event/noche-adoracion-san-antonio"),
+        },
+        "bandsintown_ids": set(),
+    },
+    "2026-12-06": {
+        "event_ids": {"pastor-von-won-birthday-houston-2026-12-06"},
+        "urls": {("instagram.com", "/p/Dgb8zrUBcM9")},
+        "bandsintown_ids": set(),
+    },
+    "2026-12-07": {
+        "event_ids": {"roll-out-skate-party-concert-cincinnati-2026-12-07"},
+        "urls": {("instagram.com", "/p/Dgag-IqRz1R")},
+        "bandsintown_ids": set(),
+    },
+    "2026-12-12": {
+        "event_ids": {"annual-christmas-banquet-irvington-2026-12-12", "eventbrite:2003709362642"},
+        "urls": {("eventbrite.com", "/e/annual-christmas-banquet-2026-tickets-2003709362642")},
         "bandsintown_ids": set(),
     },
     "2027-02-20": {
