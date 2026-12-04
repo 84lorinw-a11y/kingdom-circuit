@@ -134,6 +134,7 @@ KB_DIAMONDBACK_TICKET_URL = (
     "https://www.ticketweb.com/event/kb-diamondback-music-hall-tickets/14328014"
 )
 KB_DIAMONDBACK_BANDSINTOWN_URL = "https://www.bandsintown.com/e/108921018"
+KB_DIAMONDBACK_SCHEDULE_URL = "https://www.instagram.com/p/DghuCafByV-/"
 KB_DIAMONDBACK_IMAGE = "assets/events/kb-diamondback-2026-12-04.jpg"
 KB_DIAMONDBACK_EVENT = {
     "id": f"manual:{KB_DIAMONDBACK_EVENT_ID}",
@@ -173,6 +174,11 @@ KB_DIAMONDBACK_EVENT = {
     "firstSeen": "2026-09-17T20:52:42Z",
     "lastVerified": "2026-09-17T20:52:42Z",
     "notes": "Tickets go on sale Monday, September 21, 2026 at 10:00 AM ET.",
+    "publicNotice": (
+        "Please confirm the December 4 schedule with Diamondback Music Hall before traveling. "
+        "The venue lists KB with Skema Boy at 7:30 PM and also advertises an 8 PM line dance event "
+        "at the same address on December 4."
+    ),
     "sources": [
         {
             "name": "Diamondback Music Hall official event",
@@ -194,6 +200,13 @@ KB_DIAMONDBACK_EVENT = {
             "type": "bandsintown",
             "authority": "artist_calendar",
             "priority": 100,
+        },
+        {
+            "name": "Venue’s same-night scheduling notice",
+            "url": KB_DIAMONDBACK_SCHEDULE_URL,
+            "type": "manual_verified",
+            "authority": "official_venue",
+            "priority": 118,
         },
     ],
 }

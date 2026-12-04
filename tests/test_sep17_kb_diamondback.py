@@ -60,7 +60,7 @@ class KBDiamondbackProductionTests(unittest.TestCase):
             "headliner", "supportActs", "ticketUrl", "officialUrl", "image",
             "imageType", "imagePosition", "price", "ageRestriction",
             "advertisedBilling", "sourceName", "organizer", "firstSeen",
-            "lastVerified",
+            "lastVerified", "publicNotice",
         ):
             self.assertEqual(expected[field], event[field], field)
 
@@ -72,6 +72,7 @@ class KBDiamondbackProductionTests(unittest.TestCase):
                 overrides.KB_DIAMONDBACK_VENUE_URL,
                 overrides.KB_DIAMONDBACK_TICKET_URL,
                 overrides.KB_DIAMONDBACK_BANDSINTOWN_URL,
+                overrides.KB_DIAMONDBACK_SCHEDULE_URL,
             },
             source_urls,
         )
@@ -138,6 +139,8 @@ class KBDiamondbackProductionTests(unittest.TestCase):
             combined = json.loads(first_events) + json.loads(first_supplemental)
             matches = [event for event in combined if overrides.is_kb_diamondback_duplicate(event)]
             self.assertEqual([RUNTIME_ID], [event["id"] for event in matches])
+            self.assertEqual(overrides.KB_DIAMONDBACK_EVENT["publicNotice"], matches[0]["publicNotice"])
+            self.assertIn(overrides.KB_DIAMONDBACK_SCHEDULE_URL, {source["url"] for source in matches[0]["sources"]})
 
 
 if __name__ == "__main__":
