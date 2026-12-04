@@ -10553,29 +10553,33 @@
   },
   "yungsoloman": {
     "artist": "YungSoloman",
-    "imageSha256": "4278814980bc698ccecedd5e998d9bf9ae28a8456abadc5010688e26f2b26922",
-    "reason": "Framing reviewed for the selected official artist portrait.",
+    "imageSha256": "e4d80d190c706eb8ae603265e2b129f08640e53abc20c1616ffca4ec9d0c2fa2",
+    "responsiveCrop": true,
+    "reason": "Frame the owner-supplied portrait around the face and shoulders with clear headroom.",
     "desktop": {
       "window": [
-        0.21,
-        0.08,
-        0.58,
-        0.6
+        0.31935484,
+        0.19225806,
+        0.43548387,
+        0.3483871
       ],
-      "ratio": 0.96666667,
+      "ratio": 1,
       "nameSize": 5.6
     },
     "mobile": {
       "window": [
-        0.21,
-        0.08,
-        0.58,
-        0.6
+        0.35806452,
+        0.19806452,
+        0.35483871,
+        0.28387097
       ],
-      "ratio": 0.96666667,
+      "ratio": 1,
       "nameSize": 8.6
     },
-    "responsiveCrop": true
+    "responsiveWidths": [
+      1600,
+      2048
+    ]
   },
   "zae-ortiz": {
     "artist": "Zae Ortiz",
