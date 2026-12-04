@@ -7491,8 +7491,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/2xKh5GgCyU69iqv8jJbvai",
     "youtubeProfile": "https://www.youtube.com/@yungsoloman",
     "officialImageSource": "https://www.instagram.com/officialyungsoloman/",
-    "imageUrl": "assets/artists/yungsoloman-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/yungsoloman-owner-dec04.jpg",
+    "imagePosition": "50% 14%",
     "sourceRegistryVerified": true
   },
   "zae ortiz": {
@@ -7813,8 +7813,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/3qzejDKyNIauU5XErqBYo9",
     "youtubeProfile": "https://www.youtube.com/@BIGJEFE08",
     "officialImageSource": "https://www.instagram.com/jefedapreacher/",
-    "imageUrl": "assets/artists/jefedapreacher-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/jefedapreacher-owner-dec04.jpg",
+    "imagePosition": "50% 14%",
     "sourceRegistryVerified": true
   },
   "sean campbell": {
@@ -15153,8 +15153,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/2xKh5GgCyU69iqv8jJbvai",
     "youtubeProfile": "https://www.youtube.com/@yungsoloman",
     "officialImageSource": "https://www.instagram.com/officialyungsoloman/",
-    "imageUrl": "assets/artists/yungsoloman-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/yungsoloman-owner-dec04.jpg",
+    "imagePosition": "50% 14%",
     "sourceRegistryVerified": true
   },
   "zae ortiz": {
@@ -15475,8 +15475,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/3qzejDKyNIauU5XErqBYo9",
     "youtubeProfile": "https://www.youtube.com/@BIGJEFE08",
     "officialImageSource": "https://www.instagram.com/jefedapreacher/",
-    "imageUrl": "assets/artists/jefedapreacher-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/jefedapreacher-owner-dec04.jpg",
+    "imagePosition": "50% 14%",
     "sourceRegistryVerified": true
   },
   "sean campbell": {
@@ -17785,8 +17785,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "48% 33%"
   },
   "yungsoloman": {
-    "imageUrl": "assets/artists/yungsoloman-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%"
+    "imageUrl": "assets/artists/yungsoloman-owner-dec04.jpg",
+    "imagePosition": "50% 14%"
   },
   "zae ortiz": {
     "imageUrl": "assets/artists/zae-ortiz-official-profile-nov30.jpg",
@@ -17881,8 +17881,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "jefedapreacher": {
-    "imageUrl": "assets/artists/jefedapreacher-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%"
+    "imageUrl": "assets/artists/jefedapreacher-owner-dec04.jpg",
+    "imagePosition": "50% 14%"
   },
   "sean campbell": {
     "imageUrl": "assets/artists/sean-campbell-official-profile-nov30.jpg",
