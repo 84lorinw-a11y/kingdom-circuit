@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-04T11:19:36Z",
-  "lastSuccessfulUpdate": "2026-12-04T11:19:36Z",
-  "eventsPublished": 257,
-  "candidatesCollected": 441,
+  "lastAttempt": "2026-12-05T11:18:47Z",
+  "lastSuccessfulUpdate": "2026-12-05T11:18:47Z",
+  "eventsPublished": 290,
+  "candidatesCollected": 529,
   "artistsConfigured": 531,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,8 +15,8 @@
   "socialSearchArtistsEnabled": 486,
   "freeTextAliasesProtected": 405,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 28,
-  "ticketmasterEventsFound": 9,
+  "officialEventsFound": 63,
+  "ticketmasterEventsFound": 26,
   "instagramArtistsConfigured": 486,
   "instagramQueriesRun": 488,
   "instagramQueriesAttempted": 486,
@@ -49,7 +49,7 @@
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
-  "sourcesChecked": 608,
+  "sourcesChecked": 609,
   "unmatchedArtists": [
     "Scootie Wop",
     "Mike Malagies",
@@ -191,7 +191,7 @@
     {
       "name": "Reach Records consolidated calendar",
       "status": "ok",
-      "eventsFound": 6
+      "eventsFound": 8
     },
     {
       "name": "Reach Records - 1K Phew",
@@ -216,7 +216,7 @@
     {
       "name": "Reach Records - Lecrae",
       "status": "ok",
-      "eventsFound": 0
+      "eventsFound": 2
     },
     {
       "name": "Reach Records - Limoblaze",
@@ -280,8 +280,8 @@
     },
     {
       "name": "TPR - Forrest Frank Jesus Generation Tour",
-      "status": "warning",
-      "eventsFound": 0
+      "status": "ok",
+      "eventsFound": 31
     },
     {
       "name": "TPR - Lecrae Reconstruction World Tour",
@@ -596,12 +596,11 @@
       "queriesRun": 488
     }
   ],
-  "warningCount": 21,
+  "warningCount": 20,
   "errorCount": 0,
   "warnings": [
     "Holy Smoke official festival: Unable to retrieve https://indietribe.us/products/holy-smoke-2026: HTTP Error 404: Not Found",
     "Uprise Festival official 2026 page: Unable to retrieve https://www.uprisefest.com/uprise-2026: HTTP Error 404: Not Found",
-    "TPR - Forrest Frank Jesus Generation Tour: Unable to retrieve https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour: HTTP Error 404: Not Found",
     "Mike Malagies official events: Unable to retrieve https://www.mikemalagiesofficial.com/event-list: HTTP Error 404: Not Found",
     "NF Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/11969355-nf: HTTP Error 403: Forbidden",
     "Mike Malagies Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/15593996-mike-malagies: HTTP Error 403: Forbidden",
@@ -626,5 +625,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-05T08:49:00Z"
+  "artistWebsiteMergeAt": "2026-12-05T11:49:48Z"
 }
