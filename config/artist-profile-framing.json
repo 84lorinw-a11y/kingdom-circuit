@@ -10901,28 +10901,29 @@
   },
   "profound-artist": {
     "artist": "Profound Artist",
-    "imageSha256": "dfe00d51c3976462ad386215f62dd0516d49160855d3b0ac753cea9f54b224e1",
-    "reason": "Framing reviewed for the selected official artist portrait.",
+    "imageSha256": "44cf657fad248cb2e17454cfd32d612f5b1ac9de445ee072905d295c111dc003",
+    "reason": "Keep the cap and shoulders in frame with a closer crop on phones.",
     "desktop": {
       "window": [
-        0.13,
-        0,
-        0.75,
-        1
+        0.06481481,
+        0.0,
+        0.85185185,
+        0.47891723
       ],
-      "ratio": 1.06875,
+      "ratio": 1,
       "nameSize": 5.6
     },
     "mobile": {
       "window": [
-        0.13,
-        0,
-        0.75,
-        1
+        0.09722222,
+        0.00156169,
+        0.75925926,
+        0.42686101
       ],
-      "ratio": 1.06875,
+      "ratio": 1,
       "nameSize": 8.6
-    }
+    },
+    "responsiveCrop": true
   },
   "rajan-monroe": {
     "artist": "RaJan Monroe",
