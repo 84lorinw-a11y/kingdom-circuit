@@ -1184,6 +1184,48 @@ def collect_bandsintown_widget_source(
     return events
 
 
+class TPREventRowsParser(PageContentParser):
+    """Keep each TPR date, location and outbound link inside its own table row."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.rows: list[dict[str, Any]] = []
+        self._row: dict[str, Any] | None = None
+        self._field = ""
+        self._first_link = 0
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        super().handle_starttag(tag, attrs)
+        if self._ignore_depth:
+            return
+        classes = dict(attrs).get("class", "") or ""
+        if tag == "tr":
+            # Discard an unclosed row rather than combining adjacent events.
+            self._row = None
+            self._field = ""
+            if "events-list-event" in classes.split():
+                self._row = {field: [] for field in ("date", "time", "location")}
+                self._first_link = len(self.links)
+        if tag == "td" and self._row is not None:
+            self._field = next((field for field in ("date", "time", "location")
+                                if f"events-list-event__{field}" in classes.split()), "")
+
+    def handle_data(self, data: str) -> None:
+        super().handle_data(data)
+        if not self._ignore_depth and self._row is not None and self._field:
+            self._row[self._field].append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        super().handle_endtag(tag)
+        if tag == "td":
+            self._field = ""
+        if tag == "tr" and self._row is not None:
+            self._row["links"] = self.links[self._first_link:]
+            self.rows.append(self._row)
+            self._row = None
+            self._field = ""
+
+
 def collect_tpr_source(
     source: dict[str, Any],
     url: str,
@@ -1191,14 +1233,11 @@ def collect_tpr_source(
     alias_lookup: dict[str, str],
     checked_at: str,
 ) -> list[dict[str, Any]]:
-    page = PageContentParser()
+    page = TPREventRowsParser()
     page.feed(html)
     text = normalize_whitespace(page.text)
-    pattern = re.compile(
-        rf"\b({MONTH_PATTERN})\s+(\d{{1,2}}),\s+(20\d{{2}})\s+"
-        r"(\d{1,2}:\d{2}\s*[AP]M)\s+(.+?),\s*([A-Z]{2})\s+"
-        r"Event Info\s+Buy Tickets",
-        re.I,
+    date_pattern = re.compile(
+        rf"({MONTH_PATTERN})\s+(\d{{1,2}}),\s+(20\d{{2}})", re.I
     )
     title = str(source.get("eventTitle") or "").strip()
     if not title:
@@ -1214,25 +1253,37 @@ def collect_tpr_source(
         artists = match_artists_in_text(text, alias_lookup)
     if not artists:
         return []
-    ticket_links = [
-        safe_url(urljoin(url, href))
-        for href, link_text in page.links
-        if "buy tickets" in normalize_name(link_text) and safe_url(urljoin(url, href))
-    ]
     events: list[dict[str, Any]] = []
-    for number, match in enumerate(pattern.finditer(text)):
-        city = normalize_whitespace(match.group(5))
-        state = normalize_state(match.group(6))
-        start_date = infer_date(match.group(1), int(match.group(2)), int(match.group(3)), catalog_date())
-        if not start_date or not state:
+    for row in page.rows:
+        match = date_pattern.fullmatch(normalize_whitespace(" ".join(row["date"])))
+        location = normalize_whitespace(" ".join(row["location"]))
+        if not match or "," not in location:
             continue
-        ticket_url = ticket_links[number] if number < len(ticket_links) else url
-        events.append(make_source_event(
+        city, raw_state = location.rsplit(",", 1)
+        city = normalize_whitespace(city)
+        # TPR spells the district D.C.; normalize only the region, not the city.
+        state = normalize_state(raw_state.replace(".", ""))
+        start_date = infer_date(match.group(1), int(match.group(2)), int(match.group(3)), catalog_date())
+        if not start_date or not state or not city:
+            continue
+        # A broken location cell must not become an event with UI/date text in its city.
+        if re.search(r"\b(?:Event Info|Buy Tickets)\b", city, re.I):
+            continue
+        row_links = [(safe_url(urljoin(url, href)), normalize_name(label))
+                     for href, label in row["links"]
+                     if href.strip() and not href.lstrip().startswith("#")]
+        official_url = next((href for href, label in row_links if href and label == "event info"), "")
+        ticket_url = next((href for href, label in row_links if href and "buy tickets" in label), "")
+        # The row's product page is both a useful fallback and an exact identity
+        # shared with reviewed records. A collection URL alone is not an event ID.
+        ticket_url = ticket_url or official_url or url
+        official_url = official_url or url
+        event = make_source_event(
             source=source,
             source_url=url,
             title=title,
             start_date=start_date,
-            start_time=parse_clock(match.group(4)),
+            start_time=parse_clock(" ".join(row["time"])),
             venue=str(source.get("venue") or "Venue not provided"),
             address="",
             city=city,
@@ -1243,8 +1294,18 @@ def collect_tpr_source(
             official_url=url,
             image=safe_url(page.meta.get("og:image")),
             priority=source_priority(source, 80),
-        ))
-    return events
+        )
+        # Evidence was read from the collection; the visible event link is row-specific.
+        event["officialUrl"] = official_url
+        events.append(event)
+    # Collapse identical repeated rows without changing accepted source IDs.
+    # Collection parsing does not introduce a new cross-scan identity scheme.
+    distinct_events: dict[tuple[str, str, str], dict[str, Any]] = {}
+    for event in events:
+        row_identity = (event["id"], event_url_identity(event["officialUrl"])
+                        or event_url_identity(event["ticketUrl"]), event["startTime"])
+        distinct_events.setdefault(row_identity, event)
+    return list(distinct_events.values())
 
 
 def collect_holy_smoke_source(
@@ -2339,6 +2400,8 @@ def normalize_event_title(value: str) -> str:
 
 def normalize_venue(value: str, city: str = "") -> str:
     raw = normalize_whitespace(value)
+    if normalize_name(raw) in {normalize_name(label) for label in GENERIC_VENUES | {"Venue to be announced"}}:
+        return ""
     city_raw = normalize_whitespace(city)
     if city_raw:
         raw = re.sub(
@@ -2456,6 +2519,10 @@ def event_url_identity(value: Any) -> str:
         "/collections", "/concerts", "/artists", "/lineup", "/schedule",
     }
     if path in generic_paths or re.search(r"/(?:artists?|concerts/artist)/[^/]+$", path):
+        return ""
+    # A TPR collection contains many cities and sessions. Keep it as evidence,
+    # but only a row's product/ticket URL can establish an exact event identity.
+    if host == "tprlive.co" and path.startswith("/collections/"):
         return ""
     # Keep only parameters that are commonly stable provider IDs.
     stable_query = [

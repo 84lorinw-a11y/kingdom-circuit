@@ -4633,44 +4633,6 @@
     "firstSeen": "2026-12-04T16:02:00+00:00"
   },
   {
-    "id": "official:2963f513fa72994dd976",
-    "title": "Forrest Frank: The Jesus Generation Tour",
-    "startDate": "2027-06-15",
-    "startTime": "19:00",
-    "timezone": "",
-    "venue": "Venue to be announced",
-    "address": "",
-    "city": "Pittsburgh",
-    "state": "PA",
-    "country": "US",
-    "artists": [
-      "Forrest Frank"
-    ],
-    "headliner": "Forrest Frank",
-    "eventType": "concert",
-    "status": "scheduled",
-    "ticketUrl": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
-    "officialUrl": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
-    "image": "http://tprlive.co/cdn/shop/collections/ForrestFrank_2026_1080x1080_1.webp?v=1796320447",
-    "price": "",
-    "sourceName": "TPR - Forrest Frank Jesus Generation Tour",
-    "sources": [
-      {
-        "name": "TPR - Forrest Frank Jesus Generation Tour",
-        "url": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
-        "type": "tpr",
-        "authority": "promoter",
-        "priority": 90
-      }
-    ],
-    "lastVerified": "2026-12-05T11:18:47Z",
-    "confidence": "high",
-    "imageType": "event_artwork",
-    "imagePosition": "center",
-    "verifiedVersion": 9,
-    "firstSeen": "2026-12-04T16:02:00+00:00"
-  },
-  {
     "id": "official:a3e77a058ad24a3d677d",
     "title": "Forrest Frank — The Jesus Generation World Tour",
     "startDate": "2027-06-18",
@@ -4722,44 +4684,6 @@
     "imagePosition": "center",
     "verifiedVersion": 9,
     "firstSeen": "2026-12-04T16:02:00+00:00"
-  },
-  {
-    "id": "official:ed0888d48083a347b733",
-    "title": "Forrest Frank: The Jesus Generation Tour",
-    "startDate": "2027-06-18",
-    "startTime": "19:00",
-    "timezone": "",
-    "venue": "Venue to be announced",
-    "address": "",
-    "city": "Washington, D.C. Event Info Buy Tickets Jun 21, 2027 7:00PM Louisville",
-    "state": "KY",
-    "country": "US",
-    "artists": [
-      "Forrest Frank"
-    ],
-    "headliner": "Forrest Frank",
-    "eventType": "concert",
-    "status": "scheduled",
-    "ticketUrl": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
-    "officialUrl": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
-    "image": "http://tprlive.co/cdn/shop/collections/ForrestFrank_2026_1080x1080_1.webp?v=1796320447",
-    "price": "",
-    "sourceName": "TPR - Forrest Frank Jesus Generation Tour",
-    "sources": [
-      {
-        "name": "TPR - Forrest Frank Jesus Generation Tour",
-        "url": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
-        "type": "tpr",
-        "authority": "promoter",
-        "priority": 90
-      }
-    ],
-    "lastVerified": "2026-12-05T11:18:47Z",
-    "confidence": "high",
-    "imageType": "event_artwork",
-    "imagePosition": "center",
-    "verifiedVersion": 9,
-    "firstSeen": "2026-12-05T11:18:47Z"
   },
   {
     "id": "official:a7797badd2b3bc9ff8d7",
@@ -24062,7 +23986,11 @@
     "detailImageLayout": "landscape",
     "imageSource": "Original city showcard from the official stadium concert page.",
     "imageSourceUrl": "https://www.mlb.com/pirates/tickets/concerts/forrest-frank",
-    "liveCHHMusicalPerformanceConfirmed": true
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "mergedFromIds": [
+      "official:2963f513fa72994dd976",
+      "official:c49d04c63910656a3e82"
+    ]
   },
   {
     "title": "Forrest Frank — The Jesus Generation World Tour",
@@ -24161,7 +24089,12 @@
     "detailImageLayout": "square",
     "imageSource": "Original city showcard shared by nationalspark on Instagram.",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh-vdfoxtK/",
-    "liveCHHMusicalPerformanceConfirmed": true
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "mergedFromIds": [
+      "official:a3e77a058ad24a3d677d",
+      "official:ed0888d48083a347b733",
+      "official:f6f8988ca41ea75aa4d2"
+    ]
   },
   {
     "title": "Forrest Frank — The Jesus Generation World Tour",

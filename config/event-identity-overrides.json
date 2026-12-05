@@ -462,6 +462,31 @@
         "/event/pastor-mike-jr-at-wl-jack-howard-theatre-2026-11-21-monroe-61fe65/"
       ],
       "evidence": "Ticketmaster event 1B0065317903452A identifies a single rescheduled performance. Its original November 14 ticket URL in the archive and its updated dated listing https://www.ticketmaster.com/pastor-mike-jr-live-monroe-louisiana-01-08-2027/event/1B0065317903452A share the same ID. The November 21 listing was the interim date. Live Nation https://www.livenation.com/event/G5viZ_KAyZVfn/pastor-mike-jr-live confirms January 8 at 8 PM in the same theater. Retain the January canonical, both previous links, the September 19 discovery and the original provider history."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-pittsburgh-2027-06-15",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-06-15-pittsburgh-21bb01/",
+      "aliasIds": [
+        "official:2963f513fa72994dd976"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-the-jesus-generation-tour-2027-06-15-pittsburgh-6739e1/"
+      ],
+      "evidence": "Reviewed December 5, 2026 after the owner authorized repair: the TPR collection importer at https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour created this duplicate of the retained, manually verified World Tour performance. The collection row identifies June 15, 2027 Pittsburgh PA; preserve PNC Park and the existing city-specific official source. Resolve only this exact source identity and redirect its published path. Do not copy the alias title, location, venue, ticket URL, artwork or other facts. Keep all accepted canonical details and original discovery history; retain unrelated dates and performances."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-washington-2027-06-18",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-06-18-washington-a7d53b/",
+      "aliasIds": [
+        "official:ed0888d48083a347b733",
+        "official:f6f8988ca41ea75aa4d2"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-the-jesus-generation-tour-2027-06-18-washington-d-c-event-info-buy-tickets-jun-21-2027-7-00pm-louisville-8acdae/"
+      ],
+      "evidence": "Reviewed December 5, 2026 after the owner authorized repair: the TPR collection importer at https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour created this duplicate of the retained, manually verified World Tour performance. The collection lists June 18, 2027 Washington D.C. followed by June 21 Louisville KY. A page-wide regex swallowed both rows and assigned KY to the Washington duplicate. Preserve Nationals Park, Washington DC, and the existing city-specific official source. Resolve only this exact source identity and redirect its published path. Do not copy the alias title, location, venue, ticket URL, artwork or other facts. Keep all accepted canonical details and original discovery history; retain unrelated dates and performances. The repaired row parser normalizes D.C. to DC and yields exact source ID official:f6f8988ca41ea75aa4d2, with the same June 18 date and city-specific official product URL as this survivor. Treat that corrected collection identity as an alias too, while retaining the reviewed venue, full lineup, artwork, admission and other accepted details."
     }
   ],
   "redirects": {
