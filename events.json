@@ -1599,7 +1599,6 @@
     "detailImageLayout": "portrait"
   },
   {
-    "id": "manual:cj-emulous-christlike-christmas-felton-2026",
     "title": "Christlike Christmas — CJ Emulous & Miles Minnick",
     "startDate": "2026-12-04",
     "startTime": "19:00",
@@ -1616,10 +1615,16 @@
     "headliner": "CJ Emulous",
     "eventType": "concert",
     "status": "scheduled",
-    "ticketUrl": "https://www.cjemulous.com/event-details/christlike-christmas-w-cj-emulous-miles-minnick-2",
+    "ticketUrl": "",
     "officialUrl": "https://www.cjemulous.com/event-details/christlike-christmas-w-cj-emulous-miles-minnick-2",
     "image": "assets/artists/cj-emulous-official-performance-oct10.jpeg",
+    "imageType": "artist",
+    "imagePosition": "50% 30%",
+    "imageOverride": true,
     "price": "",
+    "lineupExplicit": true,
+    "authority": "artist_calendar",
+    "confidence": "high",
     "sourceName": "CJ Emulous official calendar",
     "sources": [
       {
@@ -1630,17 +1635,9 @@
         "priority": 100
       }
     ],
-    "lastVerified": "2026-12-04T11:19:36Z",
-    "confidence": "high",
-    "imageType": "artist",
-    "imagePosition": "50% 30%",
-    "verifiedVersion": 9,
-    "firstSeen": "2026-08-09T00:00:00Z",
-    "imageOverride": true,
-    "lineupExplicit": true,
-    "authority": "artist_calendar",
     "auditVerified": "2026-09-23",
     "notes": "CJ Emulous's official calendar confirms Felton on December 4, 2026 at 7:00 PM. Venue remains unpublished.",
+    "id": "manual:cj-emulous-christlike-christmas-felton-2026",
     "imageSource": "CJ Emulous official performance gallery",
     "imageSourceUrl": "https://static.wixstatic.com/media/9c331a_f37c062fb676436db0bd59dab1fa8acb~mv2.jpeg",
     "detailImageLayout": "portrait"
@@ -17223,94 +17220,6 @@
     ]
   },
   {
-    "id": "manual:god-bless-the-east-san-antonio-2026-12-04",
-    "title": "God Bless the East",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "startTime": "19:00",
-    "timezone": "America/Chicago",
-    "startDateTime": "2026-12-04T19:00:00-06:00",
-    "venue": "City Tribe Church",
-    "address": "1123 E Commerce St",
-    "postalCode": "78205",
-    "city": "San Antonio",
-    "state": "TX",
-    "country": "US",
-    "artists": [
-      "Jarrell & Friends"
-    ],
-    "advertisedBilling": [
-      "Jarrell & Friends"
-    ],
-    "officialBill": [
-      "Jarrell & Friends"
-    ],
-    "confirmedMusicalBilling": [
-      "Jarrell & Friends"
-    ],
-    "lineupExplicit": true,
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "eventType": "concert",
-    "publicDescription": "Jarrell Flowers and guests record a live performance of hip hop, spoken word and worship at City Tribe Church. The concert is a preview of the RISE Music Festival.",
-    "description": "Jarrell Flowers and guests record a live performance of hip hop, spoken word and worship at City Tribe Church. The concert is a preview of the RISE Music Festival.",
-    "price": "Free. RSVP required.",
-    "officialUrl": "https://www.instagram.com/p/DfVWuXWh962/",
-    "status": "scheduled",
-    "authority": "official_organizer",
-    "confidence": "high",
-    "organizer": {
-      "name": "RISE Music & Arts Festival",
-      "url": "https://www.instagram.com/risemusicfestival/"
-    },
-    "organizerWebsite": "https://www.instagram.com/risemusicfestival/",
-    "firstSeen": "2026-11-22T21:53:58.502054+00:00",
-    "auditVerified": "2026-11-22",
-    "lastVerified": "2026-11-22T22:53:04.915637+00:00",
-    "image": "assets/events/god-bless-the-east-san-antonio-2026-12-04-original.jpg",
-    "imageType": "event_artwork",
-    "imagePosition": "center",
-    "imageOverride": true,
-    "imageSource": "Original God Bless the East flyer from RISE Music Festival",
-    "imageSourceUrl": "https://www.instagram.com/p/DfVWuXWh962/",
-    "sources": [
-      {
-        "type": "manual_verified",
-        "authority": "official_source",
-        "name": "RISE Music Festival concert flyer",
-        "url": "https://www.instagram.com/p/DfVWuXWh962/",
-        "priority": 125
-      },
-      {
-        "type": "manual_verified",
-        "authority": "official_source",
-        "name": "Additional event announcement",
-        "url": "https://www.instagram.com/p/Df-f48Opp4O/",
-        "priority": 120
-      },
-      {
-        "type": "manual_verified",
-        "authority": "official_source",
-        "name": "Artist announcement",
-        "url": "https://www.instagram.com/p/DflaziEIBzt/",
-        "priority": 115
-      },
-      {
-        "type": "manual_verified",
-        "authority": "official_source",
-        "name": "City Tribe Church venue and address",
-        "url": "https://www.citytribe.church/",
-        "priority": 100
-      }
-    ],
-    "sourceEventIds": [
-      "https://www.instagram.com/p/DfVWuXWh962/",
-      "https://www.instagram.com/p/Df-f48Opp4O/",
-      "https://www.instagram.com/p/DflaziEIBzt/"
-    ],
-    "venueUrl": "https://www.citytribe.church/"
-  },
-  {
     "id": "manual:kickback-toy-drive-grand-prairie-2026-12-12",
     "title": "The Kickback Toy Drive",
     "startDate": "2026-12-12",
@@ -17788,84 +17697,6 @@
       "https://www.eventbrite.com/e/asap-preach-epho-let-jesus-reign-christian-concert-tickets-2005325596842",
       "eventbrite:2005325596842"
     ]
-  },
-  {
-    "id": "manual:pajamas-and-praise-jacksonville-2026-12-04",
-    "title": "Pajamas & Praise",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "startTime": "20:00",
-    "startDateTime": "2026-12-04T20:00:00-05:00",
-    "timezone": "America/New_York",
-    "venue": "5043 Timothy Lane",
-    "address": "5043 Timothy Lane",
-    "city": "Jacksonville",
-    "state": "FL",
-    "postalCode": "32210",
-    "country": "US",
-    "artists": [
-      "Just Juun",
-      "KDKD",
-      "Royal P",
-      "Retro Cali"
-    ],
-    "advertisedBilling": [
-      "Just Juun",
-      "KDKD",
-      "Royal P",
-      "Retro Cali"
-    ],
-    "officialBill": [
-      "Just Juun",
-      "KDKD",
-      "Royal P",
-      "Retro Cali"
-    ],
-    "confirmedMusicalBilling": [
-      "Just Juun",
-      "KDKD",
-      "Royal P",
-      "Retro Cali"
-    ],
-    "hosts": [
-      "Pastor Laura Brown"
-    ],
-    "lineupExplicit": true,
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "status": "scheduled",
-    "eventType": "concert",
-    "confidence": "high",
-    "authority": "official_artist",
-    "organizer": {
-      "name": "Laura Brown Global Ministries"
-    },
-    "price": "$15",
-    "publicDescription": "Just Juun, KDKD, Royal P and Retro Cali bring Christian hip hop and praise music to Jacksonville. Pastor Laura Brown hosts the evening, presented by Laura Brown Global Ministries. Beverages and light snacks are available.",
-    "description": "Just Juun, KDKD, Royal P and Retro Cali bring Christian hip hop and praise music to Jacksonville. Pastor Laura Brown hosts the evening, presented by Laura Brown Global Ministries. Beverages and light snacks are available.",
-    "officialUrl": "https://www.instagram.com/reel/DgGBuB2tEVr/",
-    "sources": [
-      {
-        "name": "Just Juun event announcement and original flyer",
-        "url": "https://www.instagram.com/reel/DgGBuB2tEVr/",
-        "type": "manual_verified",
-        "authority": "official_artist",
-        "priority": 125
-      }
-    ],
-    "sourceEventIds": [
-      "instagram:DgGBuB2tEVr",
-      "https://www.instagram.com/reel/DgGBuB2tEVr/"
-    ],
-    "firstSeen": "2026-11-23T21:51:26.073454+00:00",
-    "auditVerified": "2026-11-23",
-    "lastVerified": "2026-11-23T21:56:56.948732+00:00",
-    "image": "assets/events/pajamas-and-praise-jacksonville-2026-12-04-original.jpg",
-    "imageType": "event_artwork",
-    "imagePosition": "center",
-    "imageOverride": true,
-    "imageSource": "Pajamas & Praise flyer shared by Just Juun",
-    "imageSourceUrl": "https://www.instagram.com/reel/DgGBuB2tEVr/"
   },
   {
     "id": "manual:hip-hop-forever-svc-sxsw-austin-2027-03-20",
@@ -18920,201 +18751,6 @@
     "headliner": "Vizyon Band"
   },
   {
-    "id": "manual:alcm-toy-drive-concert-macon-2026-12-04",
-    "title": "ALCM Toy Drive Concert",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "timezone": "America/New_York",
-    "city": "Macon",
-    "state": "GA",
-    "postalCode": "31210",
-    "country": "US",
-    "address": "630 Wimbish Road",
-    "venue": "Abundant Life Church Macon",
-    "startTime": "18:30",
-    "endTime": "",
-    "doorsTime": "",
-    "price": "Bring a toy for admission",
-    "firstSeen": "2026-11-15T02:46:57.849Z",
-    "artists": [],
-    "officialBill": [
-      "LeoNell Teape",
-      "Evangelist Kenny Jenkins",
-      "Naj the Leader",
-      "Thee Celyne",
-      "Steve Da Christian"
-    ],
-    "advertisedBilling": [
-      "LeoNell Teape",
-      "Evangelist Kenny Jenkins",
-      "Naj the Leader",
-      "Thee Celyne",
-      "Steve Da Christian"
-    ],
-    "confirmedMusicalBilling": [
-      "LeoNell Teape",
-      "Evangelist Kenny Jenkins",
-      "Naj the Leader",
-      "Thee Celyne",
-      "Steve Da Christian"
-    ],
-    "publicDescription": "Abundant Life Church brings together LeoNell Teape, Christian rapper Evangelist Kenny Jenkins, Naj the Leader, Thee Celyne and Steve Da Christian for its Christmas toy drive concert.",
-    "description": "Abundant Life Church brings together LeoNell Teape, Christian rapper Evangelist Kenny Jenkins, Naj the Leader, Thee Celyne and Steve Da Christian for its Christmas toy drive concert.",
-    "publicNotice": "Bring a toy for admission.",
-    "lastVerified": "2026-11-28T23:24:37.185830+00:00",
-    "auditVerified": "2026-11-28",
-    "confidence": "high",
-    "authority": "official_organizer",
-    "status": "scheduled",
-    "eventType": "concert",
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "lineupExplicit": true,
-    "ticketUrl": "",
-    "ticketUrlVerified": false,
-    "officialUrl": "https://www.facebook.com/events/1104405322361802/",
-    "image": "assets/events/alcm-toy-drive-concert-macon-2026-12-04-original.jpg",
-    "imagePosition": "center",
-    "imageType": "event_artwork",
-    "imageOverride": true,
-    "imageSource": "Original Abundant Life Church concert flyer",
-    "imageSourceUrl": "https://stayhappening.com/e/alcm-toy-drive-concert-E2IT02WKYJ9",
-    "sourceEventIds": [
-      "alcm-toy-drive-concert-macon-2026-12-04",
-      "https://www.facebook.com/events/1104405322361802/",
-      "https://alcmacon.com/calendar"
-    ],
-    "sources": [
-      {
-        "name": "Abundant Life Church event",
-        "url": "https://www.facebook.com/events/1104405322361802/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 130
-      },
-      {
-        "name": "Abundant Life Church calendar",
-        "url": "https://alcmacon.com/calendar",
-        "type": "manual_verified",
-        "authority": "official_venue",
-        "priority": 129
-      }
-    ],
-    "organizer": {
-      "name": "Abundant Life Church Macon",
-      "url": "https://alcmacon.com/"
-    },
-    "organizerWebsite": "https://alcmacon.com/",
-    "startDateTime": "2026-12-04T18:30:00-05:00",
-    "venueWebsite": "https://alcmacon.com/"
-  },
-  {
-    "id": "manual:room-sessions-live-jacksonville-2026-12-04",
-    "title": "Room Sessions Live: A Worship Experience",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "timezone": "America/New_York",
-    "city": "Jacksonville",
-    "state": "FL",
-    "postalCode": "32202",
-    "country": "US",
-    "address": "317 A Philip Randolph Blvd",
-    "venue": "Old St. Andrew’s",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "doorsTime": "19:00",
-    "price": "$22.99",
-    "firstSeen": "2026-11-17T03:02:15.130Z",
-    "artists": [],
-    "officialBill": [
-      "Marcus Young",
-      "Yarden Iman",
-      "EJ Hervey",
-      "Dejah Symone"
-    ],
-    "advertisedBilling": [
-      "Marcus Young",
-      "Yarden Iman",
-      "EJ Hervey",
-      "Dejah Symone"
-    ],
-    "confirmedMusicalBilling": [
-      "Marcus Young",
-      "Yarden Iman",
-      "EJ Hervey",
-      "Dejah Symone"
-    ],
-    "publicDescription": "The Personified Room brings Christian hip hop, worship and R&B to Old St. Andrew’s. Marcus Young, Yarden Iman, EJ Hervey and Dejah Symone perform live. Ty Scott King shares spoken word and Big Fil hosts.",
-    "description": "The Personified Room brings Christian hip hop, worship and R&B to Old St. Andrew’s. Marcus Young, Yarden Iman, EJ Hervey and Dejah Symone perform live. Ty Scott King shares spoken word and Big Fil hosts.",
-    "publicNotice": "Doors open at 7 PM. Clothing and toy donations are welcome.",
-    "lastVerified": "2026-11-28T23:24:37.185830+00:00",
-    "auditVerified": "2026-11-28",
-    "confidence": "high",
-    "authority": "official_organizer",
-    "status": "scheduled",
-    "eventType": "concert",
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "lineupExplicit": true,
-    "ticketUrl": "https://posh.vip/e/room-sessions-live-a-worship-experience",
-    "ticketUrlVerified": true,
-    "officialUrl": "https://www.instagram.com/p/DfPWG7lyXud/",
-    "image": "assets/events/room-sessions-live-jacksonville-2026-12-04-original.jpg",
-    "imagePosition": "center",
-    "imageType": "event_artwork",
-    "imageOverride": true,
-    "imageSource": "Original Room Sessions flyer from The Personified Room",
-    "imageSourceUrl": "https://www.instagram.com/p/DfPWG7lyXud/",
-    "sourceEventIds": [
-      "room-sessions-live-jacksonville-2026-12-04",
-      "https://www.instagram.com/p/DfPWG7lyXud/",
-      "https://posh.vip/e/room-sessions-live-a-worship-experience",
-      "https://www.instagram.com/p/DgQ7tdwg9z4/",
-      "https://www.instagram.com/p/Df5dFTIn_mA/"
-    ],
-    "sources": [
-      {
-        "name": "The Personified Room concert flyer",
-        "url": "https://www.instagram.com/p/DfPWG7lyXud/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 130
-      },
-      {
-        "name": "Official Room Sessions tickets",
-        "url": "https://posh.vip/e/room-sessions-live-a-worship-experience",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 129
-      },
-      {
-        "name": "Updated organizer flyer",
-        "url": "https://www.instagram.com/p/DgQ7tdwg9z4/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 128
-      },
-      {
-        "name": "Marcus Young performance announcement",
-        "url": "https://www.instagram.com/p/Df5dFTIn_mA/",
-        "type": "manual_verified",
-        "authority": "official_artist",
-        "priority": 127
-      }
-    ],
-    "organizer": {
-      "name": "The Personified Room",
-      "url": "https://www.instagram.com/personifiedroom/"
-    },
-    "organizerWebsite": "https://www.instagram.com/personifiedroom/",
-    "startDateTime": "2026-12-04T19:30:00-05:00",
-    "endDateTime": "2026-12-04T21:30:00-05:00",
-    "hosts": [
-      "Big Fil"
-    ],
-    "venueWebsite": "https://jaxhistoryvenues.org/about"
-  },
-  {
     "id": "manual:shine-showcase-los-angeles-2027-01-16",
     "title": "SHINE Showcase",
     "startDate": "2027-01-16",
@@ -19403,103 +19039,6 @@
       }
     ],
     "lastVerified": "2026-11-30T14:44:27.532044+00:00",
-    "auditVerified": "2026-11-30"
-  },
-  {
-    "id": "manual:the-club-third-anniversary-jacksonville-2026-12-04",
-    "title": "The Club Third Anniversary",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "startTime": "19:00",
-    "endTime": "22:00",
-    "doorsTime": "19:00",
-    "startDateTime": "2026-12-04T19:00:00-05:00",
-    "endDateTime": "2026-12-04T22:00:00-05:00",
-    "timezone": "America/New_York",
-    "city": "Jacksonville",
-    "state": "FL",
-    "postalCode": "32205",
-    "country": "US",
-    "address": "932 Edgewood Avenue South",
-    "venue": "Murray Hill Theatre",
-    "venueWebsite": "https://murrayhilltheatre.com/",
-    "firstSeen": "2026-11-17T02:57:16.346944+00:00",
-    "artists": [],
-    "officialBill": [
-      "C. Lynn",
-      "Gedeon Tilus",
-      "Danny Osha",
-      "YKD"
-    ],
-    "advertisedBilling": [
-      "C. Lynn",
-      "Gedeon Tilus",
-      "Danny Osha",
-      "YKD"
-    ],
-    "confirmedMusicalBilling": [
-      "C. Lynn",
-      "Gedeon Tilus",
-      "Danny Osha",
-      "YKD"
-    ],
-    "description": "The Club celebrates its third anniversary at Murray Hill Theatre with live performances by C. Lynn, Gedeon Tilus, Danny Osha and YKD.",
-    "publicDescription": "The Club celebrates its third anniversary at Murray Hill Theatre with live performances by C. Lynn, Gedeon Tilus, Danny Osha and YKD.",
-    "ageRestriction": "18+",
-    "price": "$10 in advance, $15 at the door",
-    "eventType": "concert",
-    "status": "scheduled",
-    "authority": "official_organizer",
-    "confidence": "high",
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "lineupExplicit": true,
-    "ticketUrl": "https://app.opendate.io/confirms/754236/web_orders/new",
-    "ticketUrlVerified": true,
-    "officialUrl": "https://murrayhilltheatre.com/shows/the-club-where-creativity-and-faith-unite-december-04-2026-754236/",
-    "eventInstagram": "https://www.instagram.com/p/DgQ3-XDNmXC/",
-    "organizerInstagram": "https://www.instagram.com/theclubjax/",
-    "organizer": {
-      "name": "The Club",
-      "url": "https://www.instagram.com/theclubjax/"
-    },
-    "organizerWebsite": "https://www.instagram.com/theclubjax/",
-    "image": "assets/events/the-club-third-anniversary-jacksonville-2026-12-04-original.jpg",
-    "imagePosition": "center",
-    "imageType": "event_artwork",
-    "imageOverride": true,
-    "imageSource": "Original anniversary lineup flyer from Murray Hill Theatre",
-    "imageSourceUrl": "https://www.instagram.com/p/DgQ3-XDNmXC/",
-    "sourceEventIds": [
-      "the-club-third-anniversary-jacksonville-2026-12-04",
-      "https://www.instagram.com/p/DgQ3-XDNmXC/",
-      "https://murrayhilltheatre.com/shows/the-club-where-creativity-and-faith-unite-december-04-2026-754236/",
-      "https://app.opendate.io/confirms/754236/web_orders/new"
-    ],
-    "sources": [
-      {
-        "name": "Murray Hill Theatre anniversary lineup and flyer",
-        "url": "https://www.instagram.com/p/DgQ3-XDNmXC/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 130
-      },
-      {
-        "name": "Murray Hill Theatre event details",
-        "url": "https://murrayhilltheatre.com/shows/the-club-where-creativity-and-faith-unite-december-04-2026-754236/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 129
-      },
-      {
-        "name": "Murray Hill Theatre ticket checkout",
-        "url": "https://app.opendate.io/confirms/754236/web_orders/new",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 128
-      }
-    ],
-    "lastVerified": "2026-11-30T16:09:31.038419+00:00",
     "auditVerified": "2026-11-30"
   },
   {
@@ -21628,90 +21167,6 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 122
-      }
-    ]
-  },
-  {
-    "id": "manual:lifelines-travieso-costa-mesa-2026-12-04",
-    "title": "Lifelines",
-    "startDate": "2026-12-04",
-    "startTime": "19:00",
-    "doorsTime": "18:50",
-    "timezone": "America/Los_Angeles",
-    "venue": "The Loft at The Crossing Church",
-    "address": "2115 Newport Blvd",
-    "postalCode": "92627",
-    "city": "Costa Mesa",
-    "state": "CA",
-    "country": "US",
-    "headliner": "David “Travieso” Medina",
-    "publicDescription": "David “Travieso” Medina performs songs from his Christian rap album The Testimony at Lifelines. Everyone is welcome.",
-    "officialUrl": "https://www.instagram.com/p/DgbSD0dpQF5/",
-    "endDate": "2026-12-04",
-    "artists": [
-      "David “Travieso” Medina"
-    ],
-    "advertisedBilling": [
-      "David “Travieso” Medina"
-    ],
-    "officialBill": [
-      "David “Travieso” Medina"
-    ],
-    "confirmedMusicalBilling": [
-      "David “Travieso” Medina"
-    ],
-    "lineupExplicit": true,
-    "musicConfirmed": true,
-    "liveCHHMusicalPerformanceConfirmed": true,
-    "eventType": "concert",
-    "status": "scheduled",
-    "description": "David “Travieso” Medina performs songs from his Christian rap album The Testimony at Lifelines. Everyone is welcome.",
-    "startDateTime": "2026-12-04T19:00:00-08:00",
-    "organizer": {
-      "name": "Lifelines Recovery Ministry",
-      "url": "https://thecrossing.com/recovery/"
-    },
-    "organizerWebsite": "https://thecrossing.com/recovery/",
-    "image": "assets/events/kc-approved-dec3-lifelines-travieso-costa-mesa-2026-12-04.jpg",
-    "imageType": "event_artwork",
-    "imageOverride": true,
-    "imagePosition": "center",
-    "detailImageLayout": "portrait",
-    "imageSource": "David Medina concert flyer",
-    "imageSourceUrl": "https://www.instagram.com/p/Dga9s8av1pe/",
-    "confidence": "high",
-    "authority": "official_organizer",
-    "firstSeen": "2026-12-03T00:25:42.505446+00:00",
-    "auditVerified": "2026-12-03",
-    "lastVerified": "2026-12-03T15:45:46Z",
-    "sources": [
-      {
-        "name": "Artist flyer",
-        "url": "https://www.instagram.com/p/Dga9s8av1pe/",
-        "type": "manual_verified",
-        "authority": "official_artist",
-        "priority": 130
-      },
-      {
-        "name": "Lifelines ministry announcement",
-        "url": "https://www.instagram.com/p/DgbSD0dpQF5/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 125
-      },
-      {
-        "name": "The Crossing recovery ministry",
-        "url": "https://thecrossing.com/recovery/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 125
-      },
-      {
-        "name": "Church address",
-        "url": "https://thecrossing.com/contact-us/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 125
       }
     ]
   },
