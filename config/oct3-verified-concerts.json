@@ -30697,5 +30697,83 @@
     "image": "assets/events/confirmation-kickoff-joe-melendrez-newbury-park-2027-02-21.webp",
     "imagePosition": "center",
     "imageOverride": true
+  },
+  {
+    "id": "kb-at-camp-electric-murfreesboro-2027-06-30",
+    "title": "KB at Camp Electric",
+    "startDate": "2027-06-30",
+    "timezone": "America/Chicago",
+    "artists": [
+      "KB"
+    ],
+    "headliner": "KB",
+    "venue": "Middle Tennessee State University",
+    "city": "Murfreesboro",
+    "address": "1301 E Main St",
+    "state": "TN",
+    "postalCode": "37132",
+    "country": "US",
+    "organizer": {
+      "name": "Camp Electric",
+      "url": "https://www.campelectric.com/"
+    },
+    "venueWebsite": "https://www.mtsu.edu/",
+    "officialUrl": "https://www.campelectric.com/lineup",
+    "admissionRestriction": "For registered campers ages 13–19",
+    "description": "KB performs at Camp Electric on Wednesday, June 30, at Middle Tennessee State University. The Rock the Camp contest winner opens with a 15-minute set. Concert admission is included for registered campers ages 13–19. The concert start time has yet to be announced.",
+    "publicDescription": "KB performs at Camp Electric on Wednesday, June 30, at Middle Tennessee State University. The Rock the Camp contest winner opens with a 15-minute set. Concert admission is included for registered campers ages 13–19. The concert start time has yet to be announced.",
+    "officialBill": [
+      "KB"
+    ],
+    "advertisedBilling": [
+      "KB"
+    ],
+    "confirmedMusicalBilling": [
+      "KB"
+    ],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "status": "scheduled",
+    "eventType": "concert",
+    "authority": "official_organizer",
+    "sourceName": "Camp Electric",
+    "confidence": "high",
+    "lastVerified": "2026-12-05T22:19:14+00:00",
+    "firstSeen": "2026-12-05",
+    "auditVerified": "2026-12-05",
+    "sources": [
+      {
+        "name": "Rock the Camp official rules, section 6",
+        "url": "https://rtc.campelectric.com/rules",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 130
+      },
+      {
+        "name": "Camp Electric concert lineup",
+        "url": "https://www.campelectric.com/lineup",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 130
+      },
+      {
+        "name": "Camp Electric campus and admission details",
+        "url": "https://www.campelectric.com/faq",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 130
+      }
+    ],
+    "image": "assets/events/kb-at-camp-electric-murfreesboro-2027-06-30.jpg",
+    "imageType": "artist",
+    "imageSource": "Camp Electric official lineup portrait of KB",
+    "imageSourceUrl": "https://static.wixstatic.com/media/e94c84_197a1be20f4e4ff5869c7a0cce786237~mv2.jpg",
+    "imagePosition": "center",
+    "detailImageLayout": "square",
+    "imageOverride": true,
+    "sourceEventIds": [
+      "campelectric:2027-06-30-kb"
+    ]
   }
 ]
