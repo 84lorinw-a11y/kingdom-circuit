@@ -7679,8 +7679,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/77E86szHcviDnptD7VFk15",
     "youtubeProfile": "https://www.youtube.com/channel/UCJ1vHlyWoJv5sdzgbyf0l5Q",
     "officialImageSource": "https://www.instagram.com/profoundartist/",
-    "imageUrl": "assets/artists/profound-artist-official-profile-nov30.jpg",
-    "imagePosition": "50% 36%",
+    "imageUrl": "assets/artists/profound-artist-owner-dec05.jpg",
+    "imagePosition": "50% 0%",
     "sourceRegistryVerified": true
   },
   "rajan monroe": {
@@ -15341,8 +15341,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/77E86szHcviDnptD7VFk15",
     "youtubeProfile": "https://www.youtube.com/channel/UCJ1vHlyWoJv5sdzgbyf0l5Q",
     "officialImageSource": "https://www.instagram.com/profoundartist/",
-    "imageUrl": "assets/artists/profound-artist-official-profile-nov30.jpg",
-    "imagePosition": "50% 36%",
+    "imageUrl": "assets/artists/profound-artist-owner-dec05.jpg",
+    "imagePosition": "50% 0%",
     "sourceRegistryVerified": true
   },
   "rajan monroe": {
@@ -17841,8 +17841,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "profound artist": {
-    "imageUrl": "assets/artists/profound-artist-official-profile-nov30.jpg",
-    "imagePosition": "50% 36%"
+    "imageUrl": "assets/artists/profound-artist-owner-dec05.jpg",
+    "imagePosition": "50% 0%"
   },
   "rajan monroe": {
     "imageUrl": "assets/artists/rajan-monroe-official-profile-nov30.jpg",
