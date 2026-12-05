@@ -7707,8 +7707,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/74r0Wk6h3tijwBaePkiHtc",
     "youtubeProfile": "https://www.youtube.com/@reborntharebizzle",
     "officialImageSource": "https://www.instagram.com/reborntharebizzle/",
-    "imageUrl": "assets/artists/reborn-tha-rebizzle-official-profile-nov30.jpg",
-    "imagePosition": "50% 24%",
+    "imageUrl": "assets/artists/reborn-tha-rebizzle-principles-of-life.webp",
+    "imagePosition": "50% 50%",
     "state": "CT",
     "country": "US",
     "sourceRegistryVerified": true
@@ -15369,8 +15369,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/74r0Wk6h3tijwBaePkiHtc",
     "youtubeProfile": "https://www.youtube.com/@reborntharebizzle",
     "officialImageSource": "https://www.instagram.com/reborntharebizzle/",
-    "imageUrl": "assets/artists/reborn-tha-rebizzle-official-profile-nov30.jpg",
-    "imagePosition": "50% 24%",
+    "imageUrl": "assets/artists/reborn-tha-rebizzle-principles-of-life.webp",
+    "imagePosition": "50% 50%",
     "state": "CT",
     "country": "US",
     "sourceRegistryVerified": true
@@ -17849,8 +17849,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "reborn tha rebizzle": {
-    "imageUrl": "assets/artists/reborn-tha-rebizzle-official-profile-nov30.jpg",
-    "imagePosition": "50% 24%"
+    "imageUrl": "assets/artists/reborn-tha-rebizzle-principles-of-life.webp",
+    "imagePosition": "50% 50%"
   },
   "yoshuathemessenger": {
     "imageUrl": "assets/artists/yoshuathemessenger-official-profile-nov30.jpg",
