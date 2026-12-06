@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-05T11:18:47Z",
-  "lastSuccessfulUpdate": "2026-12-05T11:18:47Z",
-  "eventsPublished": 280,
-  "candidatesCollected": 529,
+  "lastAttempt": "2026-12-06T11:20:17Z",
+  "lastSuccessfulUpdate": "2026-12-06T11:20:17Z",
+  "eventsPublished": 283,
+  "candidatesCollected": 543,
   "artistsConfigured": 531,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,12 +15,12 @@
   "socialSearchArtistsEnabled": 486,
   "freeTextAliasesProtected": 405,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 63,
-  "ticketmasterEventsFound": 26,
+  "officialEventsFound": 69,
+  "ticketmasterEventsFound": 28,
   "instagramArtistsConfigured": 486,
   "instagramQueriesRun": 488,
   "instagramQueriesAttempted": 486,
-  "instagramResultsFound": 0,
+  "instagramResultsFound": 1,
   "instagramEventsFound": 0,
   "instagramCandidates": [
     {
@@ -46,6 +46,16 @@
       "state": "",
       "score": 2,
       "reason": "the known post was not publicly indexed with enough event details"
+    },
+    {
+      "url": "https://www.instagram.com/p/DaTXXKBTOdV/",
+      "title": "CrossFit Minerva Central Coast | Strict pull-ups build the strength ...",
+      "artists": [],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 0,
+      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
@@ -276,12 +286,12 @@
     {
       "name": "TPR - Caleb Gordon Eden Experience",
       "status": "ok",
-      "eventsFound": 0
+      "eventsFound": 5
     },
     {
       "name": "TPR - Forrest Frank Jesus Generation Tour",
       "status": "ok",
-      "eventsFound": 31
+      "eventsFound": 32
     },
     {
       "name": "TPR - Lecrae Reconstruction World Tour",
@@ -625,5 +635,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-06T08:49:06Z"
+  "artistWebsiteMergeAt": "2026-12-06T11:49:05Z"
 }
