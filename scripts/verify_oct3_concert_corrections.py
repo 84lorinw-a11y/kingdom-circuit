@@ -11,6 +11,7 @@ from apply_verified_event_overrides import REVIVAL_NIGHT_EVENT
 from apply_verified_show_artwork import BY_ID
 from build_seo_site import event_path, fnv
 from verify_egr_bizzle_updates import uses_image
+from verify_show_artwork import published_event_path
 from apply_verified_show_information import enrich
 from event_visibility import event_is_past
 from catalog_clock import catalog_date
@@ -53,6 +54,17 @@ def verify(site, *, as_of=None):
         if event_is_past(expected, today):
             continue
         matches = [e for e in events if key(e) == key(expected)]
+        if expected.get('status') in {'cancelled', 'canceled'}:
+            assert not matches, (expected['id'], 'cancelled concert in upcoming feeds')
+            path = published_event_path(dict(expected, id='manual:' + key(expected)), ROOT)
+            page = (site / path.strip('/') / 'index.html').read_text()
+            schemas = [json.loads(raw) for raw in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S)]
+            concert = next(s for s in schemas if s.get('@type') == 'MusicEvent')
+            assert concert.get('eventStatus') == 'https://schema.org/EventCancelled', expected['id']
+            assert 'offers' not in concert and not expected.get('ticketUrl'), (expected['id'], 'ticket offer')
+            assert set(expected.get('advertisedBilling', [])) <= {p['name'] for p in concert['performer']}, expected['id']
+            assert uses_image(page, site, expected['image']), (expected['id'], 'archived artwork')
+            continue
         assert matches, expected['id']
         for e in matches:
             for field in ['startDate','startTime','venue','artists','advertisedBilling']:

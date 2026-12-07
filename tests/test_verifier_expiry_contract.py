@@ -101,6 +101,26 @@ class FinalVerifierExpiryContractTests(unittest.TestCase):
             with self.subTest(day=day), self.assertRaisesRegex(AssertionError, self.event['id']):
                 self.verify(day)
 
+    def test_cancelled_show_requires_a_retained_notice_and_no_upcoming_card(self):
+        self.event.update(status='cancelled', ticketUrl='')
+        public = self.prepare(visible=False)
+        page = self.site / event_path(public).strip('/') / 'index.html'
+        schema = {'@type':'MusicEvent', 'eventStatus':'https://schema.org/EventCancelled',
+                  'performer':[{'name':name} for name in public['advertisedBilling']]}
+        original = page.read_text()
+        def set_schema(value):
+            page.write_text(original + '<script type="application/ld+json">' + json.dumps(value) + '</script>')
+        set_schema(schema)
+        self.verify('2026-11-14')
+        for wrong in (dict(schema, offers={'price':10}), dict(schema, eventStatus='https://schema.org/EventScheduled')):
+            set_schema(wrong)
+            with self.assertRaises(AssertionError):
+                self.verify('2026-11-14')
+        self.prepare(visible=True)
+        set_schema(schema)
+        with self.assertRaisesRegex(AssertionError, 'upcoming feeds'):
+            self.verify('2026-11-14')
+
     def test_wrong_active_facts_and_missing_original_artwork_still_fail(self):
         for field, wrong in (('venue','Wrong venue'), ('artists',['Wrong artist']),
                              ('startTime','21:30'), ('advertisedBilling',['Wrong bill'])):
