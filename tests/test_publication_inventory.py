@@ -170,6 +170,11 @@ class PublicationInventoryTests(unittest.TestCase):
         event = dict(event, id='manual:' + event['id'])
         self.write('config/owner-reviewed-roster.json',
                    {'artists': [self.artist], 'removedArtists': ['Madiel Lara']})
+        self.assertEqual('cancelled', event['status'])
+        self.write('events.json', [self.event, event])
+        self.assertEqual([], self.verify()['errors'])
+        # The exception still admits this booking if the organizer reinstates it.
+        event = dict(event, status='scheduled')
         self.write('events.json', [self.event, event])
         self.assert_error('missing from catalog')
         self.catalog['shows'].append(self.show(event))

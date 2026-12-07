@@ -51756,16 +51756,16 @@
         "lineupExplicit": true,
         "musicConfirmed": true,
         "eventType": "concert",
-        "status": "scheduled",
+        "status": "cancelled",
         "authority": "official_organizer",
         "confidence": "high",
         "officialUrl": "https://boletos.com/madiel-lara-columbus-oh/90704/",
-        "ticketUrl": "https://boletos.com/madiel-lara-columbus-oh/90704/",
-        "ticketUrlVerified": true,
-        "price": "General admission US$50 plus fees, currently US$55.12 total; middle row US$75 plus fees, currently US$81.62 total; VIP front rows US$100 plus fees, currently US$108.12 total.",
+        "ticketUrl": "",
+        "ticketUrlVerified": false,
+        "price": "",
         "firstSeen": "2026-11-12",
-        "lastVerified": "2026-11-17T00:50:03.961026+00:00",
-        "auditVerified": "2026-11-16",
+        "lastVerified": "2026-12-07T19:21:38.411081+00:00",
+        "auditVerified": "2026-12-07",
         "editorialBatch": "2026-11-16-six-authorized-shows",
         "image": "assets/events/madiel-lara-columbus-2026-12-12-official.jpg",
         "imageType": "event_artwork",
@@ -51773,8 +51773,8 @@
         "imageOverride": true,
         "imageSource": "Original official event artwork, preserved unchanged",
         "imageSourceUrl": "https://boletos.com/events/907/90704.jpg?v=1793721062",
-        "publicDescription": "Madiel Lara performs live at Iglesia Renuevo in Columbus with Christian rap, reggaeton and songs of faith. This all ages concert takes place December 12, 2026. Doors open at 7 PM Eastern; the exact music start time is unannounced. Free parking is available at the venue.",
-        "description": "Madiel Lara performs live at Iglesia Renuevo in Columbus with Christian rap, reggaeton and songs of faith. This all ages concert takes place December 12, 2026. Doors open at 7 PM Eastern; the exact music start time is unannounced. Free parking is available at the venue.",
+        "publicDescription": "The promoter’s ticket page marks Madiel Lara’s December 12 concert at Iglesia Renuevo in Columbus as cancelled.",
+        "description": "The promoter’s ticket page marks Madiel Lara’s December 12 concert at Iglesia Renuevo in Columbus as cancelled.",
         "detailsPending": false,
         "sourceName": "Official organizer, venue and ticket announcements",
         "sourceEventIds": [
@@ -51791,16 +51791,14 @@
         ],
         "scheduleDetails": [
           {
-            "label": "Concert schedule",
-            "text": "Doors open at 7 PM Eastern. The performance start is unannounced."
-          },
-          {
-            "label": "Parking",
-            "text": "Free parking at the venue."
+            "label": "Cancellation",
+            "text": "The promoter’s ticket page marks Madiel Lara’s December 12 concert at Iglesia Renuevo in Columbus as cancelled."
           }
         ],
         "primaryTimeKind": "doors",
-        "notes": "The ticket page explicitly calls 7 PM doors; do not turn this into an exact performance start. Organizer unnamed in source. Boletos is the ticket platform. First discovery November 12."
+        "notes": "The ticket page explicitly calls 7 PM doors; do not turn this into an exact performance start. Organizer unnamed in source. Boletos is the ticket platform. First discovery November 12.",
+        "statusNotes": "The promoter’s ticket page marks Madiel Lara’s December 12 concert at Iglesia Renuevo in Columbus as cancelled.",
+        "ticketAvailability": "cancelled"
       }
     },
     {
