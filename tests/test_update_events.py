@@ -843,9 +843,16 @@ class KingdomCircuitV9Tests(unittest.TestCase):
         self.assertIn("flame-live-plano-2026", ids)
         self.assertIn("lifelight-sioux-falls-2026", ids)
         self.assertEqual(sum(1 for event in events if str(event.get("id", "")).startswith("caleb-gordon-eden-")), 8)
-        # Preserve the original 21-date EGR schedule while allowing separately
-        # verified festival/conference appearances to be added later.
-        self.assertEqual(sum(1 for event in events if str(event.get("id", "")).startswith("egr-2026-")), 21)
+        # Account for the original itinerary across published and explicitly held dates.
+        egr_ids = {event_id for event_id in ids if event_id.startswith("egr-2026-")}
+        jamestown = "egr-2026-12-12-jamestown-nd"
+        holds = json.loads((ROOT / "config" / "review-held-events.json").read_text())
+        self.assertTrue(any(row.get("excludedEventId", "").removeprefix("manual:") == jamestown
+                            and row.get("reviewStatus") == "unresolved_schedule_conflict"
+                            and row.get("publish") is False for row in holds))
+        self.assertNotIn(jamestown, egr_ids)
+        self.assertIn("egr-2026-12-11-fargo-nd", egr_ids)
+        self.assertEqual(len(egr_ids | {jamestown}), 21)
         self.assertIn("let-the-church-sing-tour-dunedin-2026", ids)
 
     def test_verified_tommy_zuko_and_yasmine_jinelle_shows_are_durable(self):
