@@ -57,6 +57,14 @@ OWNER_REJECTED_OCCURRENCES = {
         "urls": {("eventbrite.com", "/e/annual-christmas-banquet-2026-tickets-2003709362642")},
         "bandsintown_ids": set(),
     },
+    "2026-12-13": {
+        "event_ids": {"official:22266e20021b7ab47403"},
+        "urls": {
+            ("miketeezymusic.com", "/event-details/mike-teezy-day-dance-crafts-event"),
+            ("music.apple.com", "/us/concerts/ce.e7630a43-33a6-4b8a-8013-3ca99bd35948"),
+        },
+        "bandsintown_ids": {"109174921"},
+    },
     "2026-12-18": {
         "urls": {("instagram.com", "/p/Dgf54LiPIYe")},
         "bandsintown_ids": {"1041116185"},

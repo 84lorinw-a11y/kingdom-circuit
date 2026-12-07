@@ -487,6 +487,18 @@
         "/event/forrest-frank-the-jesus-generation-tour-2027-06-18-washington-d-c-event-info-buy-tickets-jun-21-2027-7-00pm-louisville-8acdae/"
       ],
       "evidence": "Reviewed December 5, 2026 after the owner authorized repair: the TPR collection importer at https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour created this duplicate of the retained, manually verified World Tour performance. The collection lists June 18, 2027 Washington D.C. followed by June 21 Louisville KY. A page-wide regex swallowed both rows and assigned KY to the Washington duplicate. Preserve Nationals Park, Washington DC, and the existing city-specific official source. Resolve only this exact source identity and redirect its published path. Do not copy the alias title, location, venue, ticket URL, artwork or other facts. Keep all accepted canonical details and original discovery history; retain unrelated dates and performances. The repaired row parser normalizes D.C. to DC and yields exact source ID official:f6f8988ca41ea75aa4d2, with the same June 18 date and city-specific official product URL as this survivor. Treat that corrected collection identity as an alias too, while retaining the reviewed venue, full lineup, artwork, admission and other accepted details."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-st-louis-2027-08-02",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-08-02-st-louis-a4a5a1/",
+      "aliasIds": [
+        "ticketmaster:vv1AkZkpkGkdhQGSq"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-the-jesus-generation-tour-2027-08-02-saint-louis-dd86b8/"
+      ],
+      "evidence": "Reviewed December 7, 2026. TPR lists Forrest Frank, Phil Wickham and KB at Busch Stadium in St. Louis on August 2, 2027 at 7 PM Central: https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-st-louis-mo-august-2-2027. The venue confirms the same date and bill: https://www.mlb.com/cardinals/tickets/concerts/forrest-frank. The regular concert listing at https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD confirms the same venue, date, three performers, 5 PM doors and 7 PM show. Preserve the original manual listing and redirect the duplicate Ticketmaster URL to it."
     }
   ],
   "redirects": {
@@ -539,7 +551,9 @@
     "/event/mica-at-the-banshee-bar-2026-12-18-san-diego-c1bfb8/",
     "/event/jackie-hill-perry-at-north-monroe-baptist-church-2027-01-19-monroe-f5abca/",
     "/event/jackie-hill-perry-at-concord-church-2027-01-20-dallas-07031f/",
-    "/event/jackie-hill-perry-at-inspire-church-2027-01-21-north-houston-ee6006/"
+    "/event/jackie-hill-perry-at-inspire-church-2027-01-21-north-houston-ee6006/",
+    "/event/mike-teezy-at-690-jonestown-rd-2026-12-13-winston-salem-681652/",
+    "/event/mike-teezy-690-jonestown-rd-2026-12-13-winston-salem-f56fa7/"
   ],
   "reviewRequired": [
     {
