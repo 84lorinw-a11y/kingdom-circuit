@@ -11637,27 +11637,30 @@
   },
   "g-g-g": {
     "artist": "G.G.G.",
-    "imageSha256": "a3ee9206d047a6e9396dbfd99868250445f5a789780b58849b67baf9556b3caf",
-    "reason": "Framing reviewed for the selected official artist portrait.",
+    "imageSha256": "294ff55a96cfe901a48d170a3e9b589a43c498a4c1496cc414dff4eb87d8f123",
+    "reason": "Use the artist's current square Instagram portrait with the full illustration visible.",
     "desktop": {
       "window": [
-        0.1,
-        0.07,
-        0.9,
-        0.54
+        0,
+        0,
+        1,
+        1
       ],
-      "ratio": 0.9375,
-      "nameSize": 5.6
+      "ratio": 1,
+      "nameSize": 5.6,
+      "nameBelow": true,
+      "maxWidth": 560
     },
     "mobile": {
       "window": [
-        0.1,
-        0.07,
-        0.9,
-        0.54
+        0,
+        0,
+        1,
+        1
       ],
-      "ratio": 0.9375,
-      "nameSize": 8.6
+      "ratio": 1,
+      "nameSize": 8.6,
+      "nameBelow": true
     }
   },
   "tiburon-tha-rapper": {
