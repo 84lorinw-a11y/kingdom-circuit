@@ -24,10 +24,9 @@ class HomepageAuditRolloverTests(unittest.TestCase):
             "jimmy-rock-rave-worship-dallas-2026",
         ):
             event = dict(verifier.requested_events.UPSERTS[event_id], id="manual:" + event_id)
-            framing = "artist-photo" if "wawa" in event_id else "event-artwork"
             jimmy_cards.append(
                 f'<article data-event-card><a href="{builder.event_path(event)}">Show</a>'
-                f'<img class="{framing}" src="/assets/optimized/jimmy.webp"></article>'
+                '<img class="event-artwork" src="/assets/optimized/jimmy.webp"></article>'
             )
         pages[Path("artists/jimmy-rock/index.html")] = "".join(jimmy_cards)
         for path, asset in (

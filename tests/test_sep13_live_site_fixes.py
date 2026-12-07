@@ -58,8 +58,10 @@ class September13LiveSiteFixTests(unittest.TestCase):
     def test_jimmy_rock_reschedule_does_not_display_the_old_date_on_its_image(self):
         event = self.live_event("jimmy-rock-worship-wawa-miami-2026")
         self.assertEqual("2026-12-18", event["startDate"])
-        self.assertEqual("assets/artists/jimmy-rock-primary.webp", event["image"])
-        self.assertEqual("artist", event["imageType"])
+        self.assertEqual("assets/events/DgdQ_8bG-9j-portrait-d8c6d5a685.jpg", event["image"])
+        self.assertEqual("https://www.instagram.com/p/DgdQ_8bG-9j/", event["imageSourceUrl"])
+        self.assertEqual("event_artwork", event["imageType"])
+        self.assertTrue(event["imageOverride"])
 
     def test_jimmy_rock_miami_weather_reschedule_is_durable(self):
         import apply_sep13_requested_events as requested
@@ -192,7 +194,7 @@ class September13LiveSiteFixTests(unittest.TestCase):
         import apply_verified_show_repairs as verified
 
         self.assertEqual(
-            "assets/events/jimmy-rock-worship-wawa-miami-2026.jpg",
+            "assets/events/DgdQ_8bG-9j-portrait-d8c6d5a685.jpg",
             requested.UPSERTS["jimmy-rock-worship-wawa-miami-2026"]["image"],
         )
         self.assertEqual(

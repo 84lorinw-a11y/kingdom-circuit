@@ -419,7 +419,7 @@ def verify_canonicals_and_sitemap(site: Path, pages: Dict[Path, str], audit: Aud
 
 
 def verify_jimmy_artwork(jimmy: str, audit: Audit) -> None:
-    """Require the reviewed framing, including Wawa's corrected portrait."""
+    """Require event-artwork framing for each reviewed Jimmy Rock flyer."""
     cards = repair.CARD_RE.findall(jimmy)
     for event_id in (
         "jimmy-rock-worship-wawa-miami-2026",
@@ -435,8 +435,7 @@ def verify_jimmy_artwork(jimmy: str, audit: Audit) -> None:
         for card in matches:
             image = re.search(r"<img\b[^>]*>", card, re.I | re.S)
             tag = image.group(0) if image else ""
-            expected_class = "artist-photo" if event_id == "jimmy-rock-worship-wawa-miami-2026" else "event-artwork"
-            audit.expect(expected_class in tag, f"Jimmy Rock reviewed image framing missing: {event_id}")
+            audit.expect("event-artwork" in tag, f"Jimmy Rock reviewed image framing missing: {event_id}")
     for card in cards:
         image = re.search(r"<img\b[^>]*>", card, re.I | re.S)
         tag = image.group(0) if image else ""

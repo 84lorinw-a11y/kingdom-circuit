@@ -7,7 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT = "2026-09-13"
 JIMMY_IMAGE = "assets/artists/jimmy-rock-primary.webp"
-JIMMY_MIAMI_EVENT_IMAGE = "assets/events/jimmy-rock-worship-wawa-miami-2026.jpg"
+JIMMY_MIAMI_EVENT_IMAGE = "assets/events/DgdQ_8bG-9j-portrait-d8c6d5a685.jpg"
+JIMMY_MIAMI_DECEMBER_POST = "https://www.instagram.com/p/DgdQ_8bG-9j/"
 JIMMY_DENVER_EVENT_IMAGE = "assets/events/jimmy-rock-rave-worship-denver-2026.jpg"
 JIMMY_DALLAS_EVENT_IMAGE = "assets/events/jimmy-rock-rave-worship-dallas-2026.webp"
 BOISE_EVENT_IMAGE = "assets/events/boise-invasion-2026.jpg"
@@ -180,15 +181,15 @@ UPSERTS = {
         rescheduleReason="Weather", auditVerified="2026-12-04", ticketUrlVerified=True,
         legacyEventPaths=[JIMMY_MIAMI_OLD_PATH, "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-12-18-miami-17834a/"],
         image=JIMMY_MIAMI_EVENT_IMAGE, image_type="event_artwork", image_override=True,
-        imageSource="The Worship Wawa official event poster",
-        imageSourceUrl="https://www.theworshipwawa.com/jimmyrock-rave-worship",
+        imageSource="The Worship Wawa December 18 program flyer",
+        imageSourceUrl=JIMMY_MIAMI_DECEMBER_POST,
         rideTimes=[], ageRestriction="18+ for the worship rave",
         publicDescription="JIMMY ROCK headlines The Worship Wawa’s Christmas worship rave in Miami. Opening DJs are also scheduled.",
         scheduleNote="Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM.",
         notes="Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18. The organizer lists JIMMY ROCK as the main set. The venue and individual set times are pending.",
         extra=[
             src("Official weather postponement announcement", JIMMY_MIAMI_RESCHEDULE_POST, "official_event", 112),
-            src("The Worship Wawa December program announcement", "https://www.instagram.com/p/DgdQ_8bG-9j/", "official_event", 112),
+            src("The Worship Wawa December program announcement", JIMMY_MIAMI_DECEMBER_POST, "official_event", 112),
             src("The Worship Wawa official event page", "https://www.theworshipwawa.com/jimmyrock-rave-worship", "artist_calendar", 100),
             src("JIMMY ROCK Bandsintown", "https://www.bandsintown.com/e/108769357", "artist_calendar", 74),
         ]
