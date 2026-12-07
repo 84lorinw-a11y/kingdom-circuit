@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kingdom Circuit">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="https://kingdomcircuit.com/assets/social-preview-circle-20261017.png">
+  <meta property="og:image:alt" content="Kingdom Circuit circular logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#080808">
+  <link rel="icon" href="https://kingdomcircuit.com/assets/favicon-kc-stacked-v2-48.png">
+  <script type="application/ld+json">$schema</script>
+  <style>
+    :root { color-scheme:dark; --ink:#080808; --paper:#f7f3eb; --muted:#b7b0a8; --red:#f08067; --line:#35302d }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--ink); color:var(--paper); font:16px/1.5 Arial,Helvetica,sans-serif }
+    a { color:inherit; text-underline-offset:.18em }
+    a:hover { color:var(--red) }
+    a:focus-visible, input:focus-visible, summary:focus-visible, button:focus-visible { outline:3px solid var(--red); outline-offset:3px }
+    [hidden] { display:none !important }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; white-space:nowrap; clip-path:inset(50%) }
+    .wrap { width:min(100% - 44px,1100px); margin-inline:auto }
+    .sitebar { border-top:4px solid #df674e; border-bottom:1px solid var(--line) }
+    .sitebar .wrap, .foot .wrap { display:flex; align-items:center; justify-content:space-between; gap:20px }
+    .wordmark { display:inline-flex; align-items:center; min-height:62px }
+    .wordmark img { display:block; width:clamp(157px,18vw,196px); height:auto }
+    nav { display:flex; align-items:center; gap:clamp(14px,3vw,32px) }
+    nav a, .foot a { display:inline-flex; align-items:center; min-height:44px; font-size:.88rem; font-weight:700; text-decoration:none }
+    nav a:hover, .foot a:hover { text-decoration:underline }
+    .intro { display:grid; grid-template-columns:minmax(0,2fr) minmax(200px,1fr); align-items:end; gap:clamp(24px,5vw,84px); padding-block:clamp(38px,6vw,74px) 34px }
+    h1, h2, p { margin:0 }
+    h1 { font-size:clamp(36px,5.4vw,74px); letter-spacing:-.052em; line-height:1.02; font-weight:800; text-wrap:balance }
+    h1 span { display:block; margin-top:.09em; color:var(--red) }
+    .lede { margin-top:19px; max-width:54ch; color:#d6d0c9; font-size:clamp(1rem,1.6vw,1.14rem); line-height:1.52 }
+    .stats { margin:0; padding:4px 0 3px clamp(20px,3vw,40px); border-left:1px solid var(--line); display:flex; flex-wrap:wrap; align-items:flex-start; gap:clamp(18px,2vw,32px) }
+    .stats div { display:flex; flex-direction:column-reverse }
+    .stats dd { margin:0; font-weight:750; font-size:clamp(29px,3vw,43px); letter-spacing:-.05em; line-height:1.1; font-variant-numeric:tabular-nums }
+    .stats dt { color:var(--muted); font-size:.82rem; margin-top:4px }
+    .ranking { border-top:2px solid var(--paper); padding-top:21px }
+    .table-top { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px }
+    h2 { font-size:clamp(1.35rem,2.4vw,1.8rem); letter-spacing:-.035em; line-height:1.1 }
+    .updated { color:var(--muted); font-size:.82rem; white-space:nowrap }
+    .searchbox { position:relative; display:block; margin-bottom:16px }
+    .searchbox:before { pointer-events:none; content:""; position:absolute; top:14px; left:15px; width:11px; height:11px; border:2px solid var(--muted); border-radius:50% }
+    .searchbox:after { pointer-events:none; content:""; position:absolute; top:27px; left:27px; width:7px; border-bottom:2px solid var(--muted); transform:rotate(45deg) }
+    input[type=search] { display:block; width:100%; height:46px; padding:0 16px 0 46px; border:1px solid #514945; border-radius:6px; background:#151413; color:var(--paper); font:inherit }
+    input::placeholder { color:#b9b2ac }
+    table { width:100%; border-spacing:0; table-layout:fixed; border-collapse:collapse }
+    th, td { text-align:left; padding:0 }
+    thead th { border-block:1px solid var(--line); padding:10px 0 8px; color:var(--muted); font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em }
+    .rank-col { width:12% }
+    .shows-col { width:19% }
+    thead th:last-child { text-align:right }
+    tbody th, tbody td { border-bottom:1px solid #2a2725; font-variant-numeric:tabular-nums }
+    tbody th a { display:flex; align-items:center; min-height:50px; padding:.65rem 8px .65rem 0; text-decoration:none; overflow-wrap:anywhere; line-height:1.22; font-size:clamp(1rem,1.5vw,1.13rem); font-weight:700 }
+    tbody th a:hover { text-decoration:underline }
+    .place { color:var(--muted); font-size:.92rem }
+    .count { text-align:right; font-size:1.17rem; font-weight:750 }
+    tbody tr[data-first] .place, tbody tr[data-first] .count { color:var(--red) }
+    .paging { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin:16px 0 25px }
+    .result, .empty { color:var(--muted); font-size:.93rem }
+    .empty { padding:22px 0 }
+    button { min-height:44px; border:1px solid #514945; background:#141311; color:var(--paper); padding:0 14px; border-radius:5px; cursor:pointer; font:600 .86rem Arial,sans-serif }
+    button:not(:disabled):hover { border-color:var(--red) }
+    button:disabled { opacity:.45; cursor:default }
+    details { margin-block:16px 40px; border-block:1px solid var(--line); color:var(--muted) }
+    summary { min-height:48px; padding:14px 0; cursor:pointer; color:var(--paper); font-weight:700 }
+    details p { max-width:76ch; padding-bottom:16px }
+    .foot { border-top:1px solid var(--line); padding:14px 0 24px; color:var(--muted) }
+    .foot strong { color:var(--paper); font-size:.9rem }
+    @media(max-width:700px) {
+      .wrap { width:calc(100% - 36px) }
+      .intro { display:block; padding:32px 0 23px }
+      .stats { margin-top:21px; padding:0; border:0; gap:32px }
+      .stats dd { font-size:1.65rem }
+      .ranking { padding-top:18px }
+      .table-top { flex-wrap:wrap; margin-bottom:13px }
+      tbody th a { min-height:48px }
+    }
+    @media(max-width:365px) {
+      .wrap { width:calc(100% - 28px) }
+      .sitebar .wrap { gap:10px }
+      nav { gap:11px }
+      .updated { font-size:.74rem }
+      .rank-col { width:15% }
+    }
+  </style>
+</head>
+<body>
+  <header class="sitebar"><div class="wrap">
+    <a class="wordmark" href="https://kingdomcircuit.com/" aria-label="Kingdom Circuit home"><img src="/assets/logo-wordmark.svg" alt="Kingdom Circuit" width="190" height="32"></a>
+    <nav aria-label="Site navigation"><a href="https://kingdomcircuit.com/shows/">All shows</a><a href="https://kingdomcircuit.com/artists/">Artists</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <div><h1 id="page-title">$year CHH Concerts <span>Show Totals by Artist</span></h1>
+        <p class="lede">Which Christian hip hop artists have the most shows on the calendar? See projected $year totals for the US and Canada.</p>
+      </div>
+      <dl class="stats"><div><dt>Artists tracked</dt><dd>$roster_size</dd></div><div><dt>With $year shows</dt><dd>$with_shows</dd></div></dl>
+    </section>
+    <section class="ranking" aria-labelledby="rank-title">
+      <div class="table-top"><h2 id="rank-title" tabindex="-1">Artist rankings</h2><p class="updated">As of <time datetime="$iso_date">$display_date</time></p></div>
+      <label class="searchbox" id="search-wrap" hidden><span class="sr-only">Search all tracked artists</span><input id="search" type="search" placeholder="Search all $roster_size artists" autocomplete="off"></label>
+      <table id="rank-table">
+        <caption class="sr-only">$year projected CHH shows in the US and Canada by artist</caption>
+        <colgroup><col class="rank-col"><col><col class="shows-col"></colgroup>
+        <thead><tr><th scope="col">Rank</th><th scope="col">Artist</th><th scope="col">Shows</th></tr></thead>
+        <tbody>$rows</tbody>
+      </table>
+      <p id="empty" class="empty" hidden>No artists match that search.</p>
+      <div class="paging" id="paging" hidden>
+        <p class="result" id="result" role="status" aria-live="polite"></p>
+        <div id="buttons"><button id="prev" type="button">Previous</button> <button id="next" type="button">Next</button></div>
+      </div>
+      <details><summary>How we count shows</summary>
+        <p>Each artist gets one credit per listed $year show in the US or Canada where they are billed to perform. Several artists can earn credit at the same concert. The totals include announced dates and can change as we add, correct or remove listings.</p>
+        <p>Artists with the same count share a rank. A zero means we have no qualifying show listed for that artist yet. Select any artist to visit their Kingdom Circuit profile.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="foot"><div class="wrap"><strong>Kingdom Circuit</strong><a href="https://kingdomcircuit.com/submit/">Submit a show ↗</a></div></footer>
+  <script>
+    (() => {
+      const table = document.getElementById('rank-table');
+      const search = document.getElementById('search');
+      const prev = document.getElementById('prev');
+      const next = document.getElementById('next');
+      const rows = Array.from(table.tBodies[0].rows);
+      const fold = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+      const entries = rows.map(row => ({
+        row, names: [row.cells[1].textContent, row.dataset.aliases].map(fold)
+      }));
+      const size = 25;
+      let start = 0;
+      function draw() {
+        const query = fold(search.value);
+        const matches = entries.filter(entry => entry.names.some(name => name.includes(query)));
+        const end = Math.min(start + size, matches.length);
+        const visible = new Set(matches.slice(start, end).map(entry => entry.row));
+        rows.forEach(row => { row.hidden = !visible.has(row); });
+        document.getElementById('empty').hidden = matches.length > 0;
+        document.getElementById('result').textContent = matches.length
+          ? (start + 1) + ' to ' + end + ' of ' + matches.length + (matches.length === 1 ? ' artist' : ' artists')
+          : '0 artists';
+        document.getElementById('buttons').hidden = matches.length <= size;
+        prev.disabled = start === 0;
+        next.disabled = end >= matches.length;
+      }
+      function step(direction) {
+        start += direction * size;
+        draw();
+        const heading = document.getElementById('rank-title');
+        heading.focus({preventScroll:true});
+        heading.scrollIntoView({block:'start'});
+      }
+      search.addEventListener('input', () => { start = 0; draw(); });
+      next.addEventListener('click', () => step(1));
+      prev.addEventListener('click', () => step(-1));
+      rows.filter(row => row.cells[0].textContent.trim() === '1').forEach(row => { row.dataset.first = ''; });
+      draw();
+      document.getElementById('search-wrap').hidden = false;
+      document.getElementById('paging').hidden = false;
+    })();
+  </script>
+</body>
+</html>
