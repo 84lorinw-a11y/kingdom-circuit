@@ -133,7 +133,8 @@ def menu():
             '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></summary>'
             f'<nav aria-label="More navigation"><a href="{SITE_BASE}">Home</a><a href="{href("/about-us/")}">About Us</a>'
             f'<a href="{href("/submit/")}">Submit a Show</a><a href="{href("/shows/this-weekend/")}">This Weekend</a>'
-            f'<a href="{href("/shows/this-month/")}">This Month</a><a href="{href("/new-shows/")}">New Shows</a></nav></details>')
+            f'<a href="{href("/shows/this-month/")}">This Month</a><a href="{href("/new-shows/")}">New Shows</a>'
+            f'<a href="{href("/chh/shows/2027/totals/")}">2027 Show Totals</a></nav></details>')
 
 def transform(relative,data,ctx):
     rel=str(relative)
@@ -417,6 +418,8 @@ def verify_current(site):
         doc = Document((site / rel).read_text())
         nav_node = doc.one(lambda n: n.tag == 'nav' and n.has('kc-location-nav'))
         assert [doc.text(n) for n in nav_node.children if n.tag == 'a'] == ['All Shows', 'States', 'Cities', 'Artists', 'Festivals']
+        dropdown = doc.one(lambda n: n.tag == 'nav' and n.attrs.get('aria-label') == 'More navigation')
+        assert [doc.text(n) for n in dropdown.children if n.attrs.get('href') == href('/chh/shows/2027/totals/')] == ['2027 Show Totals'], rel
     return {'version': VERSION, 'publicUpcomingShows': ctx['publicCount'], 'directoryLocations': verified_locations,
             'canadianProvinceLinks': province_links, 'cityConnections': city_connections,
             'productionIdentityVerified': True}

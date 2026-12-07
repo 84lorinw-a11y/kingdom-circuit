@@ -6,7 +6,8 @@ from pathlib import Path
 
 ORIGIN = 'https://kingdomcircuit.com'
 PRIMARY_ROUTES = ('/shows/', '/shows/states/', '/shows/cities/', '/artists/', '/festivals/')
-MORE_ROUTES = ('/', '/about-us/', '/submit/', '/shows/this-weekend/', '/shows/this-month/', '/new-shows/')
+MORE_ROUTES = ('/', '/about-us/', '/submit/', '/shows/this-weekend/', '/shows/this-month/', '/new-shows/',
+               '/chh/shows/2027/totals/')
 PAGE_ROUTES = tuple(dict.fromkeys(('/', *PRIMARY_ROUTES, *MORE_ROUTES, '/artists/kb/')))
 CSS_SELECTOR = 'css selector'
 
