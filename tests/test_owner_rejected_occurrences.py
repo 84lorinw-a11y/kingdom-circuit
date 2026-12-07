@@ -49,6 +49,18 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
             self.assertFalse(removed_event({'startDate': '2027-01-20', 'artists': [artist],
                                             'title': 'Concert', 'id': 'different-booking'}))
 
+    def test_egr_schedule_conflict_is_specific_to_the_jamestown_occurrence(self):
+        original = {'startDate': '2026-12-12', 'city': 'Jamestown', 'state': 'ND',
+                    'artists': ['EGR'], 'officialUrl': 'https://www.instagram.com/p/DboKM3GJM4A/'}
+        for prefix in ('', 'manual:'):
+            jamestown = dict(original, id=prefix + 'egr-2026-12-12-jamestown-nd')
+            self.assertTrue(removed_event(jamestown))
+            self.assertFalse(removed_event(dict(jamestown, startDate='2027-02-01')))
+        fargo = dict(original, id='manual:egr-2026-12-11-fargo-nd', city='Fargo',
+                     startDate='2026-12-11')
+        self.assertFalse(removed_event(fargo))
+        self.assertFalse(removed_event(dict(original, id='another-occurrence', city='Fargo')))
+
     def sacramento(self):
         return dict(id='manual:hookd-on-god-sacramento-2026-11-20',
                     title='Hook’d On God', startDate='2026-11-20', startTime='20:00',

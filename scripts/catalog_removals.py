@@ -53,7 +53,10 @@ OWNER_REJECTED_OCCURRENCES = {
         "bandsintown_ids": set(),
     },
     "2026-12-12": {
-        "event_ids": {"annual-christmas-banquet-irvington-2026-12-12", "eventbrite:2003709362642"},
+        "event_ids": {
+            "annual-christmas-banquet-irvington-2026-12-12", "eventbrite:2003709362642",
+            "egr-2026-12-12-jamestown-nd",
+        },
         "urls": {("eventbrite.com", "/e/annual-christmas-banquet-2026-tickets-2003709362642")},
         "bandsintown_ids": set(),
     },

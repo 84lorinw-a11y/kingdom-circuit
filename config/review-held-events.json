@@ -880,5 +880,60 @@
         "Mike Teezy"
       ]
     }
+  },
+  {
+    "reviewedAt": "2026-12-07",
+    "reviewStatus": "unresolved_schedule_conflict",
+    "publish": false,
+    "excludedEventId": "manual:egr-2026-12-12-jamestown-nd",
+    "reason": "EGR’s original itinerary listed Jamestown on December 12 without a time. EGR subsequently advertised Rosarito at 11:30 AM and Tijuana at 6 PM on December 12. Hip Hop & Hope does not confirm a Jamestown venue or set time. Hold this listing pending renewed local confirmation. No cancellation has been announced.",
+    "sources": [
+      "https://www.instagram.com/p/DboKM3GJM4A/",
+      "https://www.instagram.com/p/DginGEPBioT/",
+      "https://www.instagram.com/p/Df5YUP_zagr/",
+      "https://www.hiphopandhopetours.org/"
+    ],
+    "scope": "Only EGR’s December 12, 2026 Jamestown, North Dakota occurrence. The shared tour itinerary also lists other stops.",
+    "event": {
+      "id": "manual:egr-2026-12-12-jamestown-nd",
+      "title": "EGR Live — Jamestown",
+      "startDate": "2026-12-12",
+      "startTime": "",
+      "timezone": "",
+      "venue": "Venue not confirmed",
+      "address": "",
+      "city": "Jamestown",
+      "state": "ND",
+      "country": "US",
+      "artists": [
+        "EGR"
+      ],
+      "headliner": "EGR",
+      "eventType": "concert",
+      "status": "scheduled",
+      "ticketUrl": "https://www.instagram.com/p/DboKM3GJM4A/",
+      "officialUrl": "https://www.instagram.com/p/DboKM3GJM4A/",
+      "image": "assets/artists/egr-spotify-primary.jpg",
+      "price": "",
+      "sourceName": "EGR official Instagram schedule",
+      "sources": [
+        {
+          "name": "EGR official Instagram schedule",
+          "url": "https://www.instagram.com/p/DboKM3GJM4A/",
+          "type": "manual_verified",
+          "authority": "official_event",
+          "priority": 112
+        }
+      ],
+      "lastVerified": "2026-12-07T11:20:54Z",
+      "confidence": "high",
+      "imageType": "artist",
+      "imagePosition": "50% 0%",
+      "verifiedVersion": 9,
+      "firstSeen": "2026-08-09T00:00:00Z",
+      "imageOverride": true,
+      "imageSource": "Previously approved EGR photo",
+      "imageSourceUrl": "https://open.spotify.com/artist/4EJIkbig1thbV3C3B68c56"
+    }
   }
 ]
