@@ -8,7 +8,7 @@ from string import Template
 
 
 SITE = "https://kingdomcircuit.com"
-TEMPLATE = Path(__file__).resolve().parents[1] / "templates" / "annual-artist-totals.html"
+TEMPLATE = Path(__file__).resolve().parents[1] / "templates" / "annual-artist-totals.html.tmpl"
 
 
 def render_page(ranking):
