@@ -57,6 +57,22 @@ OWNER_REJECTED_OCCURRENCES = {
         "urls": {("eventbrite.com", "/e/annual-christmas-banquet-2026-tickets-2003709362642")},
         "bandsintown_ids": set(),
     },
+    "2026-12-18": {
+        "urls": {("instagram.com", "/p/Dgf54LiPIYe")},
+        "bandsintown_ids": {"1041116185"},
+    },
+    "2027-01-19": {
+        "urls": {("itickets.com", "/events/487874"), ("anthony-evans.com", "/worshiptheevent")},
+        "bandsintown_ids": {"1040924210"},
+    },
+    "2027-01-20": {
+        "urls": {("itickets.com", "/events/487967"), ("anthony-evans.com", "/worshiptheevent")},
+        "bandsintown_ids": {"1041048005"},
+    },
+    "2027-01-21": {
+        "urls": {("itickets.com", "/events/487875"), ("anthony-evans.com", "/worshiptheevent")},
+        "bandsintown_ids": {"1040923712"},
+    },
     "2027-02-20": {
         "urls": {("kingdomtix.org", "/events/1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc")},
         "bandsintown_ids": {"108711786", "109041557"},

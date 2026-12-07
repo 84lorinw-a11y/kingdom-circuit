@@ -30,6 +30,25 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
                  officialUrl='https://www.kingdomtix.org/events/1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc'),
         ]
 
+    def test_december_7_editorial_review_excludes_only_the_reviewed_bookings(self):
+        for day, provider_id, source in (
+            ('2026-12-18', '1041116185', 'https://www.instagram.com/p/Dgf54LiPIYe/'),
+            ('2027-01-19', '1040924210', 'https://www.itickets.com/events/487874'),
+            ('2027-01-20', '1041048005', 'https://www.itickets.com/events/487967'),
+            ('2027-01-21', '1040923712', 'https://www.itickets.com/events/487875'),
+        ):
+            for identity in (
+                {'id': 'manual:bandsintown:' + provider_id},
+                {'officialUrl': 'https://www.bandsintown.com/e/' + provider_id + '-show'},
+                {'ticketUrl': source + '?ref=venue'},
+            ):
+                with self.subTest(day=day, identity=identity):
+                    self.assertTrue(removed_event({'startDate': day, **identity}))
+                    self.assertFalse(removed_event({'startDate': '2027-02-26', **identity}))
+        for artist in ('mica', 'Jackie Hill Perry'):
+            self.assertFalse(removed_event({'startDate': '2027-01-20', 'artists': [artist],
+                                            'title': 'Concert', 'id': 'different-booking'}))
+
     def sacramento(self):
         return dict(id='manual:hookd-on-god-sacramento-2026-11-20',
                     title='Hook’d On God', startDate='2026-11-20', startTime='20:00',
