@@ -8076,8 +8076,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/3glO2j3nkkcpmbYkwkuKYe",
     "youtubeProfile": "https://www.youtube.com/@gtrippled",
     "officialImageSource": "https://www.instagram.com/ggg_tbc/",
-    "imageUrl": "assets/artists/g-g-g-official-profile-nov30.jpg",
-    "imagePosition": "55% 28%",
+    "imageUrl": "assets/artists/g-g-g-instagram-dec07.jpg",
+    "imagePosition": "50% 50%",
     "sourceRegistryVerified": true
   },
   "tiburon tha rapper": {
@@ -15738,8 +15738,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/3glO2j3nkkcpmbYkwkuKYe",
     "youtubeProfile": "https://www.youtube.com/@gtrippled",
     "officialImageSource": "https://www.instagram.com/ggg_tbc/",
-    "imageUrl": "assets/artists/g-g-g-official-profile-nov30.jpg",
-    "imagePosition": "55% 28%",
+    "imageUrl": "assets/artists/g-g-g-instagram-dec07.jpg",
+    "imagePosition": "50% 50%",
     "sourceRegistryVerified": true
   },
   "tiburon tha rapper": {
@@ -17957,8 +17957,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "g.g.g.": {
-    "imageUrl": "assets/artists/g-g-g-official-profile-nov30.jpg",
-    "imagePosition": "55% 28%"
+    "imageUrl": "assets/artists/g-g-g-instagram-dec07.jpg",
+    "imagePosition": "50% 50%"
   },
   "tiburon tha rapper": {
     "imageUrl": "assets/artists/tiburon-tha-rapper-official-profile-nov30.jpg",
