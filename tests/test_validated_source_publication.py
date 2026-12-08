@@ -277,9 +277,12 @@ class EventRecordReuseTests(unittest.TestCase):
         for name in ['events.json', 'supplemental-events.json', 'artist-website-events.json']:
             with self.subTest(name=name):
                 self.assertEqual([current[0], output[1]], self.merge(base, current, output, name))
-        for name in ['receipt.json', 'manual-events.json', 'event-history.json']:
+        for name in ['receipt.json', 'manual-events.json']:
             with self.subTest(name=name), self.assertRaisesRegex(RuntimeError, 'conflict'):
                 self.merge(base, current, output, name)
+        # History uses a separate versioned schema, never the flat-feed merger.
+        with self.assertRaisesRegex(RuntimeError, 'Invalid event history'):
+            self.merge(base, current, output, 'event-history.json')
 
     def test_same_record_conflicts_include_deletions_and_distinct_additions(self):
         base = [{'id': 'a', 'value': 0}]

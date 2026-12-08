@@ -6,12 +6,12 @@ main. Never force-push, choose one side of a conflict, or reset a user's checkou
 The caller supplies the complete reviewed output allowlist and replay commands.
 Validated-output reuse is an opt-in alternative: carry only the already checked
 file delta onto latest main, reject competing edits to the same record in the
-three known event feeds (or the same file elsewhere), and use the supplied
+three known event feeds or version-2 history (or the same file elsewhere), and use the supplied
 replay commands for offline normalization and validation only.
 """
 from __future__ import annotations
 import argparse
-from datetime import datetime
+from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
@@ -53,11 +53,7 @@ RECORD_MERGE_FEEDS = frozenset({'events.json', 'supplemental-events.json', 'arti
 MISSING_RECORD = object()
 
 
-def event_feed_records(content, name):
-    """Read unambiguous event identities and type-sensitive record values."""
-    if content is None:
-        return None  # An absent file is not an empty feed.
-
+def strict_json(content):
     def unique_object(pairs):
         value = {}
         for key, item in pairs:
@@ -69,9 +65,19 @@ def event_feed_records(content, name):
     def invalid_constant(value):
         raise ValueError(f'Invalid JSON number: {value}')
 
+    value = json.loads(content.decode('utf-8'), object_pairs_hook=unique_object,
+                       parse_constant=invalid_constant)
+    # Also reject floating-point overflow (e.g. 1e999), not just NaN literals.
+    json.dumps(value, allow_nan=False)
+    return value
+
+
+def event_feed_records(content, name):
+    """Read unambiguous event identities and type-sensitive record values."""
+    if content is None:
+        return None  # An absent file is not an empty feed.
     try:
-        rows = json.loads(content.decode('utf-8'), object_pairs_hook=unique_object,
-                          parse_constant=invalid_constant)
+        rows = strict_json(content)
         if not isinstance(rows, list):
             raise ValueError('Expected an array of event objects')
         records, identities = {}, {}
@@ -121,6 +127,186 @@ def merge_event_records(name, original, current, output, current_bytes):
     return (json.dumps(list(merged.values()), indent=2, ensure_ascii=False, allow_nan=False) + '\n').encode('utf-8')
 
 
+def json_identity(value):
+    return (MISSING_RECORD if value is MISSING_RECORD else
+            json.dumps(value, sort_keys=True, ensure_ascii=False, allow_nan=False))
+
+
+def choose_three_way(base, main, output, context):
+    """Choose a whole value without treating JSON bool/int/float as identical."""
+    before, current, generated = map(json_identity, (base, main, output))
+    if generated == before or generated == current:
+        return main
+    if current == before:
+        return output
+    raise RuntimeError(f'Validated output conflicts with newer main changes: {context}')
+
+
+def archive_timestamp(value, *, allow_date=False):
+    if not isinstance(value, str) or not value:
+        raise ValueError('Expected a nonempty archive timestamp')
+    parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if parsed.tzinfo is None or parsed.utcoffset() is None:
+        # firstSeenOnCalendar inherits a provider's date-only firstSeen. The
+        # archiver compares these as UTC midnight; keep the original precision.
+        if allow_date and value == parsed.date().isoformat():
+            return parsed.replace(tzinfo=timezone.utc)
+        raise ValueError('Archive timestamps must include a timezone')
+    return parsed
+
+
+def observation_three_way(base, main, output, context, *, earliest=False, allow_date=False):
+    """Combine concurrent monotonic observations, never clear/reset evidence."""
+    try:
+        return choose_three_way(base, main, output, context)
+    except RuntimeError:
+        try:
+            def parse(value):
+                return archive_timestamp(value, allow_date=allow_date)
+            current, generated = parse(main), parse(output)
+            if base is not MISSING_RECORD and base != '':
+                before = parse(base)
+                if (earliest and (current > before or generated > before)) or (
+                        not earliest and (current < before or generated < before)):
+                    raise ValueError('An observation moved backwards')
+            return (min if earliest else max)((main, output), key=parse)
+        except (ValueError, TypeError):
+            raise RuntimeError(f'Validated output conflicts with newer main changes: {context}') from None
+
+
+def history_records(content, name):
+    if content is None:
+        return None
+    try:
+        document = strict_json(content)
+        if not isinstance(document, dict) or type(document.get('historyVersion')) is not int or document['historyVersion'] != 2:
+            raise ValueError('Expected a version-2 history object')
+        if not isinstance(document.get('events'), list) or not isinstance(document.get('summary', {}), dict):
+            raise ValueError('Expected history events array and summary object')
+        if 'updatedAt' in document:
+            archive_timestamp(document['updatedAt'])
+        records = {}
+        for row in document['events']:
+            if not isinstance(row, dict) or not isinstance(row.get('event'), dict):
+                raise ValueError('Expected archive records with an event object')
+            identity = row.get('archiveKey')
+            if not isinstance(identity, str) or not identity.strip() or identity in records:
+                raise ValueError('Archive keys must be nonempty unique strings')
+            for field in ('firstArchivedAt', 'firstSeenOnCalendar', 'lastSeenOnCalendar',
+                          'removedFromCalendarAt', 'firstObservedOnOrAfterEventDate',
+                          'firstGitObservedAt', 'lastGitObservedAt'):
+                if field in row and row[field] != '':
+                    archive_timestamp(row[field], allow_date=field == 'firstSeenOnCalendar')
+            for field in ('observedOnOrAfterEventDate', 'observedInGitHistory'):
+                if field in row and type(row[field]) is not bool:
+                    raise ValueError(f'{field} must be boolean')
+            if 'reappearedCount' in row and (type(row['reappearedCount']) is not int or row['reappearedCount'] < 0):
+                raise ValueError('reappearedCount must be a nonnegative integer')
+            if 'calendarPresence' in row and row['calendarPresence'] not in {'present', 'absent'}:
+                raise ValueError('Unknown calendarPresence')
+            if 'dateState' in row and row['dateState'] not in {'past', 'today', 'upcoming', 'unknown'}:
+                raise ValueError('Unknown dateState')
+            records[identity] = row
+        return document, records
+    except (ValueError, TypeError, UnicodeError) as exc:
+        raise RuntimeError(f'Invalid event history for validated reuse: {name}: {exc}') from exc
+
+
+def merge_history_record(base, main, output, context):
+    """Facts stay indivisible; only documented archive observations coalesce."""
+    first = {'firstArchivedAt', 'firstSeenOnCalendar', 'firstObservedOnOrAfterEventDate', 'firstGitObservedAt'}
+    last = {'lastSeenOnCalendar', 'lastGitObservedAt'}
+    presence = {'calendarPresence', 'removedFromCalendarAt', 'reappearedCount'}
+    result = {}
+    # Presence and reappearance are a state transition, not independent fields.
+    transition = choose_three_way(*[{key: row[key] for key in presence if key in row}
+                                   for row in (base, main, output)], context + ': calendar transition')
+    for field in dict.fromkeys([*main, *output, *base]):
+        if field in presence:
+            if field in transition:
+                result[field] = transition[field]
+            continue
+        values = [row.get(field, MISSING_RECORD) for row in (base, main, output)]
+        label = context + ': ' + field
+        chosen = (observation_three_way(*values, label, earliest=field in first,
+                                       allow_date=field == 'firstSeenOnCalendar')
+                  if field in first | last else choose_three_way(*values, label))
+        if chosen is not MISSING_RECORD:
+            result[field] = chosen
+    # A correction clearing an observation must not be combined with new proof
+    # for that same observation into an internally contradictory record.
+    for flag, dates in [('observedOnOrAfterEventDate', ('firstObservedOnOrAfterEventDate',)),
+                        ('observedInGitHistory', ('firstGitObservedAt', 'lastGitObservedAt'))]:
+        if result.get(flag) is False and any(result.get(field) for field in dates):
+            raise RuntimeError(f'Validated output conflicts with newer main changes: {context}: {flag}')
+    return result
+
+
+def merge_event_history(name, original, current, output, current_bytes):
+    base_doc, base_rows = original
+    main_doc, main_rows = current
+    out_doc, out_rows = output
+    merged = {}
+    for identity in dict.fromkeys([*main_rows, *out_rows, *base_rows]):
+        versions = [rows.get(identity, MISSING_RECORD) for rows in (base_rows, main_rows, out_rows)]
+        context = f'{name}: archive key {identity}'
+        try:
+            chosen = choose_three_way(*versions, context)
+        except RuntimeError:
+            # Deletion versus change is deliberately still a conflict. For
+            # concurrent new records, facts must converge before metadata merges.
+            if versions[1] is MISSING_RECORD or versions[2] is MISSING_RECORD:
+                raise
+            chosen = merge_history_record({} if versions[0] is MISSING_RECORD else versions[0],
+                                          versions[1], versions[2], context)
+        if chosen is not MISSING_RECORD:
+            merged[identity] = chosen
+    document = {}
+    for key in dict.fromkeys([*main_doc, *out_doc, *base_doc]):
+        if key in {'events', 'summary'}:
+            continue
+        versions = [doc.get(key, MISSING_RECORD) for doc in (base_doc, main_doc, out_doc)]
+        chosen = (observation_three_way(*versions, name + ': updatedAt') if key == 'updatedAt'
+                  else choose_three_way(*versions, name + ': ' + key))
+        if chosen is not MISSING_RECORD:
+            document[key] = chosen
+    rows = list(merged.values())
+    document['events'] = rows
+    # These are derived counters, never competing show facts. Preserve unknown
+    # summary metadata via ordinary conflict checks; don't silently discard it.
+    derived = {
+        'totalArchived': len(rows),
+        'currentlyPresent': sum(row.get('calendarPresence') == 'present' for row in rows),
+        'pastDated': sum(row.get('dateState') == 'past' for row in rows),
+        'observedOnOrAfterEventDate': sum(bool(row.get('observedOnOrAfterEventDate')) for row in rows),
+        'gitHistoryBackfilled': sum(bool(row.get('observedInGitHistory')) for row in rows),
+    }
+    summaries = [doc.get('summary', {}) for doc in (base_doc, main_doc, out_doc)]
+    summary = {}
+    for key in dict.fromkeys([*summaries[1], *summaries[2], *summaries[0]]):
+        if key in derived:
+            summary[key] = derived[key]
+            continue
+        versions = [value.get(key, MISSING_RECORD) for value in summaries]
+        try:
+            chosen = choose_three_way(*versions, name + ': summary.' + key)
+        except RuntimeError:
+            # Count of snapshots read by an individual archive pass. Retain the
+            # greatest completed scan, not a sum claiming a union was performed.
+            if key != 'gitSnapshotsScanned' or not all(type(v) is int and v >= 0 for v in versions):
+                raise
+            if min(versions[1:]) < versions[0]:
+                raise
+            chosen = max(versions)
+        if chosen is not MISSING_RECORD:
+            summary[key] = chosen
+    summary.update(derived)
+    document['summary'] = summary
+    if json_identity(document) == json_identity(main_doc):
+        return current_bytes
+    return (json.dumps(document, indent=2, ensure_ascii=False, allow_nan=False) + '\n').encode('utf-8')
+
+
 def reuse_validated_files(work, original, output, *, allowed_paths):
     """Plan every allowlisted update before writing; reject ambiguous feeds."""
     if set(original) != set(output) or set(output) - set(allowed_paths):
@@ -131,6 +317,8 @@ def reuse_validated_files(work, original, output, *, allowed_paths):
         current = working_file(work, name)
         feeds = ([event_feed_records(raw, name) for raw in (original[name], current, content)]
                  if name in RECORD_MERGE_FEEDS else None)
+        history = ([history_records(raw, name) for raw in (original[name], current, content)]
+                   if name == 'event-history.json' else None)
         if content == original[name]:
             continue  # An unchanged collection output must not undo newer main.
         if current == content:
@@ -138,6 +326,10 @@ def reuse_validated_files(work, original, output, *, allowed_paths):
         if current != original[name]:
             if feeds is not None and all(feed is not None for feed in feeds):
                 merged = merge_event_records(name, *feeds, current)
+                if merged != current:
+                    updates[name] = merged
+            elif history is not None and all(version is not None for version in history):
+                merged = merge_event_history(name, *history, current)
                 if merged != current:
                     updates[name] = merged
             else:
