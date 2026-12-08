@@ -6197,7 +6197,7 @@
         "headliner": "Hulvey",
         "status": "scheduled",
         "eventType": "concert",
-        "officialUrl": "https://www.reachrecords.com/artists/hulvey/",
+        "officialUrl": "https://www.reachrecords.com/events/",
         "ticketUrl": "https://www.bandsintown.com/t/109096549?app_id=01df058d58993b0aa9bad03067b3503e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket",
         "image": "assets/artists/hulvey-saved.webp",
         "imageType": "artist",
@@ -7171,14 +7171,14 @@
           "Skema Boy"
         ],
         "headliner": "KB",
-        "status": "scheduled",
+        "status": "cancelled",
         "eventType": "concert",
         "officialUrl": "https://www.diamondbackmusichall.com/tm-event/kb/",
         "ticketUrl": "https://www.ticketweb.com/event/kb-diamondback-music-hall-tickets/14328014",
         "image": "assets/events/kb-diamondback-2026-12-04.jpg",
         "imageType": "event_artwork",
         "confidence": "high",
-        "publicDescription": "Pinnacle Events Group and Diamondback Music Hall present KB in concert, with Christian hip-hop centered on faith, hope and purpose.",
+        "publicDescription": "KB was billed to headline at Diamondback Music Hall in Belleville, Michigan, with Skema Boy opening.",
         "mergedFromIds": []
       }
     },
@@ -21078,7 +21078,8 @@
     "manual:forrest-frank-jesus-generation-world-tour-fayetteville-2027-07-23": {
       "path": "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-23-fayetteville-ae94be/",
       "sourceIds": [
-        "official:47130d4e1ffe8a5089a6"
+        "official:47130d4e1ffe8a5089a6",
+        "official:e47c533ab5a84e155cb2"
       ],
       "event": {
         "id": "manual:forrest-frank-jesus-generation-world-tour-fayetteville-2027-07-23",
@@ -21106,7 +21107,8 @@
         "confidence": "high",
         "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Razorback Stadium with Phil Wickham and Hulvey. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
         "mergedFromIds": [
-          "official:47130d4e1ffe8a5089a6"
+          "official:47130d4e1ffe8a5089a6",
+          "official:e47c533ab5a84e155cb2"
         ]
       }
     },
@@ -22302,7 +22304,10 @@
     "/event/forrest-frank-the-jesus-generation-world-tour-2027-06-21-louisville-5f9826/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-06-21-louisville-35803f/",
     "/event/forrest-frank-the-jesus-generation-world-tour-2027-09-18-phoenix-1c229a/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-09-18-phoenix-a41b76/",
     "/event/forrest-frank-the-jesus-generation-tour-2027-09-18-phoenix-81313f/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-09-18-phoenix-a41b76/",
-    "/event/forrest-frank-the-jesus-generation-tour-2027-08-02-saint-louis-dd86b8/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-08-02-st-louis-a4a5a1/"
+    "/event/forrest-frank-the-jesus-generation-tour-2027-08-02-saint-louis-dd86b8/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-08-02-st-louis-a4a5a1/",
+    "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-23-fayetteville-a845dd/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-23-fayetteville-ae94be/",
+    "/event/forrest-frank-the-jesus-generation-tour-2027-07-23-fayetteville-943e57/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-23-fayetteville-ae94be/",
+    "/event/forrest-frank-the-jesus-generation-world-tour-2027-08-02-saint-louis-dd86b8/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-08-02-st-louis-a4a5a1/"
   },
   "pages": {
     "/artists/180mindset/": {
@@ -25319,8 +25324,8 @@
       ]
     },
     "/artists/hulvey/": {
-      "fingerprint": "0078c07b1b3574fc61cc56d8d3441ba9383e97f7145f2421fcc55ad5c449ef5b",
-      "lastmod": "2026-12-07",
+      "fingerprint": "1a02b14c3fc33a211d3e015af00441721b6b94e92e9134e8af051944585ad08e",
+      "lastmod": "2026-12-08",
       "title": "Hulvey Concerts & Tour Dates 2026–2027 | Kingdom Circuit",
       "heading": "Hulvey",
       "eventPaths": [
@@ -25381,8 +25386,8 @@
       ]
     },
     "/artists/hulvey/ohio/": {
-      "fingerprint": "a861270fd7b5e3c434e41672a5314660081b42cfb5c0248b41e6798005928b8c",
-      "lastmod": "2026-12-03",
+      "fingerprint": "1f155c53a2926ba9ecfeb1c48da0b416049e785a038bfc95c5795358759ed599",
+      "lastmod": "2026-12-08",
       "title": "Hulvey Concerts in Ohio | Upcoming Shows",
       "heading": "Hulvey Concerts in Ohio",
       "eventPaths": [
@@ -26089,8 +26094,8 @@
       "eventPaths": []
     },
     "/artists/kb/": {
-      "fingerprint": "910725db4a801e3791f2ec60d5a5dd5fa13841961be16a5d0d828ab3148b4ad3",
-      "lastmod": "2026-12-07",
+      "fingerprint": "b43ae72466a93797c3dad7dbda603014fc4b5be5857a25a24776e838281daa95",
+      "lastmod": "2026-12-08",
       "title": "KB Concerts & Tour Dates 2026–2027 | Kingdom Circuit",
       "heading": "KB",
       "eventPaths": [
@@ -26100,7 +26105,6 @@
         "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-31-minneapolis-4d2202/",
         "/event/forrest-frank-the-jesus-generation-world-tour-2027-08-02-st-louis-a4a5a1/",
         "/event/kb-at-camp-electric-2027-06-30-murfreesboro-72c98d/",
-        "/event/kb-at-diamondback-music-hall-with-skema-boy-2026-12-04-belleville-dd874c/",
         "/event/kb-rare-access-2027-01-15-arlington-302e6d/",
         "/event/lifelight-festival-2026-2026-09-06-sioux-falls-14fa95/",
         "/event/open-skies-bethel-music-with-kb-2026-09-26-topeka-0a9fd5/",
@@ -27806,13 +27810,12 @@
       ]
     },
     "/artists/skema-boy/": {
-      "fingerprint": "4bfdcd7d92b4d48104246fde883413133301d5236fd43f9483eaa6cab4efc299",
-      "lastmod": "2026-12-07",
+      "fingerprint": "1f75d294bbf48127a2d16113a73bb22d81151c93d5559cff8348b219b56d6553",
+      "lastmod": "2026-12-08",
       "title": "Skema Boy Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Skema Boy",
       "eventPaths": [
         "/event/awake-fest-2026-zauntee-2026-11-14-eustis-b002cd/",
-        "/event/kb-at-diamondback-music-hall-with-skema-boy-2026-12-04-belleville-dd874c/",
         "/event/zauntee-god-remembers-tour-2026-11-01-new-york-38cf92/",
         "/event/zauntee-god-remembers-tour-2026-11-04-charlotte-3114fc/",
         "/event/zauntee-god-remembers-tour-2026-11-08-atlanta-48f2af/",
@@ -30741,8 +30744,8 @@
       "eventPaths": []
     },
     "/event/hulvey-live-at-duke-energy-convention-center-2026-12-29-cincinnati-e3eb5e/": {
-      "fingerprint": "c7ac620f55ed7bc018fd977624491af4af153c6554989e4936cc48ff9e899e7c",
-      "lastmod": "2026-11-23",
+      "fingerprint": "bba3cfafc827e8d8c0d0169347175666877ce161af1f223578c80fbc6bf546ba",
+      "lastmod": "2026-12-08",
       "title": "Hulvey Live at First Financial Center — Cincinnati, OH — Tue, Dec 29, 2026 - 9:00 PM | Kingdom Circuit",
       "heading": "Hulvey Live at First Financial Center",
       "eventPaths": [
@@ -30985,9 +30988,9 @@
       "eventPaths": []
     },
     "/event/kb-at-diamondback-music-hall-with-skema-boy-2026-12-04-belleville-dd874c/": {
-      "fingerprint": "76ccad5471fdbe99bcaaed81b9364baf2067521175f3d862b5d9fec128cb7a0d",
-      "lastmod": "2026-12-05",
-      "title": "KB at Diamondback Music Hall — with Skema Boy — Belleville, MI — Dec 4, 2026 | Kingdom Circuit",
+      "fingerprint": "dbf6c577ff588f7aa8477195809baa89df9b1ed591cb65b4d82165ac47d016a3",
+      "lastmod": "2026-12-08",
+      "title": "Cancelled: KB at Diamondback Music Hall — with Skema Boy — Belleville, MI — Dec 4, 2026 | Kingdom Circuit",
       "heading": "KB at Diamondback Music Hall — with Skema Boy",
       "eventPaths": []
     },
@@ -32752,7 +32755,7 @@
       ]
     },
     "/shows/": {
-      "fingerprint": "700ad23356f584e186e974760d7a3978d5790ded428c479a039cb31aa0ef855a",
+      "fingerprint": "29b9299ffc4abe93983036c56b637b4e9291db070ea3d21439850d1cf114d1c8",
       "lastmod": "2026-12-08",
       "title": "Christian Hip-Hop Shows & Concerts | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows",
@@ -33440,8 +33443,8 @@
       ]
     },
     "/shows/cincinnati-ohio/": {
-      "fingerprint": "cfb80a27aafe5a5303d863ffec2d9f3d5b0b830637b644062ee89632f842f311",
-      "lastmod": "2026-12-07",
+      "fingerprint": "860c6dd333dba4d71d351da8765dbc35be7c47e3f34359f130528bcac358fdca",
+      "lastmod": "2026-12-08",
       "title": "Christian Hip-Hop & Rap Concerts in Cincinnati, OH | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Cincinnati",
       "eventPaths": [
@@ -33606,7 +33609,7 @@
       ]
     },
     "/shows/december-2026/": {
-      "fingerprint": "690a500b6afc1e6de1d957b3065c92a338dbe8fb9eb09c52b80e5252dea8bb8b",
+      "fingerprint": "63453ce324976af93db51972b2adeb53ba94b18ad4c436cd987d683cf2c0d3ae",
       "lastmod": "2026-12-08",
       "title": "Christian Hip-Hop Shows in December 2026 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows in December 2026",
@@ -34639,7 +34642,7 @@
       ]
     },
     "/shows/michigan/": {
-      "fingerprint": "a338f7484ad63919ff6daf1df7f45676e54e577c24e606039730283aa0eb6fd0",
+      "fingerprint": "576942cc66d5bff6a39273d1f40a116a3698cfb4c1fe83b1f48b2d293cc70aca",
       "lastmod": "2026-12-08",
       "title": "Christian Hip-Hop & Rap Concerts in Michigan | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Michigan",
@@ -34654,7 +34657,6 @@
         "/event/hulvey-2026-09-22-grand-rapids-b48ef2/",
         "/event/hulvey-could-be-tonight-tour-2026-09-18-detroit-0bd71c/",
         "/event/invasion-2026-kevi-morse-concert-2026-12-05-sparta-b38b3a/",
-        "/event/kb-at-diamondback-music-hall-with-skema-boy-2026-12-04-belleville-dd874c/",
         "/event/kulture-on-kalamazoo-2026-10-03-grand-rapids-c5dc45/",
         "/event/rave-jesus-rave-revival-tour-with-jimmy-rock-2026-11-20-belleville-9d045c/",
         "/event/steven-malcolm-at-the-centre-2026-08-20-adrian-4413d3/",
@@ -34999,8 +35001,8 @@
       ]
     },
     "/shows/ohio/": {
-      "fingerprint": "e60ca69982d7919c46a6a1678123335ba3cc8ae5fd4317ab2c03b2ea51c5dffd",
-      "lastmod": "2026-12-07",
+      "fingerprint": "60192430e816e2503105dde39c14131b56490aabca0bafc4c3654a70e8a88c7a",
+      "lastmod": "2026-12-08",
       "title": "Christian Hip-Hop & Rap Concerts in Ohio | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Ohio",
       "eventPaths": [
@@ -35552,7 +35554,7 @@
       ]
     },
     "/shows/this-month/": {
-      "fingerprint": "252e72bb927fed8e613bda676f1c944142d52b52069acac7c1b028205f54cf22",
+      "fingerprint": "c7b46d3aac625cc9c612655ef95f72df9da5514246af4a4965b50c0063742175",
       "lastmod": "2026-12-08",
       "title": "Christian Hip-Hop Shows in December 2026 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows This Month",
@@ -38673,8 +38675,8 @@
       ]
     },
     "/shows/archive/": {
-      "fingerprint": "052b4d52ad2c91fdf3982d70abdfd9f004191d1449e59894f8df2ab393829578",
-      "lastmod": "2026-12-07",
+      "fingerprint": "7b11587296b8b598f713551d1dbd6043d71c2b0da1f944ae28da9175bd6b6d31",
+      "lastmod": "2026-12-08",
       "title": "Show archive | Kingdom Circuit",
       "heading": "Show archive",
       "eventPaths": [
@@ -45088,5 +45090,5 @@
     "/event/stixx-aka-conejo-at-zeyzey-2026-10-15-miami-b00619/",
     "/event/winterslam-charity-tournament-5th-anniversary-2026-12-05-forest-park-eb8be2/"
   ],
-  "publishedAt": "2026-12-08T14:38:27.036606+00:00"
+  "publishedAt": "2026-12-08T15:30:38.970405+00:00"
 }
