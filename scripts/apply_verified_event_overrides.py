@@ -153,7 +153,8 @@ KB_DIAMONDBACK_EVENT = {
     "headliner": "KB",
     "supportActs": ["Skema Boy"],
     "eventType": "concert",
-    "status": "scheduled",
+    "status": "cancelled",
+    "ticketAvailability": "cancelled",
     "ticketUrl": KB_DIAMONDBACK_TICKET_URL,
     "officialUrl": KB_DIAMONDBACK_VENUE_URL,
     "image": KB_DIAMONDBACK_IMAGE,
@@ -170,15 +171,12 @@ KB_DIAMONDBACK_EVENT = {
     "organizer": "Pinnacle Events Group and Diamondback Music Hall",
     "imageSource": "Diamondback Music Hall official December 4 KB and Skema Boy poster selected by owner",
     "imageSourceUrl": "https://www.instagram.com/p/DdZMBh1q2hV/",
-    "auditVerified": "2026-09-17",
+    "auditVerified": "2026-12-08",
     "firstSeen": "2026-09-17T20:52:42Z",
-    "lastVerified": "2026-09-17T20:52:42Z",
-    "notes": "Tickets go on sale Monday, September 21, 2026 at 10:00 AM ET.",
-    "publicNotice": (
-        "Please confirm the December 4 schedule with Diamondback Music Hall before traveling. "
-        "The venue lists KB with Skema Boy at 7:30 PM and also advertises an 8 PM line dance event "
-        "at the same address on December 4."
-    ),
+    "lastVerified": "2026-12-08T14:36:02Z",
+    "notes": "Kingdom Circuit's editor reported the December 4 cancellation on December 8, 2026.",
+    "publicDescription": "KB was billed to headline at Diamondback Music Hall in Belleville, Michigan, with Skema Boy opening.",
+    "publicNotice": "This concert was canceled. It is excluded from the 2026 show counts for KB and Skema Boy.",
     "sources": [
         {
             "name": "Diamondback Music Hall official event",

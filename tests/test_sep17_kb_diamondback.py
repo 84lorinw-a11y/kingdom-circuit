@@ -1,5 +1,6 @@
 import hashlib
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -12,6 +13,8 @@ SCRIPTS = ROOT / "scripts"
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
+import add_past_show_archives as archives
+import annual_artist_counts
 import apply_verified_event_overrides as overrides
 import build_seo_site
 import update_events
@@ -19,6 +22,7 @@ import update_events
 
 EVENT_ID = overrides.KB_DIAMONDBACK_EVENT_ID
 RUNTIME_ID = f"manual:{EVENT_ID}"
+PUBLISHED_PATH = "/event/kb-at-diamondback-music-hall-with-skema-boy-2026-12-04-belleville-dd874c/"
 
 
 def load(relative: str):
@@ -35,6 +39,9 @@ class KBDiamondbackProductionTests(unittest.TestCase):
         cls.manual = load("config/manual-events.json")
         cls.events = load("events.json")
         cls.supplemental = load("supplemental-events.json")
+        history = load("event-history.json")
+        cls.records = [entry for entry in history["events"]
+                       if overrides.is_kb_diamondback_duplicate(entry["event"])]
 
     def test_verified_event_is_published_once_from_the_durable_manual_seed(self):
         manual = [event for event in self.manual if base_id(event) == EVENT_ID]
@@ -48,6 +55,49 @@ class KBDiamondbackProductionTests(unittest.TestCase):
         combined = [*self.events, *self.supplemental]
         matches = [event for event in combined if overrides.is_kb_diamondback_duplicate(event)]
         self.assertEqual([RUNTIME_ID], [event["id"] for event in matches])
+
+    def test_cancelled_in_manual_seed_raw_feeds_and_history(self):
+        # The catalog test helper can supply an archived event after rollover.
+        # Check the raw feeds separately so they cannot carry a stale booking.
+        raw = []
+        for name in ("events.json", "supplemental-events.json"):
+            rows = json.loads((ROOT / name).read_text(encoding="utf-8"))
+            raw.extend(event for event in rows if overrides.is_kb_diamondback_duplicate(event))
+        self.assertLessEqual(len(raw), 1)
+        self.assertEqual([RUNTIME_ID], [entry["event"]["id"] for entry in self.records])
+        seed = next(event for event in self.manual if event["id"] == EVENT_ID)
+        for event in [seed, *raw, self.records[0]["event"]]:
+            with self.subTest(event_id=event["id"]):
+                self.assertEqual("cancelled", event.get("status"))
+                self.assertEqual("cancelled", event.get("ticketAvailability"))
+                self.assertEqual(["KB", "Skema Boy"], event["artists"])
+                self.assertEqual("2026-12-04", event["startDate"])
+
+    def test_cancelled_archive_retains_original_permalink_and_billing(self):
+        record, = self.records
+        event = record["event"]
+        self.assertEqual(PUBLISHED_PATH, archives.event_path(event))
+        page = archives.past_page(ROOT, event, {"kb", "skema-boy"})
+        schema = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page).group(1))
+        self.assertEqual("https://schema.org/EventCancelled", schema["eventStatus"])
+        self.assertEqual("https://kingdomcircuit.com" + PUBLISHED_PATH, schema["url"])
+        self.assertNotIn("offers", schema)
+        self.assertIn("This event was cancelled.", page)
+        for name in ("KB", "Skema Boy"):
+            self.assertIn(f'href="{archives.artist_path(name)}">{name}</a>', page)
+        row = archives.archive_row(event, {"kb", "skema-boy"})
+        self.assertIn(f'href="{PUBLISHED_PATH}"><strong>Cancelled</strong>', row)
+
+    def test_archived_concert_credits_neither_artist_in_the_2026_ranking(self):
+        record, = self.records
+        self.assertTrue(record["observedOnOrAfterEventDate"])
+        names = ("KB", "Skema Boy")
+        catalog = {"asOf": "2026-12-08", "shows": [],
+                   "artists": {archives.artist_path(name): [] for name in names}}
+        ranking = annual_artist_counts.build_ranking(
+            catalog, [{"name": name} for name in names], {"events": [record]}, [], [], year=2026)
+        self.assertEqual({"KB": 0, "Skema Boy": 0}, {row["name"]: row["count"] for row in ranking["rows"]})
+        self.assertEqual(0, ranking["shows"])
 
     def test_event_details_match_the_official_venue_and_ticket_listings(self):
         event = next(event for event in self.events if event.get("id") == RUNTIME_ID)
@@ -96,6 +146,7 @@ class KBDiamondbackProductionTests(unittest.TestCase):
         self.assertIsNotNone(normalized)
         self.assertEqual(RUNTIME_ID, normalized["id"])
         self.assertEqual(["KB", "Skema Boy"], normalized["artists"])
+        self.assertEqual("cancelled", normalized["status"])
 
         merged = build_seo_site.merge_events(self.events, self.supplemental)
         matches = [event for event in merged if overrides.is_kb_diamondback_duplicate(event)]
@@ -139,6 +190,8 @@ class KBDiamondbackProductionTests(unittest.TestCase):
             combined = json.loads(first_events) + json.loads(first_supplemental)
             matches = [event for event in combined if overrides.is_kb_diamondback_duplicate(event)]
             self.assertEqual([RUNTIME_ID], [event["id"] for event in matches])
+            self.assertEqual("cancelled", matches[0]["status"])
+            self.assertEqual("cancelled", matches[0]["ticketAvailability"])
             self.assertEqual(overrides.KB_DIAMONDBACK_EVENT["publicNotice"], matches[0]["publicNotice"])
             self.assertIn(overrides.KB_DIAMONDBACK_SCHEDULE_URL, {source["url"] for source in matches[0]["sources"]})
 
