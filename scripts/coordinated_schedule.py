@@ -10,6 +10,7 @@ import argparse
 from datetime import date, datetime, timezone
 import json
 import os
+import re
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -19,10 +20,64 @@ except ImportError:
     from calendar_maintenance import refresh_mode
 
 STATE = 'daily-publication-status.json'
+QUARANTINE = 'config/publication-run-quarantine.json'
 FULL_SCHEDULES = {'17 4 * * *', '47 4 * * *'}
 DATE_SCHEDULES = {'15 0 * * *'}
 TERMINAL = {'success', 'failure', 'cancelled', 'skipped', 'timed_out',
             'action_required', 'neutral', 'stale', 'startup_failure'}
+
+
+
+def read_run_quarantine(root):
+    """Read exact owner-reviewed retirements, never infer one from run age.
+
+    The Worker may disregard a reviewed zero-job GitHub ghost only after this
+    guard ships. If that old run later wakes, checkout main loads this policy
+    before it can claim, collect, or overwrite a result. Missing configuration
+    preserves compatibility; malformed configuration always fails closed.
+    """
+    path = root / QUARANTINE
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text())
+    if (not isinstance(data, dict) or type(data.get('schemaVersion')) is not int
+            or data['schemaVersion'] != 1 or not isinstance(data.get('runs'), list)):
+        raise ValueError('Invalid publication run quarantine')
+    runs = {}
+    for item in data['runs']:
+        if not isinstance(item, dict):
+            raise ValueError('Invalid publication run quarantine entry')
+        ident = item.get('runId')
+        if (not isinstance(ident, str) or not re.fullmatch(r'[1-9][0-9]*', ident)
+                or ident in runs or item.get('headBranch') != 'main'
+                or item.get('workflow') != 'update-and-deploy.yml'
+                or not isinstance(item.get('headSha'), str)
+                or not re.fullmatch(r'[0-9a-f]{40}', item['headSha'])
+                or type(item.get('runAttempt')) is not int or item['runAttempt'] < 1
+                or not isinstance(item.get('reason'), str) or not item['reason'].strip()):
+            raise ValueError('Invalid publication run quarantine identity')
+        stamps = []
+        for field in ('createdAt', 'reviewedAt'):
+            value = item.get(field)
+            if not isinstance(value, str):
+                raise ValueError('Invalid publication run quarantine timestamp')
+            try:
+                stamp = datetime.fromisoformat(value.replace('Z', '+00:00'))
+            except ValueError as error:
+                raise ValueError('Invalid publication run quarantine timestamp') from error
+            if stamp.utcoffset() is None:
+                raise ValueError('Invalid publication run quarantine timestamp')
+            stamps.append(stamp)
+        if stamps[1] < stamps[0]:
+            raise ValueError('Invalid publication run quarantine review time')
+        runs[ident] = item
+    return runs
+
+
+def refuse_quarantined_run(root, run_id):
+    # A rerun keeps the same run ID: none of its later attempts may resurrect it.
+    if str(run_id) in read_run_quarantine(root):
+        raise ValueError(f'Publication run {run_id} is quarantined; no source work or receipt writes allowed')
 
 
 def read_state(root):
@@ -78,6 +133,7 @@ def remember_completed(state, receipt):
 
 def claim(root, event, schedule, requested, message, run_id, attempt, now,
           automatic_fallback=False, expected_day=''):
+    quarantine = read_run_quarantine(root)
     automatic = automatic_request(automatic_fallback)
     if automatic:
         if event != 'workflow_dispatch' or requested not in {'full', 'dates'}:
@@ -90,6 +146,10 @@ def claim(root, event, schedule, requested, message, run_id, attempt, now,
               'catalog_day': now.astimezone(ZoneInfo('America/Los_Angeles')).date().isoformat(),
               'claim_required': str(required).lower(),
               'reason': 'explicit change or manual request'}
+    if str(run_id) in quarantine:
+        result.update(run='false', claim_required='false',
+                      reason=f'Publication run {run_id} is quarantined; refusing late execution')
+        return result
     if event == 'schedule' and schedule not in FULL_SCHEDULES | DATE_SCHEDULES:
         raise ValueError('Unknown scheduled entrypoint; refusing an accidental full scan')
     if automatic and expected_day != day:
@@ -132,6 +192,7 @@ def claim(root, event, schedule, requested, message, run_id, attempt, now,
 
 
 def verify_claim(root, env):
+    refuse_quarantined_run(root, env['GITHUB_RUN_ID'])
     if env['KC_MODE'] not in {'full', 'dates'}:
         raise ValueError('Invalid daily claim mode')
     valid_day(env['KC_DAY'])
@@ -144,6 +205,7 @@ def verify_claim(root, env):
 
 
 def record(root, env, now):
+    refuse_quarantined_run(root, env['GITHUB_RUN_ID'])
     if env['KC_MODE'] not in {'full', 'dates'}:
         raise ValueError('Invalid daily result mode')
     valid_day(env['KC_DAY'])

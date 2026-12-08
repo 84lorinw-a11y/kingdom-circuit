@@ -4,12 +4,15 @@ export const REPOSITORY = '84lorinw-a11y/kingdom-circuit';
 export const WORKFLOW = 'update-and-deploy.yml';
 const API = `https://api.github.com/repos/${REPOSITORY}`;
 const RECEIPT = `https://raw.githubusercontent.com/${REPOSITORY}/main/daily-publication-status.json`;
+const QUARANTINE = `https://raw.githubusercontent.com/${REPOSITORY}/main/config/publication-run-quarantine.json`;
 const CATALOG = 'https://kingdomcircuit.com/assets/fan-show-catalog.json';
 const ACTIVE = ['queued', 'in_progress', 'waiting', 'pending', 'requested'];
 const MODES = ['dates', 'full'];
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const RUN = /^\d+$/;
+const TIMESTAMP = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
 const TTL = 14 * 86400;
+const STALE_QUEUE_MINUTES = 90;
 
 class CheckError extends Error {
   constructor(code) { super(code); this.code = code; }
@@ -30,6 +33,37 @@ function validDay(day) {
 }
 
 function object(value) { return value !== null && typeof value === 'object' && !Array.isArray(value); }
+
+export function validateQuarantine(config) {
+  if (!object(config) || config.schemaVersion !== 1 || !Array.isArray(config.runs))
+    throw new CheckError('invalid_run_quarantine');
+  const seen = new Set();
+  for (const entry of config.runs) {
+    if (!object(entry) || typeof entry.runId !== 'string' || !RUN.test(entry.runId)
+        || seen.has(entry.runId) || typeof entry.headSha !== 'string' || !/^[a-f0-9]{40}$/.test(entry.headSha)
+        || typeof entry.createdAt !== 'string' || !TIMESTAMP.test(entry.createdAt) || !Number.isFinite(Date.parse(entry.createdAt))
+        || entry.headBranch !== 'main' || entry.workflow !== WORKFLOW || entry.runAttempt !== 1
+        || typeof entry.reviewedAt !== 'string' || !TIMESTAMP.test(entry.reviewedAt) || !Number.isFinite(Date.parse(entry.reviewedAt))
+        || Date.parse(entry.reviewedAt) < Date.parse(entry.createdAt)
+        || typeof entry.reason !== 'string' || !entry.reason.trim())
+      throw new CheckError('invalid_run_quarantine_entry');
+    seen.add(entry.runId);
+  }
+  return config;
+}
+
+function receiptReferencesRun(value, runId) {
+  if (typeof value === 'string' || typeof value === 'number') return String(value) === runId;
+  if (Array.isArray(value)) return value.some(item => receiptReferencesRun(item, runId));
+  return object(value) && Object.entries(value).some(([key, item]) =>
+    key === runId || receiptReferencesRun(item, runId));
+}
+
+function matchesQuarantinedQueue(run, entry) {
+  return String(run.id) === entry.runId && run.status === 'queued' && run.run_attempt === 1
+    && run.head_sha === entry.headSha && run.created_at === entry.createdAt
+    && run.head_branch === entry.headBranch && run.path === `.github/workflows/${entry.workflow}`;
+}
 
 function validAttempt(value, mode, day) {
   return object(value) && RUN.test(String(value.runId || ''))
@@ -85,8 +119,16 @@ export function decide({ now, state, catalog, activeRuns = [] }) {
   const liveHealthy = catalog.asOf === pacific.day && catalog.shows.length > 0;
   const base = { mode, day, pacificDay: pacific.day, liveAsOf: catalog.asOf,
     upcomingCount: catalog.shows.length, liveHealthy, mayDispatch: false };
-  if (activeRuns.length) return { ...base, status: 'active', reason: 'publication_run_active',
-    runIds: activeRuns.map(x => String(x.id)) };
+  if (activeRuns.length) {
+    const staleQueuedRuns = activeRuns.filter(run => run.status === 'queued'
+      && Number.isFinite(Date.parse(run.created_at))
+      && now.getTime() - Date.parse(run.created_at) > STALE_QUEUE_MINUTES * 60000)
+      .map(run => ({ runId: String(run.id), queuedAt: run.created_at,
+        ageMinutes: Math.floor((now.getTime() - Date.parse(run.created_at)) / 60000) }));
+    return { ...base, status: staleQueuedRuns.length ? 'review_required' : 'active',
+      reason: staleQueuedRuns.length ? 'stale_queued_run' : 'publication_run_active',
+      runIds: activeRuns.map(x => String(x.id)), ...(staleQueuedRuns.length ? { staleQueuedRuns } : {}) };
+  }
   const full = attemptFor(state, 'full', central.day);
   if (mode === 'dates' && published(full, pacific.day) && liveHealthy)
     return { ...base, status: 'healthy', reason: 'full_publication_satisfies_dates', runId: String(full.runId) };
@@ -140,6 +182,39 @@ async function getActive(fetcher, token) {
   return [...new Map(active.map(x => [x.id, x])).values()];
 }
 
+async function applyReviewedQuarantine(fetcher, token, activeRuns, state, config) {
+  const active = [], quarantinedRunIds = [], quarantineRejected = [];
+  for (const listed of activeRuns) {
+    const entry = config.runs.find(item => item.runId === String(listed.id));
+    if (!entry) { active.push(listed); continue; }
+    let reason = '';
+    if (!matchesQuarantinedQueue(listed, entry)) reason = 'run_identity_or_status_changed';
+    else if (receiptReferencesRun(state, entry.runId)) reason = 'publication_receipt_references_run';
+    if (!reason) {
+      const jobs = await getJSON(fetcher,
+        `${API}/actions/runs/${entry.runId}/jobs?filter=all&per_page=100`,
+        { headers: headers(token) }, 'quarantined_run_jobs');
+      if (!object(jobs) || !Array.isArray(jobs.jobs) || !Number.isInteger(jobs.total_count)
+          || jobs.total_count < 0 || jobs.total_count > 100 || jobs.jobs.length !== jobs.total_count)
+        throw new CheckError('incomplete_quarantined_run_jobs');
+      if (jobs.total_count !== 0) reason = 'run_has_jobs';
+      else {
+        // Recheck after jobs evidence. The coordinator's pre-claim retirement
+        // guard is the final protection if GitHub starts it after this read.
+        const current = await getJSON(fetcher, `${API}/actions/runs/${entry.runId}`,
+          { headers: headers(token) }, 'quarantined_run');
+        if (!object(current) || !matchesQuarantinedQueue(current, entry))
+          reason = 'run_identity_or_status_changed';
+      }
+    }
+    if (reason) {
+      active.push(listed);
+      quarantineRejected.push({ runId: entry.runId, reason });
+    } else quarantinedRunIds.push(entry.runId);
+  }
+  return { activeRuns: active, quarantinedRunIds, quarantineRejected };
+}
+
 async function kvGet(kv, key) {
   let raw;
   try { raw = await kv.get(key); } catch { throw new CheckError('state_read_failed'); }
@@ -166,10 +241,18 @@ export async function runCheck(env, deps = {}) {
     const state = await getJSON(fetcher, `${RECEIPT}?watchdog=${now.getTime()}`,
       { headers: { 'Cache-Control': 'no-cache' } }, 'github_receipt');
     validateReceipt(state);
+    // Only explicitly reviewed, retired run identities may be excluded. This
+    // public config must be live with the coordinator guard before activation.
+    const quarantine = validateQuarantine(await getJSON(fetcher,
+      `${QUARANTINE}?watchdog=${now.getTime()}`, { headers: { 'Cache-Control': 'no-cache' } }, 'run_quarantine'));
     const catalog = await getJSON(fetcher, `${CATALOG}?watchdog=${now.getTime()}`,
       { headers: { 'Cache-Control': 'no-cache' } }, 'live_catalog');
-    const activeRuns = await getActive(fetcher, env.GITHUB_TOKEN);
-    result = { checkedAt, ...decide({ now, state, catalog, activeRuns }) };
+    const listedRuns = await getActive(fetcher, env.GITHUB_TOKEN);
+    const { activeRuns, quarantinedRunIds, quarantineRejected } = await applyReviewedQuarantine(
+      fetcher, env.GITHUB_TOKEN, listedRuns, state, quarantine);
+    result = { checkedAt, ...decide({ now, state, catalog, activeRuns }),
+      ...(quarantinedRunIds.length ? { quarantinedRunIds } : {}),
+      ...(quarantineRejected.length ? { quarantineRejected } : {}) };
     if (!result.mayDispatch) return await finish(env, result, deps);
     const key = `dispatch:${result.mode}:${result.day}`;
     const previous = await kvGet(env.WATCHDOG_STATE, key);

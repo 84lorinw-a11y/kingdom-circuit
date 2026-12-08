@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "runs": [
+    {
+      "runId": "47900317483",
+      "headSha": "148aaf9b1b7d87ef36eb19dd899ebb0b5bd9b009",
+      "createdAt": "2026-12-07T19:23:21Z",
+      "headBranch": "main",
+      "workflow": "update-and-deploy.yml",
+      "runAttempt": 1,
+      "reviewedAt": "2026-12-08T13:36:34.180867+00:00",
+      "reason": "Owner-authorized December 8 recovery: GitHub reports this run queued with zero jobs, checks, or publication claims. Both normal and force cancellation return HTTP 409. Later successful publications show it is not an active writer. Retire this exact unstarted run; never automatically generalize the exception.",
+      "evidence": {
+        "jobsTotal": 0,
+        "checkRunsTotal": 0,
+        "dailyClaimReferences": 0,
+        "cancelHttpStatus": 409,
+        "forceCancelHttpStatus": 409,
+        "supersedingSuccessfulRunIds": [
+          "47922485741"
+        ],
+        "runUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/47900317483"
+      }
+    }
+  ]
+}

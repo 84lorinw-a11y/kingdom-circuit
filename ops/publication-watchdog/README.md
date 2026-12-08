@@ -10,8 +10,11 @@ repository source, or production assets.
 - Full discovery fallback: 05:15–07:15 America/Chicago, inclusive.
 - Outside those windows: health observation only. UTC cron plus IANA local-time
   checks automatically handles daylight saving changes.
-- Any active publication run is left alone. Every recorded same-day/mode
-  attempt blocks another automatic attempt, even after failure or interruption.
+- Active publication runs block recovery. An unreviewed queued run older than
+  90 minutes is reported as `review_required / stale_queued_run`, with its age;
+  it is never automatically ignored or cancelled. Running and waiting jobs
+  remain protected regardless of age. Every recorded same-day/mode attempt
+  blocks another automatic attempt, even after failure or interruption.
 - A verified full publication can satisfy date refresh. A current catalog alone
   cannot prove today's discovery completed.
 - Missing/malformed receipts, incomplete run lists, API failures, or unavailable
@@ -20,6 +23,39 @@ repository source, or production assets.
   claim and existing publication concurrency provide the final race guard.
 - Failed checks are recorded for the existing 6 AM monitor to report. No email,
   Slack, or third-party notification recipients are added.
+
+## Reviewed jobless-run quarantine
+
+The public `config/publication-run-quarantine.json` file records exceptional,
+owner-reviewed GitHub queue anomalies. It is not an automatic timeout rule.
+Its schema is `{ "schemaVersion": 1, "runs": [...] }`; each entry requires
+`runId`, `headSha`, `createdAt`, `headBranch: "main"`,
+`workflow: "update-and-deploy.yml"`, `runAttempt: 1`, `reviewedAt`, and `reason`.
+Run IDs are strings, timestamps include a timezone, and review cannot precede
+creation. Optional evidence is nonsecret. An empty array disables exceptions.
+
+An entry is excluded from the active-run list only when every recorded
+identity field matches a currently queued first attempt, **no publication
+receipt anywhere references its ID**, and GitHub's complete
+`jobs?filter=all` response has zero jobs across all attempts. The Worker then
+rechecks the exact run metadata before applying the exception. Any job history,
+rerun, identity/status change, malformed response, or unavailable API/config
+keeps recovery blocked. All other active runs, daily claims, recovery windows,
+and saved dispatch intents still apply. No cancellation endpoint is called.
+Health records expose `quarantinedRunIds` and any `quarantineRejected` reasons.
+
+Deploy the coordinator guard and reviewed config on `main` **before** deploying
+this Worker. The workflow checks out current `main` before claiming work;
+the coordinator refuses a quarantined run ID on every attempt, including claim
+verification and completion recording. Thus a delayed GitHub run cannot wake
+later and collect, publish, or overwrite receipts after being retired. Keep the
+retirement entry while that run could resume; removing it re-enables execution.
+A new queue anomaly requires a fresh review, not another automatic exception.
+
+The December 8, 2026 entry retires run `47900317483`: its jobless queue could
+not be cancelled or force-cancelled (both returned HTTP 409), and later
+publications had already succeeded. The cause of GitHub's anomalous queue is
+unconfirmed; the previously unbounded backup blockage is corrected here.
 
 ## Deployment
 
@@ -36,7 +72,7 @@ checks below before enabling recovery.
 2. Add `GITHUB_TOKEN` as a secret: fine-grained token restricted to
    `84lorinw-a11y/kingdom-circuit`, Actions write (plus implicit metadata read).
    A suitably restricted GitHub App installation token is also supported.
-   Public receipt/catalog reads are unauthenticated and do not require Contents
+   Public receipt/catalog/quarantine reads are unauthenticated and do not require Contents
    permission. The token is only transmitted to GitHub's Actions API.
 3. Keep `ENABLED=false` until the guarded GitHub dispatch inputs are live and
    the secret, storage binding, and tests are verified.
@@ -74,4 +110,6 @@ node --test ops/publication-watchdog/worker.test.mjs
 Tests use injected fetch/time/storage and never contact GitHub or Cloudflare.
 They cover DST/windows, failed and unfinished claims, queued jobs, malformed
 receipts, rejected/unknown POST outcomes, missing credentials, storage failures,
-once-only dispatch intent, and the read-only HTTP endpoint.
+once-only dispatch intent, and the read-only HTTP endpoint. Quarantine tests
+cover exact identities, all-attempt job history, receipt references, races,
+unavailable evidence, and preservation of every ordinary duplicate-run guard.

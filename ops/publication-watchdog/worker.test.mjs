@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { decide, healthResponse, localClock, runCheck, validateReceipt } from './worker.mjs';
+import worker, { decide, healthResponse, localClock, runCheck, validateReceipt, validateQuarantine } from './worker.mjs';
 
 const DATE = '2026-11-11';
 const FULL_NOW = new Date(`${DATE}T11:30:00Z`); // 05:30 CST
@@ -31,13 +31,26 @@ function setup(options = {}) {
       return new Response(null, { status: options.redirectStatus || 302,
         headers: { Location: 'https://untrusted-redirect.example/target' } });
     if (url.includes('/dispatches')) {
-      assert(kv.map.has(`dispatch:${JSON.parse(init.body).inputs.refresh_mode}:${DATE}`), 'claim precedes POST');
+      const inputs = JSON.parse(init.body).inputs;
+      assert(kv.map.has(`dispatch:${inputs.refresh_mode}:${inputs.expected_day}`), 'claim precedes POST');
       if (options.postThrows) throw new Error('secret network exception do-not-expose-this-test-secret');
       return new Response(null, { status: options.postStatus || 204 });
     }
     if (options.apiFails) return new Response('', { status: 503 });
+    if (url.includes('/publication-run-quarantine.json'))
+      return Response.json(options.quarantine ?? { schemaVersion: 1, runs: [] });
     if (url.includes('raw.githubusercontent.com/')) return Response.json(options.state ?? blank());
     if (url.includes('fan-show-catalog')) return Response.json(options.catalog ?? catalog());
+    if (url.includes('/jobs?')) {
+      assert.equal(new URL(url).searchParams.get('filter'), 'all');
+      if (options.jobsFail) return new Response('', { status: 503 });
+      return Response.json(options.jobs ?? { total_count: 0, jobs: [] });
+    }
+    if (/\/actions\/runs\/\d+$/.test(url)) {
+      if (options.runFails) return new Response('', { status: 503 });
+      const id = url.split('/').at(-1);
+      return Response.json(options.currentRun ?? options.active?.find(x => String(x.id) === id) ?? {});
+    }
     const status = new URL(url).searchParams.get('status');
     const runs = options.active?.filter(x => x.status === status) || [];
     return Response.json({ total_count: options.totalCount ?? runs.length, workflow_runs: runs });
@@ -247,5 +260,138 @@ test('health returns unavailable when no check or invalid/future check timestamp
     const h = setup(); if (value) await h.kv.put('latest', JSON.stringify(value));
     const result = await healthResponse(new Request('https://watchdog.example/health'), h.env, FULL_NOW);
     assert.equal(result.status, 503); assert.equal(h.calls.length, 0);
+  }
+});
+
+const retiredEntry = () => ({ runId: '456', headSha: 'a'.repeat(40),
+  createdAt: '2026-11-10T19:23:21Z', headBranch: 'main', workflow: 'update-and-deploy.yml',
+  runAttempt: 1, reviewedAt: '2026-11-11T10:00:00Z', reason: 'Reviewed GitHub jobless queue anomaly' });
+const retiredRun = () => ({ id: 456, status: 'queued', head_sha: 'a'.repeat(40),
+  created_at: '2026-11-10T19:23:21Z', head_branch: 'main', run_attempt: 1,
+  path: '.github/workflows/update-and-deploy.yml' });
+const retiredSetup = (options = {}) => setup({ quarantine: { schemaVersion: 1, runs: [retiredEntry()] },
+  active: [retiredRun()], ...options });
+const noDispatch = h => assert.equal(h.calls.some(x => x.method === 'POST'), false);
+
+test('unreviewed queues older than ninety minutes require review and are never ignored', async () => {
+  const h = setup({ active: [retiredRun()] });
+  const result = await runCheck(h.env, h.deps);
+  assert.equal(result.status, 'review_required'); assert.equal(result.reason, 'stale_queued_run');
+  assert.equal(result.staleQueuedRuns[0].runId, '456');
+  assert(result.staleQueuedRuns[0].ageMinutes > 90); noDispatch(h);
+  assert.equal(h.calls.some(x => x.url.includes('/jobs?')), false);
+});
+
+test('ninety-minute boundary is conservative and old executing or waiting runs stay protected', () => {
+  for (const [status, age, expected] of [['queued', 90, 'active'], ['queued', 91, 'review_required'],
+    ['in_progress', 1000, 'active'], ['waiting', 1000, 'active'], ['pending', 1000, 'active']]) {
+    const result = decide({ now: FULL_NOW, state: blank(), catalog: catalog(),
+      activeRuns: [{ id: 456, status, created_at: new Date(FULL_NOW.getTime() - age * 60000).toISOString() }] });
+    assert.equal(result.status, expected); assert.equal(result.mayDispatch, false);
+  }
+});
+
+test('exact reviewed queued identity with zero all-attempt jobs permits guarded recovery once', async () => {
+  const h = retiredSetup(); const result = await runCheck(h.env, h.deps);
+  assert.equal(result.status, 'dispatch_requested'); assert.deepEqual(result.quarantinedRunIds, ['456']);
+  const jobs = h.calls.find(x => x.url.includes('/jobs?'));
+  assert.equal(jobs.url.endsWith('/456/jobs?filter=all&per_page=100'), true);
+  const recheck = h.calls.findIndex(x => x.url.endsWith('/actions/runs/456'));
+  assert(recheck > h.calls.indexOf(jobs));
+  assert(recheck < h.calls.findIndex(x => x.method === 'POST'));
+  await runCheck(h.env, h.deps);
+  assert.equal(h.calls.filter(x => x.method === 'POST').length, 1);
+  assert.equal(h.calls.some(x => /\/cancel|\/force-cancel/.test(x.url)), false);
+  const configRead = h.calls.find(x => x.url.includes('publication-run-quarantine.json'));
+  assert.equal(configRead.headers.Authorization, undefined);
+  assert.equal(configRead.redirect, 'manual');
+});
+
+test('every reviewed identity component must match; reruns never qualify', async () => {
+  for (const change of [{ id: 457 }, { head_sha: 'b'.repeat(40) }, { created_at: '2026-11-10T19:24:21Z' },
+    { head_branch: 'other' }, { path: '.github/workflows/other.yml' }, { run_attempt: 2 },
+    { status: 'in_progress' }, { status: 'waiting' }, { status: 'pending' }, { status: 'requested' }]) {
+    const h = retiredSetup({ active: [{ ...retiredRun(), ...change }] });
+    const result = await runCheck(h.env, h.deps); noDispatch(h);
+    assert.equal(result.quarantinedRunIds, undefined, JSON.stringify(change));
+  }
+});
+
+test('a queued retired identity with any job history remains blocked', async () => {
+  for (const status of ['queued', 'in_progress', 'completed']) {
+    const h = retiredSetup({ jobs: { total_count: 1, jobs: [{ id: 99, status, conclusion: 'skipped' }] } });
+    const result = await runCheck(h.env, h.deps); noDispatch(h);
+    assert.deepEqual(result.quarantineRejected, [{ runId: '456', reason: 'run_has_jobs' }]);
+    assert.equal(result.quarantinedRunIds, undefined);
+  }
+});
+
+test('incomplete or malformed all-attempt jobs evidence fails closed', async () => {
+  for (const jobs of [{ total_count: 1, jobs: [] }, { total_count: 0, jobs: [{}] },
+    { total_count: 101, jobs: [] }, { total_count: -1, jobs: [] }, { total_count: '0', jobs: [] },
+    { total_count: 0 }, []]) {
+    const h = retiredSetup({ jobs }); const result = await runCheck(h.env, h.deps);
+    assert.equal(result.reason, 'incomplete_quarantined_run_jobs'); noDispatch(h);
+  }
+});
+
+test('any publication receipt reference revokes the queue exception', async () => {
+  const claimed = { ...attempt('full', 'started'), runId: '456' };
+  const completed = { ...attempt('full'), runId: '456' };
+  for (const state of [{ ...blank(), scheduled: { [`full:${DATE}`]: claimed } },
+    { ...blank(), completed: { [`full:${DATE}`]: completed } }, { ...blank(), latest: completed },
+    { ...blank(), priorEvidence: { nested: [{ runId: 456 }] } },
+    { ...blank(), history: { 456: { note: 'previous run' } } }]) {
+    const h = retiredSetup({ state }); const result = await runCheck(h.env, h.deps); noDispatch(h);
+    assert.deepEqual(result.quarantineRejected, [{ runId: '456', reason: 'publication_receipt_references_run' }]);
+    assert.equal(h.calls.some(x => x.url.includes('/jobs?')), false);
+  }
+});
+
+test('fresh run identity is rechecked after zero-job response and races fail closed', async () => {
+  for (const change of [{ status: 'in_progress' }, { status: 'completed', conclusion: 'success' },
+    { run_attempt: 2 }, { head_sha: 'c'.repeat(40) }, { id: 999 }, { path: 'other.yml' }]) {
+    const h = retiredSetup({ currentRun: { ...retiredRun(), ...change } });
+    const result = await runCheck(h.env, h.deps); noDispatch(h);
+    assert.equal(result.quarantinedRunIds, undefined);
+    assert.equal(result.quarantineRejected[0].reason, 'run_identity_or_status_changed');
+  }
+});
+
+test('quarantine cannot bypass another active run, a recorded daily attempt, or recovery window', async () => {
+  for (const options of [
+    { active: [retiredRun(), { id: 789, status: 'in_progress', head_branch: 'main' }] },
+    { state: stateWith('full', 'failure') }, { state: stateWith('full', 'started') },
+    { now: new Date(`${DATE}T14:00:00Z`) },
+  ]) {
+    const h = retiredSetup(options); const result = await runCheck(h.env, h.deps); noDispatch(h);
+    assert.deepEqual(result.quarantinedRunIds, ['456']); assert.equal(result.mayDispatch, false);
+  }
+});
+
+test('invalid public quarantine config fails closed before any exception or dispatch', async () => {
+  for (const config of [[], { schemaVersion: 2, runs: [] }, { schemaVersion: 1, runs: {} },
+    { schemaVersion: 1, runs: [retiredEntry(), retiredEntry()] },
+    ...['runId', 'headSha', 'createdAt', 'headBranch', 'workflow', 'runAttempt', 'reviewedAt', 'reason']
+      .map(key => { const entry = retiredEntry(); delete entry[key]; return { schemaVersion: 1, runs: [entry] }; }),
+    { schemaVersion: 1, runs: [{ ...retiredEntry(), runAttempt: 2 }] },
+    { schemaVersion: 1, runs: [{ ...retiredEntry(), reviewedAt: 'bad' }] },
+    { schemaVersion: 1, runs: [{ ...retiredEntry(), reviewedAt: '2026-11-09T10:00:00Z' }] },
+    { schemaVersion: 1, runs: [{ ...retiredEntry(), createdAt: '2026-11-10T19:23:21' }] },
+    { schemaVersion: 1, runs: [{ ...retiredEntry(), reviewedAt: '2026-11-11' }] },
+  ]) {
+    assert.throws(() => validateQuarantine(config));
+    const h = retiredSetup({ quarantine: config }); const result = await runCheck(h.env, h.deps);
+    assert.equal(result.status, 'error'); noDispatch(h);
+  }
+});
+
+test('quarantine config, jobs and recheck failures or redirects never enable dispatch', async () => {
+  for (const options of [{ redirectAt: 'publication-run-quarantine.json' },
+    { jobsFail: true }, { runFails: true }, { redirectAt: '/456/jobs?' },
+    { redirectAt: '/actions/runs/456' }]) {
+    const h = retiredSetup(options); const result = await runCheck(h.env, h.deps);
+    assert.equal(result.status, 'error'); noDispatch(h);
+    assert.equal(h.calls.some(x => x.url.includes('untrusted-redirect')), false);
   }
 });
