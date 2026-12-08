@@ -733,23 +733,29 @@
     ],
     "advertisedBilling": [
       "Deonte Hall",
-      "Josie G"
+      "Josie G",
+      "Dannii Babii",
+      "Netty"
     ],
     "officialBill": [
       "Deonte Hall",
-      "Josie G"
+      "Josie G",
+      "Dannii Babii",
+      "Netty"
     ],
     "confirmedMusicalBilling": [
       "Deonte Hall",
-      "Josie G"
+      "Josie G",
+      "Dannii Babii",
+      "Netty"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "eventType": "concert",
     "status": "scheduled",
     "firstSeen": "2026-11-10",
-    "lastVerified": "2026-12-04T14:18:11+00:00",
-    "auditVerified": "2026-12-04",
+    "lastVerified": "2026-12-08T14:12:44+00:00",
+    "auditVerified": "2026-12-08",
     "authority": "official_event",
     "confidence": "high",
     "officialUrl": "https://www.thefamily734.com/event-details/the-paid-artist-showcase-hail-to-the-victors-edition",
@@ -767,14 +773,14 @@
       "url": "https://www.thefamily734.com/"
     },
     "organizerWebsite": "https://www.thefamily734.com/",
-    "publicDescription": "Deonte Hall and Josie G perform at the Hail to the Victors edition of The Paid Artist Showcase at Ann Arbor Fun House. The general hip-hop showcase begins at 8 PM on Saturday, December 12 and runs until 2 AM Sunday. Deonte Hall is the confirmed Christian hip-hop performer.",
+    "publicDescription": "Deonte Hall, Josie G, Dannii Babii and Netty perform at The Paid Artist Showcase in Ann Arbor. SwagRight Toni hosts the Hail to the Victors edition. The showcase runs from 8 PM Saturday to 2 AM Sunday. Deonte Hall is the confirmed Christian hip-hop performer on this mixed hip-hop bill.",
     "scheduleDetails": [
       {
         "label": "Showcase",
         "text": "Saturday, December 12, 8 PM–Sunday, December 13, 2 AM. Deonte Hall set time to be announced."
       }
     ],
-    "notes": "Artist explicitly confirms live set; organizer event confirms December12,2026,8PM–2AM,address/venue. No headlinerstatus, price or agepolicy inferred. EndDateDec13 reflects overnight event, not a second show. Josie G confirmed by her joint December 3 performance announcement with Street Certified DJs.",
+    "notes": "Artist explicitly confirms live set; organizer event confirms December12,2026,8PM–2AM,address/venue. No headlinerstatus, price or agepolicy inferred. EndDateDec13 reflects overnight event, not a second show. Josie G confirmed by her joint December 3 performance announcement with Street Certified DJs. December 8 verification: the presenters confirm Dannii Babii, Netty, SwagRight Toni hosting, the cover and the 21+ ID policy.",
     "sources": [
       {
         "name": "Deonte Hall official performance announcement",
@@ -796,8 +802,31 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 122
+      },
+      {
+        "name": "Street Certified DJs announces Dannii Babii",
+        "url": "https://www.instagram.com/p/Dgqva9pN-D9/",
+        "type": "manual_verified",
+        "authority": "artist_and_organizer",
+        "priority": 130
+      },
+      {
+        "name": "Street Certified DJs announces Netty",
+        "url": "https://www.instagram.com/p/Dgp2X2bsQL5/",
+        "type": "manual_verified",
+        "authority": "artist_and_organizer",
+        "priority": 130
+      },
+      {
+        "name": "The presenters confirm admission prices, age policy and host",
+        "url": "https://www.instagram.com/p/DgprzfWh59n/",
+        "type": "manual_verified",
+        "authority": "artist_and_organizer",
+        "priority": 130
       }
-    ]
+    ],
+    "ageRestriction": "21+ with valid ID",
+    "price": "$25 cover, $10 for students"
   },
   {
     "id": "bandsintown:109187514",
