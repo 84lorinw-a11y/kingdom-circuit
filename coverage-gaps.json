@@ -1,6 +1,6 @@
 {
   "policyVersion": 7,
-  "generatedAt": "2026-11-30T11:46:40Z",
+  "generatedAt": "2026-12-08T15:17:33Z",
   "highRiskArtists": [
     {
       "artist": "Mike Malagies",
@@ -25,6 +25,18 @@
     }
   ],
   "mediumRiskArtists": [
+    {
+      "artist": "Hulvey",
+      "healthyDedicatedSources": [
+        "Hulvey official tour"
+      ],
+      "failedDedicatedSources": [
+        "Reach Records - Hulvey"
+      ],
+      "ticketmasterUnmatched": false,
+      "ticketmasterFailed": false,
+      "reason": "At least one dedicated artist source failed, but another artist calendar or Ticketmaster channel remains available."
+    },
     {
       "artist": "KB",
       "healthyDedicatedSources": [

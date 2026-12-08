@@ -1665,6 +1665,7 @@
     ],
     "eventType": "concert",
     "status": "cancelled",
+    "ticketAvailability": "cancelled",
     "ticketUrl": "https://www.ticketweb.com/event/kb-diamondback-music-hall-tickets/14328014",
     "officialUrl": "https://www.diamondbackmusichall.com/tm-event/kb/",
     "image": "assets/events/kb-diamondback-2026-12-04.jpg",
@@ -1688,6 +1689,7 @@
     "firstSeen": "2026-09-17T20:52:42Z",
     "lastVerified": "2026-12-08T14:36:02Z",
     "notes": "Kingdom Circuit's editor reported the December 4 cancellation on December 8, 2026.",
+    "publicDescription": "KB was billed to headline at Diamondback Music Hall in Belleville, Michigan, with Skema Boy opening.",
     "publicNotice": "This concert was canceled. It is excluded from the 2026 show counts for KB and Skema Boy.",
     "sources": [
       {
@@ -1719,13 +1721,11 @@
         "priority": 118
       }
     ],
-    "publicDescription": "KB was billed to headline at Diamondback Music Hall in Belleville, Michigan, with Skema Boy opening.",
     "venueUrl": "https://www.diamondbackmusichall.com/",
     "venueInstagram": "https://www.instagram.com/diamondbackmusichall/",
     "organizerWebsite": "https://www.diamondbackmusichall.com/",
     "organizerInstagram": "https://www.instagram.com/diamondbackmusichall/",
-    "organizerLinkName": "Diamondback Music Hall",
-    "ticketAvailability": "cancelled"
+    "organizerLinkName": "Diamondback Music Hall"
   },
   {
     "id": "manual:egr-2026-12-11-fargo-nd",
@@ -1758,7 +1758,7 @@
         "priority": 112
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "artist",
     "imagePosition": "50% 0%",
@@ -2012,7 +2012,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2026-12-17",
     "imageType": "event_artwork",
@@ -2086,7 +2086,7 @@
         "priority": 74
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -2157,7 +2157,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -2232,13 +2232,6 @@
         "type": "official_event",
         "authority": "official_festival",
         "priority": 115
-      },
-      {
-        "name": "Reach Records - Hulvey",
-        "url": "https://www.reachrecords.com/artists/hulvey/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 86
       },
       {
         "name": "Reach Records consolidated calendar",
@@ -2461,13 +2454,6 @@
         "type": "official_event",
         "authority": "official_festival",
         "priority": 115
-      },
-      {
-        "name": "Reach Records - Hulvey",
-        "url": "https://www.reachrecords.com/artists/hulvey/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 86
       },
       {
         "name": "Reach Records consolidated calendar",
@@ -2797,18 +2783,11 @@
     "eventType": "concert",
     "status": "scheduled",
     "ticketUrl": "https://www.bandsintown.com/t/109096549?app_id=01df058d58993b0aa9bad03067b3503e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket",
-    "officialUrl": "https://www.reachrecords.com/artists/hulvey/",
+    "officialUrl": "https://www.reachrecords.com/events/",
     "image": "assets/artists/hulvey-saved.webp",
     "price": "",
-    "sourceName": "Reach Records - Hulvey",
+    "sourceName": "Reach Records consolidated calendar",
     "sources": [
-      {
-        "name": "Reach Records - Hulvey",
-        "url": "https://www.reachrecords.com/artists/hulvey/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 86
-      },
       {
         "name": "Reach Records consolidated calendar",
         "url": "https://www.reachrecords.com/events/",
@@ -2817,7 +2796,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "artist",
     "imagePosition": "center",
@@ -3571,7 +3550,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-02-15",
     "imageType": "event_artwork",
@@ -3617,7 +3596,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-02-16",
     "imageType": "event_artwork",
@@ -3663,7 +3642,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-02-18",
     "imageType": "event_artwork",
@@ -3782,7 +3761,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-02-20",
     "imageType": "event_artwork",
@@ -3828,7 +3807,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-02-24",
     "imageType": "event_artwork",
@@ -3867,7 +3846,7 @@
         "priority": 74
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-02-28",
     "imageType": "artist",
@@ -3906,7 +3885,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-02-28",
     "imageType": "event_artwork",
@@ -4095,7 +4074,7 @@
         "priority": 115
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "endDate": "2027-05-01",
     "imageType": "event_artwork",
@@ -4168,7 +4147,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4194,7 +4173,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-philadelphia-pa-june-11-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-philadelphia-pa-june-11-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-philadelphia-2027-06-11.jpg",
+    "image": "assets/events/DgiVIiNG8ly-portrait-772faaa3d8.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4207,7 +4186,7 @@
       },
       {
         "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-philadelphia-pennsylvania-06-11-2027/event/02006586C995927E",
+        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-philadelphia-pennsylvania-06-11-2027/event/02006586C995927E",
         "type": "ticketmaster",
         "authority": "venue_ticket",
         "priority": 94
@@ -4220,7 +4199,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4247,7 +4226,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-pittsburgh-pa-june-15-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-pittsburgh-pa-june-15-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-pittsburgh-2027-06-15.jpg",
+    "image": "assets/events/DgiFNd_kcQE-portrait-ae44211fa9.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4273,7 +4252,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4311,7 +4290,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4338,7 +4317,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-washington-dc-june-18-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-washington-dc-june-18-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-washington-2027-06-18.jpg",
+    "image": "assets/events/Dgh-vdfoxtK-portrait-19347c909f.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4364,7 +4343,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4402,7 +4381,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4414,7 +4393,7 @@
     "title": "Forrest Frank — The Jesus Generation World Tour",
     "startDate": "2027-06-21",
     "startTime": "19:00",
-    "timezone": "",
+    "timezone": "America/New_York",
     "venue": "L&N Federal Credit Union Stadium",
     "address": "2550 S Floyd St",
     "city": "Louisville",
@@ -4429,7 +4408,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-louisville-ky-june-21-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-louisville-ky-june-21-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-louisville-2027-06-21.jpg",
+    "image": "assets/events/DgiEPcAkcxf-portrait-937b19d6a1.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4441,6 +4420,13 @@
         "priority": 112
       },
       {
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-louisville-kentucky-06-21-2027/event/16006584ED7D28EA",
+        "type": "ticketmaster",
+        "authority": "venue_ticket",
+        "priority": 94
+      },
+      {
         "name": "TPR - Forrest Frank Jesus Generation Tour",
         "url": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
         "type": "tpr",
@@ -4448,7 +4434,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4474,7 +4460,7 @@
     "status": "scheduled",
     "ticketUrl": "https://www.ticketmaster.com/event/08006583E44F864F",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-detroit-mi-june-23-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-detroit-2027-06-23.jpg",
+    "image": "assets/events/DgiDXDNkdwA-portrait-eb2357cc08.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4500,7 +4486,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4545,7 +4531,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4597,7 +4583,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4649,7 +4635,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4701,7 +4687,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4727,7 +4713,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-atlanta-ga-july-14-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-atlanta-ga-july-14-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-atlanta-2027-07-14.jpg",
+    "image": "assets/events/Dgh_EPlBZ2g-portrait-0d9abdb708.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4753,7 +4739,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4779,7 +4765,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-norman-ok-july-16-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-norman-ok-july-16-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-norman-2027-07-16.jpg",
+    "image": "assets/events/Dgh_zuJxbC1-portrait-5e1c5cea8c.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4798,7 +4784,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4824,7 +4810,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-ames-ia-july-18-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-ames-ia-july-18-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-ames-2027-07-18.jpg",
+    "image": "assets/events/DgiD_ZTkRi3-portrait-a570d076c7.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -4850,7 +4836,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4858,7 +4844,7 @@
     "firstSeen": "2026-12-04T16:02:00+00:00"
   },
   {
-    "id": "official:47130d4e1ffe8a5089a6",
+    "id": "official:e47c533ab5a84e155cb2",
     "title": "Forrest Frank — The Jesus Generation World Tour",
     "startDate": "2027-07-23",
     "startTime": "19:00",
@@ -4869,8 +4855,8 @@
     "state": "AR",
     "country": "US",
     "artists": [
-      "Forrest Frank",
-      "Hulvey"
+      "Hulvey",
+      "Forrest Frank"
     ],
     "headliner": "Forrest Frank",
     "eventType": "concert",
@@ -4896,6 +4882,44 @@
         "priority": 94
       },
       {
+        "name": "Reach Records consolidated calendar",
+        "url": "https://www.reachrecords.com/events/",
+        "type": "reach_records",
+        "authority": "artist_label",
+        "priority": 84
+      }
+    ],
+    "lastVerified": "2026-12-08T14:46:38Z",
+    "confidence": "high",
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "verifiedVersion": 9,
+    "firstSeen": "2026-12-04T16:02:00+00:00"
+  },
+  {
+    "id": "official:47130d4e1ffe8a5089a6",
+    "title": "Forrest Frank: The Jesus Generation Tour",
+    "startDate": "2027-07-23",
+    "startTime": "19:00",
+    "timezone": "",
+    "venue": "Venue to be announced",
+    "address": "",
+    "city": "Fayetteville",
+    "state": "AR",
+    "country": "US",
+    "artists": [
+      "Forrest Frank"
+    ],
+    "headliner": "Forrest Frank",
+    "eventType": "concert",
+    "status": "scheduled",
+    "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-fayetteville-ar-july-23-2027",
+    "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-fayetteville-ar-july-23-2027",
+    "image": "http://tprlive.co/cdn/shop/collections/ForrestFrank_2026_1080x1080_1.webp?v=1796320447",
+    "price": "",
+    "sourceName": "TPR - Forrest Frank Jesus Generation Tour",
+    "sources": [
+      {
         "name": "TPR - Forrest Frank Jesus Generation Tour",
         "url": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
         "type": "tpr",
@@ -4903,7 +4927,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4955,7 +4979,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4981,7 +5005,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-chicago-il-july-27-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-chicago-il-july-27-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-chicago-2027-07-27.jpg",
+    "image": "assets/events/DgiD1GDlrRG-portrait-f6f5ed4f4f.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5000,7 +5024,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5027,7 +5051,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-milwaukee-wi-july-29-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-milwaukee-wi-july-29-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-milwaukee-2027-07-29.jpg",
+    "image": "assets/events/Dgi8_-_Dfo5-portrait-5e30f66018.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5040,7 +5064,7 @@
       },
       {
         "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-milwaukee-wisconsin-07-29-2027/event/07006586F80068DE",
+        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-milwaukee-wisconsin-07-29-2027/event/07006586F80068DE",
         "type": "ticketmaster",
         "authority": "venue_ticket",
         "priority": 94
@@ -5053,7 +5077,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5080,7 +5104,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-minneapolis-mn-july-31-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-minneapolis-mn-july-31-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-minneapolis-2027-07-31.jpg",
+    "image": "assets/events/Dgi8_-_Dfo5-portrait-5e30f66018.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5093,7 +5117,7 @@
       },
       {
         "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-minneapolis-minnesota-07-31-2027/event/060065843E2C1A8E",
+        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-minneapolis-minnesota-07-31-2027/event/060065843E2C1A8E",
         "type": "ticketmaster",
         "authority": "venue_ticket",
         "priority": 94
@@ -5106,7 +5130,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5133,7 +5157,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-st-louis-mo-august-2-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-st-louis-mo-august-2-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-st-louis-2027-08-02.jpg",
+    "image": "assets/events/Dgh_PaqoSjV-portrait-5d60c3ba37.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5152,7 +5176,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5161,7 +5185,7 @@
   },
   {
     "id": "ticketmaster:vv1AkZkpkGkdhQGSq",
-    "title": "Forrest Frank: The Jesus Generation Tour",
+    "title": "Forrest Frank: The Jesus Generation World Tour",
     "startDate": "2027-08-02",
     "startTime": "19:00",
     "timezone": "America/Chicago",
@@ -5177,30 +5201,26 @@
     "headliner": "Forrest Frank",
     "eventType": "concert",
     "status": "offsale",
-    "ticketUrl": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
-    "officialUrl": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
-    "image": "assets/events/Dgh_PaqoSjV-portrait-5d60c3ba37.jpg",
+    "ticketUrl": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
+    "officialUrl": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
+    "image": "https://s1.ticketm.net/dam/a/7cf/e3601527-01f0-4ad7-a104-208869fe87cf_TABLET_LANDSCAPE_LARGE_16_9.jpg",
     "price": "",
     "sourceName": "Ticketmaster",
     "sources": [
       {
         "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
+        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
         "type": "ticketmaster",
         "authority": "venue_ticket",
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
-    "firstSeen": "2026-12-04T16:02:00+00:00",
-    "imageOverride": true,
-    "detailImageLayout": "portrait",
-    "imageSource": "Organizer or artist Instagram event artwork",
-    "imageSourceUrl": "https://www.instagram.com/p/Dgh_PaqoSjV/"
+    "firstSeen": "2026-12-04T16:02:00+00:00"
   },
   {
     "id": "official:36dd000ab172bf4ad543",
@@ -5240,7 +5260,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5266,7 +5286,7 @@
     "status": "scheduled",
     "ticketUrl": "https://www.ticketmaster.com/event/3A006582DC00897D",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-san-antonio-tx-august-8-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-2027-3ae6289720a3.jpg",
+    "image": "assets/events/DgiDonPEY2n-portrait-82e8f76757.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5292,7 +5312,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5318,7 +5338,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-indianapolis-in-august-22-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-indianapolis-in-august-22-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-indianapolis-2027-08-22.jpg",
+    "image": "assets/events/DgiDPyXkWmY-portrait-5f94e462a8.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5344,7 +5364,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5370,7 +5390,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-kansas-city-mo-august-26-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-kansas-city-mo-august-26-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-kansas-city-2027-08-26.jpg",
+    "image": "assets/events/DgiDPyXkWmY-portrait-5f94e462a8.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5389,7 +5409,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5485,7 +5505,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-denver-co-august-28-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-denver-co-august-28-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-denver-2027-08-28.jpg",
+    "image": "assets/events/DgiDonPEY2n-portrait-82e8f76757.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5511,7 +5531,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5537,7 +5557,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-portland-or-september-1-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-portland-or-september-1-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-portland-2027-09-01.jpg",
+    "image": "assets/events/DgiELR_ESSA-portrait-f02a9d68d3.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5556,7 +5576,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5582,7 +5602,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-salt-lake-city-ut-september-3-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-salt-lake-city-ut-september-3-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-salt-lake-city-2027-09-03.jpg",
+    "image": "assets/events/DgiELR_ESSA-portrait-f02a9d68d3.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5608,7 +5628,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5634,7 +5654,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-boise-id-september-5-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-boise-id-september-5-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-boise-2027-09-05.jpg",
+    "image": "assets/events/DgiELR_ESSA-portrait-f02a9d68d3.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5660,7 +5680,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5687,7 +5707,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-seattle-wa-september-8-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-seattle-wa-september-8-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-2027-3ae6289720a3.jpg",
+    "image": "assets/events/DgiL-xVuw5m-portrait-0e8c6c570e.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5713,7 +5733,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5725,7 +5745,7 @@
     "title": "Forrest Frank — The Jesus Generation World Tour",
     "startDate": "2027-09-12",
     "startTime": "19:00",
-    "timezone": "",
+    "timezone": "America/Los_Angeles",
     "venue": "Petco Park",
     "address": "100 Park Blvd",
     "city": "San Diego",
@@ -5740,7 +5760,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-san-diego-ca-september-12-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-san-diego-ca-september-12-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-san-diego-2027-09-12.jpg",
+    "image": "assets/events/DgiIacNtPAq-portrait-7f168da818.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5752,6 +5772,13 @@
         "priority": 112
       },
       {
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-san-diego-california-09-12-2027/event/0A006587C03089E8",
+        "type": "ticketmaster",
+        "authority": "venue_ticket",
+        "priority": 94
+      },
+      {
         "name": "TPR - Forrest Frank Jesus Generation Tour",
         "url": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
         "type": "tpr",
@@ -5759,7 +5786,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5785,7 +5812,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-anaheim-ca-september-16-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-anaheim-ca-september-16-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-2027-3ae6289720a3.jpg",
+    "image": "assets/events/DgiDPyXkWmY-portrait-5f94e462a8.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5804,7 +5831,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5857,7 +5884,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5895,7 +5922,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5907,7 +5934,7 @@
     "title": "Forrest Frank — The Jesus Generation World Tour",
     "startDate": "2027-09-24",
     "startTime": "19:00",
-    "timezone": "",
+    "timezone": "America/Chicago",
     "venue": "Daikin Park",
     "address": "501 Crawford St",
     "city": "Houston",
@@ -5922,7 +5949,7 @@
     "status": "scheduled",
     "ticketUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-houston-tx-september-24-2027",
     "officialUrl": "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-houston-tx-september-24-2027",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-houston-2027-09-24.jpg",
+    "image": "assets/events/DgiDWO5kU7X-portrait-95bc75a7c5.jpg",
     "price": "",
     "sourceName": "TPR.",
     "sources": [
@@ -5934,6 +5961,13 @@
         "priority": 112
       },
       {
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-houston-texas-09-24-2027/event/3A006587FD458F7B",
+        "type": "ticketmaster",
+        "authority": "venue_ticket",
+        "priority": 94
+      },
+      {
         "name": "TPR - Forrest Frank Jesus Generation Tour",
         "url": "https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour",
         "type": "tpr",
@@ -5941,7 +5975,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-07T11:20:54Z",
+    "lastVerified": "2026-12-08T14:46:38Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",

@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-07T11:20:54Z",
-  "lastSuccessfulUpdate": "2026-12-07T11:20:54Z",
-  "eventsPublished": 285,
-  "candidatesCollected": 549,
+  "lastAttempt": "2026-12-08T14:46:38Z",
+  "lastSuccessfulUpdate": "2026-12-08T14:46:38Z",
+  "eventsPublished": 286,
+  "candidatesCollected": 555,
   "artistsConfigured": 531,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,12 +15,12 @@
   "socialSearchArtistsEnabled": 486,
   "freeTextAliasesProtected": 405,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 70,
-  "ticketmasterEventsFound": 33,
+  "officialEventsFound": 68,
+  "ticketmasterEventsFound": 39,
   "instagramArtistsConfigured": 486,
   "instagramQueriesRun": 488,
   "instagramQueriesAttempted": 486,
-  "instagramResultsFound": 0,
+  "instagramResultsFound": 1,
   "instagramEventsFound": 0,
   "instagramCandidates": [
     {
@@ -46,10 +46,20 @@
       "state": "",
       "score": 2,
       "reason": "the known post was not publicly indexed with enough event details"
+    },
+    {
+      "url": "https://www.instagram.com/p/DTqoavBklgR/",
+      "title": "Fox News | DANGEROUS DIVISION: “Americans are not going to be told that ...",
+      "artists": [],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 0,
+      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
-  "sourcesChecked": 609,
+  "sourcesChecked": 608,
   "unmatchedArtists": [
     "Scootie Wop",
     "Mike Malagies",
@@ -191,7 +201,7 @@
     {
       "name": "Reach Records consolidated calendar",
       "status": "ok",
-      "eventsFound": 9
+      "eventsFound": 10
     },
     {
       "name": "Reach Records - 1K Phew",
@@ -205,8 +215,8 @@
     },
     {
       "name": "Reach Records - Hulvey",
-      "status": "ok",
-      "eventsFound": 3
+      "status": "warning",
+      "eventsFound": 0
     },
     {
       "name": "Reach Records - Jackie Hill Perry",
@@ -596,9 +606,10 @@
       "queriesRun": 488
     }
   ],
-  "warningCount": 20,
+  "warningCount": 21,
   "errorCount": 0,
   "warnings": [
+    "Reach Records - Hulvey: Unable to retrieve https://www.reachrecords.com/artists/hulvey/: HTTP Error 404: Not Found",
     "Holy Smoke official festival: Unable to retrieve https://indietribe.us/products/holy-smoke-2026: HTTP Error 404: Not Found",
     "Uprise Festival official 2026 page: Unable to retrieve https://www.uprisefest.com/uprise-2026: HTTP Error 404: Not Found",
     "Mike Malagies official events: Unable to retrieve https://www.mikemalagiesofficial.com/event-list: HTTP Error 404: Not Found",
@@ -625,5 +636,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-08T14:23:31Z"
+  "artistWebsiteMergeAt": "2026-12-08T15:16:20Z"
 }
