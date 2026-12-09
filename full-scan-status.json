@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:12:00Z",
+  "generatedAt": "2026-12-09T11:49:04Z",
   "artistsChecked": 531,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 531,
     "blocked_by_robots": 538,
-    "no_events": 716,
-    "failed": 17
+    "no_events": 721,
+    "failed": 12
   },
   "newEvents": [],
   "sourceResults": [
@@ -306,8 +306,9 @@
       "artist": "Trip Lee",
       "source": "official website",
       "url": "https://builttobrag.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://builttobrag.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "artist": "Trip Lee",
@@ -1097,8 +1098,9 @@
       "artist": "Hyper Fenton",
       "source": "official website",
       "url": "https://hyperfenton.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://hyperfenton.com/: <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "artist": "Hyper Fenton",
@@ -6325,9 +6327,8 @@
       "artist": "De La Cruz",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/6U4TcvAHuizFqLcWXiMkRD",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/6U4TcvAHuizFqLcWXiMkRD: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Q-Flo",
@@ -6352,9 +6353,8 @@
       "artist": "Q-Flo",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/0z2ZQQqy9K2IhXbIvcjNWv",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/0z2ZQQqy9K2IhXbIvcjNWv: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Swaizy",
@@ -6372,9 +6372,8 @@
       "artist": "Swaizy",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/2dMkqn8YOKg6IwN85zo7gL",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/2dMkqn8YOKg6IwN85zo7gL: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "J.List",
@@ -6437,9 +6436,8 @@
       "artist": "K-Drama",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/1PXBwNCd6LaX8iJTDwdC30",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/1PXBwNCd6LaX8iJTDwdC30: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Taelor Gray",
@@ -6509,9 +6507,8 @@
       "artist": "TJ Carroll",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/1lklT6lHzwo3ZOJpDVoLyH",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/1lklT6lHzwo3ZOJpDVoLyH: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Pishko",
@@ -6702,9 +6699,8 @@
       "artist": "Isaiah Robin",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/230c9mWkHDDHfHf0v24RG2",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/230c9mWkHDDHfHf0v24RG2: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Guvna B",
@@ -6845,9 +6841,8 @@
       "artist": "Dwayne Tryumf",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/75sReJhZ3hjZctu6vtoGj6",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/75sReJhZ3hjZctu6vtoGj6: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Manny Montes",
