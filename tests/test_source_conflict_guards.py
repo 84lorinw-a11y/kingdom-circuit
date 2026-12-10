@@ -52,7 +52,10 @@ class SourceConflictGuards(unittest.TestCase):
         self.assertIn('register through Eventbrite for the giveaways',result['price'])
     def test_royse_city_confirmed_church_and_conflicting_times_survive_refresh(self):
         item = self.reviewed('hhwg-christmas')
-        original, venue, times = item['corrections']
+        original = next(c for c in item['corrections']
+                        if c['expected'].get('venue') == 'Royse City High School')
+        times = next(c for c in item['corrections']
+                     if c['expected'].get('doorsTime') == '16:00')
         for prior in (original['expected'], original['facts']):
             stale = dict(id=item['id'], startDate=item['startDate'], city=item['city'],
                          state=item['state'], country=item['country'], **prior, **times['expected'])
@@ -63,9 +66,9 @@ class SourceConflictGuards(unittest.TestCase):
             self.assertEqual(norm['venueLabel'], 'New Hope Baptist Church')
             self.assertEqual(norm['address'], '801 E. Old Greenville Rd')
             self.assertEqual(norm['postalCode'], '75189')
-            self.assertIn('2 PM', result['publicNotice'])
-            self.assertIn('4 PM', result['publicNotice'])
-            self.assertIn('5 PM', result['publicNotice'])
+            for field in ('publicNotice', 'scheduleNote'):
+                self.assertIn('Jai Symphony announces 2 PM doors and a 3:30 PM concert', result[field])
+                self.assertIn('Eventbrite lists 4 PM doors and a 5 PM concert', result[field])
             rendered = detail_transform(fixture(), norm)
             schema = next(event_schemas(schema_blocks(rendered)[0][1]))
             self.assertEqual(schema['startDate'], '2026-12-12')
