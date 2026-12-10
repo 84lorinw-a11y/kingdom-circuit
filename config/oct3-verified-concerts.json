@@ -14821,9 +14821,17 @@
     "state": "CA",
     "country": "US",
     "artists": [],
-    "advertisedBilling": [],
-    "officialBill": [],
-    "lineupExplicit": false,
+    "advertisedBilling": [
+      "Ayzha Nyree",
+      "TYTIST",
+      "Celena Lena"
+    ],
+    "officialBill": [
+      "Ayzha Nyree",
+      "TYTIST",
+      "Celena Lena"
+    ],
+    "lineupExplicit": true,
     "musicConfirmed": true,
     "eventType": "festival",
     "status": "scheduled",
@@ -14834,7 +14842,7 @@
     "organizerUrl": "https://themanupclub.org/",
     "organizerWebsite": "https://themanupclub.org/",
     "eventInstagram": "https://www.instagram.com/thebiggamefest/",
-    "publicNotice": "Lineup TBA. Performer announcements are pending.",
+    "publicNotice": "The festival has announced its first performers. More artists may follow.",
     "publicDescription": "Godflow Fest brings Christian hip-hop and urban gospel performances, athlete faith stories and community activities to Los Angeles. Presented by The Man Up Club in partnership with Releve’ Entertainment and Youth Edutainment League.",
     "refundPolicy": "The official ticket listing states no refunds.",
     "image": "assets/events/DfvAblBFlch-portrait-dc4663f6ac.jpg",
@@ -14848,11 +14856,14 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-07",
-    "lastVerified": "2026-12-03T20:34:52+00:00",
-    "auditVerified": "2026-12-03",
+    "lastVerified": "2026-12-10T16:18:23+00:00",
+    "auditVerified": "2026-12-10",
     "editorialBatch": "2026-11-07-three-owner-approved-shows",
     "sourceEventIds": [
-      "eventbrite:2004243732958"
+      "eventbrite:2004243732958",
+      "https://www.instagram.com/p/DgtObkQn70P/",
+      "https://www.instagram.com/p/DglfpaTkmUm/",
+      "https://www.instagram.com/p/DgjBhLMEizf/"
     ],
     "sources": [
       {
@@ -14875,9 +14886,35 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "GodFlow Fest announces Ayzha Nyree live",
+        "url": "https://www.instagram.com/p/DgtObkQn70P/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 122
+      },
+      {
+        "name": "GodFlow Fest announces TYTIST live",
+        "url": "https://www.instagram.com/p/DglfpaTkmUm/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 122
+      },
+      {
+        "name": "GodFlow Fest announces Celena Lena live",
+        "url": "https://www.instagram.com/p/DgjBhLMEizf/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 122
       }
     ],
-    "notes": "Owner approved November 7 despite lineup TBA. CHH/urban gospel performances explicitly confirmed by organizer. No fabricated TBA performer or XROSS performer: XROSS is an organizer contact only. No numeric ticket price, age limit or venue website verified. Preserve authentic landscape artwork without generating/reconstructing a portrait. On December 3, the organizer’s ticket and replacement event flyer identified this event as Godflow Fest - The Big Game Edition. The Man Up Club also names it The Big Game Festival. No 2027 performing artists were announced."
+    "notes": "Owner approved November 7 despite lineup TBA. CHH/urban gospel performances explicitly confirmed by organizer. No fabricated TBA performer or XROSS performer: XROSS is an organizer contact only. No numeric ticket price, age limit or venue website verified. Preserve authentic landscape artwork without generating/reconstructing a portrait. On December 3, the organizer’s ticket and replacement event flyer identified this event as Godflow Fest - The Big Game Edition. The Man Up Club also names it The Big Game Festival. As of December 10, the organizer and performers have announced live sets by Ayzha Nyree, TYTIST and Celena Lena.",
+    "confirmedMusicalBilling": [
+      "Ayzha Nyree",
+      "TYTIST",
+      "Celena Lena"
+    ]
   },
   {
     "id": "hookd-on-god-sacramento-2026-11-20",
