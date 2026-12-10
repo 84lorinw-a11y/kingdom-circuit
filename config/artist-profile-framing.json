@@ -11232,8 +11232,14 @@
   },
   "prince-petey": {
     "artist": "Prince Petey",
-    "imageSha256": "27b568cd113213ecb5ccb9c58c71fb6d1842ba34cb34199cbca6ad326d13708d",
-    "reason": "Framing reviewed for the selected official artist portrait.",
+    "imageSha256": "fb9a786966cce0cf02dfdb8c6ed8cadeccbcb2e73ed73af7bc949989a2e9969c",
+    "reason": "Show the full owner-supplied landscape portrait and its lettering at native proportions, with the page title below. The directory uses the same full composition on a square dark background.",
+    "profilePortrait": {
+      "asset": "assets/artists/prince-petey-owner-dec10.png",
+      "sha256": "a35e77fda11d847f8b43b1cfd1e9bc9be961771ad7a974bf479f8f97b8a9449d",
+      "width": 540,
+      "height": 301
+    },
     "desktop": {
       "window": [
         0,
@@ -11241,7 +11247,9 @@
         1,
         1
       ],
-      "ratio": 0.99305556,
+      "ratio": 1.79401993,
+      "nameBelow": true,
+      "maxWidth": 540,
       "nameSize": 5.6
     },
     "mobile": {
@@ -11251,7 +11259,9 @@
         1,
         1
       ],
-      "ratio": 0.99305556,
+      "ratio": 1.79401993,
+      "nameBelow": true,
+      "maxWidth": 540,
       "nameSize": 8.6
     }
   },
