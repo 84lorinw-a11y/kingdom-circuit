@@ -7022,6 +7022,11 @@
           "url": "https://www.instagram.com/p/Df_Jj_yt6BI/",
           "reviewedAt": "2026-11-30",
           "quoteOrSummary": "The new artist flyer prints New Hope Baptist Church, 801 E. Old Greenville Rd, and a 2 PM time."
+        },
+        {
+          "url": "https://www.instagram.com/p/DgtQiARFOvU/",
+          "reviewedAt": "2026-12-10",
+          "quoteOrSummary": "Jai Symphony lists red carpet and doors at 2 PM Central, concert at 3:30 PM Central and additional performers."
         }
       ],
       "corrections": [
@@ -7082,6 +7087,18 @@
           },
           "reviewedAt": "2026-11-30",
           "reason": "The artist flyer gives 2 PM and Eventbrite gives 4 PM doors and 5 PM start. Keep those times in the attributed notice pending organizer clarification."
+        },
+        {
+          "expected": {
+            "publicNotice": "The artist flyer lists 2 PM. Eventbrite lists doors at 4 PM and the concert at 5 PM. The start time awaits confirmation.",
+            "scheduleNote": "Rainbow Israel’s flyer lists 2 PM Central. Eventbrite lists 4 PM doors and a 5 PM concert. Check with the organizer before traveling."
+          },
+          "facts": {
+            "publicNotice": "Jai Symphony announces 2 PM doors and a 3:30 PM concert. Eventbrite lists 4 PM doors and a 5 PM concert. All times are Central. Confirm with the organizer before traveling.",
+            "scheduleNote": "Jai Symphony announces 2 PM doors and a 3:30 PM concert. Eventbrite lists 4 PM doors and a 5 PM concert. All times are Central. Confirm with the organizer before traveling."
+          },
+          "reviewedAt": "2026-12-10",
+          "reason": "The newer performer announcement distinguishes doors from music. The organizer ticket still gives different times."
         }
       ]
     },
