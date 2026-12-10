@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-09T11:20:33Z",
-  "lastSuccessfulUpdate": "2026-12-09T11:20:33Z",
-  "eventsPublished": 295,
-  "candidatesCollected": 561,
+  "lastAttempt": "2026-12-10T11:20:52Z",
+  "lastSuccessfulUpdate": "2026-12-10T11:20:52Z",
+  "eventsPublished": 296,
+  "candidatesCollected": 571,
   "artistsConfigured": 531,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,7 +15,7 @@
   "socialSearchArtistsEnabled": 486,
   "freeTextAliasesProtected": 405,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 69,
+  "officialEventsFound": 70,
   "ticketmasterEventsFound": 44,
   "instagramArtistsConfigured": 486,
   "instagramQueriesRun": 488,
@@ -49,7 +49,7 @@
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
-  "sourcesChecked": 608,
+  "sourcesChecked": 607,
   "unmatchedArtists": [
     "Scootie Wop",
     "Mike Malagies",
@@ -191,7 +191,7 @@
     {
       "name": "Reach Records consolidated calendar",
       "status": "ok",
-      "eventsFound": 10
+      "eventsFound": 11
     },
     {
       "name": "Reach Records - 1K Phew",
@@ -450,7 +450,7 @@
     },
     {
       "name": "Hope Fest official venue",
-      "status": "ok",
+      "status": "warning",
       "eventsFound": 0
     },
     {
@@ -596,7 +596,7 @@
       "queriesRun": 488
     }
   ],
-  "warningCount": 21,
+  "warningCount": 22,
   "errorCount": 0,
   "warnings": [
     "Reach Records - Hulvey: Unable to retrieve https://www.reachrecords.com/artists/hulvey/: HTTP Error 404: Not Found",
@@ -609,6 +609,7 @@
     "Torey D'Shaun Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/14363770-torey-d%27shaun: HTTP Error 403: Forbidden",
     "Derek Minor Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/12211056-derek-minor: HTTP Error 403: Forbidden",
     "Social Club Misfits Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/13345973-social-club-misfits: HTTP Error 403: Forbidden",
+    "Hope Fest official venue: Unable to retrieve https://www.riverfrontesplanade.com/upcoming-events/hope-fest: HTTP Error 404: Not Found",
     "Taelor Gray official site: robots.txt does not allow automated retrieval",
     "Manafest official tour: Unable to retrieve https://www.manafest.com/tour-dates: HTTP Error 404: Not Found",
     "Manafest Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/4465-manafest: HTTP Error 403: Forbidden",
@@ -626,5 +627,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-10T08:50:22Z"
+  "artistWebsiteMergeAt": "2026-12-10T11:50:51Z"
 }
