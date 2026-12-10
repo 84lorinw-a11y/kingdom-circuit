@@ -7855,8 +7855,8 @@ const VERIFIED_ARTIST_REGISTRY = {
     "spotifyProfile": "https://open.spotify.com/artist/3GhkdobHbdQNILwqRA6bi6",
     "youtubeProfile": "https://www.youtube.com/channel/UCf02zcMXYqTSVDqchIEsChg",
     "officialImageSource": "https://www.instagram.com/prince.petey.18/",
-    "imageUrl": "assets/artists/prince-petey-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/prince-petey-owner-dec10-card.webp",
+    "imagePosition": "50% 50%",
     "sourceRegistryVerified": true
   },
   "jodavsco": {
@@ -15517,8 +15517,8 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "spotifyProfile": "https://open.spotify.com/artist/3GhkdobHbdQNILwqRA6bi6",
     "youtubeProfile": "https://www.youtube.com/channel/UCf02zcMXYqTSVDqchIEsChg",
     "officialImageSource": "https://www.instagram.com/prince.petey.18/",
-    "imageUrl": "assets/artists/prince-petey-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%",
+    "imageUrl": "assets/artists/prince-petey-owner-dec10-card.webp",
+    "imagePosition": "50% 50%",
     "sourceRegistryVerified": true
   },
   "jodavsco": {
@@ -17893,8 +17893,8 @@ const STATIC_ARTIST_PORTRAITS = {
     "imagePosition": "50% 30%"
   },
   "prince petey": {
-    "imageUrl": "assets/artists/prince-petey-official-profile-nov30.jpg",
-    "imagePosition": "50% 30%"
+    "imageUrl": "assets/artists/prince-petey-owner-dec10-card.webp",
+    "imagePosition": "50% 50%"
   },
   "jodavsco": {
     "imageUrl": "assets/artists/jodavsco-official-profile-nov30.jpg",
