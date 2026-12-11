@@ -83,7 +83,8 @@ class LivePublicationTests(unittest.TestCase):
                        '--report', str(output / 'report.json'),
                        '--summary', str(output / 'summary.md'),
                        '--attempts', '3', '--retry-delay', '0', '--timeout', '1',
-                       '--release-attempts', '3', '--release-delay', '0', *options]
+                       '--release-attempts', '3', '--release-delay', '0',
+                       '--settle-duration', '0', *options]
             if expected is not None:
                 path = output / 'manifest.json'
                 path.write_text(json.dumps(expected))
@@ -108,6 +109,8 @@ class LivePublicationTests(unittest.TestCase):
         self.assertEqual(set(files), {row['path'] for row in report['rounds'][0]['results']})
         self.assertIn('release-one', summary)
         self.assertTrue(all(item['headers'].get('Accept-Encoding') == 'identity' for item in requests))
+        self.assertTrue(all(item['headers'].get('Cache-Control') == 'no-cache, no-store, max-age=0'
+                            for item in requests))
         self.assertFalse(any('Authorization' in item['headers'] or 'Cookie' in item['headers'] for item in requests))
 
     def test_temporary_503_timeout_and_stale_body_recover_with_evidence(self):

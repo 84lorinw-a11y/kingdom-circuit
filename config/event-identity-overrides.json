@@ -2,6 +2,18 @@
   "version": 1,
   "merges": [
     {
+      "keepId": "manual:christmas-with-tasha-page-lockhart-and-friends-high-point-2026-12-19",
+      "identityOnly": true,
+      "keepPath": "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-366843/",
+      "aliasIds": [
+        "official:637caddc1c1f620df47a"
+      ],
+      "aliasPaths": [
+        "/event/mike-teezy-the-golden-doors-event-venue-and-lounge-2026-12-19-high-point-eabbc7/"
+      ],
+      "evidence": "Reviewed December 11, 2026: Apple Music concert ce.2f2e39d5-8344-4766-b060-c8bc942754b5 at https://music.apple.com/us/concerts/artist/517774271 identifies Mike Teezy at Golden Doors Event Venue & Lounge, 2025 Brentwood St, High Point NC, with an explicit America/New_York timezone and start 2026-12-19T23:00:00Z (December 19 at 6 PM local). This is the existing Christmas with Tasha Page Lockhart & Friends concert, https://www.eventbrite.com/e/christmas-with-tasha-page-lockhart-friends-tickets-2004909976711. Preserve the reviewed manual identity, original permalink, flyer, organizer/lineup and Eventbrite 6–9 PM schedule. Apple supplies an 8 PM end, which must not replace the reviewed ticket-source 9 PM end. The old parser copied UTC 23:00 and next-day end into local fields. Redirect this exact published alias without inheriting provider facts. Apple import IDs remain based on their original UTC occurrence date across local-time normalization; do not merge different sessions, remove original archive evidence or restore held events."
+    },
+    {
       "keepId": "bandsintown:109165412",
       "identityOnly": true,
       "keepPath": "/event/alex-jean-at-underground-arts-2026-12-27-philadelphia-4f80d7/",

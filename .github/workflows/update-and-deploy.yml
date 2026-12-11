@@ -838,6 +838,7 @@ jobs:
 
       - name: Verify exact published release
         id: live-publication-audit
+        timeout-minutes: 32
         if: ${{ !cancelled() && steps.pages-publication.outcome == 'success' }}
         run: |
           python scripts/verify_live_publication.py \

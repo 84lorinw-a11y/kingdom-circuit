@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-11T13:34:47.056585+00:00",
+  "sourceUrl": "https://music.apple.com/us/concerts/artist/517774271",
+  "httpStatus": 200,
+  "pageSha256": "9c36d8e0594209896de5d0129d060d87a985f4558299fd79ca7290a5b13736ae",
+  "pageBytes": 95889,
+  "jsonldEvents": [
+    {
+      "@context": "http://schema.org",
+      "@type": "MusicEvent",
+      "name": "Mike Teezy @ 690 Jonestown Rd",
+      "url": "https://music.apple.com/us/concerts/artist/517774271",
+      "startDate": "2026-12-13T21:00:00Z",
+      "endDate": "2026-12-14T00:00:00Z",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/55/d7/b5/55d7b50d-28de-fcd8-92a7-90397ec2c8ed/file_cropped.png/600x600cc.jpg",
+      "location": {
+        "@type": "Place",
+        "name": "690 Jonestown Rd",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "690 Jonestown Rd",
+          "addressLocality": "Winston-salem",
+          "addressRegion": "NC",
+          "postalCode": "27103",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 36.09986,
+          "longitude": -80.24422
+        }
+      },
+      "performer": [
+        {
+          "@type": "MusicGroup",
+          "name": "Mike Teezy"
+        }
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@type": "MusicEvent",
+      "name": "Mike Teezy @ The Golden Doors Event Venue & Lounge",
+      "url": "https://music.apple.com/us/concerts/artist/517774271",
+      "startDate": "2026-12-19T23:00:00Z",
+      "endDate": "2026-12-20T01:00:00Z",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/55/d7/b5/55d7b50d-28de-fcd8-92a7-90397ec2c8ed/file_cropped.png/600x600cc.jpg",
+      "location": {
+        "@type": "Place",
+        "name": "Golden Doors Event Venue & Lounge",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2025 Brentwood St",
+          "addressLocality": "High Point",
+          "addressRegion": "NC",
+          "postalCode": "27263",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 35.9384702,
+          "longitude": -79.9773633
+        }
+      },
+      "performer": [
+        {
+          "@type": "MusicGroup",
+          "name": "Mike Teezy"
+        }
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@type": "MusicEvent",
+      "name": "Mike Teezy @ Garner Performing Arts Center",
+      "url": "https://music.apple.com/us/concerts/artist/517774271",
+      "startDate": "2027-02-27T20:00:00Z",
+      "endDate": "2027-02-28T00:00:00Z",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/55/d7/b5/55d7b50d-28de-fcd8-92a7-90397ec2c8ed/file_cropped.png/600x600cc.jpg",
+      "location": {
+        "@type": "Place",
+        "name": "Garner Performing Arts Center",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "742 W Garner Rd",
+          "addressLocality": "Garner",
+          "addressRegion": "NC",
+          "postalCode": "27529",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 35.7118641,
+          "longitude": -78.612269
+        }
+      },
+      "performer": [
+        {
+          "@type": "MusicGroup",
+          "name": "Mike Teezy"
+        }
+      ]
+    }
+  ],
+  "calendarCards": [
+    {
+      "id": "all-upcoming-concerts - ce.e7630a43-33a6-4b8a-8013-3ca99bd35948",
+      "artwork": {
+        "date": "2026-12-13T21:00:00Z",
+        "timeZone": "America/New_York"
+      },
+      "title": "Winston-salem",
+      "subtitle": "690 Jonestown Rd · Sun, Dec 13 · 4 PM",
+      "contentDescriptor": {
+        "kind": "concert",
+        "identifiers": {
+          "storeAdamID": "ce.e7630a43-33a6-4b8a-8013-3ca99bd35948"
+        },
+        "url": "https://music.apple.com/us/concerts/ce.e7630a43-33a6-4b8a-8013-3ca99bd35948"
+      }
+    },
+    {
+      "id": "all-upcoming-concerts - ce.2f2e39d5-8344-4766-b060-c8bc942754b5",
+      "artwork": {
+        "date": "2026-12-19T23:00:00Z",
+        "timeZone": "America/New_York"
+      },
+      "title": "High Point",
+      "subtitle": "Golden Doors Event Venue & Lounge · Sat, Dec 19 · 6 PM",
+      "contentDescriptor": {
+        "kind": "concert",
+        "identifiers": {
+          "storeAdamID": "ce.2f2e39d5-8344-4766-b060-c8bc942754b5"
+        },
+        "url": "https://music.apple.com/us/concerts/ce.2f2e39d5-8344-4766-b060-c8bc942754b5"
+      }
+    },
+    {
+      "id": "all-upcoming-concerts - ce.ae39e6bc-d79a-4130-9baa-7006ed2a6140",
+      "artwork": {
+        "date": "2027-02-27T20:00:00Z",
+        "timeZone": "America/New_York"
+      },
+      "title": "Garner",
+      "subtitle": "Garner Performing Arts Center · Sat, Feb 27 · 3 PM",
+      "contentDescriptor": {
+        "kind": "concert",
+        "identifiers": {
+          "storeAdamID": "ce.ae39e6bc-d79a-4130-9baa-7006ed2a6140"
+        },
+        "url": "https://music.apple.com/us/concerts/ce.ae39e6bc-d79a-4130-9baa-7006ed2a6140"
+      }
+    }
+  ]
+}

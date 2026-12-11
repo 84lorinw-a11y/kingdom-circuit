@@ -31,7 +31,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlunparse
 from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
@@ -160,13 +160,16 @@ class JsonLdScriptParser(HTMLParser):
         self._capturing = False
         self._buffer: list[str] = []
         self.scripts: list[str] = []
+        self.serialized_scripts: list[str] = []
+        self._serialized = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag.lower() != "script":
             return
         attributes = {key.lower(): (value or "") for key, value in attrs}
         script_type = attributes.get("type", "").lower()
-        if "ld+json" in script_type:
+        self._serialized = attributes.get("id") == "serialized-server-data"
+        if "ld+json" in script_type or self._serialized:
             self._capturing = True
             self._buffer = []
 
@@ -176,8 +179,10 @@ class JsonLdScriptParser(HTMLParser):
 
     def handle_endtag(self, tag: str) -> None:
         if tag.lower() == "script" and self._capturing:
-            self.scripts.append("".join(self._buffer).strip())
+            target = self.serialized_scripts if self._serialized else self.scripts
+            target.append("".join(self._buffer).strip())
             self._capturing = False
+            self._serialized = False
             self._buffer = []
 
 
@@ -405,6 +410,82 @@ def parse_date_prefix(value: Any, timezone_name: str = "") -> tuple[str, str]:
     if not match:
         return "", ""
     return match.group(1), match.group(2) or ""
+
+
+def aware_timestamp(value: Any) -> datetime | None:
+    if not isinstance(value, str):
+        return None
+    try:
+        instant = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return instant if instant.tzinfo is not None else None
+
+
+def valid_timezone(value: Any) -> str:
+    name = str(value or "").strip()
+    if not name:
+        return ""
+    try:
+        ZoneInfo(name)
+    except (ZoneInfoNotFoundError, ValueError):
+        return ""
+    return name
+
+
+def apple_concert_cards(scripts: list[str]) -> list[dict[str, Any]]:
+    """Read event-specific zones from Apple's own rendered calendar data."""
+    cards = []
+    for script in scripts:
+        try:
+            payload = json.loads(script)
+        except json.JSONDecodeError:
+            continue
+        stack = [payload]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, list):
+                stack.extend(node)
+            elif isinstance(node, dict):
+                descriptor = node.get("contentDescriptor")
+                if (isinstance(descriptor, dict) and descriptor.get("kind") == "concert"
+                        and isinstance(node.get("artwork"), dict)):
+                    cards.append(node)
+                stack.extend(value for value in node.values() if isinstance(value, (dict, list)))
+    return cards
+
+
+def jsonld_venue_timezone(source: dict[str, Any], raw_event: dict[str, Any],
+                          apple_cards: list[dict[str, Any]]) -> str:
+    """Resolve explicit event evidence only, never guess a zone from a state."""
+    location = raw_event.get("location")
+    location = location if isinstance(location, dict) else {}
+    explicit = {valid_timezone(value) for value in (
+        raw_event.get("timeZone"), raw_event.get("timezone"),
+        location.get("timeZone"), location.get("timezone"),
+    )} - {""}
+    instant = aware_timestamp(raw_event.get("startDate"))
+    venue, _, city, _, _ = extract_address(location)
+    venue_key = re.sub(r"^the ", "", normalize_name(venue))
+    card_zones = set()
+    for card in apple_cards:
+        artwork = card["artwork"]
+        if not instant or aware_timestamp(artwork.get("date")) != instant:
+            continue
+        card_venue = str(card.get("subtitle") or "").split("·", 1)[0]
+        if (not city or normalize_name(card.get("title")) != normalize_name(city)
+                or not venue_key
+                or re.sub(r"^the ", "", normalize_name(card_venue)) != venue_key):
+            continue
+        # Keep invalid/missing matching zones in the set: conflicting or broken
+        # primary evidence must not silently fall back to a calendar-wide zone.
+        card_zones.add(valid_timezone(artwork.get("timeZone")))
+    if card_zones:
+        zones = explicit | card_zones
+        return next(iter(zones)) if len(zones) == 1 and "" not in zones else ""
+    if explicit:
+        return next(iter(explicit)) if len(explicit) == 1 else ""
+    return valid_timezone(source.get("timezone"))
 
 
 def event_is_future(event: dict[str, Any], today: date) -> bool:
@@ -947,6 +1028,8 @@ def collect_jsonld_source_from_html(
 ) -> list[dict[str, Any]]:
     parser = JsonLdScriptParser()
     parser.feed(html)
+    apple_source = urlparse(url).hostname == "music.apple.com"
+    apple_cards = apple_concert_cards(parser.serialized_scripts) if apple_source else []
     events: list[dict[str, Any]] = []
     configured_artists = ordered_unique([
         *[str(item).strip() for item in source.get("artists", []) if str(item).strip()],
@@ -967,7 +1050,25 @@ def collect_jsonld_source_from_html(
             music_confirmed = schema_is_music_event(raw_event) or bool(source.get("musicConfirmed", False))
             if not music_confirmed:
                 continue
-            venue_timezone = str(source.get("timezone") or "")
+            venue_timezone = jsonld_venue_timezone(source, raw_event, apple_cards)
+            raw_start = aware_timestamp(raw_event.get("startDate"))
+            if apple_source and raw_start is not None and not venue_timezone:
+                raw_venue, _, raw_city, raw_state, _ = extract_address(raw_event.get("location"))
+                identity_date = raw_start.astimezone(timezone.utc).date().isoformat()
+                warning = {
+                    "reason": "venue_timezone_unconfirmed",
+                    "title": title,
+                    "sourceUrl": url,
+                    "providerStartDate": raw_event.get("startDate"),
+                    "providerStatus": schema_status(raw_event.get("eventStatus")),
+                    "eventId": "official:" + event_hash([
+                        url, title, identity_date, raw_venue or "Venue not provided", raw_city,
+                        normalize_state(raw_state) or raw_state.upper(),
+                    ]),
+                }
+                source.setdefault("_collectionWarnings", []).append(warning)
+                print(f"WARNING: Apple concert held for venue timezone review: {title}", file=sys.stderr)
+                continue
             start_date, start_time = parse_date_prefix(raw_event.get("startDate"), venue_timezone)
             end_date, end_time = parse_date_prefix(raw_event.get("endDate"), venue_timezone)
             if not start_date:
@@ -1022,6 +1123,14 @@ def collect_jsonld_source_from_html(
                 music_confirmed=True,
                 priority=source_priority(source, 90),
             ))
+            if apple_source and raw_start is not None:
+                # Older Apple imports used the UTC date in their source ID.
+                # Keep that stable across local-date rollover and offset syntax
+                # so reviewed aliases/holds and existing permalinks still apply.
+                identity_date = raw_start.astimezone(timezone.utc).date().isoformat()
+                events[-1]["id"] = "official:" + event_hash([
+                    url, title, identity_date, venue or "Venue not provided", city, state,
+                ])
             if venue_timezone:
                 event = events[-1]
                 event["timezone"] = venue_timezone
@@ -3093,6 +3202,47 @@ def apply_first_seen(
     return events
 
 
+def preserve_timezone_review_existing(
+    events: list[dict[str, Any]], existing_events: list[dict[str, Any]],
+    reviews: list[dict[str, Any]], today: date,
+) -> list[dict[str, Any]]:
+    """An unresolved source clock is not evidence an accepted show disappeared."""
+    from catalog_removals import removed_event
+
+    pending = {item.get("eventId"): item for item in reviews
+               if item.get("eventId") and item.get("providerStatus") not in {
+                   "cancelled", "postponed", "rescheduled",
+               }}
+    output = list(events)
+    current_ids = {event.get("id") for event in events}
+    rules = load_json(ROOT / "config/event-identity-overrides.json", {})
+    canonical_ids = {alias: group["keepId"] for group in rules.get("merges", [])
+                     for alias in group.get("aliasIds", [])}
+    for previous in existing_events:
+        event_id = previous.get("id")
+        review = pending.get(event_id)
+        if (not review or event_id in current_ids or canonical_ids.get(event_id) in current_ids
+                or removed_event(previous) or previous.get("holdReason") or not event_is_future(previous, today)
+                or str(previous.get("status") or "scheduled").lower() in {
+                    "cancelled", "canceled", "postponed", "rescheduled", "merged",
+                    "removed", "expired", "hold", "held",
+                }):
+            continue
+        previous_urls = {previous.get("officialUrl"), previous.get("ticketUrl"),
+                         *[item.get("url") for item in previous.get("sources", []) if isinstance(item, dict)]}
+        if review.get("sourceUrl") not in previous_urls:
+            continue
+        if any(events_are_duplicates(previous, current) for current in output):
+            continue
+        # No re-verification, guessed local time, changed flyer, or archive edit.
+        output.append(dict(previous))
+        current_ids.add(event_id)
+        review["retainedPreviouslyAccepted"] = True
+    return sorted(output, key=lambda item: (str(item.get("startDate") or "9999-12-31"),
+                                           str(item.get("startTime") or "23:59"),
+                                           str(item.get("title") or "").casefold()))
+
+
 def main() -> int:
     started = now_utc()
     checked_at = iso_z(started)
@@ -3140,7 +3290,12 @@ def main() -> int:
             collected.extend(source_events)
             official_events_count += len(source_events)
             sources_checked += 1
-            source_results.append({"name": source_name, "status": "ok", "eventsFound": len(source_events)})
+            held = source.pop("_collectionWarnings", [])
+            result = {"name": source_name, "status": "warning" if held else "ok", "eventsFound": len(source_events)}
+            if held:
+                result["heldForReview"] = held
+                warnings.append(f"{source_name}: {len(held)} event(s) held for venue timezone review")
+            source_results.append(result)
             print(f"Official source: {source_name}: {len(source_events)} event(s)")
         except CollectorError as exc:
             message = f"{source_name}: {exc}"
@@ -3218,6 +3373,8 @@ def main() -> int:
     prefer_artist = preferred_artist_images(artists)
     events = finalize_events(candidates, images, today, image_positions, prefer_artist)
     events = apply_first_seen(events, existing_events, checked_at)
+    timezone_reviews = [review for result in source_results for review in result.get("heldForReview", [])]
+    events = preserve_timezone_review_existing(events, existing_events, timezone_reviews, today)
     events = preserve_canadian_existing(events, existing_events, canadian_event_guard.today_cutoff())
     write_json(EVENTS_FILE, events)
     write_json(ATTRACTION_CACHE_FILE, attraction_cache)

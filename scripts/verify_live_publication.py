@@ -120,7 +120,8 @@ def fetch(url, timeout, byte_limit, capture_body=False):
     try:
         request = Request(url, method='GET', headers={
             'User-Agent': 'KingdomCircuit-Publication-Audit/1.0',
-            'Accept-Encoding': 'identity', 'Cache-Control': 'no-cache', 'Pragma': 'no-cache',
+            'Accept-Encoding': 'identity', 'Cache-Control': 'no-cache, no-store, max-age=0',
+            'Pragma': 'no-cache',
         })
         # This opener has no cookie jar or HTTP authentication handler.
         try:
@@ -170,21 +171,32 @@ class Auditor:
             'baseUrl': self.base, 'manifestUrl': self.base + MANIFEST_PATH,
             'mode': 'expected-release' if args.manifest else 'current-live-release',
             'status': 'fail', 'releaseId': None, 'restartCount': 0,
-            'manifestChecks': [], 'rounds': [], 'errors': [],
+            'manifestChecks': [], 'rounds': [], 'convergenceRounds': [], 'errors': [],
+            'convergenceLimits': {'durationSeconds': args.settle_duration,
+                                  'delaySeconds': args.settle_delay,
+                                  'fileRequests': args.settle_max_requests,
+                                  'fileBodyBytes': args.settle_max_bytes,
+                                  'overallDurationSeconds': args.max_duration},
         }
 
-    def check(self, path, expected=None, manifest_expected=None, manifest_check=False):
+    def check(self, path, expected=None, manifest_expected=None, manifest_check=False,
+              *, attempt_limit=None, deadline=None, manifest_strict=False, response_limit=None):
         url = self.base + quote(path, safe="/%:@!$&'()*+,;=-._~")
         attempts = []
         found = None
         count = self.args.release_attempts if manifest_expected is not None else self.args.attempts
+        if attempt_limit is not None:
+            count = attempt_limit
         delay = self.args.release_delay if manifest_expected is not None else self.args.retry_delay
+        deadline = min(self.deadline, deadline) if deadline is not None else self.deadline
         for number in range(1, count + 1):
-            remaining = self.deadline - time.monotonic()
+            remaining = deadline - time.monotonic()
             if remaining <= 0:
                 break
             request_url = f'{url}?publication-audit={self.nonce}-{uuid.uuid4().hex[:8]}-{number}'
             limit = MANIFEST_LIMIT if manifest_check else self.args.max_response_bytes
+            if response_limit is not None:
+                limit = min(limit, response_limit)
             attempt = fetch(request_url, min(self.args.timeout, remaining), limit, manifest_check)
             body = attempt.pop('_body', None)
             attempt['attempt'] = number
@@ -213,10 +225,14 @@ class Auditor:
             attempts.append(attempt)
             if not attempt.get('error'):
                 break
+            # Once the expected release has appeared, another valid manifest is
+            # a changed snapshot, not permission to verify that other release.
+            if manifest_strict and found is not None:
+                break
             if number < count:
-                time.sleep(max(0, min(delay, self.deadline - time.monotonic())))
+                time.sleep(max(0, min(delay, deadline - time.monotonic())))
         success = bool(attempts) and not attempts[-1].get('error')
-        deadline_hit = time.monotonic() >= self.deadline
+        deadline_hit = time.monotonic() >= deadline
         if deadline_hit:
             success = False
         result = {
@@ -230,12 +246,81 @@ class Auditor:
                                attempts[-1].get('error', 'Audit deadline reached') if attempts else 'Audit deadline reached')
         return result, found if success else None
 
-    def live_manifest(self, expected=None):
-        result, manifest = self.check(MANIFEST_PATH, manifest_expected=expected, manifest_check=True)
+    def live_manifest(self, expected=None, *, strict=False, deadline=None):
+        result, manifest = self.check(
+            MANIFEST_PATH, manifest_expected=expected, manifest_check=True,
+            manifest_strict=strict, deadline=deadline,
+            attempt_limit=self.args.attempts if strict else None)
         self.report['manifestChecks'].append(result)
         if manifest is None:
             self.report['errors'].append(f'{result["url"]}: {result["error"]}')
         return manifest
+
+    def converge(self, current, results):
+        """Allow CDN propagation without downloading successful files again.
+
+        A sequential retry queue bounds extra bandwidth and in-flight work.
+        Both the manifest identity and every file's original status/hash/size
+        remain mandatory. Limits include time, file requests and body bytes;
+        exhaustion is a failure, never an implicit acceptance of stale content.
+        """
+        if self.args.settle_duration == 0 or all(row['status'] == 'pass' for row in results):
+            return True
+        started = time.monotonic()
+        deadline = min(self.deadline, started + self.args.settle_duration)
+        requests = 0
+        bytes_read = 0
+        round_number = 0
+        while any(row['status'] == 'fail' for row in results):
+            remaining = deadline - time.monotonic()
+            if remaining <= self.args.settle_delay:
+                self.report['errors'].append('Cache convergence window exhausted; unresolved files remain failures')
+                return False
+            if requests >= self.args.settle_max_requests:
+                self.report['errors'].append('Cache convergence request budget exhausted; unresolved files remain failures')
+                return False
+            time.sleep(self.args.settle_delay)
+            if self.live_manifest(current, strict=True, deadline=deadline) is None:
+                return False
+            round_number += 1
+            retry_round = {'round': round_number, 'releaseId': current['releaseId'],
+                           'requested': 0, 'recovered': 0}
+            self.report['convergenceRounds'].append(retry_round)
+            for row in results:
+                if row['status'] == 'pass':
+                    continue
+                remaining_bytes = self.args.settle_max_bytes - bytes_read
+                if (requests >= self.args.settle_max_requests or remaining_bytes <= 0
+                        or row['expected']['size'] > remaining_bytes):
+                    self.report['errors'].append('Cache convergence request/byte budget exhausted; unresolved files remain failures')
+                    return False
+                retry, _ = self.check(row['path'], row['expected'], attempt_limit=1,
+                                      deadline=deadline, response_limit=remaining_bytes)
+                for attempt in retry['attempts']:
+                    attempt['attempt'] = len(row['attempts']) + 1
+                    attempt['phase'] = 'convergence'
+                    attempt['convergenceRound'] = round_number
+                    row['attempts'].append(attempt)
+                requests += len(retry['attempts'])
+                bytes_read += sum(attempt['bytes'] for attempt in retry['attempts'])
+                retry_round['requested'] += len(retry['attempts'])
+                row['retries'] = max(0, len(row['attempts']) - 1)
+                row['status'] = retry['status']
+                if retry['status'] == 'pass':
+                    row.pop('error', None)
+                    retry_round['recovered'] += 1
+                else:
+                    row['error'] = retry['error']
+                if time.monotonic() >= deadline:
+                    self.report['errors'].append('Cache convergence deadline reached; unresolved files remain failures')
+                    return False
+            retry_round.update(remaining=sum(row['status'] == 'fail' for row in results),
+                               elapsedSeconds=round(time.monotonic() - started, 3))
+            # A successful file response cannot hide a release change during
+            # the retry queue. Never replace current with the new manifest.
+            if self.live_manifest(current, strict=True, deadline=deadline) is None:
+                return False
+        return True
 
     def run(self):
         expected = None
@@ -262,7 +347,7 @@ class Auditor:
             if time.monotonic() >= self.deadline:
                 self.report['errors'].append('Audit deadline reached; all remaining URLs are reported as failures')
                 return self.finish()
-            after = self.live_manifest(expected)
+            after = self.live_manifest(expected, strict=expected is not None)
             if after is None:
                 return self.finish()
             if fingerprint(after) != fingerprint(current):
@@ -275,6 +360,8 @@ class Auditor:
                 self.report['restartCount'] += 1
                 current = after
                 continue
+            if not self.converge(current, results):
+                return self.finish()
             self.report['status'] = 'pass' if all(row['status'] == 'pass' for row in results) else 'fail'
             return self.finish()
         return self.finish()
@@ -292,6 +379,9 @@ class Auditor:
             'requests': sum(len(row['attempts']) for row in all_checks),
             'retries': sum(row['retries'] for row in all_checks),
             'bytesRead': sum(attempt['bytes'] for row in all_checks for attempt in row['attempts']),
+            'convergenceRequests': sum(attempt.get('phase') == 'convergence'
+                                       for row in all_checks for attempt in row['attempts']),
+            'convergenceRecovered': sum(row['recovered'] for row in self.report['convergenceRounds']),
             'elapsedSeconds': round(time.monotonic() - self.started, 3),
         }
         return self.report
@@ -306,7 +396,9 @@ def summary_markdown(report):
              f'- Files checked: {counts["filesChecked"]}/{counts["filesExpected"]}; '
              f'passed: {counts["passed"]}; failed: {counts["failed"]}',
              f'- GET requests: {counts["requests"]}; retries: {counts["retries"]}; '
-             f'restarts: {report["restartCount"]}; elapsed: {counts["elapsedSeconds"]} seconds', '',
+             f'restarts: {report["restartCount"]}; elapsed: {counts["elapsedSeconds"]} seconds',
+             f'- Propagation retries: {counts.get("convergenceRequests", 0)} file requests; '
+             f'recovered files: {counts.get("convergenceRecovered", 0)}', '',
              'This result verifies published content. It does not change or roll back a deployment.', '']
     if report['mode'] == 'current-live-release':
         lines += ['Manual mode verifies a stable live manifest and its files; it does not prove that a specific workflow run deployed.', '']
@@ -336,6 +428,13 @@ def main(argv=None):
     parser.add_argument('--release-delay', type=float, default=10)
     parser.add_argument('--max-response-bytes', type=int, default=32 * 1024 * 1024)
     parser.add_argument('--max-duration', type=float, default=1800)
+    parser.add_argument('--settle-duration', type=float, default=660,
+                        help='Extra propagation window for only failed files (0 disables; overall deadline still applies)')
+    parser.add_argument('--settle-delay', type=float, default=30)
+    parser.add_argument('--settle-max-requests', type=int, default=256,
+                        help='Maximum additional file requests; manifest guards are counted separately')
+    parser.add_argument('--settle-max-bytes', type=int, default=128 * 1024 * 1024,
+                        help='Maximum additional file response bytes, excluding bounded manifest guards')
     args = parser.parse_args(argv)
     auditor = None
     try:
@@ -343,10 +442,11 @@ def main(argv=None):
             raise ValueError('workers must be between 1 and 4')
         if not 1 <= args.attempts <= 12 or not 1 <= args.release_attempts <= 30:
             raise ValueError('attempts must be between 1 and 12; release-attempts between 1 and 30')
-        for name in ('timeout', 'max_duration', 'max_response_bytes'):
+        for name in ('timeout', 'max_duration', 'max_response_bytes', 'settle_delay',
+                     'settle_max_requests', 'settle_max_bytes'):
             if not math.isfinite(getattr(args, name)) or getattr(args, name) <= 0:
                 raise ValueError(f'{name} must be finite and positive')
-        for name in ('retry_delay', 'release_delay'):
+        for name in ('retry_delay', 'release_delay', 'settle_duration'):
             if not math.isfinite(getattr(args, name)) or getattr(args, name) < 0:
                 raise ValueError(f'{name} must be finite and nonnegative')
         auditor = Auditor(args)
@@ -359,7 +459,7 @@ def main(argv=None):
             report = {'schemaVersion': 1, 'generatedAt': datetime.now(timezone.utc).isoformat(),
                       'baseUrl': args.base_url, 'mode': 'expected-release' if args.manifest else 'current-live-release',
                       'status': 'fail', 'releaseId': None, 'restartCount': 0, 'manifestChecks': [],
-                      'rounds': [], 'errors': [f'{type(exc).__name__}: {exc}'],
+                      'rounds': [], 'convergenceRounds': [], 'errors': [f'{type(exc).__name__}: {exc}'],
                       'summary': {key: 0 for key in ('filesExpected', 'filesChecked', 'passed', 'failed',
                                                     'requests', 'retries', 'bytesRead', 'elapsedSeconds')}}
     for path in (args.report, args.summary):
