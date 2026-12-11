@@ -13933,10 +13933,14 @@
     ],
     "headliner": "Xeem",
     "advertisedBilling": [
-      "Xeem"
+      "Xeem",
+      "kappaa!",
+      "Holy1Dove"
     ],
     "officialBill": [
-      "Xeem"
+      "Xeem",
+      "kappaa!",
+      "Holy1Dove"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
@@ -13953,16 +13957,18 @@
     "detailImageLayout": "portrait",
     "imageSource": "Original XEEM Instagram concert flyer selected by owner",
     "imageSourceUrl": "https://www.instagram.com/p/DfiIVQbPZaZ/",
-    "publicDescription": "XEEM performs live at Vinyl in Atlanta. Doors open at 7 PM and the show starts at 8 PM.",
+    "publicDescription": "XEEM performs with kappaa! and Holy1Dove at Vinyl in Atlanta, with sounds by Shay Bxxgie. Doors open at 7 PM and the show starts at 8 PM.",
     "sourceName": "Center Stage Atlanta / Ticketmaster official event",
     "authority": "venue_ticket",
     "confidence": "high",
     "firstSeen": "2026-11-07",
-    "lastVerified": "2026-11-07",
-    "auditVerified": "2026-11-07",
+    "lastVerified": "2026-12-11T14:46:16+00:00",
+    "auditVerified": "2026-12-11",
     "editorialBatch": "2026-11-07-xeem-owner-approved",
     "sourceEventIds": [
-      "ticketmaster:0E006563DF6921E5"
+      "ticketmaster:0E006563DF6921E5",
+      "instagram:DgyCw6ZSuXI",
+      "instagram:Dgak4yNp2ae"
     ],
     "sources": [
       {
@@ -13978,9 +13984,28 @@
         "type": "manual_verified",
         "authority": "venue_ticket",
         "priority": 120
+      },
+      {
+        "name": "XEEM official concert flyer and Dec 10 announcement",
+        "url": "https://www.instagram.com/p/DgyCw6ZSuXI/",
+        "type": "manual_verified",
+        "authority": "artist_calendar",
+        "priority": 115
+      },
+      {
+        "name": "Holy1Dove announces Atlanta appearance",
+        "url": "https://www.instagram.com/p/Dgak4yNp2ae/",
+        "type": "manual_verified",
+        "authority": "artist_calendar",
+        "priority": 115
       }
     ],
-    "notes": "Owner approved addition November 7, 2026. Venue and Ticketmaster agree Sunday December 13 local time, doors 7 PM and show 8 PM. The official venue biography links the exact curated Instagram @therealxeem and Spotify artist 0dDTkO63rogOPK6WRBoyxK, confirming identity. The initial November 7 verification did not establish support acts, end time, admission price or checkout total. November 9: owner selected the original official artist Instagram poster at https://www.instagram.com/p/DfiIVQbPZaZ/. Keep the full unedited portrait flyer visible as event artwork. Venue JSON-LD datePublished and event sitemap both give 2026-11-04T22:30:56+00:00; this is publication metadata, distinct from Kingdom Circuit discovery on November 7. Preserve existing Ocala appearance, artist portrait, socials and conservative provider matching safeguards."
+    "notes": "Owner approved addition November 7, 2026. Venue and Ticketmaster agree Sunday December 13 local time, doors 7 PM and show 8 PM. The official venue biography links the exact curated Instagram @therealxeem and Spotify artist 0dDTkO63rogOPK6WRBoyxK, confirming identity. The initial November 7 verification did not establish support acts, end time, admission price or checkout total. November 9: owner selected the original official artist Instagram poster at https://www.instagram.com/p/DfiIVQbPZaZ/. Keep the full unedited portrait flyer visible as event artwork. Venue JSON-LD datePublished and event sitemap both give 2026-11-04T22:30:56+00:00; this is publication metadata, distinct from Kingdom Circuit discovery on November 7. Preserve existing Ocala appearance, artist portrait, socials and conservative provider matching safeguards. December 11: the owner-selected portrait and XEEM’s December 10 post name Kappa (artist styling kappaa!) and Holy1Dove as guests and credit Shay Bxxgie for sounds. Holy1Dove promotes this Atlanta date directly. The portrait already carries these credits.",
+    "confirmedMusicalBilling": [
+      "Xeem",
+      "kappaa!",
+      "Holy1Dove"
+    ]
   },
   {
     "id": "manual:the-big-game-festival-los-angeles-2027-02-13",
