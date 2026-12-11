@@ -11486,6 +11486,7 @@
         "address": "8070 SW 60th Ave",
         "postalCode": "34476",
         "artists": [
+          "Jonathan Stamper",
           "Kaden Jordan",
           "DJ Bryce G",
           "Xeem",
@@ -11496,10 +11497,10 @@
         "eventType": "concert",
         "officialUrl": "https://www.ournextchurch.com/unfltrd",
         "ticketUrl": "https://www.ournextchurch.com/unfltrd",
-        "image": "assets/events/unfltrd-ocala-2026-12-11-official.jpg",
+        "image": "assets/events/unfltrd-ocala-2026-12-11-next-church-countdown.jpg",
         "imageType": "event_artwork",
         "confidence": "high",
-        "publicDescription": "Free youth and young adult event at NEXT CHURCH with announced music guests Kaden Jordan, DJ Bryce G / The Joyful Noize, XEEM and C. Lynn. Doors open at 6 PM and the program starts at 7 PM. Individual performance times have not been announced.",
+        "publicDescription": "Jonathan Stamper leads worship and Tyler Sterban speaks at UNFLTRD ’26. The after-show features Joyful Noize (DJ Bryce G), Kaden Jordan, XEEM and C.LYNN. Admission is free. Doors open at 6 PM and the program starts at 7 PM.",
         "mergedFromIds": [],
         "legacyEventPaths": [
           "/event/kaden-jordan-live-2026-12-11-ocala-32d243/"
@@ -15264,7 +15265,7 @@
         "image": "assets/events/xeem-live-atlanta-2026-12-13-instagram.jpg",
         "imageType": "event_artwork",
         "confidence": "high",
-        "publicDescription": "XEEM performs live at Vinyl in Atlanta. Doors open at 7 PM and the show starts at 8 PM.",
+        "publicDescription": "XEEM performs with kappaa! and Holy1Dove at Vinyl in Atlanta, with sounds by Shay Bxxgie. Doors open at 7 PM and the show starts at 8 PM.",
         "mergedFromIds": []
       }
     },
@@ -16725,6 +16726,7 @@
     "bandsintown:109149445": {
       "path": "/event/mike-teezy-at-garner-performing-arts-center-2027-02-27-garner-eb6feb/",
       "sourceIds": [
+        "bandsintown:1041215640",
         "official:718febbb9aead6d818e3"
       ],
       "event": {
@@ -16754,6 +16756,7 @@
         "confidence": "medium",
         "publicDescription": "Mike Teezy, Kim Person, MAYIA Warren and Childlike CiCi perform at The Gospel Then, Now & Forever. Doors open at 2:30 PM and the concert starts at 3 PM.",
         "mergedFromIds": [
+          "bandsintown:1041215640",
           "official:718febbb9aead6d818e3"
         ]
       }
@@ -19655,7 +19658,9 @@
     },
     "manual:wont-he-do-it-el-paso-2027-02-19": {
       "path": "/event/won-t-he-do-it-anchor-young-adults-conference-2027-02-19-el-paso-268793/",
-      "sourceIds": [],
+      "sourceIds": [
+        "bandsintown:1041216075"
+      ],
       "event": {
         "id": "manual:wont-he-do-it-el-paso-2027-02-19",
         "title": "Won’t He Do It! ANCHOR Young Adults Conference",
@@ -19680,7 +19685,9 @@
         "imageType": "event_artwork",
         "confidence": "high",
         "publicDescription": "1K Phew is the special guest artist for this two day conference at LIFEchurch El Paso, hosted by ANCHOR Young Adults and Pastor Luii Braun. Friday’s session runs from 6 to 9 PM Mountain. Organizers have yet to announce which day or time 1K Phew performs.",
-        "mergedFromIds": []
+        "mergedFromIds": [
+          "bandsintown:1041216075"
+        ]
       }
     },
     "manual:far-rockaway-community-church-40th-anniversary-concert-2026-12-05": {
@@ -22805,60 +22812,6 @@
         "confidence": "medium",
         "mergedFromIds": []
       }
-    },
-    "bandsintown:1041216075": {
-      "path": "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
-      "sourceIds": [],
-      "event": {
-        "id": "bandsintown:1041216075",
-        "title": "1K Phew at LIFEchurch El Paso",
-        "startDate": "2027-02-19",
-        "startTime": "19:00",
-        "timezone": "",
-        "city": "El Paso",
-        "state": "TX",
-        "country": "US",
-        "venue": "LIFEchurch El Paso",
-        "address": "1580 Joe Battle Blvd",
-        "artists": [
-          "1K Phew"
-        ],
-        "headliner": "1K Phew",
-        "status": "scheduled",
-        "eventType": "concert",
-        "officialUrl": "https://www.bandsintown.com/e/1041216075?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-        "ticketUrl": "https://www.bandsintown.com/e/1041216075?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-        "image": "assets/artists/1k-phew-owner-oct13.png",
-        "confidence": "medium",
-        "mergedFromIds": []
-      }
-    },
-    "bandsintown:1041215640": {
-      "path": "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/",
-      "sourceIds": [],
-      "event": {
-        "id": "bandsintown:1041215640",
-        "title": "Childlike CiCi at Garner Performing Arts Center",
-        "startDate": "2027-02-27",
-        "startTime": "15:31",
-        "timezone": "",
-        "city": "Garner",
-        "state": "NC",
-        "country": "US",
-        "venue": "Garner Performing Arts Center",
-        "address": "742 W Garner Rd",
-        "artists": [
-          "Childlike CiCi"
-        ],
-        "headliner": "Childlike CiCi",
-        "status": "scheduled",
-        "eventType": "concert",
-        "officialUrl": "https://www.bandsintown.com/e/1041215640?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-        "ticketUrl": "https://www.bandsintown.com/e/1041215640?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-        "image": "assets/artists/childlike-cici-saved.webp",
-        "confidence": "medium",
-        "mergedFromIds": []
-      }
     }
   },
   "redirects": {
@@ -23076,11 +23029,13 @@
     "/event/forrest-frank-the-jesus-generation-world-tour-2027-09-12-san-diego-24b300/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-09-12-san-diego-6494d5/",
     "/event/forrest-frank-the-jesus-generation-tour-2027-09-12-san-diego-45dfbd/": "/event/forrest-frank-the-jesus-generation-world-tour-2027-09-12-san-diego-6494d5/",
     "/event/mike-teezy-the-golden-doors-event-venue-and-lounge-2026-12-19-high-point-eabbc7/": "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-366843/",
-    "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-eabbc7/": "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-366843/"
+    "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-eabbc7/": "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-366843/",
+    "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/": "/event/won-t-he-do-it-anchor-young-adults-conference-2027-02-19-el-paso-268793/",
+    "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/": "/event/mike-teezy-at-garner-performing-arts-center-2027-02-27-garner-eb6feb/"
   },
   "pages": {
     "/artists/180mindset/": {
-      "fingerprint": "3b24668997d8bbf0ac413760953400f17d8d6a8d7b2d382f1502691dc0ab447a",
+      "fingerprint": "1233284a278ad32718956ddde1987e5631fe2bcc3c4e06cd730f66723db4b95a",
       "lastmod": "2026-12-11",
       "title": "180MINDSET Concerts & Tour Dates | Kingdom Circuit",
       "heading": "180MINDSET",
@@ -23090,21 +23045,20 @@
       ]
     },
     "/about-us/": {
-      "fingerprint": "ac6cbf45208444f9d0a76cf584c96aca51ee67b3a4794dc1cb0727716bc1de11",
+      "fingerprint": "fa203c64777d690063f0d08f3a421e5050792bf2e4e974384ac474f13c1be801",
       "lastmod": "2026-12-11",
       "title": "About Us | Kingdom Circuit",
       "heading": "About Us",
       "eventPaths": []
     },
     "/artists/1k-phew/": {
-      "fingerprint": "c66a3cc8bf80e4f3b57ebbd63023f068c32111cf9c9a051ac00730168e60e6a0",
+      "fingerprint": "fb7661991be1add19952c9f4b31f6b2f0ca5ff89b205a932b93788e6967797db",
       "lastmod": "2026-12-11",
       "title": "1K Phew Concerts & Tour Dates 2026–2027 | Kingdom Circuit",
       "heading": "1K Phew",
       "eventPaths": [
         "/event/1k-phew-at-aym-student-center-2027-03-20-elgin-f19632/",
         "/event/1k-phew-at-big-spring-international-park-2026-10-04-huntsville-eb07e2/",
-        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
         "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
         "/event/1k-phew-at-word-of-faith-cathedral-2027-01-28-austell-9bb860/",
@@ -23127,7 +23081,7 @@
       ]
     },
     "/": {
-      "fingerprint": "9e09ef8e607510c2f0c65c4124fafd243f620a093648c119c4006d3911b22792",
+      "fingerprint": "a4e39ed2f941b5b5727280e355bc82ac02d24cfeca4a2b1d6f222d02190b3941",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop Shows & Festivals | Kingdom Circuit",
       "heading": "Find CHH Shows Near You!",
@@ -23188,7 +23142,7 @@
       ]
     },
     "/artists/": {
-      "fingerprint": "e7a6fe66d71f14bb9e6d2f8e525de726dacc1aa0dee267aec426800a6ada1e28",
+      "fingerprint": "163528770f901b435b7894464c8d969d3ff2d42aa4b86d2bfe8eb237ae1f3ae2",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop Artists, Rappers & Concerts | Kingdom Circuit",
       "heading": "Christian Hip-Hop Artists",
@@ -23226,7 +23180,7 @@
       ]
     },
     "/artists/350/": {
-      "fingerprint": "119bced797d2f4c8807130bccc3f8519f0295008c8d1baac47401f9f0bdfc7c6",
+      "fingerprint": "594e9db28c2b0444d9cfb5dc059a5836c77f45984833ec8addd9177f811c0424",
       "lastmod": "2026-12-11",
       "title": "350 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "350",
@@ -23242,12 +23196,11 @@
       ]
     },
     "/artists/1k-phew/texas/": {
-      "fingerprint": "dc4736444b5f2930d36ffe0e798dca6f259689341976fe0be7009c95f99e188e",
+      "fingerprint": "d878b8f7f06c808824bd368007018712244cef112e38dda3b6af7f8ead81e091",
       "lastmod": "2026-12-11",
       "title": "1K Phew Concerts in Texas | Upcoming Shows",
       "heading": "1K Phew Concerts in Texas",
       "eventPaths": [
-        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
         "/event/1k-phew-live-at-texas-motorplex-2026-11-21-swiss-golf-and-tennis-club-mobile-home-park-a168a7/",
         "/event/hip-hop-nights-at-the-rock-box-1k-phew-2027-01-30-san-antonio-3f1b73/",
         "/event/konnect-concert-series-2026-08-22-houston-3d3289/",
@@ -23255,7 +23208,7 @@
       ]
     },
     "/artists/404-chew/": {
-      "fingerprint": "12641bd836beb7dd51d0a3b0fcfcd6978d66873262d1df2971df48f213f75eb7",
+      "fingerprint": "8bc714ee16c46ba489dc3f20548e17c9d82dae0ec3df87b49349dc17d0850206",
       "lastmod": "2026-12-11",
       "title": "404 Chew Concerts & Tour Dates | Kingdom Circuit",
       "heading": "404 Chew",
@@ -23444,7 +23397,7 @@
       ]
     },
     "/artists/a3/": {
-      "fingerprint": "5018822efb793ae1dccf8094de768e8f0ca64b6f2c317004b532cfa59b03d798",
+      "fingerprint": "f6ea4ff1a7cdd2d15e2677496e325fdeb76cedd41fd807463cfcd03e11e02481",
       "lastmod": "2026-12-11",
       "title": "A3 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "A3",
@@ -23453,7 +23406,7 @@
       ]
     },
     "/artists/aaron-cole/": {
-      "fingerprint": "4a5b5e3d75b96813d898ece7c5f0dddd0a0e78274367a3c10bf8b8caaabc84cb",
+      "fingerprint": "ae6ec17179114b9881105b7fa90c949f5810426caee500db7bb88e1510227678",
       "lastmod": "2026-12-11",
       "title": "Aaron Cole Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Aaron Cole",
@@ -23481,7 +23434,7 @@
       ]
     },
     "/artists/aasha-marie/": {
-      "fingerprint": "bad12f4c17f2e2222988a41e5d3996c3b2f762151d6de33fd7d22820b004f70a",
+      "fingerprint": "697cd8129f2a117ba891d69b0d341c4a9a4bb2c23a9cdfc03d7a14f479e2e93a",
       "lastmod": "2026-12-11",
       "title": "Aasha Marie Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Aasha Marie",
@@ -23490,7 +23443,7 @@
       ]
     },
     "/artists/adriel-cruz/": {
-      "fingerprint": "9e1de8b7463ce9b0e18df269071acf5f98848157ade6622ae9d8c539610a49e1",
+      "fingerprint": "77191b871cc16424acb3c7b70530713f9c927a478b751c4cb18b773c8b1cfc10",
       "lastmod": "2026-12-11",
       "title": "Adriel Cruz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Adriel Cruz",
@@ -23519,7 +23472,7 @@
       ]
     },
     "/artists/afeni/": {
-      "fingerprint": "2f60077af6a0f7283ed0619fbd0f2a5983f71fbb6e375b7366d4e1acd58e724e",
+      "fingerprint": "d9d15251958a90e56d64d0bde8547461e257dff5f14a1feb21a144e9a87c7171",
       "lastmod": "2026-12-11",
       "title": "Afeni Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Afeni",
@@ -23528,7 +23481,7 @@
       ]
     },
     "/artists/aftrthght/": {
-      "fingerprint": "62f59c233b583ce664e129b435126b58c43ae029e285cb172e53e21a2dabfdc7",
+      "fingerprint": "e95b3c49228eed3a7d70107da6d49d33dd09eb56d583ccc3a417ab84a6dd5e38",
       "lastmod": "2026-12-11",
       "title": "aftrthght Concerts & Tour Dates | Kingdom Circuit",
       "heading": "aftrthght",
@@ -23550,14 +23503,14 @@
       ]
     },
     "/artists/aha-gazelle/": {
-      "fingerprint": "fc942d1a2807b6b3d6c61fa4a6720cd0e2a560ce34cf32893f7c2ca4fd593296",
+      "fingerprint": "4827325b880e1c69c28f1aba9e2173e40b56fd22cab074a7f9e3b3a28a6df7a4",
       "lastmod": "2026-12-11",
       "title": "Aha Gazelle Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Aha Gazelle",
       "eventPaths": []
     },
     "/artists/ahmad-nelson/": {
-      "fingerprint": "34c32ac13e91dca2ef1687f34e9d2390ff453cde0d59e82a1919ff31be31bbe6",
+      "fingerprint": "c0722d64514ed94769683ddfb9522b8b5b9be05553a1d64d2249198f6443dd02",
       "lastmod": "2026-12-11",
       "title": "Ahmad Nelson Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ahmad Nelson",
@@ -23569,7 +23522,7 @@
       ]
     },
     "/artists/aklesso/": {
-      "fingerprint": "f102ccaaaa37d7277114143059150cab4d65b2c54c23c63a8dee042fc1965b8a",
+      "fingerprint": "dd27a62994a3596be3591547cc11333cc75a499f6227de4cff2cb17654f2822a",
       "lastmod": "2026-12-11",
       "title": "Aklesso Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Aklesso",
@@ -23658,7 +23611,7 @@
       ]
     },
     "/artists/alex-zurdo/": {
-      "fingerprint": "2f6f05025c1bd08fce5ac10501ca1b1304e7d053a38a47e924e39a683302c74d",
+      "fingerprint": "bff80aa9f33284338cd4e5534ea860362131efd433a09832a9b3f981c8bc0863",
       "lastmod": "2026-12-11",
       "title": "Alex Zurdo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Alex Zurdo",
@@ -23678,7 +23631,7 @@
       ]
     },
     "/artists/alexus-snow/": {
-      "fingerprint": "20ef57648b705a4dfe4944bc2ee7c1528f6326d832d005bda3441e69f7b4e011",
+      "fingerprint": "92a5ded1ad7286b874e3fa6cda3730126c01be5b22674a3eed733f6fd4e866bc",
       "lastmod": "2026-12-11",
       "title": "Alexus Snow Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Alexus Snow",
@@ -23687,7 +23640,7 @@
       ]
     },
     "/artists/ally-minju/": {
-      "fingerprint": "35c7943adfce13b3f91ffa1637d94f5661ea069fb93d6dda00115bdecc19f0de",
+      "fingerprint": "89d5a631a829b9925b5fc274a3c4cae56b5f1f0f9a7611445d172601d7a7b9cb",
       "lastmod": "2026-12-11",
       "title": "Ally Minju Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ally Minju",
@@ -23748,7 +23701,7 @@
       ]
     },
     "/artists/amos-salem/": {
-      "fingerprint": "18212780ae0397e87809577d4cbca3e361830c8c6a9859b9c68908a7f8f5f254",
+      "fingerprint": "b8c39aca8c960007d74858249711e45f5f4da5e08473b2d68d154bb7c0870299",
       "lastmod": "2026-12-11",
       "title": "Amos Salem Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Amos Salem",
@@ -23995,7 +23948,7 @@
       ]
     },
     "/artists/anike/": {
-      "fingerprint": "b874974eb5be9ad5487d2ed61f2930344267dbbd49d48112307c1f73e4b6910c",
+      "fingerprint": "eec14f427f3e6978186402c56dd8a7c906c5f2932a52ab0f8544862f108b0be9",
       "lastmod": "2026-12-11",
       "title": "Anike Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Anike",
@@ -24040,21 +23993,21 @@
       ]
     },
     "/artists/applejaxx/": {
-      "fingerprint": "e0743701f6d479653fbcf5645b531009331aa8f9afbe2b996748c248e1a2ec7c",
+      "fingerprint": "27b1a71f905ab088ec0194d58c3d78875fd0713be898ca52aa776553ef370955",
       "lastmod": "2026-12-11",
       "title": "Applejaxx Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Applejaxx",
       "eventPaths": []
     },
     "/artists/ariel-kelly/": {
-      "fingerprint": "5d344af30e2f0e751827464e7da0febe29c99fac7cee07302342a790cc5c410b",
+      "fingerprint": "ddda632a9033ff3a9cf0d4a787edd697a169745ee7c1dd4ef3b4279ead7362ab",
       "lastmod": "2026-12-11",
       "title": "Ariel Kelly Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ariel Kelly",
       "eventPaths": []
     },
     "/artists/arize/": {
-      "fingerprint": "b5b779a5045cd4fc680667f64913116cc53db6bb88f45e79b8551087d45e15d7",
+      "fingerprint": "ac2082a365bf15f5daaf01068efa5d1a1261722717d2fecd6e30811e1c4ae817",
       "lastmod": "2026-12-11",
       "title": "Arize Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Arize",
@@ -24095,7 +24048,7 @@
       ]
     },
     "/artists/ayomilly/": {
-      "fingerprint": "97c55799d8dccdc0685755647004c9641a820b57c17faac2b44149447840caef",
+      "fingerprint": "d6cb4d6e07f3a672c2a3fb8f9343c1dc6dbd96603eee3bcd2f9e83e8e4bf761a",
       "lastmod": "2026-12-11",
       "title": "Ayomilly Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ayomilly",
@@ -24116,7 +24069,7 @@
       ]
     },
     "/artists/b-cody-shields/": {
-      "fingerprint": "3bbac53fb7e6f5bb066d8a0b8621b8e15eb8fddeb47b49156f89c837ca1908c9",
+      "fingerprint": "5eea308d4ed9ba8b2f3479a988b556d0809ac4abd96c9759e652176d0dffbbe9",
       "lastmod": "2026-12-11",
       "title": "B. Cody Shields Concerts & Tour Dates | Kingdom Circuit",
       "heading": "B. Cody Shields",
@@ -24131,14 +24084,14 @@
       ]
     },
     "/artists/b-cooper/": {
-      "fingerprint": "6f9baba1f1714af2b504fc8e25df7fd50a763e253f416e359e1c358251a9d5eb",
+      "fingerprint": "d65fcab98f34f007cdb6c1b1a7ffa28fb155f55dcd5646f0d721c3338300a3f2",
       "lastmod": "2026-12-11",
       "title": "B. Cooper Concerts & Tour Dates | Kingdom Circuit",
       "heading": "B. Cooper",
       "eventPaths": []
     },
     "/artists/b-e-r-i-d-o-x/": {
-      "fingerprint": "4d80cccc70667952828255e778b0d009f964fbdf8e0c7b778001ad0797fdaee1",
+      "fingerprint": "5cc8c2d02c8ff6166205796030b965a491c374c26d1c6940c5ea1906c53d56db",
       "lastmod": "2026-12-11",
       "title": "B.E.R.I.D.O.X. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "B.E.R.I.D.O.X.",
@@ -24166,7 +24119,7 @@
       ]
     },
     "/artists/b4l-lil-don/": {
-      "fingerprint": "e150600cbc49294f9043252a4ad272f5e454c77ef37d4a16f0f98cba5bc3a42f",
+      "fingerprint": "521c3993aefbc2c2643c987d430c7bce2e8191ac6c4924e785611a3e1b69a885",
       "lastmod": "2026-12-11",
       "title": "B4L Lil Don Concerts & Tour Dates | Kingdom Circuit",
       "heading": "B4L Lil Don",
@@ -24175,14 +24128,14 @@
       ]
     },
     "/artists/battz/": {
-      "fingerprint": "fbf537826f67eff8852521cb89f2815ef12c5245d9dcf35c49b0f394c22ee804",
+      "fingerprint": "d254f9b69b727967fc413a944a64aa9ce6cf32dcc7aed7c0ebd90e550e9d23ff",
       "lastmod": "2026-12-11",
       "title": "Battz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Battz",
       "eventPaths": []
     },
     "/artists/believin-stephen/": {
-      "fingerprint": "d4f82c2ebaaa451bd21c6d68a86b917f39ac8f3da295d02d0034fe0213513cef",
+      "fingerprint": "a9e47c1e8484d5093245448ac208f9f46f4204763ccfec22e23e23699916e0ed",
       "lastmod": "2026-12-11",
       "title": "Believin Stephen Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Believin Stephen",
@@ -24212,7 +24165,7 @@
       ]
     },
     "/artists/big-lek/": {
-      "fingerprint": "f66ce762686fded80e3d434a3adb020a9c778d7b5143c0ca29462ac391013591",
+      "fingerprint": "af04b2a05752cd55dfc5cb8f0e016df91c3f08d295e13a4dc90a157a0237315e",
       "lastmod": "2026-12-11",
       "title": "Big Lek Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Big Lek",
@@ -24222,7 +24175,7 @@
       ]
     },
     "/artists/big-rev/": {
-      "fingerprint": "1a5cd80fc979b7da8a70bade8bd81f44ff01c5e66ae670c2720c2a662ad8f2f0",
+      "fingerprint": "9e94f2d71b20b23d182422bcfb3a417eb1baf9c00d19870bd9068a119e387cb2",
       "lastmod": "2026-12-11",
       "title": "Big Rev. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Big Rev.",
@@ -24242,7 +24195,7 @@
       ]
     },
     "/artists/bigbreeze/": {
-      "fingerprint": "9fdcf4247bf577c5a16b87fd08b5ee721bd7718e7bf5f907231c6eb74eab5327",
+      "fingerprint": "1f3aba64e944c16f9003d49b586e7a1d8cc781142013e597cdab606d9a31e3bf",
       "lastmod": "2026-12-11",
       "title": "BigBreeze Concerts & Tour Dates | Kingdom Circuit",
       "heading": "BigBreeze",
@@ -24253,21 +24206,21 @@
       ]
     },
     "/artists/bill-b/": {
-      "fingerprint": "f060bd751d4bf5c024c576c668b2123c995727fc27f308a2c8de9db311e54661",
+      "fingerprint": "09c9fe4c10e5013d4da225294c7a771692432cca12fd6bd557ee1a4b457c220a",
       "lastmod": "2026-12-11",
       "title": "Bill B. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Bill B.",
       "eventPaths": []
     },
     "/artists/bishop-freeze/": {
-      "fingerprint": "18a1e04022b2dd4de83d741e3c82a6d70533f33a2c18b4bebd99049b4886d79b",
+      "fingerprint": "f9d2866950236506f14ea0f7aca381c1b4cb3384327374a47695e552ffe394ca",
       "lastmod": "2026-12-11",
       "title": "Bishop Freeze Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Bishop Freeze",
       "eventPaths": []
     },
     "/artists/biz-nico/": {
-      "fingerprint": "6dbf65ca64a39ff8475b47e32f64154f0f8b5d4b8f502600c58c47a4a550aa65",
+      "fingerprint": "99603efd14da2ddfa0726f646a47617031f73fa5868979be45ec9ba7f7b70a05",
       "lastmod": "2026-12-11",
       "title": "Biz Nico Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Biz Nico",
@@ -24276,7 +24229,7 @@
       ]
     },
     "/artists/bizzle/": {
-      "fingerprint": "98af6c24b8f3d029ad8aec19f675a4e723307962247c98893014252bbc71e8da",
+      "fingerprint": "bff670ddda16e3a542e0484f9c0571cf527eb49ccaf645a5d934e4474b9fbebb",
       "lastmod": "2026-12-11",
       "title": "Bizzle Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Bizzle",
@@ -24362,7 +24315,7 @@
       ]
     },
     "/artists/bobby-real-montgomery/": {
-      "fingerprint": "2330ca4ef0522ffd34030ba453e6f55d4d9bddf368093d45223e23efa93437cd",
+      "fingerprint": "bf394520975777a5aa2b076d8c7b66c9cd2667d63aa82c3ced016209b4499646",
       "lastmod": "2026-12-11",
       "title": "Bobby Real Montgomery Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Bobby Real Montgomery",
@@ -24371,7 +24324,7 @@
       ]
     },
     "/artists/braille/": {
-      "fingerprint": "83a6ce2e427fefa035a55bbd9bad5d2f5d110d321a41e312d2d8685b752b60e4",
+      "fingerprint": "c545355cb4b16a877a8e6d13b17f026c80993123266c4e642fe479742de3c47d",
       "lastmod": "2026-12-11",
       "title": "Braille Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Braille",
@@ -24380,7 +24333,7 @@
       ]
     },
     "/artists/brandon-trejo/": {
-      "fingerprint": "27444af0b9f254adfa471d33390f150b7dc8589a0d584b06fceaaeb28be99496",
+      "fingerprint": "3ad260444e29e3e5dd41b016878820480e2ac7ef2552092e63ab92fa449562c7",
       "lastmod": "2026-12-11",
       "title": "Brandon Trejo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Brandon Trejo",
@@ -24390,14 +24343,14 @@
       ]
     },
     "/artists/brandyin/": {
-      "fingerprint": "b167b8638ae833ebed75773f831a610b181cbc3526fbc41e10fdbe0c22a41797",
+      "fingerprint": "64a2e0658c06c309a193589d81b763a84946ca033529fd859529c29dd01daf58",
       "lastmod": "2026-12-11",
       "title": "BrandyIn Concerts & Tour Dates | Kingdom Circuit",
       "heading": "BrandyIn",
       "eventPaths": []
     },
     "/artists/brea-miles/": {
-      "fingerprint": "f68765de7c6eac54fe2caeeefb69732f5a8b60f42ea0701e96d0f7ba51803846",
+      "fingerprint": "a34cdd800e9d8922809418eb2e39f3b2e460a9184ac623931065607b64a6ac2b",
       "lastmod": "2026-12-11",
       "title": "Brea Miles Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Brea Miles",
@@ -24406,7 +24359,7 @@
       ]
     },
     "/artists/brenno/": {
-      "fingerprint": "a9ebc553a23bf25434d9c4ffe740b076dbf6b626e8d0a7ca6a5a0a6ab7c4770f",
+      "fingerprint": "564f1eeb0f659ffb35bf2be8c419d53856b6542fb49a7fc79bcd917217b7757f",
       "lastmod": "2026-12-11",
       "title": "Brenno Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Brenno",
@@ -24445,7 +24398,7 @@
       ]
     },
     "/artists/brinson/": {
-      "fingerprint": "0f5e0a2320e76027432fa48fe9cbdf8a15e426794c75f3b3218f34f4c1da05d5",
+      "fingerprint": "b6dac3781450cc25ab3b103174db76df785a7f4c91e63371621e3593f3896b2b",
       "lastmod": "2026-12-11",
       "title": "Brinson Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Brinson",
@@ -24454,7 +24407,7 @@
       ]
     },
     "/artists/brother-bo/": {
-      "fingerprint": "621e2e5903fd466da18215982a986edf5c63885a14cda0674a8784ef70aa14d7",
+      "fingerprint": "4f225ee2461cdf02aca7b7ef8862f2375a2a90ebfe0f4044d7aeda797d3f4eb5",
       "lastmod": "2026-12-11",
       "title": "Brother Bo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Brother Bo",
@@ -24487,14 +24440,14 @@
       ]
     },
     "/artists/brother-q/": {
-      "fingerprint": "9de28edfd31776568a28666445f2916c6bebbf89a8caad11709dff1a06c4f587",
+      "fingerprint": "1f80c9e2e1a54bbed388f05b87f828122b3d03088f86f46029bae1774b5c98dc",
       "lastmod": "2026-12-11",
       "title": "Brother Q Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Brother Q",
       "eventPaths": []
     },
     "/artists/bruh/": {
-      "fingerprint": "09e359c4dee2c070b4fea3ce45d91c0c7ae52fc286faf7e738ae701c60bd6468",
+      "fingerprint": "59b5d2de5c0e06aeb8a01b60dae880286761074383c5a05ef71fdfe7d84d89ff",
       "lastmod": "2026-12-11",
       "title": "Bruh Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Bruh",
@@ -24528,21 +24481,21 @@
       ]
     },
     "/artists/bumps-inf/": {
-      "fingerprint": "e9a0bdd8de5db6df43f7765f9e1f8382061c95531dfb58740f01cc06a5299250",
+      "fingerprint": "8d5a0b3b9248d41c0602dcb407e5bbefdc6cdb4dc16fc6fb610904e0e26c9ccf",
       "lastmod": "2026-12-11",
       "title": "Bumps INF Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Bumps INF",
       "eventPaths": []
     },
     "/artists/c-dot/": {
-      "fingerprint": "7024769b9155808aaddbd98d1f908dbac371de701e7a9d9b1ba983082542006c",
+      "fingerprint": "51d6ceddabb960714483d69fa7525d65c0fa9c5aee20566bf877edff3e530314",
       "lastmod": "2026-12-11",
       "title": "C-DOT Concerts & Tour Dates | Kingdom Circuit",
       "heading": "C-DOT",
       "eventPaths": []
     },
     "/artists/c4-crotona/": {
-      "fingerprint": "abc2581b714ba2d3264389ee820dfd40014090aec77282eeaa03c59bd5497968",
+      "fingerprint": "fbd8fcfde8439b040d30be9f262ad10847c7dd3bca8320f8cb09f7f46e226ddb",
       "lastmod": "2026-12-11",
       "title": "C4 Crotona Concerts & Tour Dates | Kingdom Circuit",
       "heading": "C4 Crotona",
@@ -24561,7 +24514,7 @@
       ]
     },
     "/artists/caleb-gordon/": {
-      "fingerprint": "bfc1cf23930722f0e1e05946bea92cfdccd7564f05b0dd7258ef049dd411bed5",
+      "fingerprint": "ba5dc0e315a806377229af2ecfe22054744b23c0a6214432eda96d8919397890",
       "lastmod": "2026-12-11",
       "title": "Caleb Gordon Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Caleb Gordon",
@@ -24577,14 +24530,14 @@
       ]
     },
     "/artists/canon/": {
-      "fingerprint": "587a3b48d06ee0a8e2521eba0f3b345db3d1fe8e371ce07f161fbcda79ce78e9",
+      "fingerprint": "3ca6af82abbcf8987ee48713c1893e40eb04e1b3b0d70e747df2ce8e0ab004be",
       "lastmod": "2026-12-11",
       "title": "Canon Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Canon",
       "eventPaths": []
     },
     "/artists/canton-jones/": {
-      "fingerprint": "76140b172fc43f0472db8e27979f4e1dd7ed1e56b5c99154d496ebdb15fcaddd",
+      "fingerprint": "2188372f2c909aba53beb97f7de3abbb46c6342f9c2750a22e4277723a6d88d0",
       "lastmod": "2026-12-11",
       "title": "Canton Jones Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Canton Jones",
@@ -24595,33 +24548,32 @@
       ]
     },
     "/artists/carita-cole/": {
-      "fingerprint": "37b884897a0866a4497f3ea9819ebc6a30bc7c2b1279128df963150edc9f8197",
+      "fingerprint": "5f4cd3be6d6fb2a9b7ab2734ba4b5c80e9c8ef2a6db54e8e76a761712e692686",
       "lastmod": "2026-12-11",
       "title": "Carita Cole Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Carita Cole",
       "eventPaths": []
     },
     "/artists/carlos-cristo/": {
-      "fingerprint": "6db4ab2e5aa6f5a65b33e4f3a7395bfaf706bfab6f6fd7fdfd25cc248d7b0942",
+      "fingerprint": "378975a05706e930ad48dfdef4e15c4226ae1004164b3a74806d3f26d4abd23f",
       "lastmod": "2026-12-11",
       "title": "Carlos Cristo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Carlos Cristo",
       "eventPaths": []
     },
     "/artists/childlike-cici/": {
-      "fingerprint": "5167ce4922834e292a27b4c2a3a109e5cab1093e42f2371cb1e7b41beef36327",
+      "fingerprint": "276e333f80a9eed05ec0dae192d60e842731b7569f8f73325fdb9bf97f5be821",
       "lastmod": "2026-12-11",
       "title": "Childlike CiCi Concerts & Tour Dates 2027 | Kingdom Circuit",
       "heading": "Childlike CiCi",
       "eventPaths": [
-        "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/",
         "/event/childlike-cici-at-unity-of-faith-christian-center-2026-10-24-jacksonville-fdd16c/",
         "/event/kingdom-choice-awards-2026-2026-09-19-corona-4f9ae8/",
         "/event/mike-teezy-at-garner-performing-arts-center-2027-02-27-garner-eb6feb/"
       ]
     },
     "/artists/chosen-few/": {
-      "fingerprint": "f6a98d4e66950766cce489b2be180bf920930c33c54e825ae052ee1b523893a7",
+      "fingerprint": "423abac7a25e69849d58cb9d835f56d78bccc30498dbd567b636eb5c8ffaa91d",
       "lastmod": "2026-12-11",
       "title": "Chosen Few Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Chosen Few",
@@ -24632,7 +24584,7 @@
       ]
     },
     "/artists/chris-caro/": {
-      "fingerprint": "3a70c83141130464d029db36e5354b0faab8cfce3206f83e179c3b05bbd7695a",
+      "fingerprint": "cf6ad3774fd44fb0ca27c257ff7471b29c4228d99166b824bbb7e9aa253661ee",
       "lastmod": "2026-12-11",
       "title": "Chris Caro Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Chris Caro",
@@ -24641,7 +24593,7 @@
       ]
     },
     "/artists/christopher-syncere/": {
-      "fingerprint": "e45f5d7a091aec2c5f39849ae518c8a7d36bbc9a6575de030985f9db19c4e68f",
+      "fingerprint": "6cf3fd27a28fa5faae1ba41cdc5d5241330c4db96306f5a6f3174c877531b6f8",
       "lastmod": "2026-12-11",
       "title": "Christopher Syncere Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Christopher Syncere",
@@ -24650,7 +24602,7 @@
       ]
     },
     "/artists/christrebel/": {
-      "fingerprint": "e8d003c552f599dcda380a9cfe54e80dbab1acdc8f575a85f4657c24f678e7a6",
+      "fingerprint": "07511895b48043fe61ad810bad15f10c1b037e9e2549d52ab5011fe873614f96",
       "lastmod": "2026-12-11",
       "title": "christrebel Concerts & Tour Dates | Kingdom Circuit",
       "heading": "christrebel",
@@ -24666,7 +24618,7 @@
       ]
     },
     "/artists/chvrch562/": {
-      "fingerprint": "af979666e62884b88186c8d5e1c6e6e85dd64772e8a3e309c204e18ca9ea3d73",
+      "fingerprint": "e8a78a6414cde75916ffceea5b114e2b60285014e9c74bbd0be42a1dfb09b966",
       "lastmod": "2026-12-11",
       "title": "CHVRCH562 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "CHVRCH562",
@@ -24985,35 +24937,35 @@
       ]
     },
     "/artists/corey-paul/": {
-      "fingerprint": "557805478630175c2c16c021170d830bb2636eb2f4c3101cee6b519696b8e9bf",
+      "fingerprint": "a11532f42dffeac68fdc59461797b8f52bbed1acb2e91eb7b3e8245fdd517364",
       "lastmod": "2026-12-11",
       "title": "Corey Paul Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Corey Paul",
       "eventPaths": []
     },
     "/artists/corincris/": {
-      "fingerprint": "8c8f2700cdb401634fd2e7d7c6763d42cf6c8cc8dee6cd6762261d14a196b17a",
+      "fingerprint": "947710e9d35724d8e49adf20d1ea9e7e48cccb3a2037c70b1bb9c9dc74d18730",
       "lastmod": "2026-12-11",
       "title": "Corincris Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Corincris",
       "eventPaths": []
     },
     "/artists/crown-one/": {
-      "fingerprint": "69501d4b23a571168cff9bb362d67980aa3e99e4df2ac8d97c83f4e182650845",
+      "fingerprint": "77522f34f34facdeb48854ae1705be473369f97ff2f03123f131c54a1e7d07d8",
       "lastmod": "2026-12-11",
       "title": "Crown One Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Crown One",
       "eventPaths": []
     },
     "/artists/cutright/": {
-      "fingerprint": "aa865441aa3e3a13426ba2411dd187b19e2619cb6586194a82314281b38d34de",
+      "fingerprint": "fbbb0036e0bf1107a32641b086023058071d6ac1a2c1478e0f6c66910d0d4fd9",
       "lastmod": "2026-12-11",
       "title": "Cutright Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Cutright",
       "eventPaths": []
     },
     "/artists/d-maub/": {
-      "fingerprint": "6ba75737ffa716c30270ee6b5752adf23f81233158089e604d50b05ad67dd170",
+      "fingerprint": "f5d2bc7c9bc2dc0e8dcc1007792e71cfc9ca93a8c5bd2c0d4293743abf65431c",
       "lastmod": "2026-12-11",
       "title": "D-Maub Concerts & Tour Dates | Kingdom Circuit",
       "heading": "D-Maub",
@@ -25022,7 +24974,7 @@
       ]
     },
     "/artists/d-riddick/": {
-      "fingerprint": "83ca7c91f192897c0baef193e802d168076e932516c31e54e5d2aae092f7830b",
+      "fingerprint": "2290b527913725057c04ec12fe69d00cb9e41cd59d3ceff10f20321a1ed2c2e6",
       "lastmod": "2026-12-11",
       "title": "D Riddick Concerts & Tour Dates | Kingdom Circuit",
       "heading": "D Riddick",
@@ -25041,14 +24993,14 @@
       ]
     },
     "/artists/da-t-r-u-t-h/": {
-      "fingerprint": "36968a264beb1a3b9aa64945c56a004849da153414a3a0b3d2d3f4936e201212",
+      "fingerprint": "efe1115c4fc429427e62773a5a832d012f37b6008cc6794478a6d1b4ae8adb9f",
       "lastmod": "2026-12-11",
       "title": "Da' T.R.U.T.H. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Da' T.R.U.T.H.",
       "eventPaths": []
     },
     "/artists/da-young-disciples/": {
-      "fingerprint": "7124594c5b7f1a27eb0267c5f9ccb8850a9436da2bb7a307cd5b258f2f3ed025",
+      "fingerprint": "c0b8568739a736f9862b9ddc2e54b3d71768ce94908ec57dc17985628974754a",
       "lastmod": "2026-12-11",
       "title": "Da Young Disciples Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Da Young Disciples",
@@ -25059,7 +25011,7 @@
       ]
     },
     "/artists/daeshawn-forrest/": {
-      "fingerprint": "d4467ccad9bc89f229379346d28038939aca857ccc3bd617f4258f0ac9617092",
+      "fingerprint": "e51bf97e85a74c780a310b31b54a00418ad062d2442e075e29f068d0fc092d62",
       "lastmod": "2026-12-11",
       "title": "DaeShawn Forrest Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DaeShawn Forrest",
@@ -25069,7 +25021,7 @@
       ]
     },
     "/artists/daniel-saad/": {
-      "fingerprint": "b5108a5c8630387e8bb4a4c2a79dec12695a8990335fcf3734fa51bb6520b0b6",
+      "fingerprint": "22cf600493ecfa68ec1e8d5457c2029a572331158be6cbe95ed348f809bf4492",
       "lastmod": "2026-12-11",
       "title": "Daniel Saad Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Daniel Saad",
@@ -25103,7 +25055,7 @@
       ]
     },
     "/artists/darius-mullin/": {
-      "fingerprint": "4298e0031bda0838ec19b54deba2ca7804d976c19afaccc142508859efc01882",
+      "fingerprint": "b41537be7e847e2b9f6b1936ec0b0a03dbecf6d2022386788053217ba0c2e02f",
       "lastmod": "2026-12-11",
       "title": "Darius Mullin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Darius Mullin",
@@ -25112,7 +25064,7 @@
       ]
     },
     "/artists/dason/": {
-      "fingerprint": "668c13890869bd4548cd490587022dc2ab348ac8e861f54764e0b678a4f3a281",
+      "fingerprint": "65946ee7dbdac1a817c59d19c3ca1c40eaa7759c9b4271c7d3eb3ec256db2d62",
       "lastmod": "2026-12-11",
       "title": "DASON* Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DASON*",
@@ -25130,7 +25082,7 @@
       ]
     },
     "/artists/datin/": {
-      "fingerprint": "e3291dd960e2ec33ae962861f351f37b4cd825e73aa8185576f2f8b5627fc0f6",
+      "fingerprint": "76a32de775e5b44db7b531b7d1f394bcb17256f61aea904ddcbb50a42510f549",
       "lastmod": "2026-12-11",
       "title": "Datin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Datin",
@@ -25147,7 +25099,7 @@
       ]
     },
     "/artists/de-aris/": {
-      "fingerprint": "ce05ddf3bc7cc219dbafdb28ddd0fe051687ff1f7cb8d4a6101e640ce1d72b66",
+      "fingerprint": "62dc465422bfb65c922fb06c6231b706819e520446dd91ee9123dd5bc5518c5c",
       "lastmod": "2026-12-11",
       "title": "De'Aris Concerts & Tour Dates | Kingdom Circuit",
       "heading": "De'Aris",
@@ -25198,14 +25150,14 @@
       ]
     },
     "/artists/dee-1/": {
-      "fingerprint": "84292fb15306b91bde60c67e22fc76d70de63821200a2aa78e6016315433cc0f",
+      "fingerprint": "cd362670a107de4b3988e5ec9e1b2375127d46d6c71469a2e0d0342d4ff9d578",
       "lastmod": "2026-12-11",
       "title": "Dee-1 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dee-1",
       "eventPaths": []
     },
     "/artists/dell-mac/": {
-      "fingerprint": "c4d5777f0bea23e7ad5835316593a164d3f75daaab532d23f40a50f69ed8f078",
+      "fingerprint": "ff61fde44a223ea60f937cff97433ffa74a18eeedb23acf02fc69badcd4eb98e",
       "lastmod": "2026-12-11",
       "title": "Dell Mac Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dell Mac",
@@ -25243,28 +25195,28 @@
       ]
     },
     "/artists/deraj/": {
-      "fingerprint": "71f7dedeebb0744b106de53925041f7aeadcb0bbe8fa2d17e527b20fe8d4a6fe",
+      "fingerprint": "0b1a0711992c050d44d88c3ccb99e820056fd1865ddefd118d6c70b8449e2b58",
       "lastmod": "2026-12-11",
       "title": "Deraj Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Deraj",
       "eventPaths": []
     },
     "/artists/derek-minor/": {
-      "fingerprint": "2ecb536a5cc3b0c1bca92ef5ab07d2e07fe88ae847fb05cad53fb1739e8fb639",
+      "fingerprint": "37286d8c28fb0e14dd940242909beba8f591aa7949b4575012a7417b688b34c2",
       "lastmod": "2026-12-11",
       "title": "Derek Minor Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Derek Minor",
       "eventPaths": []
     },
     "/artists/dice-gamble/": {
-      "fingerprint": "2fd341f0c324380f55b930f90e7c2a9082316bf19dea57907e71aec8a02343ff",
+      "fingerprint": "73d9c1ec8186a7f2204365c68d0860e7592e341529ab7febfdc4915828137c56",
       "lastmod": "2026-12-11",
       "title": "Dice Gamble Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dice Gamble",
       "eventPaths": []
     },
     "/artists/die-rek/": {
-      "fingerprint": "bcfb0ad59515d71144e7d1dd255074f408c2855cde7143aeb3edf626432be239",
+      "fingerprint": "2129bdf29361d771705ced9fc95d8b513f7b2707021248026a1266cd724b1b06",
       "lastmod": "2026-12-11",
       "title": "DIE-REK Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DIE-REK",
@@ -25282,7 +25234,7 @@
       ]
     },
     "/artists/dj-bryce-g/": {
-      "fingerprint": "58894a7518d8de9156dba716d292296a0da181607c5901831d4905b8508fa013",
+      "fingerprint": "e8c80a5034a9725f90a92ae0d3a6f73bad4c8607672ff1e92d6dd2caa9153042",
       "lastmod": "2026-12-11",
       "title": "DJ Bryce G Concerts & Tour Dates 2026–2027 | Kingdom Circuit",
       "heading": "DJ Bryce G",
@@ -25304,7 +25256,7 @@
       ]
     },
     "/artists/dj-bryce-g/florida/": {
-      "fingerprint": "a1267ff0a0573cc2bf9dbd241ad7e0301a451c864b3d7a69a8b3727f9f31ba9f",
+      "fingerprint": "22e4e0e86c3287ace68a97a2b0ac04964d0837770ce7f1eee7afbdfe0e8a4342",
       "lastmod": "2026-12-11",
       "title": "DJ Bryce G Concerts in Florida | Upcoming Shows",
       "heading": "DJ Bryce G Concerts in Florida",
@@ -25361,7 +25313,7 @@
       ]
     },
     "/artists/dj-geech/": {
-      "fingerprint": "4dd11f25eedd5184fa1e0edf0f8be4abb328e74e6a729d5d54fce4e4be0795a2",
+      "fingerprint": "5c00c81cc94cf2475af7af48c481b63fcca61066fb2041986bd87a5486ece56c",
       "lastmod": "2026-12-11",
       "title": "DJ Geech Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DJ Geech",
@@ -25389,7 +25341,7 @@
       ]
     },
     "/artists/dj-mykael-v/": {
-      "fingerprint": "cc5305274d9e64c5121fd9452b9808643ea11e15b2482cbb8a607c297ef65dd7",
+      "fingerprint": "ca2c6378ec9f0c5ab4ad572584e964fb4ceb41f2359aefff51ecf2b0fa197a9d",
       "lastmod": "2026-12-11",
       "title": "DJ Mykael V Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DJ Mykael V",
@@ -25398,7 +25350,7 @@
       ]
     },
     "/artists/dj-promote/": {
-      "fingerprint": "3cd0b986043b20a7f692dda466d87409650bdc81f0b0c9ca94b58125acad95da",
+      "fingerprint": "1b110e531278184f06d1d640f28976ce8f355214356f0281c01a3d0c10286415",
       "lastmod": "2026-12-11",
       "title": "DJ Promote Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DJ Promote",
@@ -25407,7 +25359,7 @@
       ]
     },
     "/artists/dj-winn/": {
-      "fingerprint": "34a0ac09ff1ce24ddd39e483c77c23c04d287721905e805ec24e0c06cb9ce04e",
+      "fingerprint": "a70e060b0e285369be9c686594970a15319b12d50987a2d73b0ee8b6633e6c8c",
       "lastmod": "2026-12-11",
       "title": "DJ Winn Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DJ Winn",
@@ -25426,7 +25378,7 @@
       ]
     },
     "/artists/dkg-kie/": {
-      "fingerprint": "b0f1577fd013e26a71896833c87d550022bc6b6d6e161e4b4975cdb8188478d1",
+      "fingerprint": "4b7eb35a3ea5c3b562cf1aee1d15c4ead058066579c5cc63e158692e3633c2dc",
       "lastmod": "2026-12-11",
       "title": "DKG Kie Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DKG Kie",
@@ -25467,7 +25419,7 @@
       ]
     },
     "/artists/dondrae/": {
-      "fingerprint": "3eea75d5c581bb0304fe9723c325fb5b322e2e95abb56b5af23196e1e77ab674",
+      "fingerprint": "50dabc2161ba79f45a1bb0064a437105afe5269638689f33f2217e2a13687303",
       "lastmod": "2026-12-11",
       "title": "Dondrae Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dondrae",
@@ -25476,7 +25428,7 @@
       ]
     },
     "/artists/dontae/": {
-      "fingerprint": "0993711fcd55d0f7a695de9bb7b238aa8a76edaaf3549fc9a8df7acf2f4bd7ef",
+      "fingerprint": "a13e7868c3cc1669ba2c7a186dd28d377e4503a4ec877f0d0bd61245c5836a54",
       "lastmod": "2026-12-11",
       "title": "Dontae Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dontae",
@@ -25499,14 +25451,14 @@
       ]
     },
     "/artists/dougie-d/": {
-      "fingerprint": "159b41c0af741b6eb5486ec7f548828ebb0fd1a44f5edbb5ce34b1d715531585",
+      "fingerprint": "4734f33e9974c88614892eecb222b863228b3559dbb9bca7272aa06fe909227a",
       "lastmod": "2026-12-11",
       "title": "Dougie D Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dougie D",
       "eventPaths": []
     },
     "/artists/dre-murray/": {
-      "fingerprint": "b7fbcff1b7f32f46415a0baf1043d141b829e342df0202afa1ec5daa4413e7c5",
+      "fingerprint": "c239016d62fb031bf13c30f93c12a43fc984899f8c20c0a026090cda849543e8",
       "lastmod": "2026-12-11",
       "title": "Dre Murray Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dre Murray",
@@ -25523,7 +25475,7 @@
       ]
     },
     "/artists/dre-skywalker/": {
-      "fingerprint": "894460369ad985fc318706eea79026a726dda9d5b255cdf946161805839b75d1",
+      "fingerprint": "4d21bf8b81fc16a7f8664e238230ec400879114d873b3c1d3c77f4850aaec30e",
       "lastmod": "2026-12-11",
       "title": "Dre Skywalker Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dre Skywalker",
@@ -25542,7 +25494,7 @@
       ]
     },
     "/artists/drew-ava/": {
-      "fingerprint": "1a507f5a0b2e2a780ababe512837d7bc71201f5b3a136433ebc0107a7d99ffb1",
+      "fingerprint": "daddef626f5923408f937c167e33eb936340ae72f6c4560815c69ee1a4d850da",
       "lastmod": "2026-12-11",
       "title": "Drew Ava Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Drew Ava",
@@ -25551,7 +25503,7 @@
       ]
     },
     "/artists/dwayne-tryumf/": {
-      "fingerprint": "bfd7437b9c327634785a5ba374633bdb727690cd85de4125ef4a5c75e2ca9dd0",
+      "fingerprint": "c223de0ff64a6c725016371c359dadb61b5e3f4a6e828d60f49a6056dd784c93",
       "lastmod": "2026-12-11",
       "title": "Dwayne Tryumf Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dwayne Tryumf",
@@ -25635,14 +25587,14 @@
       ]
     },
     "/artists/ej-swavv/": {
-      "fingerprint": "9e47b426645e4abcd0dfcbb028a6b7a786902cb9fbb171eab7532eb64da254d1",
+      "fingerprint": "899ec2b59939a9a572b2a74c79da3218a8ffe0ae37d227b1b58261da0139dc55",
       "lastmod": "2026-12-11",
       "title": "EJ Swavv Concerts & Tour Dates | Kingdom Circuit",
       "heading": "EJ Swavv",
       "eventPaths": []
     },
     "/artists/eli-montanna/": {
-      "fingerprint": "8e7ba70fd6ce1fcf3378d2cce372620313516a8c7dc4174b1f8f01a38316a74c",
+      "fingerprint": "87ddb8fff380c82470a81b06687a3ed8bb866c578768c94eaf31890a3a611059",
       "lastmod": "2026-12-11",
       "title": "Eli Montanna Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Eli Montanna",
@@ -25696,21 +25648,21 @@
       ]
     },
     "/artists/eliisetapart/": {
-      "fingerprint": "eb824f49282442cece472c03182954632c02b55388c6b97da14b31dbcdb73e27",
+      "fingerprint": "77b2091b947cdea7a9efa7b4be6f61e4ce1ab1af31b10f869975e78e7d2b3e5b",
       "lastmod": "2026-12-11",
       "title": "EliiSetApart Concerts & Tour Dates | Kingdom Circuit",
       "heading": "EliiSetApart",
       "eventPaths": []
     },
     "/artists/eluzai/": {
-      "fingerprint": "3d7bdd30ea7814a44d68a262a62c9ba015f580ec58c61986534f07f36ca33797",
+      "fingerprint": "d7bba57b8d342fa15d57c213b98bc4810ac6f488d3936d98dce5ea07bac36ac9",
       "lastmod": "2026-12-11",
       "title": "Eluzai Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Eluzai",
       "eventPaths": []
     },
     "/artists/emanueldaprophet/": {
-      "fingerprint": "be5e6c59d44d5466f431e7208bce3387475a33cbcd54e9dc6c1af36341155746",
+      "fingerprint": "84821ea05c09f99bd8fae24089f651aa329fb911e09afafc23b0d08f6e864207",
       "lastmod": "2026-12-11",
       "title": "EmanuelDaProphet Concerts & Tour Dates | Kingdom Circuit",
       "heading": "EmanuelDaProphet",
@@ -25741,21 +25693,21 @@
       ]
     },
     "/artists/eshon-burgundy/": {
-      "fingerprint": "cbbaab8925d145c59cd655788c8e377100ef0d73f0b45cfb7cba8f4f08735be2",
+      "fingerprint": "d093ea4f06bfccb4bd81ec34b80f105f44ea372e6144cb370194812b72cd0888",
       "lastmod": "2026-12-11",
       "title": "Eshon Burgundy Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Eshon Burgundy",
       "eventPaths": []
     },
     "/artists/f-rael/": {
-      "fingerprint": "929d15f9eefa8e422990dc0a89fc07171a25289e087d99810cae1097521f1107",
+      "fingerprint": "febebd7e12fc6d50c0d72980c9b957bf49c135b15f393c78a325dd396ed3b596",
       "lastmod": "2026-12-11",
       "title": "F’rael Concerts & Tour Dates | Kingdom Circuit",
       "heading": "F’rael",
       "eventPaths": []
     },
     "/artists/fame-holiday/": {
-      "fingerprint": "6cfde30a21b62de80cf69fb059487855404aa26ccadc4288973c78805d720704",
+      "fingerprint": "2982f71ed6b025fd248882b9c2643a71e02fb2a8bffbe98c943f7e029fa6f185",
       "lastmod": "2026-12-11",
       "title": "Fame Holiday Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Fame Holiday",
@@ -25773,28 +25725,28 @@
       ]
     },
     "/artists/fedel/": {
-      "fingerprint": "abbe9a1d247bd0290eb031b4e7da69c64b7c07cd822463cfa571e2e4b83e34c7",
+      "fingerprint": "2f757bb40fb5b42ae566a3f3e66abece0cb53caf21085b2fd8512a9981a044b4",
       "lastmod": "2026-12-11",
       "title": "Fedel Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Fedel",
       "eventPaths": []
     },
     "/artists/fern/": {
-      "fingerprint": "14b3438626b276e08f00ca4cfacf70607f5b2e4690ee43138c4eb32480f61756",
+      "fingerprint": "ddb9948523c2fe90b415444070e0f9f09b1ac47f06c0ab2b17259f271d823c30",
       "lastmod": "2026-12-11",
       "title": "Fern Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Fern",
       "eventPaths": []
     },
     "/artists/feed-em/": {
-      "fingerprint": "ae844c8ba9c644bfe95524623f2f83acb061851bf47c1a81f2be38a8a1b49898",
+      "fingerprint": "faa3d5f8832c9d66120a727cefa0e5d0e79f564608716580f55a847badefd94f",
       "lastmod": "2026-12-11",
       "title": "Feed'Em Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Feed'Em",
       "eventPaths": []
     },
     "/artists/flame/": {
-      "fingerprint": "3ffd9961d37a0d9b6e8b3225e55f283e9533860d771ff9020cc2f4aa2eb2aaf6",
+      "fingerprint": "93bd4be1b297231da801d91afa3a2081dcacec2101852da13df56ff57ac50791",
       "lastmod": "2026-12-11",
       "title": "FLAME Concerts & Tour Dates | Kingdom Circuit",
       "heading": "FLAME",
@@ -25847,14 +25799,14 @@
       ]
     },
     "/artists/futuristic/": {
-      "fingerprint": "ddfdad470adbba102ba8a5cee65b331a6c8b511b7938d2448e564883d7e4b326",
+      "fingerprint": "f26136525e6f94ac4c74ce98d3474ef37046d3ff5c5d8fce1767154b1fd9dce8",
       "lastmod": "2026-12-11",
       "title": "Futuristic Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Futuristic",
       "eventPaths": []
     },
     "/artists/fresh-ie/": {
-      "fingerprint": "9ba36fa4a7bfa728afd9f1203aa6a92f16d3682c4d9984debfc2a49f25e7de5c",
+      "fingerprint": "f5ef547f7aa648129a7fd7cf3dab90508ed0bc0773569d779b5aa8551631c847",
       "lastmod": "2026-12-11",
       "title": "Fresh IE Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Fresh IE",
@@ -25874,7 +25826,7 @@
       ]
     },
     "/artists/g3rm-43/": {
-      "fingerprint": "5fce8e9a91daa260b6b502a9699d932f32a4e0da6aec0c29c9c2918c525e265d",
+      "fingerprint": "4bd6ddde9a53f9b885b6ac08d53449427323598cd0323cf6dbca1ea0ed170bb5",
       "lastmod": "2026-12-11",
       "title": "G3rm 43 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "G3rm 43",
@@ -25883,7 +25835,7 @@
       ]
     },
     "/artists/gabriel-katon/": {
-      "fingerprint": "4c8223ee9d3e6658aebe9b82bd54ec4eca6b0213705cbb24fc2031edce773e8d",
+      "fingerprint": "0f8c353e760164d4eca99f4899355faa00e34fd84ba22892226373f6af43b71f",
       "lastmod": "2026-12-11",
       "title": "Gabriel Katon Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Gabriel Katon",
@@ -25901,7 +25853,7 @@
       ]
     },
     "/artists/garko/": {
-      "fingerprint": "51f815bc43674c282d6d03546f7e9c29bdcd96e619e9135cc8e0a663d81a0228",
+      "fingerprint": "f4ad4d7fc03bfe4659f2aa76c827abd2da4ed146955397602468ead8b6f120da",
       "lastmod": "2026-12-11",
       "title": "Garko Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Garko",
@@ -25920,21 +25872,21 @@
       ]
     },
     "/artists/gavin-the-hotrod/": {
-      "fingerprint": "2f191749a40bae0e218246b47a094c338fe423ba68aa2678425beedd747dfa97",
+      "fingerprint": "5febc176f94b128541d4d3334dd641a37a402e8f3534390be927105e0b303258",
       "lastmod": "2026-12-11",
       "title": "Gavin the HotRod Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Gavin the HotRod",
       "eventPaths": []
     },
     "/artists/gawvi/": {
-      "fingerprint": "183e53d01c591e1da2431ffa57a65d05e4425aefd3da3d6a4b9d474ae98ed62d",
+      "fingerprint": "b3509f2cc74b526ecef822510ec644abc8ee334fc21242f5b5000769f2460126",
       "lastmod": "2026-12-11",
       "title": "GAWVI Concerts & Tour Dates | Kingdom Circuit",
       "heading": "GAWVI",
       "eventPaths": []
     },
     "/artists/generation-recovery/": {
-      "fingerprint": "a40de99b989b59d157f2a854f7df988cb110449db58a0ffd741df2753ab653cf",
+      "fingerprint": "9c78c8b417de0c05569c1a41fd16b46fac3d480a21dd8d53abf929a05993b132",
       "lastmod": "2026-12-11",
       "title": "Generation Recovery Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Generation Recovery",
@@ -25945,14 +25897,14 @@
       ]
     },
     "/artists/george-rose/": {
-      "fingerprint": "af8f3e74ded438a66083cc784894bd69281f4fbe1b1497970a9c75d60bb1a6c1",
+      "fingerprint": "289f87a3d0674681c94190f347e3b4abc04cf0df3b9805047f4e67bc304959f7",
       "lastmod": "2026-12-11",
       "title": "George.Rose Concerts & Tour Dates | Kingdom Circuit",
       "heading": "George.Rose",
       "eventPaths": []
     },
     "/artists/gin-sk/": {
-      "fingerprint": "1ab1c935c0ac5773397957c1d58452ef5de23c1256c997a1ec7171b28c97e74e",
+      "fingerprint": "b5487b0b5734801cfa280db2c37350a156158a7e667a9b198ff33af72706fbd2",
       "lastmod": "2026-12-11",
       "title": "GiNŌSKŌ Concerts & Tour Dates | Kingdom Circuit",
       "heading": "GiNŌSKŌ",
@@ -25980,7 +25932,7 @@
       ]
     },
     "/artists/giovani/": {
-      "fingerprint": "e0cfb5fefb8fefd3be3f5b4cd7ffd193927a68a1c17d739a30b0e3c11b0b0675",
+      "fingerprint": "b221b0f4790c81ef052d12876063491e195b279af1e21de0aab2a5639e15fe72",
       "lastmod": "2026-12-11",
       "title": "GIOVANI Concerts & Tour Dates | Kingdom Circuit",
       "heading": "GIOVANI",
@@ -26004,21 +25956,21 @@
       ]
     },
     "/artists/godina/": {
-      "fingerprint": "0fa31e5361b83e1733ad32ae438f3ab9198253e78d325932b6bd5b97733e5991",
+      "fingerprint": "af14c1e60aa1cd21e179d71dceed00037898a66e7222fef8423f4f8be286070f",
       "lastmod": "2026-12-11",
       "title": "GODINA Concerts & Tour Dates | Kingdom Circuit",
       "heading": "GODINA",
       "eventPaths": []
     },
     "/artists/gospel-gangstaz/": {
-      "fingerprint": "285720dfe9e3b458682b38a9ced98cdc88c2cb3f96cca5b4582f444902362bb2",
+      "fingerprint": "9908dabf8e55c1a9e33a4537ea08e522ebaa8d4bc10a58425af553d5771c131a",
       "lastmod": "2026-12-11",
       "title": "Gospel Gangstaz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Gospel Gangstaz",
       "eventPaths": []
     },
     "/artists/gregg-styles/": {
-      "fingerprint": "76f18d42bae7a23af997bd7e4db15b6c93e492a8babdb40b519b60ae4256e464",
+      "fingerprint": "f816f7a7ffa7f1fe3579dd6e582746de419211efe2899f8a1f0b7f47a3f0b207",
       "lastmod": "2026-12-11",
       "title": "Gregg Styles Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Gregg Styles",
@@ -26027,21 +25979,21 @@
       ]
     },
     "/artists/guvna-b/": {
-      "fingerprint": "ad3ee538979b69cbfa0eac20aa86fee7a8ce71a2656fc82be3c714f427d8477f",
+      "fingerprint": "bd8487ad2050c4402fde8df2adc250c7ded46e87fd30527fa9a04db68c04c694",
       "lastmod": "2026-12-11",
       "title": "Guvna B Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Guvna B",
       "eventPaths": []
     },
     "/artists/grits/": {
-      "fingerprint": "9816f42480587e3f0a938cde37324f645574478ed0c50904d064e2740fecdb40",
+      "fingerprint": "737e0fa5a0f7204f8aaa8b74bc2a87c9ecd27e79e2fb5a70f30c27b794311506",
       "lastmod": "2026-12-11",
       "title": "GRITS Concerts & Tour Dates | Kingdom Circuit",
       "heading": "GRITS",
       "eventPaths": []
     },
     "/artists/h-u-r-t/": {
-      "fingerprint": "f3e37024fef18c40c02457471e680e2b42557e467206ef0fc361c3882fde5987",
+      "fingerprint": "c128f50a22cc618b6a1afd534b8a52a60ead73d99836b9869c5ada76f2e4cc3e",
       "lastmod": "2026-12-11",
       "title": "H.U.R.T. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "H.U.R.T.",
@@ -26059,7 +26011,7 @@
       ]
     },
     "/artists/heesun-lee/": {
-      "fingerprint": "37ec3012bf0b1338787cd090b1ed108265fd9815d27d5c61884df1dd060a1f43",
+      "fingerprint": "2bc558ffe34807b54b2c4b9680edfbb2f5cb34fa3b7503b2fe23a22e99631957",
       "lastmod": "2026-12-11",
       "title": "Heesun Lee Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Heesun Lee",
@@ -26069,21 +26021,21 @@
       ]
     },
     "/artists/heiressirami/": {
-      "fingerprint": "9244d617eb3d6802b565a3f154d7b2236b27a4a3d8a4c464f94cd06d49be6bdb",
+      "fingerprint": "28c47ba9338e8e2900058f0b67808627eb81d35e5a5643ee42783d6986c65425",
       "lastmod": "2026-12-11",
       "title": "HeiressIrami Concerts & Tour Dates | Kingdom Circuit",
       "heading": "HeiressIrami",
       "eventPaths": []
     },
     "/artists/holy-gabbana/": {
-      "fingerprint": "2ddeb9188bfa00adc38e4f83454159127528c58bbbc8e36c70d761ec08d3c78f",
+      "fingerprint": "277d5901155b8be6ceb466180c4648b2cbc9d26d9f12d42643c74bf777253fed",
       "lastmod": "2026-12-11",
       "title": "Holy Gabbana Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Holy Gabbana",
       "eventPaths": []
     },
     "/artists/howard-langford/": {
-      "fingerprint": "7506b0bb30cf8153738786a197379f88c4f45073fea7380e25a8d21fa1907730",
+      "fingerprint": "7cc5cfc9ec1a5196faccaf2009f21baa5a2ef32e958cfe1226237bb649703b8e",
       "lastmod": "2026-12-11",
       "title": "Howard Langford Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Howard Langford",
@@ -26206,14 +26158,14 @@
       ]
     },
     "/artists/hyper-fenton/": {
-      "fingerprint": "d0c2d6bcd0c0a48d82979b82f7299891b50874c10064ddac5488bb4f7782b4fa",
+      "fingerprint": "a77eee06478a8ffc62556d58fe38797af6540fe3cc94a76bdcbf8188ba89f2bf",
       "lastmod": "2026-12-11",
       "title": "Hyper Fenton Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Hyper Fenton",
       "eventPaths": []
     },
     "/artists/hy-chu/": {
-      "fingerprint": "3af7fc2f8250528c6e530c88adedb03eab52cf781edef92d7dfb15cc4b24b6d9",
+      "fingerprint": "4dfb4080bc49c164dbbe94d91f55e1e62c45540bea4144b844b513208967ad94",
       "lastmod": "2026-12-11",
       "title": "Hy Chu Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Hy Chu",
@@ -26222,21 +26174,21 @@
       ]
     },
     "/artists/i-a-n/": {
-      "fingerprint": "c879ba2fb5beb7fbe5d45a7de4e795d0e09d785e8b52cd4775a06b7f91effb7f",
+      "fingerprint": "36636120fa795c87ec485a3e835306e4c0742e0b70e43f0bb3f331b535459f04",
       "lastmod": "2026-12-11",
       "title": "I.A.N. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "I.A.N.",
       "eventPaths": []
     },
     "/artists/idego/": {
-      "fingerprint": "9606737a0f1f6d04115f79d6aa671b12eca4aa74801574324b8e0488b91962aa",
+      "fingerprint": "e56cee007ede347f2a511ad9aba5f361fb78acf7b120988dcd1320c5dacbee58",
       "lastmod": "2026-12-11",
       "title": "IDEGO Concerts & Tour Dates | Kingdom Circuit",
       "heading": "IDEGO",
       "eventPaths": []
     },
     "/artists/ifeargod/": {
-      "fingerprint": "de9bf4f983574b055de94cefb57564498892e17fb1c66991611c4096cef48567",
+      "fingerprint": "9931a6495f529a3054d9a2511461214c8bcf20934d0bcf67a20bb38eb996cccf",
       "lastmod": "2026-12-11",
       "title": "IFearGod Concerts & Tour Dates | Kingdom Circuit",
       "heading": "IFearGod",
@@ -26281,7 +26233,7 @@
       ]
     },
     "/artists/isaiah-robin/": {
-      "fingerprint": "013133b8e422417f7d03aba2be52b285c4cb4e52f7647865c625d81e66eeb85e",
+      "fingerprint": "5f9069ede1666c13720572c79c89ec1f4dfbae23ca48cc52606c50c76ad062c7",
       "lastmod": "2026-12-11",
       "title": "Isaiah Robin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Isaiah Robin",
@@ -26315,14 +26267,14 @@
       ]
     },
     "/artists/j-j-l/": {
-      "fingerprint": "d71973ef1a9a642e12ec0a6bcef38c71830bfd3db99cc8a6bceb82f81379c539",
+      "fingerprint": "41134869f953d8cdc874e53529d8d2a795d4bcdf079fc75cb694c89ac841bbf9",
       "lastmod": "2026-12-11",
       "title": "J J L Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J J L",
       "eventPaths": []
     },
     "/artists/j-list/": {
-      "fingerprint": "68149e911923cd66198ed326680e69bef4cfd5eea518713d9f78eff259d59446",
+      "fingerprint": "fe02b18204d4a7c48272aabccf1a80246ebcbb8914d0cdfeab88e2181ece5c8a",
       "lastmod": "2026-12-11",
       "title": "J.List Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J.List",
@@ -26340,7 +26292,7 @@
       ]
     },
     "/artists/j-lubamba/": {
-      "fingerprint": "dc736cdeb0d53370a58aa6c3bf0e854d34191dea6e38f21b68b003d515fabc2b",
+      "fingerprint": "c93843e0dd157551519f4fa2d68a6da1c2d50570c7299d721c5445ce87596ebf",
       "lastmod": "2026-12-11",
       "title": "J Lubamba Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J Lubamba",
@@ -26357,14 +26309,14 @@
       ]
     },
     "/artists/j-phish/": {
-      "fingerprint": "511c86ab632233ce93963e41c6f00a152d102b81a38b5366c3d6c32d9defab92",
+      "fingerprint": "dd9e72f3d369c3fd7fc8e892f30696534dfe5efce2c853e93875a0e938680756",
       "lastmod": "2026-12-11",
       "title": "J-Phish Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J-Phish",
       "eventPaths": []
     },
     "/artists/j-reborn/": {
-      "fingerprint": "c7f5edd84f98cad102ffb8b1e6118671993cf0eee20af82ed3ce0a59339c07ad",
+      "fingerprint": "be55eabdda520f52574b8d4223ba991a9300755619f46b9eec5a7d428ccad96a",
       "lastmod": "2026-12-11",
       "title": "J Reborn Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J Reborn",
@@ -26373,14 +26325,14 @@
       ]
     },
     "/artists/j-solo/": {
-      "fingerprint": "75b57f8c1804562e35bc5ae563d49171a5e94f5c3a7f904e137763e93f3e2173",
+      "fingerprint": "0e5fb2e95f577ed083eeedb062292ac2a48f3e96c209fed970f49baa697d31e9",
       "lastmod": "2026-12-11",
       "title": "J.Solo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J.Solo",
       "eventPaths": []
     },
     "/artists/jabari-heavens/": {
-      "fingerprint": "aa0a927ffbc86b9594a5b07e43501b040a9e51bbc5a7af878b326ad7e01762af",
+      "fingerprint": "9c663d1b9ba7f247687b26d2c1983726b213ef8cccc2ded94695bdaf04842708",
       "lastmod": "2026-12-11",
       "title": "Jabari Heavens Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jabari Heavens",
@@ -26411,7 +26363,7 @@
       ]
     },
     "/artists/jamil/": {
-      "fingerprint": "904e8e7a94840a60826aad4e43f5750fd141518ae6adc52eff315da2dbeb28ed",
+      "fingerprint": "e52f6561a80d10487e4f8a176b83d1c89a43990f29b24a9c7c687217b3bbd2f3",
       "lastmod": "2026-12-11",
       "title": "Jamil Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jamil",
@@ -26421,7 +26373,7 @@
       ]
     },
     "/artists/jay-way/": {
-      "fingerprint": "89567a0be485cc70c84e45882187ff463d69ed8020232cd8ae75591953e32590",
+      "fingerprint": "79a44d5c66439fb551723bc22af77be78ce2b197e37122dd03ee2f2022331401",
       "lastmod": "2026-12-11",
       "title": "Jay-Way Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jay-Way",
@@ -26430,7 +26382,7 @@
       ]
     },
     "/artists/jaylxn/": {
-      "fingerprint": "be8346c128b0fac893bbcce7a5d58953ff99d26ec2914b2490a8a177b7da56e9",
+      "fingerprint": "14886636a7d9066cabe68aeacde013d29dbaa2dcf75e6e56b6f76db49aee56ae",
       "lastmod": "2026-12-11",
       "title": "JAYLXN Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JAYLXN",
@@ -26439,14 +26391,14 @@
       ]
     },
     "/artists/jayy-brown/": {
-      "fingerprint": "72383b93419fec526da9cca1de8fb5830c594c62c87e2e1311ce94c0f9d77482",
+      "fingerprint": "83d3a5e06625e2e7a9556ea6401e65dc97e6716d023f72a71a285dd60d8c5409",
       "lastmod": "2026-12-11",
       "title": "Jayy Brown Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jayy Brown",
       "eventPaths": []
     },
     "/artists/jbthapreacher/": {
-      "fingerprint": "7c32cfd0b96ec1457120b1930085672c39c2ae6c471d4558629f81563ccc9f1a",
+      "fingerprint": "b2d8137db01bf28195900c892788d1e0aa14dea9744498f62898282e77f647ce",
       "lastmod": "2026-12-11",
       "title": "JBthaPreacher Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JBthaPreacher",
@@ -26467,14 +26419,14 @@
       ]
     },
     "/artists/jered-sanders/": {
-      "fingerprint": "8de972c451ed6b97f45a23c8f67eba810b3d8e2c309d89ea72f8575b6e3ab18e",
+      "fingerprint": "d31e8eb0a016403864928200e75d178f8e233149b74bd06063ba5951feb9b94f",
       "lastmod": "2026-12-11",
       "title": "Jered Sanders Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jered Sanders",
       "eventPaths": []
     },
     "/artists/jekasole/": {
-      "fingerprint": "670c92fefde043c8822d1a9226c9a829a9ce111282d758c00ea87c6520df5ca8",
+      "fingerprint": "b7427a49a8fde6558b2ab4d9a27a4457e4e545df569a7fa1ff4448952cc8f76c",
       "lastmod": "2026-12-11",
       "title": "Jekasole Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jekasole",
@@ -26525,7 +26477,7 @@
       ]
     },
     "/artists/jj-chosen/": {
-      "fingerprint": "f349241410ff70d105e1dd57ef2f74e4dbff172129c8b1952fed9e13eb3e2d3d",
+      "fingerprint": "be0fbfbe00ceb6aa10261de909b6875b38a9a64fad859e61b6f2577a7f29f78c",
       "lastmod": "2026-12-11",
       "title": "JJ Chosen Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JJ Chosen",
@@ -26567,7 +26519,7 @@
       ]
     },
     "/artists/jon-corbin/": {
-      "fingerprint": "3da0ab85df62e27c6c7e28eda05092d52401b59671d102ea26c0af5e7d2de2fe",
+      "fingerprint": "96872edce2188a786792b425f5da1ba5bf97dd76c54ffa28f75fc25a7f364784",
       "lastmod": "2026-12-11",
       "title": "Jon Corbin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jon Corbin",
@@ -26597,7 +26549,7 @@
       ]
     },
     "/artists/jonah-daniel/": {
-      "fingerprint": "02bef90ff1196809cc83a8070fa3f09cf8670c66addbbd62f14da3057485117c",
+      "fingerprint": "aea7949c9f815c42aef5d6a2d5c6dc54467772d934c2dee76bdc4fa96422b5f6",
       "lastmod": "2026-12-11",
       "title": "Jonah Daniel Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jonah Daniel",
@@ -26613,14 +26565,14 @@
       ]
     },
     "/artists/joshua-1-9/": {
-      "fingerprint": "b95ec59cea1e127d13643e75f766303846c2a88293688b195ae0f349b3355c64",
+      "fingerprint": "2d98deac3176a45cd113679ac6335559db62f8851e4b22ae07b8de50e557ddd5",
       "lastmod": "2026-12-11",
       "title": "joshua 1.9 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "joshua 1.9",
       "eventPaths": []
     },
     "/artists/joshua-penn/": {
-      "fingerprint": "c25514c31666d5d80c4056caf076c30db080970bdffb23417a6c5a05ecb35f53",
+      "fingerprint": "4e653ce4dd122cd9c915fb2f88ad57d10659a069c4c5ece149ec87d7103b4ab8",
       "lastmod": "2026-12-11",
       "title": "Joshua Penn Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Joshua Penn",
@@ -26630,7 +26582,7 @@
       ]
     },
     "/artists/joz/": {
-      "fingerprint": "a6ac43ac55da8cc35af186b701afbc989c89c192d780a332b7bbab7ecf283950",
+      "fingerprint": "cdab683bce4590c224fad63d011769288523d09a8bb71b8e62c9a4330a1675b8",
       "lastmod": "2026-12-11",
       "title": "Joz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Joz",
@@ -26650,14 +26602,14 @@
       ]
     },
     "/artists/json/": {
-      "fingerprint": "ef7498f75fd22dc92b72b456ab98df83dabb45a1da863ed7937b007cf1d513c2",
+      "fingerprint": "0d31a6c3c5355325d907f3e24138772f2599b67903ab2b1b9296cc7b57c601e4",
       "lastmod": "2026-12-11",
       "title": "Json Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Json",
       "eventPaths": []
     },
     "/artists/justchris/": {
-      "fingerprint": "e1f6a0d43aae06a7b945947388474eb41de398c0b2abc79cf291624c94c1f3b8",
+      "fingerprint": "e91c00c9e68821e444ee082cfa781fc2a9437f03c20faeba2c65d27a820d67dd",
       "lastmod": "2026-12-11",
       "title": "JustChris Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JustChris",
@@ -26704,7 +26656,7 @@
       ]
     },
     "/artists/jwoodz/": {
-      "fingerprint": "6047add4622c39f3855f82aa0faecfec645a37ede9a7633a647701857a9a9520",
+      "fingerprint": "d35accf419bd0f4623bac1640f72cf1841f5c1f091bd5bf82ccd3109b9f564e6",
       "lastmod": "2026-12-11",
       "title": "JWoodz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JWoodz",
@@ -26736,7 +26688,7 @@
       ]
     },
     "/artists/jxdy/": {
-      "fingerprint": "e94adc879df06884752f5436bc60078732a26e90e4522f163350d7fe4e96307d",
+      "fingerprint": "ea7aea051b10a9b3ddc1a098e640090f7c7c456c94f0b386efbcca93d1a4745b",
       "lastmod": "2026-12-11",
       "title": "Jxdy Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jxdy",
@@ -26790,7 +26742,7 @@
       ]
     },
     "/artists/k-see/": {
-      "fingerprint": "22baac3427fb6ed541a65e61f115404c5a285674b2a889590f0e5fb406b069c9",
+      "fingerprint": "455308f21fbb0dc9279615443d3b9d7b738e341d2f5aece3b69befd1d2ea080f",
       "lastmod": "2026-12-11",
       "title": "K-SEE Concerts & Tour Dates | Kingdom Circuit",
       "heading": "K-SEE",
@@ -26817,8 +26769,8 @@
       ]
     },
     "/artists/kaden-jordan/": {
-      "fingerprint": "8e9976bcd5965cda181904657c4fe47b03ea9f37ffcfc40fba9f5b09efd231b2",
-      "lastmod": "2026-11-16",
+      "fingerprint": "bdb9f3a29d68e08c005865ee4dad19939009a93a65b6b6daaf4926d541fa5a04",
+      "lastmod": "2026-12-11",
       "title": "Kaden Jordan Concerts & Tour Dates 2026 | Kingdom Circuit",
       "heading": "Kaden Jordan",
       "eventPaths": [
@@ -26839,8 +26791,8 @@
       ]
     },
     "/artists/kaden-jordan/florida/": {
-      "fingerprint": "ff33e9e25352633707d62b11a4fd8e3a12de9652e7f4a76c9b5146f0a427ae4d",
-      "lastmod": "2026-11-16",
+      "fingerprint": "0ef81634961e009cffca536804010a6c93fe6b40fdf1c908b0806ccbbef4443f",
+      "lastmod": "2026-12-11",
       "title": "Kaden Jordan Concerts in Florida | Upcoming Shows",
       "heading": "Kaden Jordan Concerts in Florida",
       "eventPaths": [
@@ -26852,14 +26804,14 @@
       ]
     },
     "/artists/kaden-michael/": {
-      "fingerprint": "2b9adc77db33a8f10c49a481bbade256411d6f6819574e608df639d24274420a",
+      "fingerprint": "d94925ae5d2cefe75e5810ff55d12880f901046f834f57d93190da91cc9e6d60",
       "lastmod": "2026-12-11",
       "title": "Kaden Michael Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kaden Michael",
       "eventPaths": []
     },
     "/artists/kai-uriah/": {
-      "fingerprint": "75817654bcaa46673fa2b39caa4ef6273116a76f9509bcda8ab74158fcf54612",
+      "fingerprint": "ed21d218c6323cf01dea8f3d527fe419c51f1d4e7ed2e9222e6160cfb5f52729",
       "lastmod": "2026-12-11",
       "title": "Kai Uriah Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kai Uriah",
@@ -26877,7 +26829,7 @@
       ]
     },
     "/artists/kashh-kade/": {
-      "fingerprint": "d81fedfb4dc144bdb342979abc109c2366ee7d12eec158aeb2c7724727875fb9",
+      "fingerprint": "ecef1f603dc2bb4cb7797c64dad025c6d41e9f8c2df2e43a500cfcba1aebec23",
       "lastmod": "2026-12-11",
       "title": "Kashh Kade Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kashh Kade",
@@ -26913,7 +26865,7 @@
       ]
     },
     "/artists/kdfromthepack/": {
-      "fingerprint": "55cd54715431d17423faac876b79c60b34607e3bf936bb86699ba488977669c5",
+      "fingerprint": "ae9a61bc567f5df5284320b4e080e85699b5d0b7b81aea627ee802255942b4bb",
       "lastmod": "2026-12-11",
       "title": "KDfromthepack Concerts & Tour Dates | Kingdom Circuit",
       "heading": "KDfromthepack",
@@ -26929,7 +26881,7 @@
       ]
     },
     "/artists/keiana/": {
-      "fingerprint": "03e487ff768f8e5dfc9d4f52a8ada6b0b6584e4004773a06cab4bd54e1379b0b",
+      "fingerprint": "00a1070ac6c375907f9643c60814b42fd42f4d9ff1f23d63982b4000eab04304",
       "lastmod": "2026-12-11",
       "title": "Keiana Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Keiana",
@@ -26955,7 +26907,7 @@
       ]
     },
     "/artists/kemara-lynn/": {
-      "fingerprint": "d300158282e91cf63e6ce33945f39232c341dcc641ead3e7afde9232e2783be3",
+      "fingerprint": "da921572dab49c95e17cd56dd5855a328d2ad83c31cbf145dfd66424bcd11dd1",
       "lastmod": "2026-12-11",
       "title": "Kemara Lynn Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kemara Lynn",
@@ -26973,7 +26925,7 @@
       ]
     },
     "/artists/kenny-jenkins/": {
-      "fingerprint": "50440b60f09094ee9763bf0c2e706c11ba37d6932be967631c116fff08b02b92",
+      "fingerprint": "ff3adf09ee7e5a8a31ac5944b2931c490df1a618a0ebdc89a4da74fe14a66202",
       "lastmod": "2026-12-11",
       "title": "Kenny Jenkins Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kenny Jenkins",
@@ -26983,7 +26935,7 @@
       ]
     },
     "/artists/kevi-morse/": {
-      "fingerprint": "771c0c7f23ce2e2ab571ca41620ad6b6063a3fe4c380d5db5b6472383e0a7f18",
+      "fingerprint": "a7a0e6ecb25df1e73931e7f76ac5b2ef4575cbb860743327e1b11681506ea16f",
       "lastmod": "2026-12-11",
       "title": "Kevi Morse Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kevi Morse",
@@ -27001,7 +26953,7 @@
       ]
     },
     "/artists/kevin-kc-campbell/": {
-      "fingerprint": "88216882b1a8fc3b36b153c9f5b81b88a30e1237e8d460e970eb65dd60ee43c7",
+      "fingerprint": "ec945faddc8a1df9c28c6b5dc6551bb20fdee99a8672834dd6047e441779c78a",
       "lastmod": "2026-12-11",
       "title": "Kevin \"KC\" Campbell Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kevin \"KC\" Campbell",
@@ -27010,7 +26962,7 @@
       ]
     },
     "/artists/key-ijah/": {
-      "fingerprint": "a79a37cdabdbe6e939dfb862a89c3961884de3542831f24e4757802b6a0d5d5d",
+      "fingerprint": "47b80a1efdeaffa86bfcdc164b836c130f5d25912b25b501eb30b92b3ddc9d0f",
       "lastmod": "2026-12-11",
       "title": "Key'ijah Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Key'ijah",
@@ -27030,7 +26982,7 @@
       ]
     },
     "/artists/kg-santiago/": {
-      "fingerprint": "45f460b53cb449c4fb38668a24efdd1415eb5978688a8626563d5137d643059c",
+      "fingerprint": "8d07e7255ecc3acbd376b3d3ffa77f22615803e7d858e5a6a645c1d823884bb6",
       "lastmod": "2026-12-11",
       "title": "KG Santiago Concerts & Tour Dates | Kingdom Circuit",
       "heading": "KG Santiago",
@@ -27041,7 +26993,7 @@
       ]
     },
     "/artists/kham/": {
-      "fingerprint": "4a26d60fe4ec158856480f096c4607fed79652686c3c09ce884be056e689686f",
+      "fingerprint": "097c94b7e4a0cb88c6626a8343118e74437506be5caa0a3d51952f8f1b853500",
       "lastmod": "2026-12-11",
       "title": "Kham Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kham",
@@ -27094,21 +27046,21 @@
       ]
     },
     "/artists/kieran-the-light/": {
-      "fingerprint": "400733c3cf49a9e9035d46c3ecedbfe49476205904808ebebc30c1a926c14449",
+      "fingerprint": "aeb5bd9b92774ddb791cf85163018a50583db37e29dd5374964a5d9bdd0015dc",
       "lastmod": "2026-12-11",
       "title": "Kieran the Light Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kieran the Light",
       "eventPaths": []
     },
     "/artists/kojo-dave/": {
-      "fingerprint": "b3c216d076f5090f00a78550d3664664e34432e63b32f6329c37adc0377b4041",
+      "fingerprint": "8ec71c18e914f261343835a9aaaee5654cccc06043273326690ea6dfefea6e91",
       "lastmod": "2026-12-11",
       "title": "Kojo Dave Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kojo Dave",
       "eventPaths": []
     },
     "/artists/kj-52/": {
-      "fingerprint": "7279d8db325fc46dd1e441548bbe911c522de87251b5394f64bd97db2a5bb84e",
+      "fingerprint": "524e39ae414dc997be3c6623af91d16d8699904be2e39cb4016fef67ce7ad572",
       "lastmod": "2026-12-11",
       "title": "KJ-52 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "KJ-52",
@@ -27128,7 +27080,7 @@
       ]
     },
     "/artists/ktmoney/": {
-      "fingerprint": "8583644060b7ab1ecc250bcddd29ac9ad3db55d8cdcff8f96d75be8d7eee90ba",
+      "fingerprint": "f7ee2eec08e47a6fedd8164ec78ede66719434564799778dfe1acbb8eda90172",
       "lastmod": "2026-12-11",
       "title": "KTMoney Concerts & Tour Dates | Kingdom Circuit",
       "heading": "KTMoney",
@@ -27169,7 +27121,7 @@
       ]
     },
     "/artists/l-o-g/": {
-      "fingerprint": "0e4b73fa2256c99221fefe601d0b3de2c5fbe3234a5e454df373796e0561fb70",
+      "fingerprint": "3b63416ffee6cee8a6a17d9936092b528b8c4bd6831d18b253926469d983cffe",
       "lastmod": "2026-12-11",
       "title": "L.O.G. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "L.O.G.",
@@ -27178,7 +27130,7 @@
       ]
     },
     "/artists/kyaliyah/": {
-      "fingerprint": "bdee06bd26e254efc612bc72e9c514c75ce9344347659fe3cfbd69107eafb9bc",
+      "fingerprint": "24175f1e9cfd6a77dac063da2bd5b730fdd0b5ba725aa4da119924f527ce53df",
       "lastmod": "2026-12-11",
       "title": "Kyaliyah Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kyaliyah",
@@ -27201,7 +27153,7 @@
       ]
     },
     "/artists/lanell-grant/": {
-      "fingerprint": "b8eaf13edbf01c31cf83c55b942fe5705629beff2fdac428982d375d24fc9b6f",
+      "fingerprint": "389950048ab4e396bce3059981e2f1796f7a326adab5151cee54707ac77c7042",
       "lastmod": "2026-12-11",
       "title": "LaNell Grant Concerts & Tour Dates | Kingdom Circuit",
       "heading": "LaNell Grant",
@@ -27243,7 +27195,7 @@
       ]
     },
     "/artists/lil-ziggy/": {
-      "fingerprint": "2ac8283b81f512f30c3456cec7db9fa321450b904e060d439f569e68d66e81e1",
+      "fingerprint": "61b4e1025babe67aadc3c5b2ddaa4a9eabbccf0e04bcbc45f430889ac97e51c5",
       "lastmod": "2026-12-11",
       "title": "Lil Ziggy Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lil Ziggy",
@@ -27252,21 +27204,21 @@
       ]
     },
     "/artists/licy-be/": {
-      "fingerprint": "9f969fef25ce42dd7e1f3ec351ec176f7db06a8725a844570d854e464addd1ac",
+      "fingerprint": "814c9158e8c39a7f66e487776982fb0078d32d6cff977566fae21616b10dbda9",
       "lastmod": "2026-12-11",
       "title": "Licy Be Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Licy Be",
       "eventPaths": []
     },
     "/artists/limoblaze/": {
-      "fingerprint": "20ce72b0b8b7dea0f4a5857b43e67ccfbdbc8910718b286e67299ee16c7f31d6",
+      "fingerprint": "ef0d02293a1d644846b7eeb5fb034fb7b9f2b994e900cb00bd8be82febfd8eb1",
       "lastmod": "2026-12-11",
       "title": "Limoblaze Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Limoblaze",
       "eventPaths": []
     },
     "/artists/linga-theboss/": {
-      "fingerprint": "b95b86aa3420c3e637d73b2ac8a6d56bfe79a9efa76f46c111b449d9162783eb",
+      "fingerprint": "cb33fae9ce12603d2d20e73eecc404c70381363db4211bb92ce7552d538cfb31",
       "lastmod": "2026-12-11",
       "title": "Linga TheBoss Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Linga TheBoss",
@@ -27294,7 +27246,7 @@
       ]
     },
     "/artists/loupin/": {
-      "fingerprint": "811895a1478963598e1bdf081ce71acbbd5477cf8483bfcd439845324084dd83",
+      "fingerprint": "9de6372f7c968fe15362b99c0783161049c18203769d3cb9dc4bb6ab719430d9",
       "lastmod": "2026-12-11",
       "title": "Loupin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Loupin",
@@ -27312,7 +27264,7 @@
       ]
     },
     "/artists/lyric-the-geenyus/": {
-      "fingerprint": "b3c28286a0e3a429f28977f404d93b3fa52b037ce1d4128fb37eb72d0c3d1620",
+      "fingerprint": "e40c244de942646dafedeaa5fa68133449bacf5403fe3bbb756035570084564d",
       "lastmod": "2026-12-11",
       "title": "Lyric The Geenyus Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lyric The Geenyus",
@@ -27343,21 +27295,21 @@
       ]
     },
     "/artists/lyrical-disciple/": {
-      "fingerprint": "85cb8c8b69310551e78cbbf743c957f02a54e97b6d3a0c817785af159c373ac9",
+      "fingerprint": "c2b346a8589a768ab1f55923fe3dec99a1477ee7c53d9fe8c4eaac90b040e5ec",
       "lastmod": "2026-12-11",
       "title": "Lyrical Disciple Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lyrical Disciple",
       "eventPaths": []
     },
     "/artists/mahogany-jones/": {
-      "fingerprint": "d6ae5c602e487ab4b7c5cfcd52e90d878dadbb6085b4054fcf3aa7147d817b2b",
+      "fingerprint": "819361764a58423552656af94949d1bd71e292e7e4170de408957d96cf785048",
       "lastmod": "2026-12-11",
       "title": "Mahogany Jones Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mahogany Jones",
       "eventPaths": []
     },
     "/artists/man-of-faith/": {
-      "fingerprint": "c0278403fd3ba77a582e33d88b1fcc09cf91031e42586921a8217c575c1e9dc4",
+      "fingerprint": "228e36b05770fec561c2ea61feaf2c8796a4106804d14ff5de2e4ec064c61ad1",
       "lastmod": "2026-12-11",
       "title": "Man Of FAITH Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Man Of FAITH",
@@ -27367,14 +27319,14 @@
       ]
     },
     "/artists/manny-montes/": {
-      "fingerprint": "2a8c56e16e9dd782f49a2026e8027ba6a58cfa6d98b16e2f797f2ac3e4c71f4f",
+      "fingerprint": "02ddb6127f1cda1ede5e3e919984a8bc672747a754582ede236f6d02ebd260e7",
       "lastmod": "2026-12-11",
       "title": "Manny Montes Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Manny Montes",
       "eventPaths": []
     },
     "/artists/manafest/": {
-      "fingerprint": "c859bba55251aa375da9e8ccf4817071c92067b7927d75d60d3ab738cdee4a44",
+      "fingerprint": "dd548a1ee6d9d52e5869e32aca964efbef17821ca0586f658324aceb7e10be88",
       "lastmod": "2026-12-11",
       "title": "Manafest Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Manafest",
@@ -27409,7 +27361,7 @@
       ]
     },
     "/artists/marv/": {
-      "fingerprint": "8ae0cff4b416311d71e2f328d9ba397f51d965af5fb5daa3b53858e21d22827a",
+      "fingerprint": "fb8d583fd7d96f5c3ac7492545275356d12aa470cc337e83205caaa9f5b4068d",
       "lastmod": "2026-12-11",
       "title": "MARV Concerts & Tour Dates | Kingdom Circuit",
       "heading": "MARV",
@@ -27418,7 +27370,7 @@
       ]
     },
     "/artists/matthew-plante/": {
-      "fingerprint": "ba38b47fdc80f80289041f4b08d7c3b3c57e1cb75de295d430edd2e2f65408a2",
+      "fingerprint": "d27f61d14d2a893d5ac8e600a2c575fff8f59860bc99577f52666a53da39bea3",
       "lastmod": "2026-12-11",
       "title": "Matthew Plante Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Matthew Plante",
@@ -27511,7 +27463,7 @@
       ]
     },
     "/artists/mica/": {
-      "fingerprint": "2ed4a012def7f68324dcfd9829d2eb43f402c039846f89bd236ac70a3d4552cb",
+      "fingerprint": "44a139e55c833e004f8e5e40583c86452a90481701a0de1b98aa45b49b189569",
       "lastmod": "2026-12-11",
       "title": "mica Concerts & Tour Dates | Kingdom Circuit",
       "heading": "mica",
@@ -27562,7 +27514,7 @@
       ]
     },
     "/artists/mike-servin/": {
-      "fingerprint": "2ad9f41e7b7e904c3604d3a5357c55a29c9823e8580818782ee55f9d388dc730",
+      "fingerprint": "527ef916278993c13d2c955f89c576e136ca8caa140d1a21250cc956ac751db1",
       "lastmod": "2026-12-11",
       "title": "Mike Servin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mike Servin",
@@ -27572,7 +27524,7 @@
       ]
     },
     "/artists/mike-real/": {
-      "fingerprint": "26edd1757e47ffebf116392a45f2621c93df7bcb2e024e181a4de033e1b872a9",
+      "fingerprint": "9492e4141eccbe72aada12258468cfe33076312019faac3d09a7e46765e8d3a1",
       "lastmod": "2026-12-11",
       "title": "Mike REAL Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mike REAL",
@@ -27706,7 +27658,7 @@
       ]
     },
     "/artists/mission/": {
-      "fingerprint": "10c8c36c3efbda95b000fc3b088c3923de7cde70b2a3af1daeece93f57cdfe90",
+      "fingerprint": "a8419bc9ef4e857e2d1ce5fd1b0bd1a668036b305ab86c04426f36f390ee9558",
       "lastmod": "2026-12-11",
       "title": "Mission Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mission",
@@ -27716,21 +27668,21 @@
       ]
     },
     "/artists/mntis/": {
-      "fingerprint": "c8db68d18cb5086a7c674ce3cfd336a5fb81d98c3bd440c2858523597edbee79",
+      "fingerprint": "76d342fbfb62efe1cd4cc2c665c41f5777ae470a1cbdee91fefba942a26e44f9",
       "lastmod": "2026-12-11",
       "title": "MNTIS Concerts & Tour Dates | Kingdom Circuit",
       "heading": "MNTIS",
       "eventPaths": []
     },
     "/artists/milla/": {
-      "fingerprint": "b68df69abff55e52da1c3a78d188636c0de8868cb5e8b539721c1bcab767b88d",
+      "fingerprint": "91802a99f660a75cd153dab468fc23e78b672f42656572d6728621a5c38f1fed",
       "lastmod": "2026-12-11",
       "title": "Milla Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Milla",
       "eventPaths": []
     },
     "/artists/mogli-the-iceburg/": {
-      "fingerprint": "b39e07c60920d83f104c48f70c96f5e270b5e7a70e92de8a8433840fede52f44",
+      "fingerprint": "b2410e4460677477829db6c75e70701bb92a7546a59d3c2110201a093c8db538",
       "lastmod": "2026-12-11",
       "title": "Mogli the Iceburg Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mogli the Iceburg",
@@ -27739,7 +27691,7 @@
       ]
     },
     "/artists/monster-tarver/": {
-      "fingerprint": "2ed45c29524d975d1d30979780fc7ee7d1fa960ced9e8ffb5783a6db00596e9c",
+      "fingerprint": "f13d56590d9930c7d69f49ac265b95dfcb8fadef9d5c3f3cfb4aec14bdd7e9b4",
       "lastmod": "2026-12-11",
       "title": "Monster Tarver Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Monster Tarver",
@@ -27757,7 +27709,7 @@
       ]
     },
     "/artists/mouthpi3ce/": {
-      "fingerprint": "707dd9495ed312ef06fa3707a9fb39f56f86827e77b197a27fe527f5050fe2e9",
+      "fingerprint": "cac4859943d3d13cb79d9441f372bc26e6d3d256313891adb868f357575107f4",
       "lastmod": "2026-12-11",
       "title": "Mouthpi3ce Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mouthpi3ce",
@@ -27774,7 +27726,7 @@
       ]
     },
     "/artists/n-x/": {
-      "fingerprint": "a061577a3e7c3bf72b59249d8fd1ecdfdd086ac8b6635978b624b6f58dc96ee2",
+      "fingerprint": "e7c9dd85bfdfd484882da15822f893540c70c1e33c8aa8302442702bf2b55a17",
       "lastmod": "2026-12-11",
       "title": "N!X Concerts & Tour Dates | Kingdom Circuit",
       "heading": "N!X",
@@ -27792,14 +27744,14 @@
       ]
     },
     "/artists/nat-lauren/": {
-      "fingerprint": "eb30da9fc8463b4afc86a1aa3e639dab9b9afbc565e39d72ec1a7bd2d1a577e5",
+      "fingerprint": "f76becb65f6f51be8608204174937e94d798c0cdbd532d7705fdeacb9a3c694b",
       "lastmod": "2026-12-11",
       "title": "Nat Lauren Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nat Lauren",
       "eventPaths": []
     },
     "/artists/nate-period/": {
-      "fingerprint": "cfed0da55bd29e28b0168f662c516d614041e5d51c1eecdf4973e7acf960ce93",
+      "fingerprint": "72ac4c65f4b4d808b6fb44b5dbc1b0c509c769e23a7c7fd9074d6fe725fc9b2a",
       "lastmod": "2026-12-11",
       "title": "Nate Period Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nate Period",
@@ -27808,7 +27760,7 @@
       ]
     },
     "/artists/nathan-davis-jr/": {
-      "fingerprint": "553c646d077732200a616b614e28599c2a920e16c6f586f180b56673b6790ccf",
+      "fingerprint": "a582ceb7f51bcae640924597f52879bfec0fbb782f5c76183043d2add7e1de6e",
       "lastmod": "2026-12-11",
       "title": "Nathan Davis Jr. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nathan Davis Jr.",
@@ -27817,7 +27769,7 @@
       ]
     },
     "/artists/neisha-glow/": {
-      "fingerprint": "d73db7dd4b68150d61061d059586ca172fbfda3789cdf32c60d05a8bd78e5fba",
+      "fingerprint": "f219ec8e92de225cf72acda82ca76af63908c726c4671c54296b077c529923ca",
       "lastmod": "2026-12-11",
       "title": "Neisha Glow Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Neisha Glow",
@@ -27836,35 +27788,35 @@
       ]
     },
     "/artists/nesk-only/": {
-      "fingerprint": "4527ea86d42e5ba2558a8ecb6d6d895be7100e80bfa93be8e0feaeffed8f284c",
+      "fingerprint": "9300bab491eb4dbdbfed0b47984abfd2f362ca7986ab7cbd72f5cc4b64db21e7",
       "lastmod": "2026-12-11",
       "title": "Nesk Only Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nesk Only",
       "eventPaths": []
     },
     "/artists/nf/": {
-      "fingerprint": "e5a8d8ff56f6ea331d0ad4361103702116ccf6490af68937b9ab181217ca445b",
+      "fingerprint": "a27a48f101decc963c2c43f4c634f1328633a877d836ae2d83fd403f2ff9783e",
       "lastmod": "2026-12-11",
       "title": "NF Concerts & Tour Dates | Kingdom Circuit",
       "heading": "NF",
       "eventPaths": []
     },
     "/artists/nic-d/": {
-      "fingerprint": "6349c1d54fb54b0df2c79c8169d2db0267b10b6708273e2167366ae8e2cb3433",
+      "fingerprint": "97dfc54a14b9e331ae19ed3c72da321416057b61a75e06326846ba289024233c",
       "lastmod": "2026-12-11",
       "title": "Nic D Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nic D",
       "eventPaths": []
     },
     "/artists/nick-betzing/": {
-      "fingerprint": "5e96bfd577b0f20bdad48ea57fece0eb11b12c8cfd10c813ba4f94d65e0007de",
+      "fingerprint": "8ff66cbe3bb807ae02e830f3a888453b50f95a479417e06d2003d7bd15d639b4",
       "lastmod": "2026-12-11",
       "title": "Nick Betzing Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nick Betzing",
       "eventPaths": []
     },
     "/artists/nigil-lee/": {
-      "fingerprint": "57d46adad4b284b06a86b3e1fb98cfb9c99288319f67cc492c4942b7d6310341",
+      "fingerprint": "424cf601268d0caa581ed176b38d49ad8a407ecc99b738961b094afd61fe6fbb",
       "lastmod": "2026-12-11",
       "title": "Nigil Lee Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nigil Lee",
@@ -27873,7 +27825,7 @@
       ]
     },
     "/artists/nicky-gracious/": {
-      "fingerprint": "f54b53cce2e5013a9ae03f353270c1c3493fb6ea8dfd59ecd38a6cff7b37c682",
+      "fingerprint": "321a1f772343338c99e70245d420811bb40b9ef16deaefbcdbdf0d31e3395027",
       "lastmod": "2026-12-11",
       "title": "Nicky Gracious Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nicky Gracious",
@@ -27893,7 +27845,7 @@
       ]
     },
     "/artists/nissi-shalom/": {
-      "fingerprint": "0d5410f13daabb1988cea70287e718a39e060dc486f9b2f5bf071a0168e39bc2",
+      "fingerprint": "a3a972a82c332c02056ef2833e4b65b9da58c4910eb1ba53d0d2eaf85043717f",
       "lastmod": "2026-12-11",
       "title": "NISSI SHALOM Concerts & Tour Dates | Kingdom Circuit",
       "heading": "NISSI SHALOM",
@@ -27923,14 +27875,14 @@
       ]
     },
     "/artists/not-klyde/": {
-      "fingerprint": "f4f80e419c281893b4e5fb8c3ae788608ce7ea956be2b5cdd12118e3c2988622",
+      "fingerprint": "fe43e4bce32da991e0aa2d54af3f2a008a4d9159b98d43b2c22f269057fe7a46",
       "lastmod": "2026-12-11",
       "title": "Not Klyde Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Not Klyde",
       "eventPaths": []
     },
     "/artists/nu-tone/": {
-      "fingerprint": "f3eca26a7a3b8de960ab6e7718a123ef382d4b52c419e9ad14d9472653578bbf",
+      "fingerprint": "def4e15caea8a09aa241de001098868ef41f3dd9f743b321a95d81c9ecc1fd69",
       "lastmod": "2026-12-11",
       "title": "Nu Tone Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Nu Tone",
@@ -27948,7 +27900,7 @@
       ]
     },
     "/artists/nxtmike/": {
-      "fingerprint": "b6ef704e8db9caf854583012d10c562e07fb711af45b3d44e522541fe24c9b72",
+      "fingerprint": "c2abe3dac11ed4655a35f6441aa8e695c0efab3721b28884c136244f6962d485",
       "lastmod": "2026-12-11",
       "title": "NXTMIKE Concerts & Tour Dates | Kingdom Circuit",
       "heading": "NXTMIKE",
@@ -27957,7 +27909,7 @@
       ]
     },
     "/artists/one8tea/": {
-      "fingerprint": "25f4fdf65857ac3bdcc7f27fd1763d9c97b5cd7da76bac8dd1fe13e712cc1f18",
+      "fingerprint": "b5e6a4f460157426279b9fb7819f553058276d16a04d532bf21a22a0e094edfd",
       "lastmod": "2026-12-11",
       "title": "One8tea Concerts & Tour Dates | Kingdom Circuit",
       "heading": "One8tea",
@@ -27975,14 +27927,14 @@
       ]
     },
     "/artists/outr-cty/": {
-      "fingerprint": "68c8c58c2beeb889f25bcda2bba763e54f0e242360184131a03100b147d53893",
+      "fingerprint": "43daedb248b874a657bbb8351aac5148837159dfb5266b6be8be8710121b3360",
       "lastmod": "2026-12-11",
       "title": "outr.cty Concerts & Tour Dates | Kingdom Circuit",
       "heading": "outr.cty",
       "eventPaths": []
     },
     "/artists/parris-chariz/": {
-      "fingerprint": "09141fcf1b115d1599a2df59565c1f72cbc8176fb2f0b9fc8f3926616514f922",
+      "fingerprint": "33004b5c4a69d73968334d6fdcf6d18e787b40515ab1b82aa4a8e17ce1f5618b",
       "lastmod": "2026-12-11",
       "title": "Parris Chariz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Parris Chariz",
@@ -28013,14 +27965,14 @@
       ]
     },
     "/artists/peair/": {
-      "fingerprint": "f09cb6e798e3aca4595d5d5426d559f878afade3a8d62203ef082a5176834701",
+      "fingerprint": "e73c371e4bcdd9676fbe750ac95d710342abf3de6e000b7e346b7c2d7514e98e",
       "lastmod": "2026-12-11",
       "title": "Peair Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Peair",
       "eventPaths": []
     },
     "/artists/petrina-delacey/": {
-      "fingerprint": "99ca66994daa866dedf67315b347e823d21d42d9b725013041ad2b7aed6bdfe4",
+      "fingerprint": "249abcaeef7679b64411b131a9466b5794aa6d393a3a225f5940b4051ce01482",
       "lastmod": "2026-12-11",
       "title": "Petrina DeLacey Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Petrina DeLacey",
@@ -28040,14 +27992,14 @@
       ]
     },
     "/artists/pishko/": {
-      "fingerprint": "39052a9db6edf8e86f30c13f7a440b788c7ea4988cd6f3606767ddccc89bee0c",
+      "fingerprint": "76cfd61998e6d2ca5ed275bb37931c3a086130f879c8b49f118f582793bab1d6",
       "lastmod": "2026-12-11",
       "title": "Pishko Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Pishko",
       "eventPaths": []
     },
     "/artists/porsha-love/": {
-      "fingerprint": "f218f5ee6898efc66b63ba3be3ee78757d02e961a1a681f93928921191104f59",
+      "fingerprint": "60a25b46e22ebc8bc0950de1f62d274fd3769774b76dbdbfd7c436f812cf755b",
       "lastmod": "2026-12-11",
       "title": "Porsha Love Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Porsha Love",
@@ -28065,7 +28017,7 @@
       ]
     },
     "/artists/pressnj/": {
-      "fingerprint": "74f0e6bc8d780085eaa4760a729cf6929a1a2c3263e6ca0f97a6dc1c1d7cc59b",
+      "fingerprint": "7005588ad4272c5f8b7d5491cf0e99d0f8c51fa08aa54eac3a413305245e8fff",
       "lastmod": "2026-12-11",
       "title": "PressNJ Concerts & Tour Dates | Kingdom Circuit",
       "heading": "PressNJ",
@@ -28083,7 +28035,7 @@
       ]
     },
     "/artists/priest-jones/": {
-      "fingerprint": "23ccb7c191b4ca11c88af5f5ca5c1535aefc6e15c6db00c68c9697afa699928a",
+      "fingerprint": "af9119e61d21defb2d3eea1e40bd7de858a77a536a6030dc5bb5cb1dd5c94bc2",
       "lastmod": "2026-12-11",
       "title": "Priest Jones Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Priest Jones",
@@ -28092,7 +28044,7 @@
       ]
     },
     "/artists/prodigal/": {
-      "fingerprint": "22c109a7fd46344d52c4aecf4ebf37ad2e195264c7a1751b44e79d6a3891cea4",
+      "fingerprint": "ac71c8cf4a701e731d14d4fb619433b9c9a8a2c16ea552f7ef1fe539b3acdd13",
       "lastmod": "2026-12-11",
       "title": "Prodigal Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Prodigal",
@@ -28101,21 +28053,21 @@
       ]
     },
     "/artists/q-flo/": {
-      "fingerprint": "33b0e36e1b99639ef270c6d0dc20e80f586d824d2b3b5642d8ae7f05c57c29cf",
+      "fingerprint": "3af95acad3b195f63bcd686b4f5ee43350f792cee4ff261535b9808a4255afc7",
       "lastmod": "2026-12-11",
       "title": "Q-Flo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Q-Flo",
       "eventPaths": []
     },
     "/artists/qew/": {
-      "fingerprint": "fc6b85366af2625610bfc6b2bd589f473b68f9c03207d59b5f52eb54c37f6a07",
+      "fingerprint": "d8aea45b2f4dc13336a832228f9db22b29daaee9f9e2c93200806fb9915d3075",
       "lastmod": "2026-12-11",
       "title": "QEW Concerts & Tour Dates | Kingdom Circuit",
       "heading": "QEW",
       "eventPaths": []
     },
     "/artists/queen-lee/": {
-      "fingerprint": "b9047aa54bfe11e4ede779b3f438336ee9f68975e7994feb86648c1234d949f5",
+      "fingerprint": "5800a948c1ea64edfbb86e7472a01a963b95e30da43d1f267c020e5b83d97c4e",
       "lastmod": "2026-12-11",
       "title": "Queen Lee Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Queen Lee",
@@ -28126,7 +28078,7 @@
       ]
     },
     "/artists/r-l-the-artist/": {
-      "fingerprint": "d73cb47a4785e3362aada2967fce83c68ea9f6d6674170c741d2f94a7da0bd17",
+      "fingerprint": "c030947a5f1ed2541008830590d1e054baa53cdd34af86fb7a62c14ed263cada",
       "lastmod": "2026-12-11",
       "title": "RÆL The Artist Concerts & Tour Dates | Kingdom Circuit",
       "heading": "RÆL The Artist",
@@ -28135,14 +28087,14 @@
       ]
     },
     "/artists/r3st0red/": {
-      "fingerprint": "067e3afce3c8b37eaac57bfd0a186274b07ec8159dd1dd03058bea98bb2dca9b",
+      "fingerprint": "d0a00d177d617145e9c7e71027135f36a736c6eb08ba02e36acb83cfcd20b945",
       "lastmod": "2026-12-11",
       "title": "R3st0red Concerts & Tour Dates | Kingdom Circuit",
       "heading": "R3st0red",
       "eventPaths": []
     },
     "/artists/r-swift/": {
-      "fingerprint": "f4b5cf48a578da36b3110e80bc25ab8506bfb623acce6d15ec6088a36aefc2f9",
+      "fingerprint": "f0147fb1a89373968e563af19e02c61840ddf3c06846751a1dee788f94fc5d32",
       "lastmod": "2026-12-11",
       "title": "R-Swift Concerts & Tour Dates | Kingdom Circuit",
       "heading": "R-Swift",
@@ -28179,7 +28131,7 @@
       ]
     },
     "/artists/rare-of-breed/": {
-      "fingerprint": "4b710aa097efaae3c09f80f2e8734875e7329892af5105843bb46705c7c60e98",
+      "fingerprint": "f33a86f58ddd96fb79b5c9ebed5c92ab675ba2d4ec140dd3f8f7bed6402d66e0",
       "lastmod": "2026-12-11",
       "title": "Rare of Breed Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Rare of Breed",
@@ -28201,28 +28153,28 @@
       ]
     },
     "/artists/reblah/": {
-      "fingerprint": "53929ac150c1b2f3a306cc22e81cd259f1fef53f52a603613f00bcb4ed1ffed3",
+      "fingerprint": "6fda1e9ff1cdaa2d02f1aa22ad026cf1c85995a3da71b1019588f6dad5ff58aa",
       "lastmod": "2026-12-11",
       "title": "Reblah Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Reblah",
       "eventPaths": []
     },
     "/artists/red-tips/": {
-      "fingerprint": "a2b71580bcb1d195ddb01fab34df68472efc6b1ebc6891f0e0e0c0f51c9d29b0",
+      "fingerprint": "27afa1750574b84015d1d15448dd4e5264e018900eedc6ebfab5ffdd8dbeefbd",
       "lastmod": "2026-12-11",
       "title": "Red Tips Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Red Tips",
       "eventPaths": []
     },
     "/artists/reconcile/": {
-      "fingerprint": "085ae1f1f61ac240227439a72d98bc22bd259637f8d49d980dca182f20e20b24",
+      "fingerprint": "60fe7c403cf8f640c7578395b9167bb280e48a20d978234d2bba593b23c1ec67",
       "lastmod": "2026-12-11",
       "title": "Reconcile Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Reconcile",
       "eventPaths": []
     },
     "/artists/redeemed/": {
-      "fingerprint": "c78e9e9ed44dfb42d8be1c7c34f0442ee06d421375e3b391a148422af9f51559",
+      "fingerprint": "fe65332fbc47af2af21be1b6c54b48944e251bd8fe025dca3ebd4a1a48448746",
       "lastmod": "2026-12-11",
       "title": "REDEEMED Concerts & Tour Dates | Kingdom Circuit",
       "heading": "REDEEMED",
@@ -28284,7 +28236,7 @@
       ]
     },
     "/artists/ricko/": {
-      "fingerprint": "4ba3a69900281a217efedfec5de4c000afcfd9b68b8eb5a8cb9a90927f35836f",
+      "fingerprint": "cf9807f169e545498a87cd6d2c059095c3f0ab52e312abd13c77f3746e11567e",
       "lastmod": "2026-12-11",
       "title": "ricko! Concerts & Tour Dates | Kingdom Circuit",
       "heading": "ricko!",
@@ -28293,28 +28245,28 @@
       ]
     },
     "/artists/rhema-soul/": {
-      "fingerprint": "b832b217f414e6ad641f25cc4c7e4d60d0b39f9c54a3394df5e2018873756453",
+      "fingerprint": "743b5cce1c72a96659aec4678415dbbaafe9bbb829b2f634b5492c51efb0affe",
       "lastmod": "2026-12-11",
       "title": "Rhema Soul Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Rhema Soul",
       "eventPaths": []
     },
     "/artists/rio-24k/": {
-      "fingerprint": "6463328503f8fce2b25414fb44a054356d9b9f5e2c9d71911ba34cbbd97d9e9b",
+      "fingerprint": "1dd9718f23e42c9ece5c364e3ec972b296ab88baea36b676d4c0d54e45a5ba79",
       "lastmod": "2026-12-11",
       "title": "Rio 24k Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Rio 24k",
       "eventPaths": []
     },
     "/artists/rua-young/": {
-      "fingerprint": "4614711d61c90a51667d91d0d85455f3130dbcd6293a2eea79b7d92175d6f54d",
+      "fingerprint": "06d1828302128e6e2627bcf15212fdaff6101ba6123a8a5fcfab3bd6eeeabd22",
       "lastmod": "2026-12-11",
       "title": "Rua Young Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Rua Young",
       "eventPaths": []
     },
     "/artists/ruslan/": {
-      "fingerprint": "9d6e73e24cd56bc0f4d760f38c577a49dabbc7779bf3eabefb4c13b8dfa9d917",
+      "fingerprint": "46990ff592fb9fdc4ce323e7df6787217a4eac2345ddd5647a7e8c57273f79ca",
       "lastmod": "2026-12-11",
       "title": "Ruslan Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ruslan",
@@ -28324,14 +28276,14 @@
       ]
     },
     "/artists/rubinsky-rbk/": {
-      "fingerprint": "a4eb699d780f22e880c4a8cabb51232e3ffe497959b82feff3d510e8ca2a194c",
+      "fingerprint": "f9dba49f1b38d75b50e1217ed8915f4737d4d2d8ebb565ae529039cf8b5072a5",
       "lastmod": "2026-12-11",
       "title": "Rubinsky RBK Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Rubinsky RBK",
       "eventPaths": []
     },
     "/artists/ryan-ellis/": {
-      "fingerprint": "41c5099cc5bef7e574d84b447607407ea09236aad9c3310fecb1888e932e4b8b",
+      "fingerprint": "4e0687d76c701b4f598d4e81eda8bfc2d0507b21c10d7147cc414fee3763e9b7",
       "lastmod": "2026-12-11",
       "title": "Ryan Ellis Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ryan Ellis",
@@ -28340,7 +28292,7 @@
       ]
     },
     "/artists/ryan-trey/": {
-      "fingerprint": "9ebd343663a7341244c9ab0170b734f72cf5593c2e3f558770e093ffb9057769",
+      "fingerprint": "1617e253340ff01df4492f6246f7a511fa1547075e4571c527ec746b65b330d3",
       "lastmod": "2026-12-11",
       "title": "Ryan Trey Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ryan Trey",
@@ -28351,21 +28303,21 @@
       ]
     },
     "/artists/s-b-g/": {
-      "fingerprint": "9ec76d4eba9ca3d3b193f60cc48b14ca8b0141a41a7159566b0f9873b2e48bdd",
+      "fingerprint": "4463d0d94304eca086f1dc4afa48f9a8b9dc9846093b1dde042a5d1b2452f4e6",
       "lastmod": "2026-12-11",
       "title": "S.B.G. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "S.B.G.",
       "eventPaths": []
     },
     "/artists/s-o/": {
-      "fingerprint": "8d7fa3d0e5819ce2202a844deccc30d6cb49dc3e2afca6fcd716e3f3bdb81ec4",
+      "fingerprint": "dc19501fdd452c82aa16bb72053578a773d519d756d341d0eda917b798613346",
       "lastmod": "2026-12-11",
       "title": "S.O. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "S.O.",
       "eventPaths": []
     },
     "/artists/saint-jones/": {
-      "fingerprint": "23293d09028dffa1a488bd1d1d7fc7297957d7c4289de2aca16f82a1066efd9b",
+      "fingerprint": "82882183ba4aad497d002f0afe7932b0c72dd9fbdfe0249e27fcc6b87f11f7f5",
       "lastmod": "2026-12-11",
       "title": "Saint Jones Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Saint Jones",
@@ -28381,7 +28333,7 @@
       ]
     },
     "/artists/santana-rose/": {
-      "fingerprint": "46e5e1b06bba70e642d9be0ae8c4b7ca91f889b754e09c2f928205f0a47326bf",
+      "fingerprint": "4d70c998ac35c59c2f1a0a9dd58a92c1fa8add95580130a9d0c1b734f3fc6a8f",
       "lastmod": "2026-12-11",
       "title": "Santana Rose Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Santana Rose",
@@ -28390,7 +28342,7 @@
       ]
     },
     "/artists/scarlito-jr/": {
-      "fingerprint": "e2e3d68848b3e9ca51fb8438c19b02ded203d10c134044f783298d385d53109e",
+      "fingerprint": "7a69e0fc6206335810654cca87c7c5b55359ae77987c5161f064185d5c70fc1f",
       "lastmod": "2026-12-11",
       "title": "Scarlito Jr. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Scarlito Jr.",
@@ -28420,28 +28372,28 @@
       ]
     },
     "/artists/scribe-music/": {
-      "fingerprint": "510b6235da048672e85ab9e9e3d434372d58c8f63f63c14656a8f1385ad1c5e4",
+      "fingerprint": "351c9c5bc399d7ada12a4e7cb5eb5ef6237db299c7a1eb624c5d6d656c285cc0",
       "lastmod": "2026-12-11",
       "title": "Scribe Music Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Scribe Music",
       "eventPaths": []
     },
     "/artists/selah-the-corner/": {
-      "fingerprint": "e9c868db65d99a4790845c76c928ba842516d5f36689e344bcf6109ba653878b",
+      "fingerprint": "661d7e9ac2ad98ac8680ff75ef7c24a424ec39192eff8f57ba521d025515d31c",
       "lastmod": "2026-12-11",
       "title": "Selah the Corner Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Selah the Corner",
       "eventPaths": []
     },
     "/artists/serious-voice/": {
-      "fingerprint": "5946895f67d1ab43281f1c37961293b9d1fdc58c010f77cea711586125ff0024",
+      "fingerprint": "56a651c37e6533c30ade610688723bab4f9cb939bc0ee5faabd49aba4855d90e",
       "lastmod": "2026-12-11",
       "title": "Serious Voice Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Serious Voice",
       "eventPaths": []
     },
     "/artists/sevin/": {
-      "fingerprint": "c7352be216dff834193433dba2e5368d9fb25cec51d5ca6e0c56e84677fac3d9",
+      "fingerprint": "88ca486c2609f2d1745ffa939d5a0dc662bdac2b3acb41ab415f0da5d764b0e0",
       "lastmod": "2026-12-11",
       "title": "Sevin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sevin",
@@ -28530,7 +28482,7 @@
       ]
     },
     "/artists/shepherd/": {
-      "fingerprint": "4849f146791d7004aa7f234c6ec62dd26e2355030a3add1812602d01387bcfa0",
+      "fingerprint": "d3c6d65c776fe3d0a0ccc6a767e620b2833c85bb62188d814fb7da6f08de4950",
       "lastmod": "2026-12-11",
       "title": "Shepherd Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Shepherd",
@@ -28548,21 +28500,21 @@
       ]
     },
     "/artists/sho-baraka/": {
-      "fingerprint": "e92e65a4c669797b7c14bec84d257c6b2ae74e1ccf5fc6e02ea134ecb2558f2f",
+      "fingerprint": "befcbb795c07d5cfc8cd84b3519522c445f0b96ab7e251283fd577177e6b8da0",
       "lastmod": "2026-12-11",
       "title": "Sho Baraka Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sho Baraka",
       "eventPaths": []
     },
     "/artists/shonlock/": {
-      "fingerprint": "de7803387c984db955fe940dd936bea3d5bb798dff47a934a8a7abce40af5c00",
+      "fingerprint": "e76915df1c42643fe44face8fcb5e0bdbde73b70624ab39348e3a76fbfbfc1d2",
       "lastmod": "2026-12-11",
       "title": "Shonlock Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Shonlock",
       "eventPaths": []
     },
     "/artists/sir-james/": {
-      "fingerprint": "ec1f3c48d82a342999ad33ee159ea343df222d03df16e66a172e933ef79afe8e",
+      "fingerprint": "53cff7765803630607659fb83ca401549051b100b926416ab8b3fdb2e5b2f87b",
       "lastmod": "2026-12-11",
       "title": "Sir James Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sir James",
@@ -28572,7 +28524,7 @@
       ]
     },
     "/artists/shy-speaks/": {
-      "fingerprint": "064a8a87713ded0e7c1665364e5ffbb4fcbf1be73d89be78a2ee6422e7a1e046",
+      "fingerprint": "52bf7ffb6e3e9a132fd8bdfc8689a0a1a1e7628766606ab59d2dbbe1aaa86239",
       "lastmod": "2026-12-11",
       "title": "Shy Speaks Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Shy Speaks",
@@ -28589,7 +28541,7 @@
       ]
     },
     "/artists/sis-n-lil-bro/": {
-      "fingerprint": "c309a3cd77d98103a033e25cd0a09966033ea3a41cef747da6d428b8d7c6a1a7",
+      "fingerprint": "9214550c0c6a850a86fa2bcae1144372ce8b24f45c64de5b6e95c9dc20787b09",
       "lastmod": "2026-12-11",
       "title": "Sis N Lil Bro Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sis N Lil Bro",
@@ -28605,7 +28557,7 @@
       ]
     },
     "/artists/skema-boy/": {
-      "fingerprint": "271be216dd086c5ada8e8f889c00d32a10f62c036231ee56b00b1d050fae81d4",
+      "fingerprint": "b0caa563264bf74a444a36e80fb1536392fc030236014e3622e47fdfdb907077",
       "lastmod": "2026-12-11",
       "title": "Skema Boy Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Skema Boy",
@@ -28711,7 +28663,7 @@
       ]
     },
     "/artists/soc-driz/": {
-      "fingerprint": "5f7a2db346bba62713369eae435e33b4b88abf6b95206ef9ed6fbbf83ea383fc",
+      "fingerprint": "a3eb43e36c76daba56c4d061e3bcd7470440113d3bf91c707a83ac690e9f05e5",
       "lastmod": "2026-12-11",
       "title": "SOC Driz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "SOC Driz",
@@ -28720,7 +28672,7 @@
       ]
     },
     "/artists/social-club-misfits/": {
-      "fingerprint": "5e3714e7d565465532b7e6c0766e49be285f95cca50ff955566a99ba5affe6e5",
+      "fingerprint": "ce4e5e7b19ef9d280f539d8fb59a5350a2115716de8e9faffd8116404e12c5e8",
       "lastmod": "2026-12-11",
       "title": "Social Club Misfits Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Social Club Misfits",
@@ -28739,21 +28691,21 @@
       ]
     },
     "/artists/sondae/": {
-      "fingerprint": "802cbc1a09edcbd09d4f5d0ac44f0417eb18284193f7f7dab3d061cd3c7cba0d",
+      "fingerprint": "aec0b6df432fb539ac5cbd52abca5de8a08aeb7ffdce95c6f087a0cdad04a710",
       "lastmod": "2026-12-11",
       "title": "Sondae Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sondae",
       "eventPaths": []
     },
     "/artists/spencer-xavier/": {
-      "fingerprint": "460c67371d7c5cbe5b0e88c5cbcf91278f90c4f694de2df8196ff8e993b86aa6",
+      "fingerprint": "3690bec3a2fbdeddb812eb59d62e8b6a685bf96c95b7de339a8c544095e89265",
       "lastmod": "2026-12-11",
       "title": "Spencer Xavier Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Spencer Xavier",
       "eventPaths": []
     },
     "/artists/starringo/": {
-      "fingerprint": "5a289701bfe4d062ac744e4d8c92f3174d53fd1a36cb00a5c603e7eafbf4670a",
+      "fingerprint": "e3ba303a3f35695492fb7f038351b6ca683a1a0d839a025a2b5a73a2c5f9606b",
       "lastmod": "2026-12-11",
       "title": "Starringo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Starringo",
@@ -28773,21 +28725,21 @@
       ]
     },
     "/artists/stellar-flo/": {
-      "fingerprint": "d0bbba1f860cd8ae37d6d9e8005add94c43a770d2119b2c5b77bccf9e098d48f",
+      "fingerprint": "e16ed1e87c8ca2019ab38df4e9288ecb7e2e10c101ad54af2a1f66caf7d1af19",
       "lastmod": "2026-12-11",
       "title": "Stellar Flo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Stellar Flo",
       "eventPaths": []
     },
     "/artists/stephen-the-levite/": {
-      "fingerprint": "f6392daf5bf699601d5d922b031a5739527e795e3a98c073088a85cedd144b90",
+      "fingerprint": "d98ba9fe60a19f3119ef16356ddbc8231565fadd90bdccf9fb2bd5036ebbe84f",
       "lastmod": "2026-12-11",
       "title": "Stephen the Levite Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Stephen the Levite",
       "eventPaths": []
     },
     "/artists/steven-malcolm/": {
-      "fingerprint": "5c2f7c30bd90195f1e6eea74e56ec2076c68686043173257ed60ddc8f5cbcda8",
+      "fingerprint": "4d5d6949e145f709195b3cfaf867139451b8bc08b66ca28d908d0cddcbdd9a51",
       "lastmod": "2026-12-11",
       "title": "Steven Malcolm Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Steven Malcolm",
@@ -28797,7 +28749,7 @@
       ]
     },
     "/artists/steveunordinary/": {
-      "fingerprint": "c4a3112352c78398c5944606696d4c05e36b14130d2326e2269329118eaa9433",
+      "fingerprint": "40ad363adb19f47c9cf2e83c7bf637fddcd0cdb44c0ac5b1c004ceedbad3becc",
       "lastmod": "2026-12-11",
       "title": "SteveUnordinary Concerts & Tour Dates | Kingdom Circuit",
       "heading": "SteveUnordinary",
@@ -28806,28 +28758,28 @@
       ]
     },
     "/artists/still-shadey/": {
-      "fingerprint": "5e017c471f4b07034916733b35d280bdecd7260339fce718d2de59c2c8f1f2e3",
+      "fingerprint": "274314429edb7b10f60e8c0381d0d7ccc7a6cad4be5c099b113f72d00b9f2601",
       "lastmod": "2026-12-11",
       "title": "Still Shadey Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Still Shadey",
       "eventPaths": []
     },
     "/artists/stixx-aka-conejo/": {
-      "fingerprint": "f7cff53fa56169902cf351a0fb0146ed22482c561826607ee126ca9efa2573d3",
+      "fingerprint": "0ca1493ef7251120365623de8c4c81c9a0f19508d4154062bb481c3c161237dd",
       "lastmod": "2026-12-11",
       "title": "Stixx aka Conejo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Stixx aka Conejo",
       "eventPaths": []
     },
     "/artists/stovetop/": {
-      "fingerprint": "e5e2c89100344172cad6027c71c1f8e52732367900c3729a53510c4ef9ea1411",
+      "fingerprint": "999534c828ce74243c6d21c5d514c5e620c2176cd2eaa52d629a050e9b982cbc",
       "lastmod": "2026-12-11",
       "title": "Stovetop Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Stovetop",
       "eventPaths": []
     },
     "/artists/swaizy/": {
-      "fingerprint": "879f438657d6116e15eda69c4a2c29b98c142244e303db7123fe03d070c496ac",
+      "fingerprint": "04132f45f223ab55ba5a9a0462935eeb8193248f368fe0809fa3a70a222cb68f",
       "lastmod": "2026-12-11",
       "title": "Swaizy Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Swaizy",
@@ -28836,42 +28788,42 @@
       ]
     },
     "/artists/sway-gttb/": {
-      "fingerprint": "1d59c76666acb25ed0d611a7dfd79982f7122a08946ca35f61bb164fbc218557",
+      "fingerprint": "ab4f4d1bb1f386aea5eecaabca81832fd1552b6d1b333650c06e6ad39541e787",
       "lastmod": "2026-12-11",
       "title": "Sway GTTB Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sway GTTB",
       "eventPaths": []
     },
     "/artists/swoope/": {
-      "fingerprint": "d88a8369e06c5d3aa0b42f06582729423865c734f8a354c4f6c7cc97f1256b9d",
+      "fingerprint": "44a308cdc1d1fe08696e4679463d862982425152fe8becc87300c7183a11f75e",
       "lastmod": "2026-12-11",
       "title": "Swoope Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Swoope",
       "eventPaths": []
     },
     "/artists/t-log/": {
-      "fingerprint": "74da989407e0cf16307ee7afb1e2d53d950e3f142f0cfee01e8e69c75c55250a",
+      "fingerprint": "66c796b8cda17bd53fdd3c7859c03c6775b5eff2ab07e7d612ca910d1240511e",
       "lastmod": "2026-12-11",
       "title": "T Log Concerts & Tour Dates | Kingdom Circuit",
       "heading": "T Log",
       "eventPaths": []
     },
     "/artists/t-bone/": {
-      "fingerprint": "e3a929b03748c3d79da1e59b8d6303cabe8b2d9bfd672a9b91e8dc19cc25f9ac",
+      "fingerprint": "de31aef92097959f8a369281eaf4fdfe6a88a8172b8be8704ad0f5a301fe7826",
       "lastmod": "2026-12-11",
       "title": "T-Bone Concerts & Tour Dates | Kingdom Circuit",
       "heading": "T-Bone",
       "eventPaths": []
     },
     "/artists/taelor-gray/": {
-      "fingerprint": "e86199b173300bc403967bccd3a95375c5705067cad22ceb981976c47c20e27f",
+      "fingerprint": "637c265e0a0724a657581ad61167aab48759ab553d0dc6546ca0221dd06e9e9a",
       "lastmod": "2026-12-11",
       "title": "Taelor Gray Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Taelor Gray",
       "eventPaths": []
     },
     "/artists/tarcea-renee/": {
-      "fingerprint": "e8ebe64cd5c94fda93ce77878cf63436dd388db632c87558955cc0426f977b82",
+      "fingerprint": "e916fd2cef5287102d5b547a5a5f6a467991767d3f33c1f9ead7dde882f80b89",
       "lastmod": "2026-12-11",
       "title": "Tarcea Renee Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tarcea Renee",
@@ -28909,7 +28861,7 @@
       ]
     },
     "/artists/tblessing/": {
-      "fingerprint": "3b799a58cd4ea09264bccfc4f65b5a59d690c84a1388aed096e10c19cc888581",
+      "fingerprint": "7eceac26837b7068bb6b1ca615444086b540987321cfcfa1fa07b0d8b26f5312",
       "lastmod": "2026-12-11",
       "title": "TBlessing Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TBlessing",
@@ -28918,7 +28870,7 @@
       ]
     },
     "/artists/tds-cam/": {
-      "fingerprint": "ea30e9db12d33d722e0411c616e7074197bd7822324195134c0093ed99fef400",
+      "fingerprint": "38a7a17573b8b38147a0e70aea0991d717005bbd0695ade59919e0a2781500e4",
       "lastmod": "2026-12-11",
       "title": "Tds Cam Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tds Cam",
@@ -28934,7 +28886,7 @@
       ]
     },
     "/artists/th3-saga/": {
-      "fingerprint": "018bf0643384635e6f17c030c2c1dc378329a35e4ed1c63be9238dfaca58dbe3",
+      "fingerprint": "82b6b036fd709a68dd3a4259486f889593899e130b5747ac1f69dbe51997d2c7",
       "lastmod": "2026-12-11",
       "title": "Th3 Saga Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Th3 Saga",
@@ -28954,7 +28906,7 @@
       ]
     },
     "/artists/tha-inspiration/": {
-      "fingerprint": "e0f3fdefd77fe0b4583d05a2359e963e08a1743544a665610916654baec5ba2b",
+      "fingerprint": "ee11384e559db5faecd6cb387bdd7adff285935fa49fd6d0a0c2a1a1b1821b01",
       "lastmod": "2026-12-11",
       "title": "Tha inspiration Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tha inspiration",
@@ -28974,21 +28926,21 @@
       ]
     },
     "/artists/thereal-d-tel/": {
-      "fingerprint": "bc1215ae3367ac8db49e2ca1e5355e334338cff3ae94161d95755267f917fd29",
+      "fingerprint": "22b8b359162437f5540cab2baecb01974869f86804cb8a4e547dd82d12a010e8",
       "lastmod": "2026-12-11",
       "title": "TheReal D.TeL Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TheReal D.TeL",
       "eventPaths": []
     },
     "/artists/thi-sl/": {
-      "fingerprint": "8c257bd0dae1340aa244e87c1c6af1e1382f309fef3c1d4fea00ed7006313112",
+      "fingerprint": "e3a31b086393585e3c716e785b3362b4db1abb181feb618aec332a1111d6ca3c",
       "lastmod": "2026-12-11",
       "title": "Thi'sl Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Thi'sl",
       "eventPaths": []
     },
     "/artists/tommy-chapa/": {
-      "fingerprint": "516f8596c25f89fd65f9b4468dec44f4cb6ca36e306f8d00c0ba41a2212d881d",
+      "fingerprint": "32982dbf26d9df890f7036763cc7b9eaf58ad5ab41d74ab0176e0dca4f17da2c",
       "lastmod": "2026-12-11",
       "title": "Tommy Chapa Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tommy Chapa",
@@ -28997,7 +28949,7 @@
       ]
     },
     "/artists/tj-carroll/": {
-      "fingerprint": "a1c9129aab5dc0a7cc4ec539e3abf49baa89c42a42cda421718667af3c2df76b",
+      "fingerprint": "525063dee28ad0daa4960b8bfd78007d1f677f7f0f90bb72be8beda7fd3e3f31",
       "lastmod": "2026-12-11",
       "title": "TJ Carroll Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TJ Carroll",
@@ -29065,7 +29017,7 @@
       ]
     },
     "/artists/tony-tillman/": {
-      "fingerprint": "2e8133a51503d83cfcc2efe7d2ae3899f288b8bad6f084719fcf8c654b02f87d",
+      "fingerprint": "11e82bf5da73baf345cac5fdb1328a41c1ff96e64b89a87c5fd127d5534fc1fc",
       "lastmod": "2026-12-11",
       "title": "Tony Tillman Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tony Tillman",
@@ -29093,7 +29045,7 @@
       ]
     },
     "/artists/tonyxtrotter/": {
-      "fingerprint": "df032baf105922adb681ffcd467fc841463515cb19d5782d708efd5377e59b19",
+      "fingerprint": "9dafee2908a0fb528ff295afaf4ee38d94fd2ec18d915f69533c342df6e659d0",
       "lastmod": "2026-12-11",
       "title": "tonyxtrotter Concerts & Tour Dates | Kingdom Circuit",
       "heading": "tonyxtrotter",
@@ -29120,7 +29072,7 @@
       ]
     },
     "/artists/toschii/": {
-      "fingerprint": "ec5c928dbc0f8551863cd83d047e04835c097fceb37c7e52fd4f36db9c61b3f1",
+      "fingerprint": "5b17ea11a661431f991195b1d07532ca56095c972d3cf0fa20300c44d697b33f",
       "lastmod": "2026-12-11",
       "title": "Toschii Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Toschii",
@@ -29141,7 +29093,7 @@
       ]
     },
     "/artists/tradition/": {
-      "fingerprint": "004d159b3b1bf3ae9508261b6387b8544afda617af95d2931e3b2d5f84882d6f",
+      "fingerprint": "b7b80bac9639b40559f350e5f65d252e424be96ea7f7bd2fc33db51419382c58",
       "lastmod": "2026-12-11",
       "title": "Tradition Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tradition",
@@ -29159,7 +29111,7 @@
       ]
     },
     "/artists/trendsetter-sense/": {
-      "fingerprint": "13205a14dbe662e8bbf63e3ea40f8f82c677650973e8e5b215cb36873c2695a2",
+      "fingerprint": "5b3edad3412015690599713d8f3e6fa42ae730ba6b1e9b7d0b8ce2fe20351f64",
       "lastmod": "2026-12-11",
       "title": "Trendsetter Sense Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Trendsetter Sense",
@@ -29170,7 +29122,7 @@
       ]
     },
     "/artists/trexyn/": {
-      "fingerprint": "e2462b6cb338cee258672cb2ad228c1dfff99ccec4bd863854ae3b995b3af7af",
+      "fingerprint": "a5f4979763dedd6dd4adcd0e5ce943cc17979dabdde09206c2966c2f0dc3ab6e",
       "lastmod": "2026-12-11",
       "title": "Trexyn Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Trexyn",
@@ -29201,7 +29153,7 @@
       ]
     },
     "/artists/triple-o/": {
-      "fingerprint": "e78a2dda6491fb91f83d41bf3aa3df14f9677d1471d1505f0ab02ff87dc7aece",
+      "fingerprint": "a0007e4ebc9211114fc02f5d4904e640d1cab681e564e6e309aabf12d4c9bbf6",
       "lastmod": "2026-12-11",
       "title": "Triple O Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Triple O",
@@ -29217,7 +29169,7 @@
       ]
     },
     "/artists/truthsoldier/": {
-      "fingerprint": "7be482f2161171fbb44ce74ee670a6f73e912e57ece29a68f502bacacf25d659",
+      "fingerprint": "521e00ee657b43a41465d6954a69e069fe2cac8e88bf3910783fa1f7abd761c3",
       "lastmod": "2026-12-11",
       "title": "TruthSoldier Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TruthSoldier",
@@ -29226,7 +29178,7 @@
       ]
     },
     "/artists/tuv/": {
-      "fingerprint": "9e06a341a7274579a2178f30f8f77ec88a1c2daf44b4f8c77a88b43870006488",
+      "fingerprint": "aaf5cd426f3c862996a5d506fe29209e9780bd5d38186709e7698ab6075053ca",
       "lastmod": "2026-12-11",
       "title": "TUVÍ Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TUVÍ",
@@ -29235,7 +29187,7 @@
       ]
     },
     "/artists/tukool-tiff/": {
-      "fingerprint": "f57d30dc1dc173f0f2b7f0a8a713fe2f8f4f7c697fbae909eaa9baa53e4c8565",
+      "fingerprint": "dabcbde8e37b02e16955540559acf3009dc99e9e43dc16a326b153da5812e084",
       "lastmod": "2026-12-11",
       "title": "TuKool Tiff Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TuKool Tiff",
@@ -29260,7 +29212,7 @@
       ]
     },
     "/artists/tvnk/": {
-      "fingerprint": "14374544164ed2bbd8de4da5419940848b1a5c7d6d8e6ff5285d5ba0278ec402",
+      "fingerprint": "1959126be1a0ae1cf4e4429287c75246b5f2007bfb15ed73e58b818854c2a48d",
       "lastmod": "2026-12-11",
       "title": "TVNK Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TVNK",
@@ -29269,7 +29221,7 @@
       ]
     },
     "/artists/ty-brasel/": {
-      "fingerprint": "f0e5456bf666a3f1fb21f7fc23572393f894370896bc8c9846be43806af93f0e",
+      "fingerprint": "12fb4cdb100ff6e12078880613f9b4d874df3ee24c19f3bf26dbc760148e13a1",
       "lastmod": "2026-12-11",
       "title": "Ty Brasel Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ty Brasel",
@@ -29296,35 +29248,35 @@
       ]
     },
     "/artists/tylan1k/": {
-      "fingerprint": "f273a0fb18ce65050a3f87b1a2a41757ff07dea188c866d9cd7c3388d607f9ab",
+      "fingerprint": "a4f48335a83eb2e35ff2b6f35b56e004445aa56f0bcd7a5d74bc748c923991f9",
       "lastmod": "2026-12-11",
       "title": "Tylan1k Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tylan1k",
       "eventPaths": []
     },
     "/artists/tylerhateslife/": {
-      "fingerprint": "61820fa800d7416135e26c77b7bf47332d81339b2bae909763f33c6e1a7be568",
+      "fingerprint": "e591af80ab48d3955fe5434b3a1d157533775c0dee9e19513dc055f291f8c1b2",
       "lastmod": "2026-12-11",
       "title": "tylerhateslife Concerts & Tour Dates | Kingdom Circuit",
       "heading": "tylerhateslife",
       "eventPaths": []
     },
     "/artists/tylynn/": {
-      "fingerprint": "a655967eb68cd91b4ddcb35db4608d9cbdf6d5737195b6ea9e620d0dc4095937",
+      "fingerprint": "501ac96c6727715922fbcb83b6b9151a018f44da582af6af63f4d62b047c568d",
       "lastmod": "2026-12-11",
       "title": "Tylynn Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Tylynn",
       "eventPaths": []
     },
     "/artists/untidld/": {
-      "fingerprint": "7e6a5d6ed2f149455cb91d4a4816babfe824671019b1bec05fb9a5ee59917a6a",
+      "fingerprint": "f5293e335c48f595d713638e91190aec260290fbc38e28db1824d3b23c4739fe",
       "lastmod": "2026-12-11",
       "title": "Untidld Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Untidld",
       "eventPaths": []
     },
     "/artists/vennisay/": {
-      "fingerprint": "b012d4ae9b2fab22e41cd1b8413f17d5aed3e6273030a557c3fd433de92e731e",
+      "fingerprint": "1cfa2efa007f757dff1aa1fd6cf5bbc808851cff1616a93d662002f44528aed1",
       "lastmod": "2026-12-11",
       "title": "Vennisay Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Vennisay",
@@ -29333,7 +29285,7 @@
       ]
     },
     "/artists/veshone/": {
-      "fingerprint": "b36f8c8389a5a7cd040e2ef7c18d1490fafad05b6b9ca5b526b1099d2b37cd3a",
+      "fingerprint": "c97798568d86c667b26435c9418f8ceb51f41686252b99d8471f80d072b7e032",
       "lastmod": "2026-12-11",
       "title": "Veshone Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Veshone",
@@ -29352,14 +29304,14 @@
       ]
     },
     "/artists/viktory/": {
-      "fingerprint": "14090241f33194025d4c7fee2e69670379adfa126fc6ded95dba51dcfe0d1b22",
+      "fingerprint": "134bb18e6a641b2fd3195238c8e474b821760f8a954fa337722cfc3667133824",
       "lastmod": "2026-12-11",
       "title": "Viktory Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Viktory",
       "eventPaths": []
     },
     "/artists/vvs-big-rock/": {
-      "fingerprint": "912983f0c0611728594753354e89c532a9bd14e775e7f428ca4a4ef55535d835",
+      "fingerprint": "fa5e399784ab87b90e874c12e5f503154eb79bb2f243145fe14da52215531ab6",
       "lastmod": "2026-12-11",
       "title": "VVS Big Rock Concerts & Tour Dates | Kingdom Circuit",
       "heading": "VVS Big Rock",
@@ -29378,14 +29330,14 @@
       ]
     },
     "/artists/von-won/": {
-      "fingerprint": "de68983f339a4e2c616060ac27c084ce85fec8e7f813eaf33cad564d21a538d3",
+      "fingerprint": "1bc0f437fcc791cb42fc33368fdec4988392db0989e1ab10df4d06cef800301b",
       "lastmod": "2026-12-11",
       "title": "Von Won Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Von Won",
       "eventPaths": []
     },
     "/artists/whatuprg/": {
-      "fingerprint": "481d29f57ac7fbb1f81f741ead51a99a81ff2055e10a68557e1dbfc6151fa3d1",
+      "fingerprint": "578f0ca31e4ab948e9f8684d88d4479982a92ecdfaef37d89432eb624be6e905",
       "lastmod": "2026-12-11",
       "title": "WHATUPRG Concerts & Tour Dates | Kingdom Circuit",
       "heading": "WHATUPRG",
@@ -29420,7 +29372,7 @@
       ]
     },
     "/artists/wiff-p/": {
-      "fingerprint": "cb17c3cec1e70021d98ab7a444c073df0ff1677900037ffdb0abf6620c2c9ac1",
+      "fingerprint": "fde5d8c1f46bbba4ef7ac040cef71044dfd92af2427df13d4938cf9b5f5ce2ad",
       "lastmod": "2026-12-11",
       "title": "Wiff.P Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Wiff.P",
@@ -29429,7 +29381,7 @@
       ]
     },
     "/artists/will-kellum/": {
-      "fingerprint": "973870af457c7b9ca14de8fd85f0167e7b3b9b96e78ada8b803e8e1146e20d94",
+      "fingerprint": "fa52065365960ce37f8c265953b4f863dafc41f0de35ef9a74acaa9bcf2bdb32",
       "lastmod": "2026-12-11",
       "title": "Will Kellum Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Will Kellum",
@@ -29672,14 +29624,14 @@
       ]
     },
     "/artists/wuhsahbee/": {
-      "fingerprint": "ae60e4063eb3592789a781f13e29efea9897c04d23eb3213ab70b85dd6547c82",
+      "fingerprint": "6412c93d168de1d0b6de072f393f99404c4b022beaea466e60400b01d54e659a",
       "lastmod": "2026-12-11",
       "title": "Wuhsahbee Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Wuhsahbee",
       "eventPaths": []
     },
     "/artists/xay-hill/": {
-      "fingerprint": "67f65606eaddcdd581aaa39d716819b805f06fa1e12e3ba4c202624ef4a960f8",
+      "fingerprint": "605ca88dfd405336902a948d3e7cc2c84f76de5cf117ed7b049775881f18f2cd",
       "lastmod": "2026-12-11",
       "title": "Xay Hill Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Xay Hill",
@@ -29688,8 +29640,8 @@
       ]
     },
     "/artists/xeem/": {
-      "fingerprint": "64b350499b57285afb3fa53527400e7a0381538787045e1479c37353a5e07c3f",
-      "lastmod": "2026-11-16",
+      "fingerprint": "746fab324524252dc34fc0bf4b3afe487cc7df9c51485472b4e7cbbb300b446b",
+      "lastmod": "2026-12-11",
       "title": "Xeem Concerts & Tour Dates 2026 | Kingdom Circuit",
       "heading": "Xeem",
       "eventPaths": [
@@ -29699,7 +29651,7 @@
       ]
     },
     "/artists/xerogangg/": {
-      "fingerprint": "e0d7b8008701c2d4df16bce984138c22aedf2cfe9b7c28eeeac9667987cb10d1",
+      "fingerprint": "b95ad3c5522cf6117b4b6e9082157e02d376ebc5ef6ea5eee2282d8c5ac7796b",
       "lastmod": "2026-12-11",
       "title": "Xerogangg Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Xerogangg",
@@ -29709,8 +29661,8 @@
       ]
     },
     "/artists/xeem/florida/": {
-      "fingerprint": "1f4af0cd8aeb725ef967c92caddae69a0138bd53898b95bc57c0383df7ffd658",
-      "lastmod": "2026-11-16",
+      "fingerprint": "16599af09c060e956f4689645d9d715a2b82ef424f0eb155fb4fe4549d443543",
+      "lastmod": "2026-12-11",
       "title": "Xeem Concerts in Florida | Upcoming Shows",
       "heading": "Xeem Concerts in Florida",
       "eventPaths": [
@@ -29727,7 +29679,7 @@
       ]
     },
     "/artists/y-shadey/": {
-      "fingerprint": "2d4a3e9f4cbf95a3c1d0a1841084b8ad8d289cd5e817be703faf80693ec157c7",
+      "fingerprint": "0b908de165ba0a9b8c1d4b31134a89a47647b5f8fcfe5fa621cb9687c49d92fb",
       "lastmod": "2026-12-11",
       "title": "Y Shadey Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Y Shadey",
@@ -29736,14 +29688,14 @@
       ]
     },
     "/artists/yakithekid/": {
-      "fingerprint": "0bf1080a4275e0332a174bdae29576f4db4ece63186a60a233c0d1d58e45ab77",
+      "fingerprint": "d0bd904c54f6d468494234c42b4ce0f3b23e3d0f6e14c903ef48606f4b949b53",
       "lastmod": "2026-12-11",
       "title": "YakiTheKid Concerts & Tour Dates | Kingdom Circuit",
       "heading": "YakiTheKid",
       "eventPaths": []
     },
     "/artists/yasmine-jinelle/": {
-      "fingerprint": "beb2573a019588a65922c46ad10e641ab17ee331587d139d745017623db6b606",
+      "fingerprint": "36fe899d71b9c918a23daae1044992886deaa0d5591d1d883f2a11cfbc05e87e",
       "lastmod": "2026-12-11",
       "title": "Yasmine Jinelle Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Yasmine Jinelle",
@@ -29763,7 +29715,7 @@
       ]
     },
     "/artists/young-bro/": {
-      "fingerprint": "5f33d33ff62026c625db1e9d6b8bb0a680bd886ce2ce7c3a8286454182e7c998",
+      "fingerprint": "9850e9059064d5e6e123fe8518e40e7c057d885ee81a2bd0dc7cc8914dd4fff0",
       "lastmod": "2026-12-11",
       "title": "Young Bro Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Young Bro",
@@ -29781,7 +29733,7 @@
       ]
     },
     "/artists/yp-aka-young-paul/": {
-      "fingerprint": "d91a4143037d919b3cb7af0b6f301fed0ae3770a2f83d72b646cb996577c6b3c",
+      "fingerprint": "11fdd8b82514c2634195cf4e6485ab08c85abdcaf63c029751d350663aa88cc8",
       "lastmod": "2026-12-11",
       "title": "YP aka Young Paul Concerts & Tour Dates | Kingdom Circuit",
       "heading": "YP aka Young Paul",
@@ -29798,7 +29750,7 @@
       ]
     },
     "/artists/yung-kriss/": {
-      "fingerprint": "8887d9d1a33444b5f2d2217503decfb4b4df49dbf60129e2087ab1a7ddae93ef",
+      "fingerprint": "85c59016ef53e8944576929e5d6ff9675e71fd4ff183eae0753ac981c74decd1",
       "lastmod": "2026-12-11",
       "title": "Yung Kriss Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Yung Kriss",
@@ -29811,7 +29763,7 @@
       ]
     },
     "/artists/zaire-ink/": {
-      "fingerprint": "a1da55d600598fe73ce5902c09394a28a4607319d8d8d6c31f7682d40d8e7cba",
+      "fingerprint": "c9db00d917ffcb9027abb78030154d85a59d1a968515c0ecd892e0f9f97428b5",
       "lastmod": "2026-12-11",
       "title": "Zaire Ink Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Zaire Ink",
@@ -29820,7 +29772,7 @@
       ]
     },
     "/artists/zauntee/": {
-      "fingerprint": "d8c25299ccdaa67771719a945cddba176f8ec9be228adf8fa8de940c1bd214db",
+      "fingerprint": "1ee75a984fb6d271a5ed0ec820cab8528651b4e428562e3c9943fd4099c7a60a",
       "lastmod": "2026-12-11",
       "title": "Zauntee Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Zauntee",
@@ -29928,7 +29880,7 @@
       ]
     },
     "/artists/zay-lowly/": {
-      "fingerprint": "ae41e2e105977e060efca02fb8f963a3b89c053b196e5ac96db15917ed068f84",
+      "fingerprint": "d03849215d457d2aedf9c66b35b39c775963a7f75e7fff4591ed381f2e1d9ab9",
       "lastmod": "2026-12-11",
       "title": "Zay Lowly Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Zay Lowly",
@@ -29946,14 +29898,14 @@
       ]
     },
     "/artists/zee/": {
-      "fingerprint": "0d8758bddbb367d321213d8e0419e7eaf303a9c3cbbd94ae02702e0895237a2f",
+      "fingerprint": "d378d389e0dbd8cccf3fcac27925cbcb25196742fa844b04a0a2660af9e9c777",
       "lastmod": "2026-12-11",
       "title": "ZEE Concerts & Tour Dates | Kingdom Circuit",
       "heading": "ZEE",
       "eventPaths": []
     },
     "/artists/zeke/": {
-      "fingerprint": "a23bfdbc243ed64521eaeab44a0d866414014e827414ec6126fdd8c98cff4474",
+      "fingerprint": "218f668768989805aa101af1f00c85003b69e9a05c94a2365a645bb2db1b0761",
       "lastmod": "2026-12-11",
       "title": "ZEKE Concerts & Tour Dates | Kingdom Circuit",
       "heading": "ZEKE",
@@ -32912,7 +32864,7 @@
       "eventPaths": []
     },
     "/event/unfltrd-26-2026-12-11-ocala-32d243/": {
-      "fingerprint": "9bee73c96703ab9cee0f7bfb99082e63096de59b0d2f2dd596869f4e4fdab2e0",
+      "fingerprint": "3683d67684f04e0e0ccdffc576e94d09fc6f225c5da185f38bd4d02d2db2d293",
       "lastmod": "2026-12-11",
       "title": "UNFLTRD ’26 — Ocala, FL — Fri, Dec 11, 2026 - 7:00 PM | Kingdom Circuit",
       "heading": "UNFLTRD ’26",
@@ -33552,13 +33504,12 @@
       ]
     },
     "/shows/": {
-      "fingerprint": "fb8c0d124f032e6c31a282424226474d84937270c3549b52dc086375740cabb4",
+      "fingerprint": "fb1c4271999263eef04aa0351e8a559a2b8d095765490cb59fb0b7b3b53512a9",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop Shows & Concerts | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows",
       "eventPaths": [
         "/event/1k-phew-at-aym-student-center-2027-03-20-elgin-f19632/",
-        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
         "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
         "/event/1k-phew-at-word-of-faith-cathedral-2027-01-28-austell-9bb860/",
@@ -33597,7 +33548,6 @@
         "/event/cadillacs-and-coffee-houston-toy-drive-and-giveaway-2026-12-19-houston-fe8201/",
         "/event/center-stage-2027-passion-fest-2027-03-20-raleigh-2f0f47/",
         "/event/chh-nye-celebration-2027-2026-12-30-san-diego-56a2a1/",
-        "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/",
         "/event/christmas-block-party-and-toy-giveaway-2026-12-12-winter-garden-4f51ce/",
         "/event/christmas-eve-block-party-2026-12-24-hallandale-beach-fb8c88/",
         "/event/christmas-giveaway-2026-12-13-vincennes-5b6d8b/",
@@ -33935,7 +33885,7 @@
       ]
     },
     "/shows/atlanta-georgia/": {
-      "fingerprint": "c292243a47bb50d313e59ad6adaeada35a4e4e22d1f82c89e5f9d34e54cb4722",
+      "fingerprint": "38feebe36bdc09dec52bea7f8cf9a14338f29ed8734b34b81c07bcee9a62c1b3",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Atlanta, GA | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Atlanta",
@@ -34193,7 +34143,7 @@
       ]
     },
     "/shows/charlotte-north-carolina/": {
-      "fingerprint": "d9dd87c928e9313614a75e08393cd1a855a2ea0351a27cc491e6266eb6e30ffb",
+      "fingerprint": "989a5616355156c42a388dff2801e5553464846ec13151ca5b8d4d9d67e0d53f",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Charlotte, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Charlotte",
@@ -34401,7 +34351,7 @@
       ]
     },
     "/shows/december-2026/": {
-      "fingerprint": "90e2ea34e6041cc1602bd38cb88059a9b2da6ee90988d84e9e3ecf5c3e5d4840",
+      "fingerprint": "cba14d4690f910920b9ec0de04ef240d4f63cd6fc333353f0dafb09567e84f4b",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop Shows in December 2026 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows in December 2026",
@@ -34615,12 +34565,11 @@
       ]
     },
     "/shows/february-2027/": {
-      "fingerprint": "f60ec23ebbef0cf1bd53c1aa94d8e77b283c20e498572335f201bed284ae3aa4",
+      "fingerprint": "0ea374de3bbf962715b2163e86ba6a84a6636352274b7018ccde5c4e13acb676",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop Shows in February 2027 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows in February 2027",
       "eventPaths": [
-        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
         "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
         "/event/amplify-2027-02-12-north-canton-5cb562/",
@@ -34636,7 +34585,6 @@
         "/event/blameless-the-tour-with-jackie-hill-perry-2027-02-26-chicago-dddba3/",
         "/event/blameless-the-tour-with-jackie-hill-perry-2027-02-27-detroit-49880d/",
         "/event/blameless-the-tour-with-jackie-hill-perry-2027-02-28-cincinnati-b81291/",
-        "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/",
         "/event/confirmation-kickoff-with-joe-melendrez-2027-02-21-newbury-park-b6ca34/",
         "/event/destination-jesus-with-joe-melendrez-2027-02-13-noblesville-0a57a1/",
         "/event/dnow-find-rest-2027-02-12-olive-branch-075ce3/",
@@ -34685,7 +34633,7 @@
       ]
     },
     "/shows/florida/": {
-      "fingerprint": "06c5623f9a1fa68cc1862ad174f4c10b2fbfa7736b30173633f90d7501c413cc",
+      "fingerprint": "ee53a079f6a8ad75a0e023e1cbbdd04f63ee67be207355dddae78b60ff7f4b89",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Florida | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Florida",
@@ -34834,7 +34782,7 @@
       ]
     },
     "/shows/georgia/": {
-      "fingerprint": "60e3c8cd58d1156e75df6b517a28e701a32bf1a0a78f03cc0077d042e82a3d42",
+      "fingerprint": "7dc33eafbb6b5840a48fe96520b77ccc6cc7f04c5eaf908e1632401abca6afa1",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Georgia | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Georgia",
@@ -34885,7 +34833,7 @@
       ]
     },
     "/shows/grand-prairie-texas/": {
-      "fingerprint": "5c8517f909dc5443fc96f5e9b86e9b92fa03eb9747ee875d3d06d906c9c34116",
+      "fingerprint": "be96a6567ec611eb306b7c9f61a9e4a5e863a5aa98e714d560ecee0ad4e7c236",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Grand Prairie, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Grand Prairie",
@@ -34907,7 +34855,7 @@
       ]
     },
     "/shows/greensboro-north-carolina/": {
-      "fingerprint": "0a6ac406768f5261cfda898bf5a70d3368b5a0940c126d95c42faf8088fce9fd",
+      "fingerprint": "2c13453037abd3617475e72d87b090d3497a58fd15ea42b5538350f65d76e262",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Greensboro, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Greensboro",
@@ -34945,7 +34893,7 @@
       ]
     },
     "/shows/houston-texas/": {
-      "fingerprint": "cf3f41832cddc127add87b278e925dde81a52382f9013946cd81dedff9797144",
+      "fingerprint": "ff819f346955013e499fcffffd81f05434a2a32d8afc54d090ea848cf59cfc67",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Houston, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Houston",
@@ -35639,7 +35587,7 @@
       ]
     },
     "/shows/new-mexico/": {
-      "fingerprint": "a6774f8a083b9da3f6250723fefa16f9eae92c9a992ff0744bc63cc04105acf4",
+      "fingerprint": "f9411faea5f449b7a8ef1853be6029d3124806f4358a2f2117fd5ec3ef6945cf",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in New Mexico | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in New Mexico",
@@ -35709,7 +35657,7 @@
       ]
     },
     "/shows/north-carolina/": {
-      "fingerprint": "445dd1af34b8ebbb5e99902cf320ef3cdc88341ab9656db99cb860329144ff0a",
+      "fingerprint": "5af01017520544418ebaee14e0717a2010e87c4a299fed7674cf93e278af00ab",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in North Carolina | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in North Carolina",
@@ -35721,7 +35669,6 @@
         "/event/breaking-darkness-music-festival-2027-2027-07-31-hickory-e17d43/",
         "/event/c-h-e-r-i-sh-fashion-show-benefit-2026-11-14-charlotte-8691a9/",
         "/event/center-stage-2027-passion-fest-2027-03-20-raleigh-2f0f47/",
-        "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/",
         "/event/childlike-cici-at-unity-of-faith-christian-center-2026-10-24-jacksonville-fdd16c/",
         "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-366843/",
         "/event/community-health-and-wellness-fair-featuring-mayia-2026-10-03-raleigh-2a9e45/",
@@ -35799,8 +35746,8 @@
       ]
     },
     "/shows/ocala-florida/": {
-      "fingerprint": "9b0958ac7f6d1821385f547c9797917d3bd423f9dcf30ea558f1306946fb21f9",
-      "lastmod": "2026-12-09",
+      "fingerprint": "54e73a2f66ccae4ae4becc5309259f89169cc4f349ae560707f76475603d2fcb",
+      "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Ocala, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Ocala",
       "eventPaths": [
@@ -36036,7 +35983,7 @@
       ]
     },
     "/shows/raleigh-north-carolina/": {
-      "fingerprint": "e100292825694599a82e4d93b417d2a98a2efe0242c49626b3843d40c85a7ba3",
+      "fingerprint": "a7787c61dc1926fafc1a22e5832162a717c52610fa1f86a4713bf018b91d077d",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Raleigh, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Raleigh",
@@ -36067,7 +36014,7 @@
       "eventPaths": []
     },
     "/shows/royse-city-texas/": {
-      "fingerprint": "35c088cc1c20258cb33a6cde202d85983b0cf9186f0cb5cc318ef3aa4f84df0f",
+      "fingerprint": "dc108957ad0708427ea639b865ad293fe683edd1ab4152e5b91e2fd6ef4be7a6",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Royse City, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Royse City",
@@ -36099,7 +36046,7 @@
       ]
     },
     "/shows/san-antonio-texas/": {
-      "fingerprint": "4242c72e2dcdfe16fcf61af10b6253ab6077cc3b94faf057e3e93a42ef9b1cfc",
+      "fingerprint": "8c6c9ce38d8b99c03f9754c5ffed316e4cba5aecb545d26fddd15968720df9e0",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in San Antonio, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in San Antonio",
@@ -36316,12 +36263,11 @@
       ]
     },
     "/shows/texas/": {
-      "fingerprint": "19f1a1a69810e77e6c270c2decb618d24423344863edf44b0cd6426c9634c40b",
+      "fingerprint": "1703a75986f1dcdbc10832fadcd1ba1a629c3be9afafbb693091517f54ef3b35",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Texas | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Texas",
       "eventPaths": [
-        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
         "/event/1k-phew-live-at-texas-motorplex-2026-11-21-swiss-golf-and-tennis-club-mobile-home-park-a168a7/",
         "/event/5ive-me-against-the-world-forever-album-release-concert-2026-11-18-earth-0fc3b8/",
         "/event/5ive-me-against-the-world-forever-album-release-concert-2026-11-20-odessa-c94d80/",
@@ -36391,7 +36337,7 @@
       ]
     },
     "/shows/this-month/": {
-      "fingerprint": "fad822940a8d39e5eedc999312a3ca8543e6bbbb318b4b61e137f28e0d80a780",
+      "fingerprint": "eeb25eaeee1ac214280f590d45f9396f3628d08c5043cf5928c98f4a2bfc52a3",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop Shows in December 2026 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows This Month",
@@ -36485,7 +36431,7 @@
       ]
     },
     "/shows/this-weekend/": {
-      "fingerprint": "c0b650dbe538486503e81e283fd32c4fe5f386d8e1d8d9f18da60d6a9f4f12da",
+      "fingerprint": "7acb28e36d56022f2f210247524f07efc342c40bc6487373ff9241de948b2449",
       "lastmod": "2026-12-11",
       "title": "CHH Concerts & Shows This Weekend | Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows This Weekend",
@@ -36544,7 +36490,7 @@
       ]
     },
     "/shows/tyler-texas/": {
-      "fingerprint": "4fd93d86c318c7b0e104268aad73f0a558c5ca696328a78ca01b4edd8b85eb4a",
+      "fingerprint": "04e21eb1df4252c4d38155407a8338e209d4fcfda5d1d73d1a66692ff668b5d6",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Tyler, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Tyler",
@@ -36703,7 +36649,7 @@
       ]
     },
     "/shows/austin-texas/": {
-      "fingerprint": "6146b32043f9d5f88fdff898507eac9484b856279f2550a72ca714cb303cf67c",
+      "fingerprint": "35797d55fad589b01e0ebc055e9478a58a1ec301a28cf792ae60ec623884adf1",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Austin, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Austin",
@@ -36998,7 +36944,7 @@
       ]
     },
     "/artists/elllli/": {
-      "fingerprint": "8b12d27494bcb5f346873aff318219413497a205a96e804616cb3b50e350127e",
+      "fingerprint": "f1e0182cac4b7d2be9b71890066cf2a819b71ba70ef7d9ebcc8400bf73939a40",
       "lastmod": "2026-12-11",
       "title": "elllli Concerts & Tour Dates | Kingdom Circuit",
       "heading": "elllli",
@@ -37218,7 +37164,7 @@
       "eventPaths": []
     },
     "/artists/gzeal/": {
-      "fingerprint": "10071b5287e3d2721d47f1fc5c8ba731de7de9fdcd33cd072ebdcd01fb0418e5",
+      "fingerprint": "b887311a1e259d8f82fd9c6f971a9b7bcd518a018c035acef340340a01eff217",
       "lastmod": "2026-12-11",
       "title": "GZeal Concerts & Tour Dates | Kingdom Circuit",
       "heading": "GZeal",
@@ -37313,7 +37259,7 @@
       ]
     },
     "/artists/semajay-thegospelrapper/": {
-      "fingerprint": "2f56997f244f981ebb6a2767131295cdf6c68f926ef80a0443f8cb100a58ccfc",
+      "fingerprint": "6a2b287aba5436d553f9feba64e5f49c9f5a3567a90277e26ca3545cb1385223",
       "lastmod": "2026-12-11",
       "title": "Semajay ThegospelRapper Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Semajay ThegospelRapper",
@@ -37338,7 +37284,7 @@
       "eventPaths": []
     },
     "/artists/hisnamejirr/": {
-      "fingerprint": "7f08fd50f0e28f0f841277cedb36f11be50338a7cf03279d207053feaf2f2594",
+      "fingerprint": "55dd817338d1925b13101a00fddb79a1123fe723b06ab45d381bf79c0ea1aaa1",
       "lastmod": "2026-12-11",
       "title": "HisnameJirr Concerts & Tour Dates | Kingdom Circuit",
       "heading": "HisnameJirr",
@@ -37983,8 +37929,8 @@
       ]
     },
     "/artists/xeem/georgia/": {
-      "fingerprint": "d1a73d397f89a7c3f99d85485fd0cfc676f5eb0ae89cdde9fdb57eca0747a2fc",
-      "lastmod": "2026-11-16",
+      "fingerprint": "3b7ed6ccc1b8eaaae9077e01f236d2ff6ef5e8e99740bebe300a0740344ac646",
+      "lastmod": "2026-12-11",
       "title": "Xeem Concerts in Georgia | Upcoming Shows",
       "heading": "Xeem Concerts in Georgia",
       "eventPaths": [
@@ -37992,8 +37938,8 @@
       ]
     },
     "/event/xeem-live-in-atlanta-2026-12-13-atlanta-dae7cd/": {
-      "fingerprint": "bcac118957ffe00ce0c5fd6e77796ff7fdf3e0abcf16f65dc955a55cbff7deed",
-      "lastmod": "2026-12-10",
+      "fingerprint": "5053a59bb0d094df17146f268b8f7fca35e5d34835ece3542cdb734cb3882275",
+      "lastmod": "2026-12-11",
       "title": "XEEM — Live in Atlanta — Atlanta, GA — Sun, Dec 13, 2026 - 8:00 PM | Kingdom Circuit",
       "heading": "XEEM — Live in Atlanta",
       "eventPaths": [
@@ -38556,12 +38502,11 @@
       ]
     },
     "/shows/el-paso-texas/": {
-      "fingerprint": "09d47745e8b8ce7d9e18ccdfa5242503c8b2c73cbaf86f1976fc7e00cd00f4c0",
+      "fingerprint": "0ac9804682f19eb1520e9dfdb1dae88486b452b71d92939a8c01fc55992ef25f",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in El Paso, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in El Paso",
       "eventPaths": [
-        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
         "/event/egr-live-free-concert-2026-11-14-el-paso-222e14/",
         "/event/enhance-fest-2027-05-28-el-paso-b53642/",
         "/event/kingdom-takeover-2027-01-23-el-paso-150fd7/",
@@ -38927,12 +38872,11 @@
       ]
     },
     "/shows/garner-north-carolina/": {
-      "fingerprint": "1f1b46747dc1d30457f5aaa7674a941628ebbcfef78d69b9f60222dd81e91ea7",
+      "fingerprint": "becf7af8af0fea16edb8c33414fe3fd17ed9ef0f38e4479c245317bb8a6760b2",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Garner, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Garner",
       "eventPaths": [
-        "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/",
         "/event/mike-teezy-at-garner-performing-arts-center-2027-02-27-garner-eb6feb/"
       ]
     },
@@ -39141,21 +39085,21 @@
       "eventPaths": []
     },
     "/artists/47quay/": {
-      "fingerprint": "0e8de0d03939d8c6203f1a50f7e842d03e25ce486828899e7937a34bd7ea41fb",
+      "fingerprint": "3f22fac490c197fedaef0b4125cdb0d59cb3ec25df60931c79a4a14a121ad2a2",
       "lastmod": "2026-12-11",
       "title": "47Quay Concerts & Tour Dates | Kingdom Circuit",
       "heading": "47Quay",
       "eventPaths": []
     },
     "/artists/aable/": {
-      "fingerprint": "35fce895c648b6eb07bde40f675fdf5621b2ac5fa96e70c0882a0b05515083cc",
+      "fingerprint": "b119d77f24dd9d25e6548990293893fbb9ef94cec797b934fef9e8b6ad438aaa",
       "lastmod": "2026-12-11",
       "title": "Aable Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Aable",
       "eventPaths": []
     },
     "/artists/austin-white-711/": {
-      "fingerprint": "9ec337723b8c081d642733829d69f908806daf4a6f652b5d7b11144acf86630d",
+      "fingerprint": "d6945f187578809f7e3191203bfccc19a8f83e844ada874254b949c1f6872091",
       "lastmod": "2026-12-11",
       "title": "Austin White 711 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Austin White 711",
@@ -39171,7 +39115,7 @@
       ]
     },
     "/artists/chris-elijah/": {
-      "fingerprint": "0d54c74bbbfb2f11470dbc2a6c6f1b119fcbbaef9bc6adbb1d8e2579273ea767",
+      "fingerprint": "c214ae39da6ae838906b11734a3549fbaf5bfa24af62eb626661978712d35a63",
       "lastmod": "2026-12-11",
       "title": "Chris Elijah Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Chris Elijah",
@@ -39180,35 +39124,35 @@
       ]
     },
     "/artists/cyf-ii/": {
-      "fingerprint": "bad544fa3566c0f7c7c7548d8cc62c3b76b1060e246f20b858739a1547e28e1d",
+      "fingerprint": "31cf7856167499370a90bb37d507aee4fd025d74e65b3109d67aa24fa7651989",
       "lastmod": "2026-12-11",
       "title": "Cyfë II Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Cyfë II",
       "eventPaths": []
     },
     "/artists/drebeeze-da-godson/": {
-      "fingerprint": "a5980ff681b8dbfd540992a529e85a7533c1f9147a8c1a5422fded72e116416d",
+      "fingerprint": "66995e2c341d650688c5d1e9e50ad002e1495967a4d9f8a822bb6cd103f6124f",
       "lastmod": "2026-12-11",
       "title": "DreBeeze Da Godson Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DreBeeze Da Godson",
       "eventPaths": []
     },
     "/artists/dyp/": {
-      "fingerprint": "46b0deece472adc51c8b095ea29aa8975f52760d4c2c69cfa8eab43b53b27340",
+      "fingerprint": "23feef506d4485963df2380e45a2ed2460f13f6449ee42e26d07596b97434af6",
       "lastmod": "2026-12-11",
       "title": "DYP Concerts & Tour Dates | Kingdom Circuit",
       "heading": "DYP",
       "eventPaths": []
     },
     "/artists/f-l-o-g-i-c/": {
-      "fingerprint": "355884e42011c3e6f9df3f13003ffae28dddf61151cc6d4c256d6ceb3b527551",
+      "fingerprint": "46ccf00909f74924a4d607c4d7f70571b26fabb530c38cf8eaa6c701143bafed",
       "lastmod": "2026-12-11",
       "title": "F.L.O.G.I.C. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "F.L.O.G.I.C.",
       "eventPaths": []
     },
     "/artists/fsg-lexy/": {
-      "fingerprint": "4ed7ab760cf80b109958ae332dc8a920d5f27bd0150a26223fe9270ee6e4eb90",
+      "fingerprint": "6f8994bc9e867ffa2be2bed6af2aba66acc67d2cc5b48477d13ab47ddb420c70",
       "lastmod": "2026-12-11",
       "title": "FSG LEXY Concerts & Tour Dates | Kingdom Circuit",
       "heading": "FSG LEXY",
@@ -39224,35 +39168,35 @@
       ]
     },
     "/artists/hypemanprince/": {
-      "fingerprint": "8d87f3e0fa0639bde2d88ab57bc8b81e57d62822ffb0eb38377c68ebeb2e3975",
+      "fingerprint": "6a8b499c1a3ba67f6cdd47cbf285df7a6b456d1ef4c4fec4861fd17b438ca955",
       "lastmod": "2026-12-11",
       "title": "HypemanPrince Concerts & Tour Dates | Kingdom Circuit",
       "heading": "HypemanPrince",
       "eventPaths": []
     },
     "/artists/j68/": {
-      "fingerprint": "5eb0798f9c81489c5b9beacdc9ad8f725ce893e1026d5135fa9a8b60e9202416",
+      "fingerprint": "6b79a648133fbca915a92c64573b3c60da962ba91ba0682a88ac2a9040653a68",
       "lastmod": "2026-12-11",
       "title": "J68 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J68",
       "eventPaths": []
     },
     "/artists/jason-terrell/": {
-      "fingerprint": "0ec62fb0e1efff8cd3d9bd9935af9a294cfc41c68f9d4fa1a0b72d13d16d7c66",
+      "fingerprint": "1d89c16194fc021472bef350472e00051bc6ca3049b926d040589d472d7f1be8",
       "lastmod": "2026-12-11",
       "title": "Jason Terrell Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jason Terrell",
       "eventPaths": []
     },
     "/artists/jay-manwell/": {
-      "fingerprint": "579dba38ccb5b470b1a9e5c2379aa728389d9354e40190b4f8dae6f19a789f5d",
+      "fingerprint": "35bfe341e787e8ded020252b10079b7446f2f983c1f930095e6c60fa9dd32d4d",
       "lastmod": "2026-12-11",
       "title": "Jay Manwell Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jay Manwell",
       "eventPaths": []
     },
     "/artists/joey-deville/": {
-      "fingerprint": "710919e2caceed61e465947980f875a9dda42c98aa67c0eceadcf28296b0d0e4",
+      "fingerprint": "d818703a9c85c8ac57d5e6caa0368aa5b534f437144139e62eea6449f3d3ba09",
       "lastmod": "2026-12-11",
       "title": "Joey DeVille Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Joey DeVille",
@@ -39268,14 +39212,14 @@
       ]
     },
     "/artists/joshuaa/": {
-      "fingerprint": "3373cb11c3fc5c01732163c4d05329fef40602bc1523c1d81f68832d4f501f05",
+      "fingerprint": "0975c8aab6f89fc1cc2fc6d2a3d90304575ffa3c75a6541bd1e67e6f1a0b8c6e",
       "lastmod": "2026-12-11",
       "title": "joshuaa* Concerts & Tour Dates | Kingdom Circuit",
       "heading": "joshuaa*",
       "eventPaths": []
     },
     "/artists/kalculus/": {
-      "fingerprint": "fc11fb51312448cbcc5ce9d443ca8a24caa9a54890ea19ef1bb66c98661b3496",
+      "fingerprint": "0c77a336e0e2fa0d3e5d163d764acd799ff21195a453945953f10e99abc0b695",
       "lastmod": "2026-12-11",
       "title": "Kalculus Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Kalculus",
@@ -39292,21 +39236,21 @@
       ]
     },
     "/artists/lathan-warlick/": {
-      "fingerprint": "c839e2a0f85ebc06a44dbe36d23b2dd9b8c99913757fca26a4833eede460a2e0",
+      "fingerprint": "3f1834fd62ea89ac5a25b29ab6c42d31947bee7d9f73232cdfed1d1c34bad8b6",
       "lastmod": "2026-12-11",
       "title": "Lathan Warlick Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lathan Warlick",
       "eventPaths": []
     },
     "/artists/levi-todd/": {
-      "fingerprint": "a112c98a9d59c204639db55a5147e28756afcca8319276f3409623bb1bfcc1d0",
+      "fingerprint": "60f2041a8b9a51301ad5f84728dcee021836afff312ed438478e04fc9574fa0e",
       "lastmod": "2026-12-11",
       "title": "Levi Todd Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Levi Todd",
       "eventPaths": []
     },
     "/artists/marqus-anthony/": {
-      "fingerprint": "c7dbd129e429a5359450f76052c06d3b844410c1e8091ab5d66d9ef7d4a19ce4",
+      "fingerprint": "0233214126f5e457a29654d1c6f447d809aa3321b5cb06792a0aa0fe63117c45",
       "lastmod": "2026-12-11",
       "title": "Marqus Anthony Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Marqus Anthony",
@@ -39322,28 +39266,28 @@
       ]
     },
     "/artists/mynista/": {
-      "fingerprint": "3f81c165f0df935444b5852111a2c64ac83c62a74eec979f6fe71490b4110b15",
+      "fingerprint": "e890b098c3f31805476e6c9862410e54c652e61e89e9af76be53d01ff49e6a29",
       "lastmod": "2026-12-11",
       "title": "Mynista Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mynista",
       "eventPaths": []
     },
     "/artists/ogk-joshua/": {
-      "fingerprint": "3ceffc3a180f8c2497965518c09e7939a7149bd74fc5522000a45de7b7f5f9d0",
+      "fingerprint": "58387ec82cfc3bcbf5191f2bd8d8b74e837f37704140f8c77ffc5ea3186217ea",
       "lastmod": "2026-12-11",
       "title": "OGK Joshua Concerts & Tour Dates | Kingdom Circuit",
       "heading": "OGK Joshua",
       "eventPaths": []
     },
     "/artists/plain-james/": {
-      "fingerprint": "fecf7636d673c349dd0c9e619559fb82c625ac64a799a5ba020ef442b17d4f39",
+      "fingerprint": "3b75384cb23448dceebb2d582c74ecf7ff254575da9cc4e62fc697500512e8a7",
       "lastmod": "2026-12-11",
       "title": "Plain James Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Plain James",
       "eventPaths": []
     },
     "/artists/ryder4christ/": {
-      "fingerprint": "2ae46f8c8a98871de8931bba02dfa5ba1d2f26cb1215c62825a6cdfc6809abb7",
+      "fingerprint": "8b7f4f631c6f1b058f8ee1fce3d3e771ac804fbe32eafd69c6706172d55fe8c8",
       "lastmod": "2026-12-11",
       "title": "Ryder4Christ Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ryder4Christ",
@@ -39361,7 +39305,7 @@
       ]
     },
     "/artists/sb-tone/": {
-      "fingerprint": "48a415ae2bc44cd39b146f047023045ee58e64d24c4713cba4b1652c0659390f",
+      "fingerprint": "7717df9523daa9d876f918ab7e7e1e33d5fa73d6722e0ab78071e07e05ed7992",
       "lastmod": "2026-12-11",
       "title": "Sb Tone Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sb Tone",
@@ -39370,14 +39314,14 @@
       ]
     },
     "/artists/truwerdz/": {
-      "fingerprint": "734c7fd72dee3d9deca924865fdc24dc307407a2785a43b3e9747771e13ccc21",
+      "fingerprint": "eaae1353de47f99bf69333ef0a2f164a2cec6f74a7da94c6f4006bd22d6a3da4",
       "lastmod": "2026-12-11",
       "title": "TruWerdz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TruWerdz",
       "eventPaths": []
     },
     "/artists/verbpro-12-4/": {
-      "fingerprint": "165efa0bb15bbe68389167d50f6c082979ba87e687774a6f14a8edc6113abdf4",
+      "fingerprint": "44b3d6d6162975f8c654b36a9a403cd8f8688cf2495826505c601d89af1dbeb5",
       "lastmod": "2026-12-11",
       "title": "VerbPro 12:4 Concerts & Tour Dates | Kingdom Circuit",
       "heading": "VerbPro 12:4",
@@ -39436,14 +39380,14 @@
       ]
     },
     "/shows/cities/": {
-      "fingerprint": "d31d419bc1580b7fb631bda6956bc536f4bcbff28a66108de39b372773e0bfdb",
+      "fingerprint": "a5ac9f765abefee9217734bfbc6737dcbd096aa4e0b87111d4cf76e29b1883d4",
       "lastmod": "2026-12-11",
       "title": "CHH shows by city | Kingdom Circuit",
       "heading": "CHH shows by city",
       "eventPaths": []
     },
     "/shows/states/": {
-      "fingerprint": "241b5dc48674cc0b886e6361bb27d9250ba417f85b41686a809ad0b8cc04288d",
+      "fingerprint": "cb79edaec6ccee48682f807cb5e275134587186951c35ea454172518e420ab24",
       "lastmod": "2026-12-11",
       "title": "CHH shows by state | Kingdom Circuit",
       "heading": "CHH shows by state",
@@ -40890,12 +40834,11 @@
       ]
     },
     "/artists/childlike-cici/north-carolina/": {
-      "fingerprint": "1153cc8284820cafb67fd919ce66c512b7862e2345ea97f8fa6669a8cba22425",
+      "fingerprint": "4753178d64c29675572bb60d275bafdeaadbb409486aeb3e6e38abca083b2102",
       "lastmod": "2026-12-11",
       "title": "Childlike CiCi Concerts in North Carolina | Upcoming Shows",
       "heading": "Childlike CiCi Concerts in North Carolina",
       "eventPaths": [
-        "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/",
         "/event/childlike-cici-at-unity-of-faith-christian-center-2026-10-24-jacksonville-fdd16c/",
         "/event/mike-teezy-at-garner-performing-arts-center-2027-02-27-garner-eb6feb/"
       ]
@@ -41624,7 +41567,7 @@
       ]
     },
     "/shows/high-point-north-carolina/": {
-      "fingerprint": "b4ed60349e442d701cd6bb88a4b0df29bcb7ec6184f181d5293fab0dc42f4c53",
+      "fingerprint": "c65233d4f78bcc3a036ae1d3b8bdaa08091030de19fbd4b258a8d91a84a589da",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in High Point, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in High Point",
@@ -42463,7 +42406,7 @@
       ]
     },
     "/shows/reidsville-north-carolina/": {
-      "fingerprint": "8ae977306e0f4465950dcddd9b8c814feff6ee3a7ed5ce67421764e7d2daca01",
+      "fingerprint": "80c610961e8401bc499659953261a5f6b7c77a6da594fc1640dcd7727b665ac9",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Reidsville, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Reidsville",
@@ -42721,7 +42664,7 @@
       ]
     },
     "/shows/grapevine-texas/": {
-      "fingerprint": "4fffb3fb013949b27e6235206fd7e79d87b5b177ef31284702bb2bedeaff4359",
+      "fingerprint": "aed7c924423aa77a6b8c6f8610e5be8a47a818fd252667871484e07208b5ded7",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Grapevine, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Grapevine",
@@ -42757,7 +42700,7 @@
       ]
     },
     "/shows/bedford-texas/": {
-      "fingerprint": "547834c17ce58762bbe93e3a40732e86dff5ee3834fa66afa1975a268eb69c9e",
+      "fingerprint": "5b42632bfde776d5703acc0f6be6b70cfa816f0bc7dddf0b053d6beb45f45885",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Bedford, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Bedford",
@@ -42914,7 +42857,7 @@
       ]
     },
     "/shows/whiteville-north-carolina/": {
-      "fingerprint": "01c10c9c721a1963c9ac22b3ca7249f1668e7e69507e3e4750070abf787f456d",
+      "fingerprint": "2e9dfa12d8f3b83fcf8af8823a7e16c335678b231945b1bfac844e6876cd5d8c",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Whiteville, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Whiteville",
@@ -43142,105 +43085,105 @@
       ]
     },
     "/artists/2timothy/": {
-      "fingerprint": "bdf3e38ec5a2715699957fe2177a4e7395c50fc8b0a978a4cee959ba8497abaa",
+      "fingerprint": "9293fcbb2fa6f3cf40026994d2b5efc9e7657cf59f94305c20a946b8f4979e5a",
       "lastmod": "2026-12-11",
       "title": "2Timothy Concerts & Tour Dates | Kingdom Circuit",
       "heading": "2Timothy",
       "eventPaths": []
     },
     "/artists/33edd/": {
-      "fingerprint": "9518ed44cfebd22fbdb7f21d7c4ca332bbcbc03a894b8b2529e245ad8771ffce",
+      "fingerprint": "3ca120679397162c60da8e2285f883560b2d3ec316ab2da4c4fa0d9f6dfdb1dd",
       "lastmod": "2026-12-11",
       "title": "33EDD Concerts & Tour Dates | Kingdom Circuit",
       "heading": "33EDD",
       "eventPaths": []
     },
     "/artists/a-dub-white/": {
-      "fingerprint": "61a338594f13d82f6db3564d4496ebe700ede22b3450bc47c8f9342f381b27c8",
+      "fingerprint": "e90cbea24f6cc639ff40e6bf06cd008fd3d1f45378040d3ee6079f9856cc12f8",
       "lastmod": "2026-12-11",
       "title": "A-Dub White Concerts & Tour Dates | Kingdom Circuit",
       "heading": "A-Dub White",
       "eventPaths": []
     },
     "/artists/ambassador-ox/": {
-      "fingerprint": "c872a6532f5a361f8a1a01fe6b3f6b060bfd3d2e9d47829b137e26d54f950d02",
+      "fingerprint": "c6e47d287799f0d5b7becb8f96d5c9b4c1d12102a96287924513b501f72af5fa",
       "lastmod": "2026-12-11",
       "title": "Ambassador Ox Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ambassador Ox",
       "eventPaths": []
     },
     "/artists/anewmefr/": {
-      "fingerprint": "71b2d6468a7e930668fe4f8916a8db865df84f6918c2ac3cea9e4afc18b23841",
+      "fingerprint": "200716b3424a5896cad6d2740983b9c3013c452b940a4f70ea15b611b58f0852",
       "lastmod": "2026-12-11",
       "title": "Anewmefr Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Anewmefr",
       "eventPaths": []
     },
     "/artists/anomilli/": {
-      "fingerprint": "31027cc0a04564f6249e78ae4936049ba73b877711b68162bfd2bc23b4e8b13c",
+      "fingerprint": "52dfac81d0dbf6a9909508dcca6f7e05146d6ad5ab40feddb8ea39b1be1bd685",
       "lastmod": "2026-12-11",
       "title": "Anomilli Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Anomilli",
       "eventPaths": []
     },
     "/artists/big-fil/": {
-      "fingerprint": "9b79475ef80f5b9d182d95071711d59abbc077b4e60120793efb4a40cfa7cc90",
+      "fingerprint": "8532e21627f670e2fc62fb2e1ba2226c85defe3d5cfe1a1ef6019c5da575de64",
       "lastmod": "2026-12-11",
       "title": "BIG FIL Concerts & Tour Dates | Kingdom Circuit",
       "heading": "BIG FIL",
       "eventPaths": []
     },
     "/artists/blayne/": {
-      "fingerprint": "f1f72812384f1dcea42afdfd40338fc45933197ae387eec1c4e0eefa2184cdf2",
+      "fingerprint": "74817ae4d749595acea6e1805049ec6910aeeba231c83476a06f1f5803c73f15",
       "lastmod": "2026-12-11",
       "title": "Blayne Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Blayne",
       "eventPaths": []
     },
     "/artists/byron-tobias/": {
-      "fingerprint": "6b5ae74477606e54667ffae256302ffae90921efeb5f9f4cec48bc7e968ca16e",
+      "fingerprint": "1db8bfc5996b423fdebd8211e7adc2414ee9e8c3ed49d6cdc4cb212f4b825ef8",
       "lastmod": "2026-12-11",
       "title": "Byron Tobias Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Byron Tobias",
       "eventPaths": []
     },
     "/artists/cadence/": {
-      "fingerprint": "3edcae127bd02766969e9836b98b477fbc316a4b396c45a51055bb94f213bd0a",
+      "fingerprint": "af2d66acd32f37f4bbae26b5740f19478d8ffa7dc264186ed9789b3887b1e4fc",
       "lastmod": "2026-12-11",
       "title": "Cadence Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Cadence",
       "eventPaths": []
     },
     "/artists/christ-saved-jv/": {
-      "fingerprint": "33e133a5c49ae0c615be0cc18872812dd593e1a04bd8cc5134bb96c7bb8bfd2b",
+      "fingerprint": "60f2cc4efd821e107a85cc5f06f97018d6490629a92a2fc79c6b9a86435e6c64",
       "lastmod": "2026-12-11",
       "title": "Christ Saved JV Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Christ Saved JV",
       "eventPaths": []
     },
     "/artists/crash-muzic/": {
-      "fingerprint": "dbec241b818e4e36ec6ae8516adb7d0b8db83697699543db4749520e1c0e49ad",
+      "fingerprint": "b9b35e2b19bf3928b01ff1106664a2517d11b780259d368640bad0415cb04712",
       "lastmod": "2026-12-11",
       "title": "Crash Muzic Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Crash Muzic",
       "eventPaths": []
     },
     "/artists/crusif/": {
-      "fingerprint": "82e2d15dda85e389b86afb537e2e6555ec453dfe07f0de62397ad59a9d4c0f36",
+      "fingerprint": "ce55ffabf9795df95fe52ba73f6ef0784098841cd4b06b99e47cdba193144ee4",
       "lastmod": "2026-12-11",
       "title": "Crusif Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Crusif",
       "eventPaths": []
     },
     "/artists/d-i-d-a-c-t-i-c/": {
-      "fingerprint": "b04f42479767bcfa8f55ae26bf74d4e5c7e8909596bac5bed9d9656630618f20",
+      "fingerprint": "489bf3c03e6f2743c1b221e2d42e4f1aac9eaee38c67f0c4e343ed111669e722",
       "lastmod": "2026-12-11",
       "title": "D.I.D.A.C.T.I.C. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "D.I.D.A.C.T.I.C.",
       "eventPaths": []
     },
     "/artists/da-representa/": {
-      "fingerprint": "6db4732a0ac98e1f642cfb738b15fc6666b8fa28cbbe89931c060a1d13f56774",
+      "fingerprint": "6bdf43a7a0a18a48aca44e56eea36d096a5ab15df4471c8f4880f4f0e6127a7d",
       "lastmod": "2026-12-11",
       "title": "Da Representa Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Da Representa",
@@ -43257,28 +43200,28 @@
       ]
     },
     "/artists/dame-minor/": {
-      "fingerprint": "0fee790a41b290fdce9476eb6712e53339e4c011d7779f8040155822de4ccedd",
+      "fingerprint": "28166d9ff6dd713e16210e733a80506d12200bbe9a3df32debcadb95cd011b11",
       "lastmod": "2026-12-11",
       "title": "Dame Minor Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dame Minor",
       "eventPaths": []
     },
     "/artists/dedge-p/": {
-      "fingerprint": "b3a530218000f6aa1c4e9bfc2ebef519b102a776959bcad811b28c09c186566a",
+      "fingerprint": "c8b0d80d6a1e24c986fc67ac62bc2b12b9c58ff4b1d68206f428212f4eb7863e",
       "lastmod": "2026-12-11",
       "title": "Dedge P Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Dedge P",
       "eventPaths": []
     },
     "/artists/e-bell/": {
-      "fingerprint": "fcb174a369d1029b8d638fca0fce9f562d9d9e5cf51b9152ca06560cd77dd794",
+      "fingerprint": "4eb9ba2a72ab404e13e3bdf147328924d7fbb8c4bcbfdca673a230e6e4fb5cb0",
       "lastmod": "2026-12-11",
       "title": "E BELL Concerts & Tour Dates | Kingdom Circuit",
       "heading": "E BELL",
       "eventPaths": []
     },
     "/artists/ecsile/": {
-      "fingerprint": "1028b9b82d005d645580e00cd5bc33d23fef6dc4c9d77e32c802ba20dde81ec0",
+      "fingerprint": "88da6c991524a3dd65443a59b2ed430222396b9193861b6e33e7b83207b4eb53",
       "lastmod": "2026-12-11",
       "title": "eCsiLe Concerts & Tour Dates | Kingdom Circuit",
       "heading": "eCsiLe",
@@ -43287,42 +43230,42 @@
       ]
     },
     "/artists/fable/": {
-      "fingerprint": "9ef51be22e1c093ce35fb38240d6d6f50ed8b429a08c1279ab11e11703b5ab29",
+      "fingerprint": "cd7983c74f504deb8eb542a796ad6946c2f3375ee0cf124a3c4bb41da811b75a",
       "lastmod": "2026-12-11",
       "title": ".Fable. Concerts & Tour Dates | Kingdom Circuit",
       "heading": ".Fable.",
       "eventPaths": []
     },
     "/artists/fearless4real/": {
-      "fingerprint": "5cee1729fb4964f301aac7a88131de9e3c53db7dae546b2db62f83d94a7781cb",
+      "fingerprint": "31e0d7dd6418f0ce8f133ecf409fef3018365cd1e85e372346d893b52323c1c1",
       "lastmod": "2026-12-11",
       "title": "FEARLESS4REAL Concerts & Tour Dates | Kingdom Circuit",
       "heading": "FEARLESS4REAL",
       "eventPaths": []
     },
     "/artists/foreword-nation/": {
-      "fingerprint": "8ce8a417c5209bb325f42c3332d1ba9d875794ce90785dab04d34617fc691691",
+      "fingerprint": "94758ba6b20dc595b4da644e8018e5e65bfa2bfa81637c31cabce5bb0dbb88ba",
       "lastmod": "2026-12-11",
       "title": "Foreword Nation Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Foreword Nation",
       "eventPaths": []
     },
     "/artists/g-g-g/": {
-      "fingerprint": "c7ecdfe7ce1b831ac4657b8caeb968908fa148eed4af5bdaad9e8a8da7af250f",
+      "fingerprint": "990862168123eb35bfc307fb3500a10f423c8ca913f2572718a2afa20aa5805e",
       "lastmod": "2026-12-11",
       "title": "G.G.G. Concerts & Tour Dates | Kingdom Circuit",
       "heading": "G.G.G.",
       "eventPaths": []
     },
     "/artists/godbl3ss/": {
-      "fingerprint": "8063e72f4e4fa011be5d14c895e2d655258a17767ed041377d794c1471ad100e",
+      "fingerprint": "a138cb94a82b8406f929f91c3b38c2230fc27c6df05c36f6b431658a73d6f7a3",
       "lastmod": "2026-12-11",
       "title": "GODBL3SS Concerts & Tour Dates | Kingdom Circuit",
       "heading": "GODBL3SS",
       "eventPaths": []
     },
     "/artists/habibi-matt/": {
-      "fingerprint": "0d6a385d59b5143d6b034a61a6668c616532dee26c3866b5ee76709ec9ff8716",
+      "fingerprint": "bf8c207f0c99ee76ba7e98a9d38da6a85c73e5cb16dd0022092d74a67271a81c",
       "lastmod": "2026-12-11",
       "title": "Habibi Matt Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Habibi Matt",
@@ -43339,14 +43282,14 @@
       ]
     },
     "/artists/holy-ydfc/": {
-      "fingerprint": "50ca9beee150c09ce85a4095e06abbf2d93721c76ee52715ea17b13e411aa92d",
+      "fingerprint": "8f60ee1b0741818f764cc16263f56c4756736a8b0463d13321674a877708be7c",
       "lastmod": "2026-12-11",
       "title": "Holy YDFC Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Holy YDFC",
       "eventPaths": []
     },
     "/artists/hope-deala/": {
-      "fingerprint": "3b7f81ab22c152253b486d2cc139a5b736b191b23661eb462a8e5bf9fcfadf6e",
+      "fingerprint": "61f1be192c3ade346904d65802fffd572bfbb13612333ec7889af6e612e8f531",
       "lastmod": "2026-12-11",
       "title": "Hope Deala Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Hope Deala",
@@ -43365,35 +43308,35 @@
       ]
     },
     "/artists/ilish/": {
-      "fingerprint": "17350399233edaa1c3acde082d7d07c519caae2901dbfd5d5ccdcb64d2495ef0",
+      "fingerprint": "264b8d82c26a0b3b2aded741b07fcf366a4c50ce073e67c97b333a5962e7044f",
       "lastmod": "2026-12-11",
       "title": "ILISH Concerts & Tour Dates | Kingdom Circuit",
       "heading": "ILISH",
       "eventPaths": []
     },
     "/artists/intellect/": {
-      "fingerprint": "c3911ebd07b5345580b525cb4e4ebebcfb1e95bf27bfc65e522e79b329ea40a5",
+      "fingerprint": "27032bc83e1c1f11ee22316ace8fb25ef33982f02521b4b3aad376409693bca7",
       "lastmod": "2026-12-11",
       "title": "iNTELLECT Concerts & Tour Dates | Kingdom Circuit",
       "heading": "iNTELLECT",
       "eventPaths": []
     },
     "/artists/isaiah-flames/": {
-      "fingerprint": "453eb8c6cf77d27660ddeaf1ead83489459f45fd300e7afb29b140b9be85bb47",
+      "fingerprint": "66145aafd750a6a58d14c47d7ff3b031085dda5a37513dfcc0de0ad905852fd3",
       "lastmod": "2026-12-11",
       "title": "Isaiah Flames Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Isaiah Flames",
       "eventPaths": []
     },
     "/artists/issa-rebel/": {
-      "fingerprint": "1e4b9033734bccce8e626e51f37aae49675802fecbed7ea89d4aa6c6d6a2e294",
+      "fingerprint": "7d99042b847d4c3e5590356a25d08b8ee2897589ad9759097a736528509441c9",
       "lastmod": "2026-12-11",
       "title": "Issa Rebel Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Issa Rebel",
       "eventPaths": []
     },
     "/artists/j-fieldz/": {
-      "fingerprint": "eae026de03baceac5a74ce3b3693a9e478ea7256c9632f12da9fce9bd3bc8c3e",
+      "fingerprint": "79c977bd6b43e33029d95464c12b4a7255c0b420641c62e372c4be8abc38c3f8",
       "lastmod": "2026-12-11",
       "title": "J.Fieldz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "J.Fieldz",
@@ -43402,21 +43345,21 @@
       ]
     },
     "/artists/jah-heer/": {
-      "fingerprint": "4bbe6db56a610c4e96a414def358abedfe22858e570953653c331c6a839a499f",
+      "fingerprint": "7c721253a7c62ce40186e752634a28ee8b7dc0f39d189c396f71e24b50899a27",
       "lastmod": "2026-12-11",
       "title": "Jah Heer Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jah Heer",
       "eventPaths": []
     },
     "/artists/jdaven/": {
-      "fingerprint": "d30e4d12f0825b15700296a858c8f0915072510e1b6f3dba5dae0b88a128d59d",
+      "fingerprint": "c19c9e19b5fb16d853f34ae71ad700641c5993a0fbe860b494a207de28ca1946",
       "lastmod": "2026-12-11",
       "title": "JDaven Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JDaven",
       "eventPaths": []
     },
     "/artists/jefedapreacher/": {
-      "fingerprint": "2834e923f182cfaa6b6df70be31822d284ce4b62da61992fd6f2228120c10849",
+      "fingerprint": "4404b0296c4efe3a9ef0632b827f7f3ff75f4ac33ab638fc6f9723434a564eb7",
       "lastmod": "2026-12-11",
       "title": "Jefedapreacher Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jefedapreacher",
@@ -43425,7 +43368,7 @@
       ]
     },
     "/artists/jerrell-golden/": {
-      "fingerprint": "d2a311cc1fcaf13496600463f4c78c58254021ef66a0f56270a6cf034235ef61",
+      "fingerprint": "87d58a61d75241831e3a612e4b22b1a8b8c0d5a7e2763e33abba12dfb066aa1a",
       "lastmod": "2026-12-11",
       "title": "Jerrell Golden Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Jerrell Golden",
@@ -43452,56 +43395,56 @@
       ]
     },
     "/artists/jodavsco/": {
-      "fingerprint": "9d9184612f7f564ae995736bbf4f877403c775ceaff5762ef41eb49b8989c1cf",
+      "fingerprint": "ffedc3133741085842b6fc531e7bbff8731c4d3f2ede16b652dcd320bd6ec852",
       "lastmod": "2026-12-11",
       "title": "JoDavSco Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JoDavSco",
       "eventPaths": []
     },
     "/artists/joshua-kriese/": {
-      "fingerprint": "d97550e714f01360c03d5f6509db607e395f75a333380f3dde42b4abc232a475",
+      "fingerprint": "07dc29bbfb7c4161f39732de033891b27c36b7772c82c4039e579ad43d8c6945",
       "lastmod": "2026-12-11",
       "title": "Joshua Kriese Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Joshua Kriese",
       "eventPaths": []
     },
     "/artists/juel-anthony/": {
-      "fingerprint": "02374e6c0c1209b52aabe51d9712e249178fce35e07bff1c479fd75e885ae2d0",
+      "fingerprint": "6b3babc3b7a7ecc1ec4306e6595d0ab0394660c246507347a8e67cef088c3583",
       "lastmod": "2026-12-11",
       "title": "Juel Anthony Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Juel Anthony",
       "eventPaths": []
     },
     "/artists/jusjames/": {
-      "fingerprint": "95b20dc85687f1dcf328df3c97eeba2d69851bc437d92bbfe91f425d5c847b75",
+      "fingerprint": "a2cd6d6ea6d06dd6904113d83caa955499b10f45a81cf96163f20507eb541607",
       "lastmod": "2026-12-11",
       "title": "JusJames Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JusJames",
       "eventPaths": []
     },
     "/artists/just-stevie/": {
-      "fingerprint": "71c9f5385d5877913d614fdb217945fe8c2c809096229e187247abc837023cbc",
+      "fingerprint": "7ea651184b2d0c2980ccee2425128ab5ed207c7de8992d25d26eca52b0ca5bf2",
       "lastmod": "2026-12-11",
       "title": "just stevie Concerts & Tour Dates | Kingdom Circuit",
       "heading": "just stevie",
       "eventPaths": []
     },
     "/artists/justin-martyr/": {
-      "fingerprint": "7fbd8de71d6c47083f42ddb750f574d788f32e39f2cddf8be851dfdc1997c5aa",
+      "fingerprint": "5d16de7df6fa64dfb3c85f210b51fa321a8e63eeae8803a320b2e7821fd5c72f",
       "lastmod": "2026-12-11",
       "title": "Justin Martyr Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Justin Martyr",
       "eventPaths": []
     },
     "/artists/justmic/": {
-      "fingerprint": "15546cb07fa452d97c2c4866c1bdf045431aa3647424610e1ea1d70fd63f841c",
+      "fingerprint": "390bbc8ccef24d40d08470bf29abdbc30dcd23e9b8d25684fd0e880ae23b8c44",
       "lastmod": "2026-12-11",
       "title": "JustMic Concerts & Tour Dates | Kingdom Circuit",
       "heading": "JustMic",
       "eventPaths": []
     },
     "/artists/k-cartel/": {
-      "fingerprint": "f9fb2845ce14ccb4fd70a81091cf4e5bae419721da3b5aff15f5ab8309d064bd",
+      "fingerprint": "30b3a98a0d01967c3bd95c64094a8d6b28a72d282c95201f507eb8716c94bc9c",
       "lastmod": "2026-12-11",
       "title": "K. Cartel Concerts & Tour Dates | Kingdom Circuit",
       "heading": "K. Cartel",
@@ -43517,7 +43460,7 @@
       ]
     },
     "/artists/king-chav/": {
-      "fingerprint": "e02ffa348a3ab5a91a78c6002b040ec5916b022097b093da6a7bc918bd1e590d",
+      "fingerprint": "dcdf2184902e4a83402bf3e652a056857d574c1216d39699926179d00db8e5b7",
       "lastmod": "2026-12-11",
       "title": "King Chav Concerts & Tour Dates | Kingdom Circuit",
       "heading": "King Chav",
@@ -43526,14 +43469,14 @@
       ]
     },
     "/artists/king-james-version/": {
-      "fingerprint": "57a0e8779e76e23ed53ed659124a3cdbbc81f489700115efa9d8c47674bf885e",
+      "fingerprint": "ec17ccf58920cf17013f14849190f6a9d066146c71fba130039e2932a1cce7ce",
       "lastmod": "2026-12-11",
       "title": "King James Version Concerts & Tour Dates | Kingdom Circuit",
       "heading": "King James Version",
       "eventPaths": []
     },
     "/artists/king-kami/": {
-      "fingerprint": "61d678be2f1c825911ceda9fe0205c1c4a7fbfaa8c7f85d4fb16ee85b73d9ee3",
+      "fingerprint": "a317754636b2d84eb8a6599223bc5723cc470b819bbb10474c8b8b7c57e41a5e",
       "lastmod": "2026-12-11",
       "title": "King Kami Concerts & Tour Dates | Kingdom Circuit",
       "heading": "King Kami",
@@ -43558,14 +43501,14 @@
       ]
     },
     "/artists/liktheartist/": {
-      "fingerprint": "c6e17f314486c8e76cf780aa293e7d87cd4bec10d283eb27cd530ebf937f2d4d",
+      "fingerprint": "282fa8ced6aabec71186ceb17c6bb6c2dc6842fd727c48ba4f1f4f1b4cabc6de",
       "lastmod": "2026-12-11",
       "title": "LIKTHEARTIST Concerts & Tour Dates | Kingdom Circuit",
       "heading": "LIKTHEARTIST",
       "eventPaths": []
     },
     "/artists/lil-raskull/": {
-      "fingerprint": "151d963c5397cd3d02659fa33cf11ab13e6631c6324b7d50030344aa93a21bb5",
+      "fingerprint": "6e796d3500fa374a9d57faa10ef4738133b202ff417bd2d7fd43d20291f32811",
       "lastmod": "2026-12-11",
       "title": "Lil Raskull Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lil Raskull",
@@ -43581,21 +43524,21 @@
       ]
     },
     "/artists/lowkey-christian-rapper/": {
-      "fingerprint": "1ff759f6c65d657a0721f98c2f696f4185854bc3118402c8f77a0c9bf5ee0bf7",
+      "fingerprint": "bf02cc70b8ea5faf2d01aca27d3f146834427e1b6eaa76fd64880957bad8ceba",
       "lastmod": "2026-12-11",
       "title": "Lowkey Christian Rapper Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lowkey Christian Rapper",
       "eventPaths": []
     },
     "/artists/lu-bennett/": {
-      "fingerprint": "b4bd76bab6810e86a4f711a5e9eb269865d144d1b2ea822476386a7d68658309",
+      "fingerprint": "62fcaf8b5dceb0f300a8997e019e4cb2a2cc5b114f512c8b82f1a41463b4aee4",
       "lastmod": "2026-12-11",
       "title": "Lu Bennett Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lu Bennett",
       "eventPaths": []
     },
     "/artists/lyrical-levite/": {
-      "fingerprint": "b6def0e2cb407a9ad78495388bf9de0e9c5aab661a25314cc051b06276770c9d",
+      "fingerprint": "c0712905f5280193946e35754a964e895d3d93e5a62a87a0e25179b558d55d87",
       "lastmod": "2026-12-11",
       "title": "Lyrical Levite Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Lyrical Levite",
@@ -43604,35 +43547,35 @@
       ]
     },
     "/artists/malachi-divine/": {
-      "fingerprint": "90a39ed32211ec62c3d28ef33b578b9dff621c13faa17683d0fede1d37387d72",
+      "fingerprint": "6e668d354da76ba2762c366f025b7397f9968742d5e80cd1d2e1eed0ed922c44",
       "lastmod": "2026-12-11",
       "title": "Malachi Divine Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Malachi Divine",
       "eventPaths": []
     },
     "/artists/mendo/": {
-      "fingerprint": "1aed25d683be0e5ead95f1975439a93636cf9ff0b7fe6db8c7da636930617cdc",
+      "fingerprint": "17ddb22a30a8027ff4eb903132f1bc051bee418878ba6f03cc15381ce6f76ff6",
       "lastmod": "2026-12-11",
       "title": "Mendo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Mendo",
       "eventPaths": []
     },
     "/artists/mvrco/": {
-      "fingerprint": "6999a11cce0fbcb93cabcabc96037d33a63792ef8ff8f0025b52c26e973ceb7a",
+      "fingerprint": "08400e6942379dd740104996655dda8a03f50953f4869aea771596d434741632",
       "lastmod": "2026-12-11",
       "title": "MVRCO Concerts & Tour Dates | Kingdom Circuit",
       "heading": "MVRCO",
       "eventPaths": []
     },
     "/artists/noaj/": {
-      "fingerprint": "e55f27d1e4a2a2b99b5b664646cb2d280537408ca3d5a7757716be13ff68b739",
+      "fingerprint": "a66292ad355df9778a998aa7a88524873840036de618b1da7adcb85621b65859",
       "lastmod": "2026-12-11",
       "title": "NoaJ Concerts & Tour Dates | Kingdom Circuit",
       "heading": "NoaJ",
       "eventPaths": []
     },
     "/artists/oryan-latin/": {
-      "fingerprint": "af2d9453232976d9b8060f6ecc4fdea251d1c2f348e0138624bb5f1cccd7f9c0",
+      "fingerprint": "39979f122ecc491561146089684e1c60c17a8a99f16f702e3ab0ac1f73f1134e",
       "lastmod": "2026-12-11",
       "title": "Oryan Latin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Oryan Latin",
@@ -43648,7 +43591,7 @@
       ]
     },
     "/artists/peace2irin/": {
-      "fingerprint": "84742f53b941bcd2a44b5f0e6299caa597f26cf2d15434550265b04169133e30",
+      "fingerprint": "ce91ac3eeaa70b769a2aed611bec0a69dca7a3f8e39b518b05d99df715d15496",
       "lastmod": "2026-12-11",
       "title": "peace2irin Concerts & Tour Dates | Kingdom Circuit",
       "heading": "peace2irin",
@@ -43657,56 +43600,56 @@
       ]
     },
     "/artists/prince-petey/": {
-      "fingerprint": "b35512c4d6041d435c3482bf36819307c0a6f087979732e74735735247fca4cf",
+      "fingerprint": "18371de2db6341b88a5a7cc50f18877c015428c7700d12670678a2eb8d6d2fd0",
       "lastmod": "2026-12-11",
       "title": "Prince Petey Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Prince Petey",
       "eventPaths": []
     },
     "/artists/proclaim/": {
-      "fingerprint": "2ce8bb1512747b086705646899f535b3dec12275a3cb21f4d4c8b2d25eb70405",
+      "fingerprint": "6d51be04c62c84d907e4d8a0db86713025cf0eac1df59c192e6037c5416aca24",
       "lastmod": "2026-12-11",
       "title": "Proclaim Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Proclaim",
       "eventPaths": []
     },
     "/artists/profound-artist/": {
-      "fingerprint": "10bf59b72fea126be09945d45c7ff2c946bf77479152a46f7197daf772c73bea",
+      "fingerprint": "ad73687b88a12876f72c512a1082a247596e6b7b21275dce79c26af4051496f2",
       "lastmod": "2026-12-11",
       "title": "Profound Artist Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Profound Artist",
       "eventPaths": []
     },
     "/artists/rajan-monroe/": {
-      "fingerprint": "d2954726e703617843b23daaf5e55ea62896f54234cfbb8eaded87b8a80d6972",
+      "fingerprint": "f0914fdc37b0cfd820d9e3c70ab48f1b1158f65e7c7cff5028232ee24bb3aeb5",
       "lastmod": "2026-12-11",
       "title": "RaJan Monroe Concerts & Tour Dates | Kingdom Circuit",
       "heading": "RaJan Monroe",
       "eventPaths": []
     },
     "/artists/ray2k/": {
-      "fingerprint": "41f5142308a4e3e60094d1ecc3757660d16dc77d13149f5b5fccf66dcc51446b",
+      "fingerprint": "ea4c09001a3754eb7c29f88ab727d3d3e87ab33b3f322100b02891072532123d",
       "lastmod": "2026-12-11",
       "title": "Ray2k Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Ray2k",
       "eventPaths": []
     },
     "/artists/reborn-tha-rebizzle/": {
-      "fingerprint": "ba59301048052de15406500bac1521cd84a8836790d5b866c4e797d432f1693d",
+      "fingerprint": "2505aa60cd59ebe1142ff560db51c37412bc6ae1e7c4ba68e7b21c04204d5127",
       "lastmod": "2026-12-11",
       "title": "Reborn tha Rebizzle Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Reborn tha Rebizzle",
       "eventPaths": []
     },
     "/artists/saint-rj/": {
-      "fingerprint": "f4d00dc07236f813fc38478a2a14894d5d5d25f96b6d01e9ce52fe86c3c66d8a",
+      "fingerprint": "791aff9dc0217e0d3a990fe4c1393673960faf28c3adba1b4362ac0dbf5ed011",
       "lastmod": "2026-12-11",
       "title": "SAINT RJ Concerts & Tour Dates | Kingdom Circuit",
       "heading": "SAINT RJ",
       "eventPaths": []
     },
     "/artists/sean-campbell/": {
-      "fingerprint": "2d5353573c1a3ac7a0b6512d25614e4b7e1a135c9348dadf66ae705de255c9d5",
+      "fingerprint": "8e2582d03b7d407c6551bdd7e9031792d882e0c334ca70f1b1f310f25cc702fc",
       "lastmod": "2026-12-11",
       "title": "Sean Campbell Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Sean Campbell",
@@ -43731,14 +43674,14 @@
       ]
     },
     "/artists/teibo/": {
-      "fingerprint": "a24e51a442eaf2e62b4c3d2af419186ddbee3f7add4d1f6e2768f29e54b6243d",
+      "fingerprint": "7cc6a5f466a8a8f4130a07a2d7ec2994ac9b6380fa3995a5c3a15a1f7989b600",
       "lastmod": "2026-12-11",
       "title": "Teibo Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Teibo",
       "eventPaths": []
     },
     "/artists/the-minista/": {
-      "fingerprint": "50ac06534f2b4eee49c178e48809182b24b67adc820b8e6e216dc59fb4a36b1d",
+      "fingerprint": "c2ba99f659f2b5e6c664dcd211e5733f196f40bf32809907108d68203d480a09",
       "lastmod": "2026-12-11",
       "title": "The Minista Concerts & Tour Dates | Kingdom Circuit",
       "heading": "The Minista",
@@ -43763,7 +43706,7 @@
       ]
     },
     "/artists/truthwon/": {
-      "fingerprint": "a5db16903e69e13b0335d0b0647d7627cc0fc5451c7caf8e80f2354a2e11b51d",
+      "fingerprint": "0071c323d399b5cf3f267abea234cc6e2fcafef11f362781b2aa91f69207bb10",
       "lastmod": "2026-12-11",
       "title": "TruthWon Concerts & Tour Dates | Kingdom Circuit",
       "heading": "TruthWon",
@@ -43780,42 +43723,42 @@
       ]
     },
     "/artists/wxlf/": {
-      "fingerprint": "2f26795c425bac1f68f4addb66ac6c65ced3b3316e038f7256edd944b2a6e019",
+      "fingerprint": "bfc010ca41a11718be393740156adf21ab3d68902819da5459f0d687d1fa47c1",
       "lastmod": "2026-12-11",
       "title": "WXLF Concerts & Tour Dates | Kingdom Circuit",
       "heading": "WXLF",
       "eventPaths": []
     },
     "/artists/yasherr/": {
-      "fingerprint": "6b7a0541d1dd0144fcf7a32f9ad3d587f08ee688953d605b6a4be5fb0de4fb01",
+      "fingerprint": "a47c75333218c4407c19f184d33f6019e0cf5469bacc2b73556d9ca1ce2e33c2",
       "lastmod": "2026-12-11",
       "title": "Yasherr Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Yasherr",
       "eventPaths": []
     },
     "/artists/yoshuathemessenger/": {
-      "fingerprint": "388437ac2e575bb51a6e07f6924621fb18f8afede762c4d9da5388460ad60e1d",
+      "fingerprint": "adcdaca1174e4f353768529394e28ffee974fe8e1a3ed280bbd506440a7e1ac4",
       "lastmod": "2026-12-11",
       "title": "YoshuaTheMessenger Concerts & Tour Dates | Kingdom Circuit",
       "heading": "YoshuaTheMessenger",
       "eventPaths": []
     },
     "/artists/yungsoloman/": {
-      "fingerprint": "b690dccae40aeeb37d89fb9896fa32a0c0cef960b3bc2909950e6d9d63c3298d",
+      "fingerprint": "4d783561ddf7940eb058a510f2a1ea7ec7cf83d6bf070da902c3b7b017f74e4f",
       "lastmod": "2026-12-11",
       "title": "YungSoloman Concerts & Tour Dates | Kingdom Circuit",
       "heading": "YungSoloman",
       "eventPaths": []
     },
     "/artists/zae-ortiz/": {
-      "fingerprint": "14bfc94f22cf582891c3d064027a81e47851bfa225a2a9f6b18fa3e878c59925",
+      "fingerprint": "ec46021b19653a7b3331d85f2d4e00d30522c8d55abc26995ceab8a735cb53bc",
       "lastmod": "2026-12-11",
       "title": "Zae Ortiz Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Zae Ortiz",
       "eventPaths": []
     },
     "/artists/zono/": {
-      "fingerprint": "7f77a6cbf9cfed216b261aeaa938e552ef7103f746d4d0114cfa32a29cdf1968",
+      "fingerprint": "eac5bde1c0f45ed34dd617c00a0559a21b40c0126f09ab1da7c78699f0c7dc8a",
       "lastmod": "2026-12-11",
       "title": "Zono Concerts & Tour Dates | Kingdom Circuit",
       "heading": "Zono",
@@ -45827,7 +45770,7 @@
       ]
     },
     "/shows/hickory-north-carolina/": {
-      "fingerprint": "f1de9e4c1923d3f1ceab862bfaed776dd0f9b363c59a3d1bfadc9d784d5eb610",
+      "fingerprint": "2aa2166b7f10c19dcdb70ed5d6e464d86fe0eafd02bd9ec9b6b58a372b63a87b",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Hickory, NC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Hickory",
@@ -45916,7 +45859,7 @@
       ]
     },
     "/chh/shows/2027/totals/": {
-      "fingerprint": "8ad59ba829a5f4935f313c7560803d7c3d9fde0f565cf66dfea18f9ebb0afb68",
+      "fingerprint": "1660a3a60629371f821e4f69182b256ced6e08f78542079af79556b1aa624f55",
       "lastmod": "2026-12-11",
       "title": "2027 Christian Hip Hop Concerts | Show Totals by Artist",
       "heading": "2027 CHH Concerts Show Totals by Artist",
@@ -45963,7 +45906,7 @@
       "eventPaths": []
     },
     "/shows/pearland-texas/": {
-      "fingerprint": "7b62e9db0ed70f174bf676bfa56650cdbd4fcbc07ba8f33cacb88ce015d13715",
+      "fingerprint": "2ec6d6c182b442f5b746b0ad67dce9831cb078b58fef18caaf89509810e8c4aa",
       "lastmod": "2026-12-11",
       "title": "Christian Hip-Hop & Rap Concerts in Pearland, TX | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Pearland",
@@ -46393,5 +46336,5 @@
     "/event/stixx-aka-conejo-at-zeyzey-2026-10-15-miami-b00619/",
     "/event/winterslam-charity-tournament-5th-anniversary-2026-12-05-forest-park-eb8be2/"
   ],
-  "publishedAt": "2026-12-11T14:42:39.987764+00:00"
+  "publishedAt": "2026-12-11T15:13:38.256392+00:00"
 }
