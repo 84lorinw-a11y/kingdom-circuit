@@ -17610,6 +17610,7 @@
     "postalCode": "34476",
     "country": "US",
     "artists": [
+      "Jonathan Stamper",
       "Kaden Jordan",
       "DJ Bryce G",
       "Xeem",
@@ -17617,38 +17618,40 @@
     ],
     "headliner": "",
     "advertisedBilling": [
+      "Jonathan Stamper",
+      "Joyful Noize",
       "Kaden Jordan",
-      "DJ Bryce G",
-      "Xeem",
-      "C. Lynn"
+      "XEEM",
+      "C.LYNN"
     ],
     "officialBill": [
+      "Jonathan Stamper",
+      "Joyful Noize",
       "Kaden Jordan",
-      "DJ Bryce G",
-      "Xeem",
-      "C. Lynn"
+      "XEEM",
+      "C.LYNN"
     ],
     "eventType": "concert",
     "status": "scheduled",
     "officialUrl": "https://www.ournextchurch.com/unfltrd",
     "ticketUrl": "https://www.ournextchurch.com/unfltrd",
-    "image": "assets/events/unfltrd-ocala-2026-12-11-official.jpg",
+    "image": "assets/events/unfltrd-ocala-2026-12-11-next-church-countdown.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
     "detailImageLayout": "portrait",
-    "imageSource": "Original official artist announcement artwork",
-    "imageSourceUrl": "https://www.instagram.com/thejoyfulnoize/p/DezymeAH7vx/",
+    "imageSource": "Original UNFLTRD ’26 flyer from the organizer",
+    "imageSourceUrl": "https://www.instagram.com/p/Dguf4q6BVYV/",
     "lineupExplicit": true,
     "musicConfirmed": true,
     "authority": "official_event",
     "confidence": "high",
     "sourceName": "NEXT CHURCH — official UNFLTRD lineup and schedule",
     "firstSeen": "2026-09-12T14:26:19Z",
-    "lastVerified": "2026-10-26T01:45:07Z",
-    "auditVerified": "2026-10-25",
-    "publicDescription": "Free youth and young adult event at NEXT CHURCH with announced music guests Kaden Jordan, DJ Bryce G / The Joyful Noize, XEEM and C. Lynn. Doors open at 6 PM and the program starts at 7 PM. Individual performance times have not been announced.",
-    "description": "Free youth and young adult event at NEXT CHURCH with announced music guests Kaden Jordan, DJ Bryce G / The Joyful Noize, XEEM and C. Lynn. Doors open at 6 PM and the program starts at 7 PM. Individual performance times have not been announced.",
+    "lastVerified": "2026-12-11T14:53:00+00:00",
+    "auditVerified": "2026-12-11",
+    "publicDescription": "Jonathan Stamper leads worship and Tyler Sterban speaks at UNFLTRD ’26. The after-show features Joyful Noize (DJ Bryce G), Kaden Jordan, XEEM and C.LYNN. Admission is free. Doors open at 6 PM and the program starts at 7 PM.",
+    "description": "Jonathan Stamper leads worship and Tyler Sterban speaks at UNFLTRD ’26. The after-show features Joyful Noize (DJ Bryce G), Kaden Jordan, XEEM and C.LYNN. Admission is free. Doors open at 6 PM and the program starts at 7 PM.",
     "sources": [
       {
         "name": "NEXT CHURCH — official UNFLTRD lineup and schedule",
@@ -17670,6 +17673,27 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 116
+      },
+      {
+        "name": "UNFLTRD ’26 official event program",
+        "url": "https://www.canva.com/design/DAHFuc17IW8/Jc_PgqNzLzwD3i2HwGfg_g/view",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "UNFLTRD ’26 official flyer",
+        "url": "https://www.instagram.com/p/Dguf4q6BVYV/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "C.LYNN announces the Ocala after-show",
+        "url": "https://www.instagram.com/p/DgtfFTPOtbF/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 125
       }
     ],
     "startDateTime": "2026-12-11T19:00:00-05:00",
@@ -17680,7 +17704,31 @@
       "/event/kaden-jordan-live-2026-12-11-ocala-32d243/"
     ],
     "legacyEventNotice": "This existing December 11 Ocala listing now uses the organizer’s UNFLTRD event name and expanded lineup.",
-    "notes": "Updates the existing Kaden Jordan Ocala listing, preserving its public stable ID and earliest September 12 discovery. The alternate manual seed ID kaden-jordan-babytooth-ocala-2026 is normalized to that existing public ID. Official NEXT CHURCH page confirms Joyful Noize, Kaden Jordan, XEEM, and links the pictured Christian rapper C. Lynn. Jonathan Stamper and Tyler Sterban are not inferred as musical performers. Full original event artwork retained; no new artist profiles or verification changes."
+    "notes": "Updates the existing Kaden Jordan Ocala listing, preserving its public stable ID and earliest September 12 discovery. The alternate manual seed ID kaden-jordan-babytooth-ocala-2026 is normalized to that existing public ID. NEXT CHURCH’s December program confirms Jonathan Stamper leads worship, Tyler Sterban speaks and the four after-show acts perform. Joyful Noize is billed under its collective name and linked to DJ Bryce G.",
+    "confirmedMusicalBilling": [
+      "Jonathan Stamper",
+      "Joyful Noize",
+      "Kaden Jordan",
+      "XEEM",
+      "C.LYNN"
+    ],
+    "speakers": [
+      "Tyler Sterban"
+    ],
+    "scheduleDetails": [
+      {
+        "label": "Worship",
+        "text": "Jonathan Stamper"
+      },
+      {
+        "label": "Speaker",
+        "text": "Tyler Sterban"
+      },
+      {
+        "label": "After-show",
+        "text": "Joyful Noize (DJ Bryce G), Kaden Jordan, XEEM and C.LYNN"
+      }
+    ]
   },
   {
     "id": "the-holy-ghost-experience-chattanooga-2026-11-14",
