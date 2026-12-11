@@ -545,7 +545,8 @@ const ARTIST_ROSTER_ORDER = [
   "JusJames",
   "D.I.D.A.C.T.I.C.",
   "JDaven",
-  ".Fable."
+  ".Fable.",
+  "Landy"
 ];
 const VERIFIED_ARTIST_REGISTRY = {
   "808 beezy": {
@@ -8206,6 +8207,21 @@ const VERIFIED_ARTIST_REGISTRY = {
     "officialImageSource": "https://www.instagram.com/fable.raps/",
     "imageUrl": "assets/artists/fable-official-profile-nov30.jpg",
     "imagePosition": "50% 34%",
+    "sourceRegistryVerified": true
+  },
+  "landy": {
+    "aliases": [
+      "Landy"
+    ],
+    "website": "https://linktr.ee/landyemanuel7",
+    "instagramProfile": "https://www.instagram.com/landy.discipleofjesus/",
+    "spotifyProfile": "https://open.spotify.com/artist/28oxPTNQwtcfiinb1U6cWJ",
+    "youtubeProfile": "https://www.youtube.com/@Landy.discipleofjesus",
+    "officialImageSource": "https://ugc.production.linktr.ee/609c3075-b4c7-441d-9fb4-6b3db7091d19_linktree-cropped-898A1DD5-F0F3-4E17-A622-5F853A55F92F.jpeg",
+    "imageUrl": "assets/artists/landy-official-profile.jpg",
+    "imagePosition": "center",
+    "state": "FL",
+    "country": "US",
     "sourceRegistryVerified": true
   }
 };
@@ -15869,6 +15885,21 @@ const VERIFIED_ARTIST_REGISTRY_UPDATES = {
     "imageUrl": "assets/artists/fable-official-profile-nov30.jpg",
     "imagePosition": "50% 34%",
     "sourceRegistryVerified": true
+  },
+  "landy": {
+    "aliases": [
+      "Landy"
+    ],
+    "website": "https://linktr.ee/landyemanuel7",
+    "instagramProfile": "https://www.instagram.com/landy.discipleofjesus/",
+    "spotifyProfile": "https://open.spotify.com/artist/28oxPTNQwtcfiinb1U6cWJ",
+    "youtubeProfile": "https://www.youtube.com/@Landy.discipleofjesus",
+    "officialImageSource": "https://ugc.production.linktr.ee/609c3075-b4c7-441d-9fb4-6b3db7091d19_linktree-cropped-898A1DD5-F0F3-4E17-A622-5F853A55F92F.jpeg",
+    "imageUrl": "assets/artists/landy-official-profile.jpg",
+    "imagePosition": "center",
+    "state": "FL",
+    "country": "US",
+    "sourceRegistryVerified": true
   }
 };
 const STATIC_ARTIST_PORTRAITS = {
@@ -17995,6 +18026,10 @@ const STATIC_ARTIST_PORTRAITS = {
   ".fable.": {
     "imageUrl": "assets/artists/fable-official-profile-nov30.jpg",
     "imagePosition": "50% 34%"
+  },
+  "landy": {
+    "imageUrl": "assets/artists/landy-official-profile.jpg",
+    "imagePosition": "center"
   }
 };
 

@@ -596,14 +596,14 @@ class KingdomCircuitV7Tests(unittest.TestCase):
         }
         self.assertTrue(expected.issubset(identifiers))
 
-    def test_master_roster_has_531_unique_artists(self):
+    def test_master_roster_has_532_unique_artists(self):
         artists = json.loads((ROOT / "config" / "artists.json").read_text())
         names = [item["name"] for item in artists]
-        self.assertEqual(len(names), 531)
-        self.assertEqual(len({name.casefold() for name in names}), 531)
+        self.assertEqual(len(names), 532)
+        self.assertEqual(len({name.casefold() for name in names}), 532)
         self.assertEqual(sum(1 for item in artists if item.get("monitoringPriority") == 1), 115)
         self.assertEqual(sum(1 for item in artists if item.get("monitoringPriority") == 2), 209)
-        self.assertEqual(sum(1 for item in artists if item.get("monitoringPriority") == 3), 197)
+        self.assertEqual(sum(1 for item in artists if item.get("monitoringPriority") == 3), 198)
 
     def test_top_streaming_priority_artists_are_present(self):
         artists = json.loads((ROOT / "config" / "artists.json").read_text())
