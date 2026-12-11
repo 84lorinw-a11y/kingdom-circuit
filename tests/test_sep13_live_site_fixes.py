@@ -58,8 +58,8 @@ class September13LiveSiteFixTests(unittest.TestCase):
     def test_jimmy_rock_reschedule_does_not_display_the_old_date_on_its_image(self):
         event = self.live_event("jimmy-rock-worship-wawa-miami-2026")
         self.assertEqual("2026-12-18", event["startDate"])
-        self.assertEqual("assets/events/DgdQ_8bG-9j-portrait-d8c6d5a685.jpg", event["image"])
-        self.assertEqual("https://www.instagram.com/p/DgdQ_8bG-9j/", event["imageSourceUrl"])
+        self.assertEqual("assets/events/jingle-bell-rock-miami-2026-12-18-326977080d.webp", event["image"])
+        self.assertEqual("https://www.instagram.com/p/Dg0SY0UMTtQ/", event["imageSourceUrl"])
         self.assertEqual("event_artwork", event["imageType"])
         self.assertTrue(event["imageOverride"])
 
@@ -86,7 +86,9 @@ class September13LiveSiteFixTests(unittest.TestCase):
             self.assertEqual("https://theworshipwawa.com/jinglebellrock/", event.get("officialUrl"))
             self.assertEqual("19:30", event.get("startTime"))
             self.assertEqual("22:00", event.get("endTime"))
-            self.assertEqual("Venue not confirmed", event.get("venue"))
+            self.assertEqual("Casa de Los de Santa Martha", event.get("venue"))
+            self.assertEqual("1815 NW North River Dr", event.get("address"))
+            self.assertEqual(["JIMMY ROCK", "DJ Zamariyah"], event.get("artists"))
             self.assertIn(old_path, event.get("legacyEventPaths") or [])
             self.assertIn(
                 instagram,
@@ -194,7 +196,7 @@ class September13LiveSiteFixTests(unittest.TestCase):
         import apply_verified_show_repairs as verified
 
         self.assertEqual(
-            "assets/events/DgdQ_8bG-9j-portrait-d8c6d5a685.jpg",
+            "assets/events/jingle-bell-rock-miami-2026-12-18-326977080d.webp",
             requested.UPSERTS["jimmy-rock-worship-wawa-miami-2026"]["image"],
         )
         self.assertEqual(

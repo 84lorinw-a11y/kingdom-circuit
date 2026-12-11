@@ -7,8 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT = "2026-09-13"
 JIMMY_IMAGE = "assets/artists/jimmy-rock-primary.webp"
-JIMMY_MIAMI_EVENT_IMAGE = "assets/events/DgdQ_8bG-9j-portrait-d8c6d5a685.jpg"
-JIMMY_MIAMI_DECEMBER_POST = "https://www.instagram.com/p/DgdQ_8bG-9j/"
+JIMMY_MIAMI_EVENT_IMAGE = "assets/events/jingle-bell-rock-miami-2026-12-18-326977080d.webp"
+JIMMY_MIAMI_DECEMBER_POST = "https://www.instagram.com/p/Dg0SY0UMTtQ/"
 JIMMY_DENVER_EVENT_IMAGE = "assets/events/jimmy-rock-rave-worship-denver-2026.jpg"
 JIMMY_DALLAS_EVENT_IMAGE = "assets/events/jimmy-rock-rave-worship-dallas-2026.webp"
 BOISE_EVENT_IMAGE = "assets/events/boise-invasion-2026.jpg"
@@ -173,23 +173,25 @@ UPSERTS = {
         tz="America/Phoenix", lineupExplicit=False, notes="Venue, additional lineup and independently confirmed local performance time remain unpublished."
     ),
     "jimmy-rock-worship-wawa-miami-2026": E(
-        "Jingle Bell Rock with Jimmy Rock", "2026-12-18", "Miami", "FL", ["JIMMY ROCK"],
+        "Jingle Bell Rock with Jimmy Rock", "2026-12-18", "Miami", "FL", ["JIMMY ROCK", "DJ Zamariyah"],
         "https://theworshipwawa.com/jinglebellrock/", "The Worship Wawa official event schedule",
-        venue="Venue not confirmed", address="", event_type="concert", time="19:30", end_time="22:00", postalCode="",
-        tz="America/New_York", ticket="https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes",
+        venue="Casa de Los de Santa Martha", address="1815 NW North River Dr", event_type="concert", time="19:30", end_time="22:00", postalCode="33125",
+        tz="America/New_York", ticket="https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491",
         authority="official_event", status="rescheduled", previousStartDate="2026-09-18",
-        rescheduleReason="Weather", auditVerified="2026-12-04", ticketUrlVerified=True,
+        rescheduleReason="Weather", auditVerified="2026-12-11", ticketUrlVerified=True,
         legacyEventPaths=[JIMMY_MIAMI_OLD_PATH, "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-12-18-miami-17834a/"],
         image=JIMMY_MIAMI_EVENT_IMAGE, image_type="event_artwork", image_override=True,
-        imageSource="The Worship Wawa December 18 program flyer",
+        imageSource="The Worship Wawa and Legalfiction Olracnaig’s December 18 flyer", detailImageLayout="portrait",
         imageSourceUrl=JIMMY_MIAMI_DECEMBER_POST,
-        rideTimes=[], ageRestriction="18+ for the worship rave",
-        publicDescription="JIMMY ROCK headlines The Worship Wawa’s Christmas worship rave in Miami. Opening DJs are also scheduled.",
-        scheduleNote="Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM.",
-        notes="Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18. The organizer lists JIMMY ROCK as the main set. The venue and individual set times are pending.",
+        rideTimes=["17:30", "18:30", "19:30"], ageRestriction="18+ for the worship rave",
+        price="$25 general admission, $35 VIP", parking="Free on-site parking.",
+        organizer={"name": "The Worship Wawa", "url": "https://theworshipwawa.com/jinglebellrock/"},
+        publicDescription="DJ Zamariyah and opening DJs join JIMMY ROCK at The Worship Wawa’s Christmas worship rave. JIMMY ROCK closes the night at 9 PM.",
+        scheduleNote="Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. VIP rides depart at 5:30, 6:30 and 7:30 PM.",
+        notes="Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18.",
         extra=[
             src("Official weather postponement announcement", JIMMY_MIAMI_RESCHEDULE_POST, "official_event", 112),
-            src("The Worship Wawa December program announcement", JIMMY_MIAMI_DECEMBER_POST, "official_event", 112),
+            src("The Worship Wawa December 18 concert flyer", JIMMY_MIAMI_DECEMBER_POST, "official_event", 112),
             src("The Worship Wawa official event page", "https://www.theworshipwawa.com/jimmyrock-rave-worship", "artist_calendar", 100),
             src("JIMMY ROCK Bandsintown", "https://www.bandsintown.com/e/108769357", "artist_calendar", 74),
         ]

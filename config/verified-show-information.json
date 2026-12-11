@@ -1673,17 +1673,21 @@
       "expectedAddress": "1745 N Bayshore Dr",
       "facts": {
         "organizer": {
-          "name": "The Worship Wawa"
+          "name": "The Worship Wawa",
+          "url": "https://theworshipwawa.com/jinglebellrock/"
         },
         "startTime": "19:30",
         "endTime": "22:00",
-        "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. Parking is free.",
-        "publicDescription": "JIMMY ROCK headlines The Worship Wawa’s Christmas worship rave in Miami. Opening DJs are also scheduled.",
+        "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. VIP rides depart at 5:30, 6:30 and 7:30 PM.",
+        "publicDescription": "DJ Zamariyah and opening DJs join JIMMY ROCK at The Worship Wawa’s Christmas worship rave. JIMMY ROCK closes the night at 9 PM.",
         "ageRestriction": "18+ for the worship rave",
-        "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes",
+        "ticketUrl": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491",
         "ticketUrlVerified": true,
         "price": "$25 general admission, $35 VIP",
-        "parking": "Free on-site parking."
+        "parking": "Free on-site parking.",
+        "venue": "Casa de Los de Santa Martha",
+        "address": "1815 NW North River Dr",
+        "postalCode": "33125"
       },
       "corrections": [
         {
@@ -1695,9 +1699,9 @@
           },
           "facts": {
             "startTime": "19:30",
-            "venue": "Venue not confirmed",
-            "address": "",
-            "postalCode": ""
+            "venue": "Casa de Los de Santa Martha",
+            "address": "1815 NW North River Dr",
+            "postalCode": "33125"
           }
         },
         {
@@ -1705,7 +1709,15 @@
             "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/?full-items=yes"
           },
           "facts": {
+            "ticketUrl": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491"
+          }
+        },
+        {
+          "expected": {
             "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes"
+          },
+          "facts": {
+            "ticketUrl": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491"
           }
         }
       ],
@@ -1768,6 +1780,30 @@
           "quoteOrSummary": "The organizer confirms free on-site parking at Casa de Los de Santa Martha, 1815 NW North River Dr.",
           "reviewedAt": "2026-12-10",
           "confidence": "high"
+        },
+        {
+          "url": "https://theworshipwawa.com/jinglebellrock/",
+          "fields": [
+            "venue",
+            "address",
+            "postalCode",
+            "scheduleNote",
+            "ticketUrl"
+          ],
+          "quoteOrSummary": "The organizer identifies Casa de Los de Santa Martha, confirms Friday December 18, family and 18+ schedules, VIP rides and links the Eventbrite checkout.",
+          "confidence": "high",
+          "reviewedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491",
+          "fields": [
+            "publicDescription",
+            "price",
+            "scheduleNote"
+          ],
+          "quoteOrSummary": "The organizer bills DJ Zamariyah, opening DJs and JIMMY ROCK at 9 PM. General admission is $25 and VIP is $35.",
+          "confidence": "high",
+          "reviewedAt": "2026-12-11"
         }
       ]
     },

@@ -72,6 +72,15 @@ OWNER_REJECTED_OCCURRENCES = {
         "urls": {("instagram.com", "/p/Dgf54LiPIYe")},
         "bandsintown_ids": {"1041116185"},
     },
+    "2026-12-19": {
+        "event_ids": {"good-companie-third-annual-toy-drive-pomona-2026-12-19"},
+        "urls": {
+            ("instagram.com", "/p/DgtrsADhzb0"),
+            ("instagram.com", "/reel/Dg0LGRGJiek"),
+            ("instagram.com", "/p/DgdydLnOfj0"),
+        },
+        "bandsintown_ids": set(),
+    },
     "2027-01-19": {
         "urls": {("itickets.com", "/events/487874"), ("anthony-evans.com", "/worshiptheevent")},
         "bandsintown_ids": {"1040924210"},
