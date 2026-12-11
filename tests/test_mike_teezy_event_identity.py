@@ -65,7 +65,7 @@ class MikeTeezyEventIdentityTests(unittest.TestCase):
         matches = [rule for rule in rules['merges'] if rule['keepId'] == KEEP_ID]
         self.assertEqual(1, len(matches))
         self.assertIs(True, matches[0].get('identityOnly'))
-        self.assertEqual([ALIAS_ID], matches[0]['aliasIds'])
+        self.assertEqual([ALIAS_ID, 'bandsintown:1041215640'], matches[0]['aliasIds'])
         continuity.save(self.root / continuity.RULES_FILE, {'merges': matches})
         state = continuity.empty_state()
         for event, path in ((self.accepted, KEEP_PATH), (self.alias, ALIAS_PATH)):

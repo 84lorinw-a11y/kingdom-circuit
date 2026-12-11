@@ -2,6 +2,18 @@
   "version": 1,
   "merges": [
     {
+      "keepId": "manual:wont-he-do-it-el-paso-2027-02-19",
+      "identityOnly": true,
+      "keepPath": "/event/won-t-he-do-it-anchor-young-adults-conference-2027-02-19-el-paso-268793/",
+      "aliasIds": [
+        "bandsintown:1041216075"
+      ],
+      "aliasPaths": [
+        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/"
+      ],
+      "evidence": "Reviewed December 11, 2026: 1K Phew’s exact public artist calendar (artist ID 12546964) now supplies event 1041216075 for February 19 at LIFEchurch El Paso, 1580 Joe Battle Blvd, with description Won’tn He Do it Young Adult Conference. This matches the existing organizer-reviewed Won’t He Do It! ANCHOR Young Adults Conference, https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524, which confirms February 19–20, LIFEchurch El Paso, the same street address and special guest artist 1K Phew. Preserve the original manual URL, conference dates, original flyer, 6 PM Mountain Friday session, organizer, admission and price information. Preserve the explicit statement that 1K Phew’s exact performance day/time is unannounced; do not replace it with the provider’s 7 PM. Merge only this exact source alias as identity-only and retain original archive evidence."
+    },
+    {
       "keepId": "manual:christmas-with-tasha-page-lockhart-and-friends-high-point-2026-12-19",
       "identityOnly": true,
       "keepPath": "/event/christmas-with-tasha-page-lockhart-and-friends-2026-12-19-high-point-366843/",
@@ -30,12 +42,14 @@
       "identityOnly": true,
       "keepPath": "/event/mike-teezy-at-garner-performing-arts-center-2027-02-27-garner-eb6feb/",
       "aliasIds": [
-        "official:718febbb9aead6d818e3"
+        "official:718febbb9aead6d818e3",
+        "bandsintown:1041215640"
       ],
       "aliasPaths": [
-        "/event/mike-teezy-garner-performing-arts-center-2027-02-27-garner-2173a7/"
+        "/event/mike-teezy-garner-performing-arts-center-2027-02-27-garner-2173a7/",
+        "/event/childlike-cici-at-garner-performing-arts-center-2027-02-27-garner-9235d0/"
       ],
-      "evidence": "Reviewed November 14, 2026: https://music.apple.com/us/concerts/ce.ae39e6bc-d79a-4130-9baa-7006ed2a6140 directly links to https://www.bandsintown.com/e/109149445 and displays February 27, 2027 at 3:00 PM at Garner Performing Arts Center, 742 W Garner Rd, Garner NC. Apple supplies America/New_York with 2027-02-27T20:00:00Z and 2027-02-28T00:00:00Z, which are February 27 at 15:00 and 19:00 locally. The current exact Bandsintown event independently returns those local times. The Apple calendar parser copied UTC clock and date prefixes into local fields, creating this duplicate. Preserve the established Bandsintown identity, URL, 15:00 start and all accepted facts. Redirect only this exact Apple alias, without importing its conflicting time, end date or other facts. Preserve archive records and distinct unreviewed sessions."
+      "evidence": "Reviewed November 14, 2026: https://music.apple.com/us/concerts/ce.ae39e6bc-d79a-4130-9baa-7006ed2a6140 directly links to https://www.bandsintown.com/e/109149445 and displays February 27, 2027 at 3:00 PM at Garner Performing Arts Center, 742 W Garner Rd, Garner NC. Apple supplies America/New_York with 2027-02-27T20:00:00Z and 2027-02-28T00:00:00Z, which are February 27 at 15:00 and 19:00 locally. The current exact Bandsintown event independently returns those local times. The Apple calendar parser copied UTC clock and date prefixes into local fields, creating this duplicate. Preserve the established Bandsintown identity, URL, 15:00 start and all accepted facts. Redirect only this exact Apple alias, without importing its conflicting time, end date or other facts. Preserve archive records and distinct unreviewed sessions. Reviewed December 11, 2026: Childlike CiCi’s exact public artist calendar (artist ID 15543552) now supplies event 1041215640 with description The Gospel: Then, Now & Forever, lineup Childlike CiCi, MAYIA WARREN and Mike Teezy, and the same February 27 Garner Performing Arts Center at 742 W Garner Rd. This is the already reviewed United Faith Entertainment concert, https://events.ticketleap.com/tickets/united-faith-ent/the-gospel-then-now-forever-593866080. Preserve the original Mike Teezy canonical URL, full reviewed lineup and portrait flyer, 2:30 PM doors and 3 PM Eastern start. The provider’s 15:31 is not a separately confirmed session or an approved time correction. Redirect only its exact new alias and preserve archive evidence."
     },
     {
       "keepId": "manual:jackie-hill-perry-blameless-st-louis-2027-02-15",
