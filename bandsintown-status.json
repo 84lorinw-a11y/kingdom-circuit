@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:33:51.937800+00:00",
+  "generatedAt": "2026-12-11T11:34:16.529758+00:00",
   "artistsChecked": 531,
   "artistsResolved": 301,
   "artistsHeldForIdentity": 1,
@@ -10,16 +10,21 @@
       "reason": "provider_identity_review_required"
     }
   ],
-  "rawUpcomingUSRows": 94,
+  "rawUpcomingUSRows": 98,
   "rawUpcomingCARows": 1,
-  "rawUpcomingRows": 95,
-  "duplicatesFiltered": 81,
+  "rawUpcomingRows": 99,
+  "duplicatesFiltered": 84,
   "festivalCandidatesHeld": 0,
-  "newNonFestivalShowsPublished": 13,
-  "requestErrors": 0,
-  "errors": [],
-  "activeNonFestivalBandsintownShows": 14,
-  "priorBandsintownShows": 8,
+  "newNonFestivalShowsPublished": 14,
+  "requestErrors": 1,
+  "errors": [
+    {
+      "artist": "DJ Mykael V",
+      "error": "events_request_failed:500"
+    }
+  ],
+  "activeNonFestivalBandsintownShows": 15,
+  "priorBandsintownShows": 7,
   "preservedDueToRequestErrors": 0,
   "preservedCanadianShows": 0,
   "curatedImageOverridesPreserved": 3,
