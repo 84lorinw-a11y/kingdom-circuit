@@ -8869,13 +8869,16 @@
     "postalCode": "34746",
     "country": "US",
     "artists": [
-      "Mike Malagies"
+      "Mike Malagies",
+      "DJ Bryce G"
     ],
     "advertisedBilling": [
-      "Mike Malagies"
+      "Mike Malagies",
+      "DJ Bryce G"
     ],
     "officialBill": [
-      "Mike Malagies"
+      "Mike Malagies",
+      "DJ Bryce G"
     ],
     "headliner": "Mike Malagies",
     "eventType": "concert",
@@ -8885,13 +8888,13 @@
     "lineupExplicit": true,
     "officialUrl": "https://itsagodnight.ticketspice.com/its-a-god-night-orlando",
     "ticketUrl": "https://itsagodnight.ticketspice.com/its-a-god-night-orlando",
-    "price": "General admission $35 + fees; VIP $75 + fees",
-    "publicNotice": "All ages. General admission doors at 4 PM; show starts at 5 PM. VIP meet and greet: 2:30–4 PM.",
-    "publicDescription": "Mike Malagies brings It’s A God Night to Sun on the Beach in Old Town, Kissimmee, in the Orlando area. An all-ages evening of live music, mini-sermons and worship. General admission opens at 4 PM and the show starts at 5 PM. VIP meet and greet runs 2:30–4 PM and requires a VIP ticket.",
+    "price": "General admission $35 + fees. VIP $75 + fees (sold out).",
+    "publicNotice": "All ages. General admission doors at 4 PM. The show starts at 5 PM. The 2:30–4 PM VIP meet and greet is sold out.",
+    "publicDescription": "Mike Malagies brings It’s A God Night to Sun on the Beach in Old Town, Kissimmee, in the Orlando area. DJ Bryce G is the featured DJ for this all-ages evening of live music, mini-sermons and worship. General admission opens at 4 PM and the show starts at 5 PM. VIP meet and greet runs 2:30–4 PM for existing VIP ticket holders.",
     "scheduleDetails": [
       {
         "label": "VIP meet and greet",
-        "text": "2:30–4:00 PM Eastern; VIP ticket required."
+        "text": "2:30–4:00 PM Eastern for existing VIP ticket holders. VIP is sold out."
       },
       {
         "label": "General admission doors",
@@ -8903,7 +8906,7 @@
       },
       {
         "label": "Admission",
-        "text": "All ages. General admission $35 plus fees; VIP $75 plus fees."
+        "text": "All ages. General admission $35 plus fees. VIP $75 plus fees (sold out)."
       }
     ],
     "image": "assets/events/mike-malagies-orlando-2026-12-12.png",
@@ -8917,8 +8920,8 @@
     "authority": "venue_ticket",
     "confidence": "high",
     "firstSeen": "2026-10-30T02:10:10.097556+00:00",
-    "lastVerified": "2026-10-30T02:10:10.097556+00:00",
-    "auditVerified": "2026-10-29",
+    "lastVerified": "2026-12-11T14:19:32+00:00",
+    "auditVerified": "2026-12-11",
     "editorialBatch": "2026-10-29-mike-orlando-g2g",
     "notes": "Verified official artist announcement and TicketSpice checkout. The flyer visible at 10 seconds in the 70-second reel confirms Saturday December 12, all ages, address 5770 West Irlo Bronson Memorial Highway, Kissimmee FL 34746, VIP 2:30 PM, general admission 4 PM, and show 5 PM. The ticket page names Sun on the Beach in Old Town and gives VIP meet-and-greet window 2:30–4 PM. Orlando is the marketing area; the venue city is Kissimmee. Flyer extracted unchanged from the reel, without generated artwork or text. Year 2026 follows the current official announcement and Saturday December 12 calendar match.",
     "sources": [
@@ -8935,6 +8938,13 @@
         "authority": "artist_calendar",
         "type": "manual_verified",
         "priority": 112
+      },
+      {
+        "name": "Organizer’s Kissimmee show card featuring DJ Bryce G",
+        "url": "https://www.instagram.com/p/DgyGWl2kfVA/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
       }
     ]
   },
