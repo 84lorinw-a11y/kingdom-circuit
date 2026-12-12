@@ -1,28 +1,33 @@
 {
-  "generatedAt": "2026-12-11T14:04:39.347369+00:00",
-  "artistsChecked": 531,
+  "generatedAt": "2026-12-12T11:32:28.311430+00:00",
+  "artistsChecked": 532,
   "artistsResolved": 301,
-  "artistsHeldForIdentity": 1,
+  "artistsHeldForIdentity": 2,
   "identityHolds": [
     {
       "artist": "Milla",
       "status": "held",
       "reason": "provider_identity_review_required"
+    },
+    {
+      "artist": "Landy",
+      "status": "held",
+      "reason": "provider_identity_review_required"
     }
   ],
-  "rawUpcomingUSRows": 101,
+  "rawUpcomingUSRows": 102,
   "rawUpcomingCARows": 1,
-  "rawUpcomingRows": 102,
-  "duplicatesFiltered": 84,
+  "rawUpcomingRows": 103,
+  "duplicatesFiltered": 86,
   "festivalCandidatesHeld": 0,
   "newNonFestivalShowsPublished": 17,
   "requestErrors": 0,
   "errors": [],
   "activeNonFestivalBandsintownShows": 18,
-  "priorBandsintownShows": 9,
+  "priorBandsintownShows": 10,
   "preservedDueToRequestErrors": 0,
   "preservedCanadianShows": 0,
-  "curatedImageOverridesPreserved": 3,
+  "curatedImageOverridesPreserved": 2,
   "missingProviderShowsRetained": 1,
   "missingProviderReview": [
     {
