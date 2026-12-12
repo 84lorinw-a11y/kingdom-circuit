@@ -85,12 +85,8 @@ jobs:
               assert all(e.get('soldOut') is True for e in truthx)
               assert all(str(e.get('status','')).lower() not in {'cancelled','canceled'} for e in truthx)
           assert not any(e.get('id') == 'manual:egr-2026-09-12-corpus-christi-tx' for e in events)
-          from tests.catalog_history import append_completed, today_cutoff
-          reviewed_808 = {'manual:808-beezy-bandsintown-108908768', 'manual:808-beezy-bandsintown-108932700'}
-          history = json.loads((site / 'event-history.json').read_text())['events']
-          reviewed = append_completed(events, history, reviewed_808, today_cutoff())
-          missing = reviewed_808 - {e.get('id') for e in reviewed}
-          assert not missing, f'Reviewed 808 shows missing from catalog or completed history: {missing}'
+          assert any(e.get('id') == 'manual:808-beezy-bandsintown-108908768' for e in events)
+          assert any(e.get('id') == 'manual:808-beezy-bandsintown-108932700' for e in events)
 
           audit = json.loads((site / 'artwork-audit.json').read_text(encoding='utf-8'))
           assert audit
