@@ -6,12 +6,14 @@
       "identityOnly": true,
       "keepPath": "/event/won-t-he-do-it-anchor-young-adults-conference-2027-02-19-el-paso-268793/",
       "aliasIds": [
-        "bandsintown:1041216075"
+        "bandsintown:1041216075",
+        "official:2073ef29e5d3ecc375c2"
       ],
       "aliasPaths": [
-        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/"
+        "/event/1k-phew-at-lifechurch-el-paso-2027-02-19-el-paso-33fc2f/",
+        "/event/1k-phew-live-at-lifechurch-el-paso-2027-02-19-el-paso-c40a3b/"
       ],
-      "evidence": "Reviewed December 11, 2026: 1K Phew’s exact public artist calendar (artist ID 12546964) now supplies event 1041216075 for February 19 at LIFEchurch El Paso, 1580 Joe Battle Blvd, with description Won’tn He Do it Young Adult Conference. This matches the existing organizer-reviewed Won’t He Do It! ANCHOR Young Adults Conference, https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524, which confirms February 19–20, LIFEchurch El Paso, the same street address and special guest artist 1K Phew. Preserve the original manual URL, conference dates, original flyer, 6 PM Mountain Friday session, organizer, admission and price information. Preserve the explicit statement that 1K Phew’s exact performance day/time is unannounced; do not replace it with the provider’s 7 PM. Merge only this exact source alias as identity-only and retain original archive evidence."
+      "evidence": "Reviewed December 11, 2026: 1K Phew’s exact public artist calendar (artist ID 12546964) now supplies event 1041216075 for February 19 at LIFEchurch El Paso, 1580 Joe Battle Blvd, with description Won’tn He Do it Young Adult Conference. This matches the existing organizer-reviewed Won’t He Do It! ANCHOR Young Adults Conference, https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103827524, which confirms February 19–20, LIFEchurch El Paso, the same street address and special guest artist 1K Phew. Preserve the original manual URL, conference dates, original flyer, 6 PM Mountain Friday session, organizer, admission and price information. Preserve the explicit statement that 1K Phew’s exact performance day/time is unannounced; do not replace it with the provider’s 7 PM. Merge only this exact source alias as identity-only and retain original archive evidence. December 12: the separate Reach Records feed now links that same artist-calendar event 1041216075 at https://www.reachrecords.com/artists/1k-phew/; the church confirms the same appearance on its conference registration at https://www.eventbrite.com/e/wont-he-do-it-tickets-2005103855608. This alternate Reach import has its own public URL."
     },
     {
       "keepId": "manual:christmas-with-tasha-page-lockhart-and-friends-high-point-2026-12-19",
@@ -525,6 +527,66 @@
         "/event/forrest-frank-the-jesus-generation-tour-2027-08-02-saint-louis-dd86b8/"
       ],
       "evidence": "Reviewed December 7, 2026. TPR lists Forrest Frank, Phil Wickham and KB at Busch Stadium in St. Louis on August 2, 2027 at 7 PM Central: https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-st-louis-mo-august-2-2027. The venue confirms the same date and bill: https://www.mlb.com/cardinals/tickets/concerts/forrest-frank. The regular concert listing at https://www.ticketmaster.com/forrest-frank-the-jesus-generation-tour-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD confirms the same venue, date, three performers, 5 PM doors and 7 PM show. Preserve the original manual listing and redirect the duplicate Ticketmaster URL to it."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-raleigh-2027-06-09",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-06-09-raleigh-6829aa/",
+      "aliasIds": [
+        "ticketmaster:Z7r9jZ1AAAzjf"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-w-phil-wickham-2027-06-09-raleigh-400601/"
+      ],
+      "evidence": "The city-specific official listing at https://gopack.evenue.net/events/FF confirms this Forrest Frank concert on 2027-06-09 in Raleigh. The Ticketmaster provider entry for Forrest Frank with Phil Wickham represents the same performance. The local official lineup and 19:00 start belong to the retained tour stop."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-nashville-2027-06-26",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-06-26-nashville-86dbee/",
+      "aliasIds": [
+        "ticketmaster:Z7r9jZ1AAAVqt"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-w-phil-wickham-2027-06-26-nashville-33269d/"
+      ],
+      "evidence": "The city-specific official listing at https://nissanstadium.com/event/forrest-frank-june-26-2027/ confirms this Forrest Frank concert on 2027-06-26 in Nashville. The Ticketmaster provider entry for Forrest Frank with Phil Wickham represents the same performance. The local official lineup and 19:00 start belong to the retained tour stop."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-norman-2027-07-16",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-16-norman-471422/",
+      "aliasIds": [
+        "ticketmaster:Z7r9jZ1AAAVqY"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-w-phil-wickham-2027-07-16-norman-5826d7/"
+      ],
+      "evidence": "The city-specific official listing at https://soonersports.evenue.net/event/FF27/FF confirms this Forrest Frank concert on 2027-07-16 in Norman. The Ticketmaster provider entry for Forrest Frank with Phil Wickham represents the same performance. The local official lineup and 19:00 start belong to the retained tour stop."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-arlington-2027-08-06",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-08-06-arlington-685136/",
+      "aliasIds": [
+        "ticketmaster:Z7r9jZ1AAAVqw"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-w-phil-wickham-2027-08-06-arlington-3626a2/"
+      ],
+      "evidence": "The city-specific official listing at https://attstadium.com/events/forrest-frank/ confirms this Forrest Frank concert on 2027-08-06 in Arlington. The Ticketmaster provider entry for Forrest Frank with Phil Wickham represents the same performance. The local official lineup and 19:00 start belong to the retained tour stop."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-portland-2027-09-01",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-09-01-portland-e9a5c0/",
+      "aliasIds": [
+        "ticketmaster:Z7r9jZ1AAAVqS"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-w-phil-wickham-2027-09-01-portland-5226ce/"
+      ],
+      "evidence": "The city-specific official listing at https://seatgeek.com/forrest-frank-tickets/portland-oregon-providence-park-2027-09-01-6-30-pm/concert/19012570 confirms this Forrest Frank concert on 2027-09-01 in Portland. The Ticketmaster provider entry for Forrest Frank with Phil Wickham represents the same performance. The local official lineup and 18:30 start belong to the retained tour stop."
     }
   ],
   "redirects": {
