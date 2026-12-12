@@ -155,3 +155,25 @@ test('pre-send lock is recoverable; interrupted provider send is marked uncertai
   assert.equal(h.db.prepare('SELECT state FROM mail WHERE id=?').get(id).state,'uncertain');
   assert.equal(h.sent.length,2);
 });
+test('new public access and a first usable location notify once without replaying the baseline',async t=>{
+  const h=harness(t), before=h.sent.length;
+  const unlocated={...base,id:'unlocated',title:'Venue announced',path:'/event/unlocated/',lat:null,lon:null};
+  const privateShow={...base,id:'private',title:'Opened to the public',path:'/event/private/',public:false};
+  const roster=[base,unlocated,privateShow];
+  await h.release('r1',roster);
+  await h.post('subscribe',h.prefs);
+  const confirm=h.sent[before].textContent.match(/#confirm=([^\s]+)/)[1];
+  assert.equal((await h.post('confirm',{token:confirm})).status,200);
+  await h.release('r2',roster);
+  assert.deepEqual(await drain(h.env),{outcomes:{}});
+  const eligible=[base,{...unlocated,lat:34,lon:-118},{...privateShow,public:true}];
+  await h.release('r3',eligible);
+  assert.deepEqual(await drain(h.env),{outcomes:{sent:1}});
+  assert.match(h.sent[1].textContent,/Venue announced/);
+  assert.match(h.sent[1].textContent,/Opened to the public/);
+  assert.doesNotMatch(h.sent[1].textContent,/First show/);
+  assert.equal(h.db.prepare("SELECT first_release FROM shows WHERE id='unlocated'").get().first_release,'r1');
+  await h.release('r4',roster);
+  await h.release('r5',eligible);
+  assert.equal(h.db.prepare('SELECT COUNT(*) AS n FROM pending WHERE digest IS NULL').get().n,0);
+});

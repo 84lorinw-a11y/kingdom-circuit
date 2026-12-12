@@ -102,6 +102,9 @@ export async function sync(env, expected, fetchRelease = loadRelease, expectedPr
   const artists=next.artists.map(normalizedArtist);
   requireValue(artists.every(a=>a.id && a.name),503,'Incomplete artist roster.');
   const aliasMap=new Map((await list(env,'SELECT alias,id FROM aliases')).map(r=>[r.alias,r.id]));
+  const previouslyIneligible = new Set((await list(env,
+    'SELECT id FROM shows WHERE visible=0 OR x IS NULL')).map(show => show.id));
+  const newlyEligible = new Set();
   const records=new Map(), entries=[], merges=new Map();
   for(const s of next.shows) {
     requireValue(s.id && typeof s.path==='string' && s.path.startsWith('/event/') && Array.isArray(s.artistPaths),503,'Invalid concert data.');
@@ -115,6 +118,9 @@ export async function sync(env, expected, fetchRelease = loadRelease, expectedPr
     }
     const [x,y,z]=coordinates(s.lat,s.lon);
     const show={id,payload:JSON.stringify(s),visible:s.public===true?1:0,x,y,z};
+    if (show.visible && x !== null && known.length && known.every(oldId => previouslyIneligible.has(oldId))) {
+      newlyEligible.add(id);
+    }
     if (!records.has(id) || (!records.get(id).visible && show.visible)) records.set(id,show);
     for(const alias of identifiers) if(!aliasMap.has(alias)){aliasMap.set(alias,id);entries.push({alias,id});}
   }
@@ -136,8 +142,9 @@ export async function sync(env, expected, fetchRelease = loadRelease, expectedPr
     ON CONFLICT(slot) DO UPDATE SET release=excluded.release,day=excluded.day,artists=excluded.artists,synced=excluded.synced`,
     expected,next.day,JSON.stringify(artists),now));
   if(previous) statements.push(statement(env,`INSERT OR IGNORE INTO pending(fan,show)
-    SELECT f.id,s.id FROM shows s JOIN fans f ON f.confirmed<s.discovered
-    WHERE s.release=? AND s.first_release=? AND ${MATCH}`,expected,expected));
+    SELECT f.id,s.id FROM shows s JOIN fans f ON f.confirmed<=?
+    WHERE s.release=? AND (s.first_release=? OR s.id IN (SELECT value FROM json_each(?)))
+    AND ${MATCH}`,now,expected,expected,JSON.stringify([...newlyEligible])));
   await env.DB.batch(statements);
   return {releaseId:expected,baseline:!previous,shows:records.size,artists:artists.length};
 }
