@@ -401,16 +401,20 @@
     }
   },
   {
-    "reviewedAt": "2026-11-07",
-    "reviewStatus": "owner_rejected_occurrence",
-    "publish": false,
+    "reviewedAt": "2026-12-12",
+    "reviewStatus": "owner_approved_occurrence",
+    "publish": true,
     "leadId": "ReUpEvenBkimFeb20Hemet",
-    "reason": "The owner explicitly declined adding this exact February 20, 2027 Hemet show. This is an editorial exclusion, not a cancellation or an artist-wide rejection. The Christway provider record describes the same occurrence, not another concert.",
-    "scope": "Only February 20, 2027 with Kingdomtix event UUID 1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc or Bandsintown event ID 108711786 or 109041557 (including direct event/ticket URLs and manual-prefixed IDs). Other even bkim, DJ Shondo, and Christway events remain eligible.",
+    "reason": "Owner approved this concert after confirming live Christian hip-hop billing. The organizer places it in Hemet on February 20; both artist provider records refer to the same booking.",
+    "scope": "February 20, 2027 at Living Way Hemet, KingdomTix event 1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc and Bandsintown events 108711786 and 109041557.",
     "sources": [
       "https://www.kingdomtix.org/events/1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc",
       "https://www.bandsintown.com/e/108711786",
-      "https://www.bandsintown.com/e/109041557"
+      "https://www.bandsintown.com/e/109041557",
+      "https://www.instagram.com/p/Dfcx84NGd7z/",
+      "https://www.bandsintown.com/e/108711786-even-bkim-at-living-way-christian-fellowship",
+      "https://music.apple.com/us/concerts/ce.58477b7e-8021-4b6a-9376-175c2f39c42d",
+      "https://www.instagram.com/p/DfYdju8qyvu/"
     ],
     "event": {
       "title": "The Re-Up Hemet",
@@ -428,7 +432,15 @@
     "providerEventIds": [
       "bandsintown:108711786",
       "bandsintown:109041557"
-    ]
+    ],
+    "previousDecision": {
+      "reviewedAt": "2026-11-07",
+      "reviewStatus": "owner_rejected_occurrence",
+      "publish": false,
+      "reason": "The owner explicitly declined adding this exact February 20, 2027 Hemet show. This is an editorial exclusion, not a cancellation or an artist-wide rejection. The Christway provider record describes the same occurrence, not another concert.",
+      "scope": "Only February 20, 2027 with Kingdomtix event UUID 1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc or Bandsintown event ID 108711786 or 109041557 (including direct event/ticket URLs and manual-prefixed IDs). Other even bkim, DJ Shondo, and Christway events remain eligible."
+    },
+    "resolvedEventId": "manual:the-re-up-hemet-2027-02-20"
   },
   {
     "excludedEventId": "bandsintown:1040895160",

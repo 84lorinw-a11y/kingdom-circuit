@@ -24,10 +24,6 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
                  startDate='2026-11-15', city='Kearney', state='NE', country='US',
                  venue='Merryman Performing Arts Center', artists=['B-SHOC'],
                  officialUrl='https://merrymancenter.org/events/b-shoc/'),
-            dict(id='provider:re-up', title='The Re-Up Hemet',
-                 startDate='2027-02-20', city='Hemet', state='CA', country='US',
-                 venue='Living Way Hemet', artists=['even bkim', 'DJ Shondo'],
-                 officialUrl='https://www.kingdomtix.org/events/1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc'),
         ]
 
     def test_december_7_editorial_review_excludes_only_the_reviewed_bookings(self):
@@ -61,6 +57,12 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
         self.assertFalse(removed_event(fargo))
         self.assertFalse(removed_event(dict(original, id='another-occurrence', city='Fargo')))
 
+    def reup(self):
+        return dict(id='provider:re-up', title='The Re-Up Hemet',
+                    startDate='2027-02-20', city='Hemet', state='CA', country='US',
+                    venue='Living Way Hemet', artists=['even bkim', 'DJ Shondo'],
+                    officialUrl='https://www.kingdomtix.org/events/1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc')
+
     def sacramento(self):
         return dict(id='manual:hookd-on-god-sacramento-2026-11-20',
                     title='Hook’d On God', startDate='2026-11-20', startTime='20:00',
@@ -83,8 +85,9 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
                         self.assertTrue(removed_event(row))
             self.assertEqual(original, before)
 
-    def test_both_reup_provider_ids_and_ticket_paths_are_excluded_on_exact_day(self):
-        original = self.rejected()[2]
+    def test_approved_reup_accepts_the_organizer_and_both_provider_records(self):
+        original = self.reup()
+        self.assertFalse(removed_event(original))
         for provider_id in ('108711786', '109041557'):
             variants = [
                 dict(id='bandsintown:' + provider_id),
@@ -98,8 +101,7 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
             for fields in variants:
                 row = {**original, 'officialUrl': '', **fields}
                 with self.subTest(fields=fields):
-                    self.assertTrue(removed_event(row))
-                    self.assertFalse(removed_event({**row, 'startDate': '2027-02-21'}))
+                    self.assertFalse(removed_event(row))
 
     def test_winterslam_keeps_the_evening_show_with_the_same_halftime_artists(self):
         day = {'id': 'winterslam-toyalove-2026-12-05', 'startDate': '2026-12-05',
@@ -144,11 +146,11 @@ class OwnerRejectedOccurrenceTests(unittest.TestCase):
             for url in urls:
                 with self.subTest(url=url):
                     self.assertFalse(removed_event({**event, 'officialUrl': url}))
-        for url in ('https://bandsintown.com/e/1087117860',
-                    'https://bandsintown.com/e/1090415570',
-                    'https://bandsintown.com.example.org/e/108711786',
-                    'https://bandsintown.com/e/108711786/another-event'):
-            self.assertFalse(removed_event({**self.rejected()[2], 'officialUrl': url}))
+        for url in ('https://bandsintown.com/e/10411161850',
+                    'https://bandsintown.com/e/1041116185-other-event/elsewhere',
+                    'https://bandsintown.com.example.org/e/1041116185',
+                    'https://bandsintown.com/e/1041116185/another-event'):
+            self.assertFalse(removed_event({'startDate': '2026-12-18', 'officialUrl': url}))
 
     def test_source_refresh_and_final_projections_exclude_only_reviewed_events(self):
         rejected, approved = self.rejected(), self.sacramento()

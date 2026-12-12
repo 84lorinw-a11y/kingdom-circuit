@@ -93,10 +93,6 @@ OWNER_REJECTED_OCCURRENCES = {
         "urls": {("itickets.com", "/events/487875"), ("anthony-evans.com", "/worshiptheevent")},
         "bandsintown_ids": {"1040923712"},
     },
-    "2027-02-20": {
-        "urls": {("kingdomtix.org", "/events/1ee1aa0a-f1c7-472e-9b04-f3bb56d79cbc")},
-        "bandsintown_ids": {"108711786", "109041557"},
-    },
 }
 
 
