@@ -9,6 +9,8 @@ Fans choose tracked performers, a US residential ZIP and an approximate radius. 
 3. Set the matching GitHub secret ALERTS_SYNC_SECRET and repository variable FAN_ALERTS_ORIGIN to the Worker's HTTPS origin. Enable the independent fan alert workflow using FAN_ALERTS_ENABLED=true, and run its manual sync once on main. The first verified release establishes the baseline. The separate calendar workflow can continue if an alert sync fails.
 4. Set Worker ENABLED=1 only after the baseline and sending configuration are ready. Before linking the signup publicly, use the owner's inbox to verify confirmation, matching, sender identity, preference changes, unsubscribe and replying directly to the Kingdom Circuit Gmail.
 
+5. Once the owner-inbox acceptance test passes on the final endpoint, set `scripts/fan-alerts/profile-entry.json` to `enabled: true` with the verified HTTPS origin. The next calendar publication adds **Get nearby show alerts** to artist profiles with the selected artist already checked. Set it back to `false` and publish to hide the links. The default is `false` while the pilot is being set up.
+
 The Worker limits all email attempts to 300 in a rolling 24 hours by default and reserves at most 50 of these for account links. Check the authenticated status endpoint for rejected or uncertain deliveries before any manual retry. A public show without a usable venue location is excluded from radius alerts. The geographic lookup uses U.S. Census ZIP Code Tabulation Area representative points; the selected distance is approximate.
 
 ## Tests

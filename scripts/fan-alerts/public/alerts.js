@@ -138,6 +138,12 @@ async function loadForm() {
       byId('signup-fields').hidden = true;
       byId('save').textContent = 'Save preferences';
       showAccountLink('unsubscribe', preferences.unsubscribeToken);
+    } else if (mode === 'signup') {
+      const requested = new URLSearchParams(location.search).getAll('artist');
+      if (requested.length === 1) {
+        const id = '/artists/' + requested[0] + '/';
+        if (artistNames.has(id)) selected.add(id);
+      }
     }
     renderMatches();
     renderSelected();

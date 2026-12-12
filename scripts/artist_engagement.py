@@ -14,6 +14,7 @@ import re
 from mobile_discovery import Document, replace_spans
 from national_discovery import card_records
 import shutil
+from urllib.parse import urlencode
 if __package__:
     from .catalog_clock import catalog_date
 else:
@@ -29,6 +30,28 @@ ASSETS = ('fan-engagement.js', 'fan-engagement.css',
           'fan-instagram.svg', 'fan-arrow-right.svg', 'fan-arrow-up-right.svg')
 FILES = frozenset({f'assets/{n}' for n in ASSETS} | {'assets/fan-show-catalog.json', MANIFEST})
 VERSION = '20261108-artist-counts-1'
+
+
+def profile_alert_origin():
+    # The launch switch is reviewed independently of deploying the alerts application.
+    path = ROOT / 'scripts/fan-alerts/profile-entry.json'
+    if not path.is_file():
+        return ''
+    settings = json.loads(path.read_text())
+    if settings.get('enabled') is not True:
+        return ''
+    origin = settings['origin']
+    if origin not in {'https://alerts.kingdomcircuit.com', 'https://kingdom-circuit-fan-alerts.84lorinw.workers.dev'}:
+        raise ValueError('Invalid fan signup origin')
+    return origin
+
+
+def profile_alert_link(artist, origin):
+    slug = artist['path'].strip('/').split('/')[-1]
+    query = urlencode({'artist': slug})
+    return (f'<p class="kc-fan-alert-action"><a data-kc-fan-alert href="{escape(origin)}/?{query}" '
+            f'aria-label="Get nearby show alerts for {escape(artist["name"])}">Get nearby show alerts</a></p>')
+
 
 def context(live, as_of=None):
     doc = Document(source_text(live, 'shows/index.html'))
@@ -57,6 +80,7 @@ def context(live, as_of=None):
                         'empty': not rows, 'path': BASE + rel.removesuffix('index.html')}
     today = as_of or catalog_date().isoformat()
     return {'asOf': today, 'shows': shows, 'artists': artists, 'statePaths': state_paths,
+            'alertOrigin': profile_alert_origin(),
             'count': sum(s['end'] >= today for s in shows)}
 
 def panel(name, count):
@@ -138,6 +162,9 @@ def transform(relative, data, ctx):
         config.update(pageType='artist', artist=artist['name'], showPaths=artist['shows'])
         doc = Document(text)
         changes = []
+        if ctx.get('alertOrigin'):
+            actions = doc.one(lambda n: n.has('kc-rd-profile-actions'))
+            changes.append((actions.end, actions.end, profile_alert_link(artist, ctx['alertOrigin'])))
         if artist['empty']:
             empty = doc.one(lambda n: n.has('kc-rd-profile-empty'))
             changes.append((empty.start, empty.end, panel(artist['name'], ctx['count'])))
@@ -168,6 +195,11 @@ def transform(relative, data, ctx):
 
 def generated(ctx):
     result = {f'assets/{n}': (ROOT/'assets'/n).read_bytes() for n in ASSETS}
+    if ctx.get('alertOrigin'):
+        result['assets/fan-engagement.css'] += b"""
+.kc-fan-alert-action {margin:0;padding:0 16px;}
+.kc-fan-alert-action a {display:inline-flex;align-items:center;min-height:44px;color:var(--kc-rd-cream);text-decoration:underline;text-underline-offset:.2em;}
+"""
     catalog = {'asOf':ctx['asOf'], 'shows':ctx['shows'],
                'artists':{a['path']:a['shows'] for a in ctx['artists'].values()}}
     result['assets/fan-show-catalog.json'] = (json.dumps(catalog, separators=(',',':'))+'\n').encode()
@@ -179,6 +211,11 @@ def verify(live, site, ctx):
     empty = 0
     for rel, artist in ctx['artists'].items():
         before, after = Document(source_text(live, rel)), Document((site/rel).read_text())
+        links = [n for n in after.nodes if 'data-kc-fan-alert' in n.attrs]
+        expected_link = profile_alert_link(artist, ctx['alertOrigin']) if ctx.get('alertOrigin') else ''
+        assert len(links) == int(bool(expected_link)), f'{rel}: incorrect fan alert link count'
+        if expected_link:
+            assert expected_link in source_text(site, rel), f'{rel}: incorrect fan alert destination'
         # A template is inert; count only a rendered panel before that template.
         template = after.one(lambda n: n.tag == 'template' and n.attrs.get('id') == 'kc-empty-template')
         panels = [n for n in after.nodes if 'data-empty-discovery' in n.attrs and n.start < template.start]
