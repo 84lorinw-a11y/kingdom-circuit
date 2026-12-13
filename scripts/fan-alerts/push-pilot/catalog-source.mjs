@@ -142,7 +142,7 @@ export function normalizeCatalog(release, catalog, primary, supplemental, roster
 }
 
 async function get(path, marker) {
-  const res = await fetch(`${origin}${path}?fan-alerts=${encodeURIComponent(marker)}`, {redirect:'error',cache:'no-store',headers:{'Cache-Control':'no-cache'}});
+  const res = await fetch(`${origin}${path}?fan-alerts=${encodeURIComponent(marker)}`, {redirect:'manual',cache:'no-store',headers:{'Cache-Control':'no-cache'}});
   if (!res.ok) throw Error(`Public calendar fetch failed: ${path} (${res.status})`);
   return res;
 }
@@ -154,7 +154,7 @@ export function pacificDay(time = new Date()) {
 const repository = 'https://raw.githubusercontent.com/84lorinw-a11y/kingdom-circuit/main/';
 async function receipt(name) {
   const res = await fetch(repository + name + '?kc-push=' + Math.floor(Date.now()/60000),
-    {redirect:'error',cache:'no-store',headers:{'Cache-Control':'no-cache'}});
+    {redirect:'manual',cache:'no-store',headers:{'Cache-Control':'no-cache'}});
   if (!res.ok) throw Error('Could not verify publication ' + name);
   return res.json();
 }

@@ -63,7 +63,7 @@ test('random browser key interoperates with independent RFC8291 decoder and ES25
   assert.equal(signup.status,200);
   let receiptToken;
   const res=await call(env,'test',device,{},async (url,req)=>{
-    assert.equal(url,browser.sub.endpoint);assert.equal(req.redirect,'error');
+    assert.equal(url,browser.sub.endpoint);assert.equal(req.redirect,'manual');
     checkVapid(req,publicKey);
     const payload=decrypt(req,browser);assert.equal(payload.title,'Kingdom Circuit test');
     receiptToken=payload.receiptToken;

@@ -55,7 +55,7 @@ export async function pushRequest(subscription, payload, signingJwk) {
   const signature = await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},signer,encoder.encode(encoded));
   const body = await encryptPush(subscription.keys,encoder.encode(JSON.stringify(payload)));
   return {
-    method:'POST', redirect:'error', signal:AbortSignal.timeout(12000), body,
+    method:'POST', redirect:'manual', signal:AbortSignal.timeout(12000), body,
     headers:{Authorization:'vapid t='+encoded+'.'+toBase64(signature)+', k='+toBase64(publicBytes(signingJwk)),
       TTL:'3600',Urgency:'normal','Content-Encoding':'aes128gcm','Content-Type':'application/octet-stream'}
   };
