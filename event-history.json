@@ -61756,8 +61756,8 @@
         "liveCHHMusicalPerformanceConfirmed": true,
         "eventType": "concert",
         "status": "scheduled",
-        "publicDescription": "Dante’ Pride brings his Come As You Are concert to Change Church in Stone Mountain. Doors open at 6:30 PM. Additional guests have yet to be announced.",
-        "description": "Dante’ Pride brings his Come As You Are concert to Change Church in Stone Mountain. Doors open at 6:30 PM. Additional guests have yet to be announced.",
+        "publicDescription": "Dante’ Pride brings his Come As You Are concert to Change Church in Stone Mountain. Doors open at 6:30 PM. B. Simone and Isaac Carree host the concert.",
+        "description": "Dante’ Pride brings his Come As You Are concert to Change Church in Stone Mountain. Doors open at 6:30 PM. B. Simone and Isaac Carree host the concert.",
         "organizer": {
           "name": "Dante’ Pride",
           "url": "https://www.dantepride.com/"
@@ -61774,8 +61774,8 @@
         "imageSourceUrl": "https://www.instagram.com/p/DgtZizoMor6/",
         "confidence": "high",
         "authority": "official_artist",
-        "auditVerified": "2026-12-09",
-        "lastVerified": "2026-12-09T17:23:07Z",
+        "auditVerified": "2026-12-12",
+        "lastVerified": "2026-12-13T01:59:49+00:00",
         "firstSeen": "2026-12-08T14:12:47Z",
         "sources": [
           {
@@ -61798,7 +61798,18 @@
             "type": "manual_verified",
             "authority": "official_artist",
             "priority": 125
+          },
+          {
+            "name": "Dante’ Pride announces concert hosts B. Simone and Isaac Carree",
+            "url": "https://www.instagram.com/p/Dg3oT-Akc4h/",
+            "authority": "official_organizer",
+            "type": "manual_verified",
+            "priority": 130
           }
+        ],
+        "hosts": [
+          "B. Simone",
+          "Isaac Carree"
         ]
       }
     },
@@ -67832,24 +67843,28 @@
         "postalCode": "32805",
         "country": "US",
         "artists": [
+          "GavoTheDisciple",
           "MercyyMyles",
           "Renzo Santoro",
           "iPinkie",
           "CoolieBabii"
         ],
         "advertisedBilling": [
+          "GavoTheDisciple",
           "MercyyMyles",
           "Renzo Santoro",
           "iPinkie",
           "CoolieBabii"
         ],
         "officialBill": [
+          "GavoTheDisciple",
           "MercyyMyles",
           "Renzo Santoro",
           "iPinkie",
           "CoolieBabii"
         ],
         "confirmedMusicalBilling": [
+          "GavoTheDisciple",
           "MercyyMyles",
           "Renzo Santoro",
           "iPinkie",
@@ -67897,10 +67912,17 @@
             "authority": "official_venue",
             "type": "manual_verified",
             "priority": 130
+          },
+          {
+            "name": "G Squad Ministries and GavoTheDisciple announce the headliner",
+            "url": "https://www.instagram.com/p/Dg2qQzaO0SM/",
+            "authority": "official_organizer",
+            "type": "manual_verified",
+            "priority": 130
           }
         ],
-        "publicDescription": "MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii perform at this 90s-themed House Party MIA and Vibe Night collaboration. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
-        "description": "MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii perform at this 90s-themed House Party MIA and Vibe Night collaboration. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
+        "publicDescription": "GavoTheDisciple headlines alongside MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii at this 90s-themed House Party MIA and Vibe Night collaboration. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
+        "description": "GavoTheDisciple headlines alongside MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii at this 90s-themed House Party MIA and Vibe Night collaboration. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
         "status": "scheduled",
         "eventType": "concert",
         "authority": "official_organizer",
@@ -67909,7 +67931,7 @@
         "musicConfirmed": true,
         "liveCHHMusicalPerformanceConfirmed": true,
         "firstSeen": "2026-12-05",
-        "lastVerified": "2026-12-12T13:24:54+00:00",
+        "lastVerified": "2026-12-13T01:59:49+00:00",
         "auditVerified": "2026-12-12",
         "image": "assets/events/house-party-vibe-night-orlando-2027-01-30.jpg",
         "imageType": "event_artwork",
@@ -67919,7 +67941,8 @@
         "imageSource": "House Party MIA and G Squad Ministries general event flyer",
         "imageSourceUrl": "https://www.instagram.com/p/DglE4xWO4fS/",
         "scheduleNote": "The organizer’s event and artist flyers advertise 6:30 PM Eastern. The venue calendar lists 8 PM. Check with the organizer before traveling.",
-        "startDateTime": "2027-01-30T18:30:00-05:00"
+        "startDateTime": "2027-01-30T18:30:00-05:00",
+        "headliner": "GavoTheDisciple"
       }
     },
     {
