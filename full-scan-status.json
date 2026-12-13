@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:44:28Z",
+  "generatedAt": "2026-12-13T11:44:26Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 301,
-    "rawUpcomingUSRows": 102,
+    "rawUpcomingUSRows": 99,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 103,
-    "newEventsPublished": 17,
+    "rawUpcomingRows": 100,
+    "newEventsPublished": 16,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -24,8 +24,8 @@
   },
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
-    "blocked_by_robots": 538,
-    "no_events": 726,
+    "blocked_by_robots": 539,
+    "no_events": 725,
     "failed": 9
   },
   "newEvents": [],
@@ -2083,9 +2083,8 @@
       "artist": "Corincris",
       "source": "official website",
       "url": "https://www.cockybeliefproduction.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://www.cockybeliefproduction.com/: HTTP Error 404: Not Found"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Corincris",
@@ -9758,8 +9757,9 @@
       "artist": "Mynista",
       "source": "official website",
       "url": "https://www.mynista.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.mynista.com/: HTTP Error 403: Forbidden"
     },
     {
       "artist": "Mynista",
@@ -9978,7 +9978,7 @@
       "artist": "Isaiah Flames",
       "source": "official website",
       "url": "https://solo.to/isaiahflames",
-      "status": "no_events",
+      "status": "blocked_by_robots",
       "eventsFound": 0
     },
     {
