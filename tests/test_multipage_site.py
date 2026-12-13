@@ -12,6 +12,11 @@ from scripts.apply_verified_show_repairs import PINNED_EVENT_IMAGES, VERIFIED
 
 ROOT = Path(__file__).resolve().parents[1]
 
+def public_source_pages(root=ROOT):
+    # The Pages build excludes the entire scripts directory, including separate Workers.
+    return (page for page in root.rglob("*.html") if page.relative_to(root).parts[0] != "scripts")
+
+
 class MultiPageProductionTests(unittest.TestCase):
     def test_required_pages_exist(self):
         for rel in [
@@ -23,7 +28,7 @@ class MultiPageProductionTests(unittest.TestCase):
             self.assertTrue((ROOT / rel).is_file(), rel)
 
     def test_no_test_site_paths_in_production_pages(self):
-        for page in ROOT.rglob("*.html"):
+        for page in public_source_pages():
             text = page.read_text(encoding="utf-8")
             self.assertNotIn("/kingdom-circuit-test/", text, str(page))
             self.assertNotIn("TEST SITE", text, str(page))
@@ -49,7 +54,7 @@ class MultiPageProductionTests(unittest.TestCase):
         self.assertNotIn("84lorinw@gmail.com", text)
 
     def test_ga_is_on_every_public_page(self):
-        for page in ROOT.rglob("*.html"):
+        for page in public_source_pages():
             text = page.read_text(encoding="utf-8")
             self.assertIn("G-N2KK9XF4TJ", text, str(page))
 

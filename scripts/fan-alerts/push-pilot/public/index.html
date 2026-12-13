@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100e0d">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>My shows | Kingdom Circuit</title>
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="https://kingdomcircuit.com/"><img src="./icon-192.png" width="44" height="44" alt=""> Kingdom Circuit</a>
+    <a href="https://kingdomcircuit.com/shows/">All shows ↗</a>
+  </div>
+</header>
+<main>
+  <h1>My shows</h1>
+  <p class="intro">Follow your artists and see their upcoming shows near you.</p>
+  <noscript>Turn on JavaScript to choose your artists and see nearby shows.</noscript>
+  <p id="notice" role="status">Loading the artist directory…</p>
+  <p id="problem" role="alert" hidden></p>
+  <button id="retry" type="button" class="secondary" hidden>Try again</button>
+  <section id="feed" aria-labelledby="feed-title" hidden>
+    <div class="row"><h2 id="feed-title">Upcoming shows</h2><button id="edit" type="button" class="quiet">Edit preferences</button></div>
+    <p id="feed-description" class="muted"></p>
+    <ul id="shows" class="cards"></ul>
+  </section>
+  <form id="settings" hidden>
+    <fieldset>
+      <legend>Your artists</legend>
+      <label for="artist">Search the artist directory</label>
+      <input id="artist" type="search" autocomplete="off" placeholder="Search by name">
+      <p id="match-count" class="hint" role="status"></p>
+      <div id="matches" class="matches" role="group" aria-label="Matching artists"></div>
+      <button type="button" id="more" class="quiet" hidden>Show more artists</button>
+      <ul id="selected" aria-label="Selected artists"></ul>
+    </fieldset>
+    <fieldset>
+      <legend>Your area</legend>
+      <div class="location">
+        <label>U.S. ZIP code<input id="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" required></label>
+        <label>Distance<select id="radius"><option value="25">25 miles</option><option value="50" selected>50 miles</option><option value="100">100 miles</option><option value="150">150 miles</option></select></label>
+      </div>
+    </fieldset>
+    <button id="save" class="primary">Show my matches</button>
+    <button id="cancel" class="quiet" type="button" hidden>Cancel</button>
+  </form>
+  <section id="alerts" aria-labelledby="alerts-title" hidden>
+    <h2 id="alerts-title">Show notifications</h2>
+    <p id="alert-status" aria-live="polite"></p>
+    <button id="enable" type="button" class="primary" hidden>Turn on notifications</button>
+    <div id="active-actions" hidden>
+      <button id="test" type="button" class="secondary">Send a test notification</button>
+      <button id="disable" type="button" class="quiet">Turn off notifications</button>
+    </div>
+    <p id="test-status" role="status" hidden></p>
+    <div id="install" hidden>
+      <ol>
+        <li>Open this page in Safari on your iPhone.</li>
+        <li>Tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>. Choose <strong>Open as Web App</strong> if shown.</li>
+        <li>Open <strong>My Shows</strong> from the Home Screen and tap <strong>Turn on notifications</strong>.</li>
+      </ol>
+      <button id="copy" type="button" class="secondary">Copy my artist and area choices</button>
+      <p class="hint">If the Home Screen app opens with an empty list, use “Restore my choices” to paste them in.</p>
+      <textarea id="copy-fallback" aria-label="Select and copy your artist and area choices" readonly hidden></textarea>
+    </div>
+  </section>
+  <details id="restore" hidden>
+    <summary>Restore my choices</summary>
+    <form id="restore-form">
+      <label for="restore-value">Paste the choices you copied from this pilot</label>
+      <textarea id="restore-value" maxlength="6000" required></textarea>
+      <button class="secondary">Restore choices</button>
+    </form>
+  </details>
+</main>
+</body>
+</html>
