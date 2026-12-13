@@ -52,6 +52,47 @@ class EventHistoryArchiveTests(unittest.TestCase):
             self.assertNotIn('Date to be announced', repaired)
             self.assertLess(page.index('This event was cancelled.'), page.index('<article'))
 
+    def test_approved_cancellation_survives_rollover_without_restoring_artist_profile(self):
+        event = {
+            "id": "manual:madiel-lara-columbus-2026-12-12",
+            "title": "Madiel Lara Live in Columbus", "startDate": "2026-12-12",
+            "city": "Columbus", "state": "OH", "country": "US",
+            "artists": ["Madiel Lara"], "status": "cancelled", "confidence": "high",
+            "officialUrl": "https://boletos.com/madiel-lara-columbus-oh/90704/",
+            "image": "assets/events/columbus.jpg", "imageType": "event_artwork",
+        }
+        href = "/event/madiel-lara-live-in-columbus-2026-12-12-columbus-c8fc58/"
+        for day in ("2026-12-12", "2026-12-13"):
+            with self.subTest(day=day), tempfile.TemporaryDirectory() as tmp:
+                root = pathlib.Path(tmp)
+                (root / "config").mkdir()
+                (root / "config/artists.json").write_text(json.dumps([{"name": "Hulvey"}]))
+                image = root / event["image"]
+                image.parent.mkdir(parents=True)
+                image.write_bytes(b"approved poster")
+                others = [dict(event, id="unapproved"), dict(event, officialUrl=""),
+                          dict(event, status="scheduled"), dict(event, status="private")]
+                def write_history(events):
+                    records = [{"observedOnOrAfterEventDate": True, "event": e} for e in events]
+                    (root / "event-history.json").write_text(json.dumps({"events": records}))
+
+                with patch.dict(os.environ, {"KC_CATALOG_DAY": day}):
+                    write_history(others)
+                    self.assertEqual([], past_archives.load_events(root)[0])
+                    write_history([event])
+                    result = past_archives.apply_past_show_archives(root)
+                self.assertEqual(1, result["pastEventPages"])
+                page = (root / href.strip("/") / "index.html").read_text()
+                self.assertIn('rel="canonical" href="https://kingdomcircuit.com' + href + '"', page)
+                self.assertIn("This event was cancelled.", page)
+                self.assertIn("https://schema.org/EventCancelled", page)
+                self.assertNotIn("EventCompleted", page)
+                self.assertNotIn('"offers"', page)
+                self.assertIn(event["officialUrl"], page)
+                self.assertIn(event["image"], page)
+                self.assertNotIn("/artists/madiel-lara/", page)
+                self.assertFalse((root / "artists/madiel-lara/index.html").exists())
+
     def test_archived_requested_address_survives_final_indexing(self) -> None:
         from finalize_seo_indexing_core import finalize_requested_event_address
         event = next(e for e in json.loads((ROOT / "config/manual-events.json").read_text())

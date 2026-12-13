@@ -170,6 +170,7 @@ def superseded_archive_ids(root: pathlib.Path) -> set[str]:
 def load_events(root: pathlib.Path) -> tuple[list[dict], dict[str, str]]:
     from build_seo_site import domestic_event
     from catalog_removals import location_review_event, misattributed_event, public_event
+    from owner_roster import reapproved_occurrence
     from show_information_model import is_private_event
     path = root / "event-history.json"
     known, by_slug = known_artists(root)
@@ -212,8 +213,12 @@ def load_events(root: pathlib.Path) -> tuple[list[dict], dict[str, str]]:
         names = [str(a).strip() for a in event.get("artists", []) if str(a).strip()]
         if not names and event.get("headliner"):
             event = dict(event); event["artists"] = [str(event["headliner"]).strip()]; names = event["artists"]
-        if not names or (known and not any(norm(name) in known for name in names)):
+        if not names:
             continue
+        if known and not any(norm(name) in known for name in names):
+            # A reviewed show can retain its cancellation notice without an artist profile.
+            if not (archive_status(event) and reapproved_occurrence(event)):
+                continue
         selected[event_slug(event)] = dict(event)
     events = sorted(selected.values(), key=lambda e: (str(e.get("startDate") or ""), str(e.get("startTime") or ""), str(e.get("title") or "")), reverse=True)
     return events, by_slug
