@@ -29651,5 +29651,136 @@
     "headliner": "Justin Gambino",
     "ageRestriction": "All ages",
     "price": "$10 advance / $20 regular. Up to two children free with each paid adult online. Children $5 at the door, ages 2 and under free."
+  },
+  {
+    "id": "manual:symphonie-de-noel-conozco-longueuil-20261212",
+    "title": "La Deuxième Symphonie de Noël",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "startDateTime": "2026-12-12T15:00:00-05:00",
+    "endDateTime": "2026-12-13T20:00:00-05:00",
+    "timezone": "America/Toronto",
+    "venue": "Église Nouvelle Vie",
+    "address": "200 rue du Parc-Industriel",
+    "postalCode": "J4H 3V6",
+    "city": "Longueuil",
+    "state": "QC",
+    "country": "CA",
+    "artists": [
+      "Conozco"
+    ],
+    "advertisedBilling": [
+      "Conozco"
+    ],
+    "confirmedMusicalBilling": [
+      "Conozco"
+    ],
+    "officialBill": [
+      "Conozco"
+    ],
+    "sourceName": "Église Nouvelle Vie",
+    "authority": "official_organizer",
+    "organizer": {
+      "name": "Église Nouvelle Vie",
+      "url": "https://nouvellevie.com/"
+    },
+    "organizerWebsite": "https://nouvellevie.com/",
+    "officialUrl": "https://nouvellevie.com/agenda_/concerts-de-noel-nv-2/",
+    "ticketUrl": "https://nouvellevie.com/la-symphonie-de-noel-2026-2/#billets",
+    "ticketUrlVerified": true,
+    "sources": [
+      {
+        "name": "Église Nouvelle Vie showtimes and ticket selection",
+        "url": "https://nouvellevie.com/la-symphonie-de-noel-2026-2/",
+        "authority": "official_organizer",
+        "priority": 130,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Longueuil concert program",
+        "url": "https://nouvellevie.com/agenda_/concerts-de-noel-nv-2/",
+        "authority": "official_organizer",
+        "priority": 130,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Conozco’s concert announcement with Nouvelle Vie",
+        "url": "https://www.instagram.com/p/DgyE8GdhXNe/",
+        "authority": "official_artist",
+        "priority": 130,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Église Nouvelle Vie’s Conozco concert flyer",
+        "url": "https://www.facebook.com/photo/?fbid=1611395944361965",
+        "authority": "official_organizer",
+        "priority": 130,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Longueuil concert invitation",
+        "url": "https://nouvellevie.com/pdfs/2026-carton-invitation-individuel-Longueuil.pdf",
+        "authority": "official_organizer",
+        "priority": 130,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Sunday 10 AM EST tickets",
+        "url": "https://fr.ticketor.com/nouvellevie/tickets/la-deuxi-me-symphonie-de-no-l-dimanche-10h00-371616",
+        "authority": "official_ticketing",
+        "priority": 130,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Sunday 2 PM EST tickets",
+        "url": "https://fr.ticketor.com/nouvellevie/tickets/la-deuxi-me-symphonie-de-no-l-dimanche-14h00-371617",
+        "authority": "official_ticketing",
+        "priority": 130,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Sunday 6 PM EST tickets",
+        "url": "https://fr.ticketor.com/nouvellevie/tickets/la-deuxi-me-symphonie-de-no-l-dimanche-18h00-371618",
+        "authority": "official_ticketing",
+        "priority": 130,
+        "type": "manual_verified"
+      }
+    ],
+    "description": "Église Nouvelle Vie welcomes French Christian rapper Conozco as a guest for its Longueuil Christmas production with a symphony orchestra, singers and choir. The church bills him for the weekend. His individual set time and appearances by performance have not been announced.",
+    "publicDescription": "Église Nouvelle Vie welcomes French Christian rapper Conozco as a guest for its Longueuil Christmas production with a symphony orchestra, singers and choir. The church bills him for the weekend. His individual set time and appearances by performance have not been announced.",
+    "scheduleDetails": [
+      {
+        "label": "Saturday, December 12",
+        "text": "3 PM and 7 PM EST"
+      },
+      {
+        "label": "Sunday, December 13",
+        "text": "10 AM–noon, 2–4 PM and 6–8 PM EST. Choose a performance on the church’s ticket page."
+      }
+    ],
+    "price": {
+      "amount": 29,
+      "currency": "CAD",
+      "ticketType": "General admission",
+      "label": "CAD $29 per performance. Children age 5 and under attend free when seated on a parent’s lap."
+    },
+    "status": "scheduled",
+    "eventType": "concert",
+    "confidence": "high",
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
+    "lineupExplicit": true,
+    "firstSeen": "2026-12-12",
+    "auditVerified": "2026-12-12",
+    "lastVerified": "2026-12-13T03:35:16+00:00",
+    "image": "assets/events/symphonie-de-noel-conozco-longueuil-20261212.jpg",
+    "imageOverride": true,
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "detailImageLayout": "portrait",
+    "imageSource": "Église Nouvelle Vie’s original Conozco concert flyer",
+    "imageSourceUrl": "https://www.facebook.com/photo/?fbid=1611395944361965"
   }
 ]
