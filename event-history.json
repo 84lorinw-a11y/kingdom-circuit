@@ -55579,13 +55579,13 @@
         "detailImageLayout": "portrait",
         "imageSource": "Original XEEM Instagram concert flyer selected by owner",
         "imageSourceUrl": "https://www.instagram.com/p/DfiIVQbPZaZ/",
-        "publicDescription": "XEEM performs with kappaa! and Holy1Dove at Vinyl in Atlanta, with sounds by Shay Bxxgie. Doors open at 7 PM and the show starts at 8 PM.",
+        "publicDescription": "XEEM performs with kappaa! and Holy1Dove at Vinyl in Atlanta, with sounds by Shay Bxxgie. Doors open at 7 PM and the show starts at 8 PM. On December 12, XEEM shared the code XEEM for 50% off tickets to this Atlanta show.",
         "sourceName": "Center Stage Atlanta / Ticketmaster official event",
         "authority": "venue_ticket",
         "confidence": "high",
         "firstSeen": "2026-11-07",
-        "lastVerified": "2026-12-11T14:46:16+00:00",
-        "auditVerified": "2026-12-11",
+        "lastVerified": "2026-12-13T14:07:08+00:00",
+        "auditVerified": "2026-12-13",
         "editorialBatch": "2026-11-07-xeem-owner-approved",
         "sourceEventIds": [
           "ticketmaster:0E006563DF6921E5",
@@ -55620,6 +55620,13 @@
             "type": "manual_verified",
             "authority": "artist_calendar",
             "priority": 115
+          },
+          {
+            "name": "XEEM’s December 12 Atlanta ticket offer",
+            "url": "https://www.instagram.com/p/Dg3gahYRShn/",
+            "authority": "official_artist",
+            "priority": 130,
+            "type": "manual_verified"
           }
         ],
         "notes": "Owner approved addition November 7, 2026. Venue and Ticketmaster agree Sunday December 13 local time, doors 7 PM and show 8 PM. The official venue biography links the exact curated Instagram @therealxeem and Spotify artist 0dDTkO63rogOPK6WRBoyxK, confirming identity. The initial November 7 verification did not establish support acts, end time, admission price or checkout total. November 9: owner selected the original official artist Instagram poster at https://www.instagram.com/p/DfiIVQbPZaZ/. Keep the full unedited portrait flyer visible as event artwork. Venue JSON-LD datePublished and event sitemap both give 2026-11-04T22:30:56+00:00; this is publication metadata, distinct from Kingdom Circuit discovery on November 7. Preserve existing Ocala appearance, artist portrait, socials and conservative provider matching safeguards. December 11: the owner-selected portrait and XEEM’s December 10 post name Kappa (artist styling kappaa!) and Holy1Dove as guests and credit Shay Bxxgie for sounds. Holy1Dove promotes this Atlanta date directly. The portrait already carries these credits.",
@@ -58761,8 +58768,8 @@
         "liveCHHMusicalPerformanceConfirmed": true,
         "eventType": "concert",
         "status": "scheduled",
-        "description": "Cellus Hamilton performs live at Space 323 during The Mesha Foundation’s Christian Christmas singles celebration. The evening also includes music from a DJ, games, prayer and appetizers.",
-        "publicDescription": "Cellus Hamilton performs live at Space 323 during The Mesha Foundation’s Christian Christmas singles celebration. The evening also includes music from a DJ, games, prayer and appetizers.",
+        "description": "Cellus Hamilton performs live at Space 323 during The Mesha Foundation’s Christian Christmas singles celebration. Mesha Hamilton hosts the evening, which also includes music from a DJ, games, prayer and appetizers.",
+        "publicDescription": "Cellus Hamilton performs live at Space 323 during The Mesha Foundation’s Christian Christmas singles celebration. Mesha Hamilton hosts the evening, which also includes music from a DJ, games, prayer and appetizers.",
         "officialUrl": "https://www.eventbrite.com/e/pop-the-balloon-find-love-christ-mus-end-of-the-year-celebration-tickets-2004872069329",
         "image": "assets/events/cellus-hamilton-space-323-atlanta-2026-12-26.png",
         "imageType": "event_artwork",
@@ -58774,8 +58781,8 @@
         "authority": "official_organizer",
         "confidence": "high",
         "firstSeen": "2026-12-01T18:25:37.994000-06:00",
-        "lastVerified": "2026-12-02T01:52:53.809145+00:00",
-        "auditVerified": "2026-12-01",
+        "lastVerified": "2026-12-13T14:07:08+00:00",
+        "auditVerified": "2026-12-13",
         "organizer": {
           "name": "Blaq Card Production",
           "url": "https://www.eventbrite.com/o/blaq-card-production-8623627774"
@@ -58794,6 +58801,13 @@
             "type": "manual_verified",
             "authority": "official_organizer",
             "priority": 131
+          },
+          {
+            "name": "Atlanta singles program and host Mesha Hamilton",
+            "url": "https://www.eventbrite.com/e/atlantas-pop-the-balloon-christian-holiday-event-come-play-with-us-tickets-2006113617834",
+            "authority": "official_organizer",
+            "priority": 130,
+            "type": "manual_verified"
           }
         ],
         "sourceEventIds": [
@@ -58811,7 +58825,10 @@
           "amount": 37.05,
           "currency": "USD",
           "verifiedUrl": "https://www.eventbrite.com/e/pop-the-balloon-find-love-christ-mus-end-of-the-year-celebration-tickets-2004872069329"
-        }
+        },
+        "hosts": [
+          "Mesha Hamilton"
+        ]
       }
     },
     {
@@ -78564,7 +78581,7 @@
       "event": {
         "title": "Rise AZ Music Festival 2027",
         "startDate": "2027-04-17",
-        "startTime": "",
+        "startTime": "11:00",
         "timezone": "America/Phoenix",
         "venue": "Veterans Memorial Park",
         "address": "3105 E. Fry Boulevard",
@@ -78585,7 +78602,7 @@
         "imageType": "event_artwork",
         "imagePosition": "center",
         "imageOverride": true,
-        "price": "",
+        "price": "Saturday admission by donation at the gate",
         "lineupExplicit": true,
         "authority": "official_event",
         "confidence": "high",
@@ -78611,10 +78628,17 @@
             "type": "manual_verified",
             "authority": "official_organizer",
             "priority": 130
+          },
+          {
+            "name": "Official April 17, 2027 festival hours, gate admission and Sunday service lineup",
+            "url": "https://www.riseazmusicfestival.com/lineup",
+            "authority": "official_organizer",
+            "priority": 130,
+            "type": "manual_verified"
           }
         ],
-        "auditVerified": "2026-12-09",
-        "notes": "Owner approved expanding this existing listing to the April 17–18, 2027 festival weekend. Official organizer confirms Saturday April 17 music festival and Sunday April 18 Rise Up Service. Keep CJ Emulous from his own official calendar. EGR is in the Saturday introduction. Bobby Bendito, Remedy and Honor & Glory are announced on the 2027 page, but interleaved headings leave their precise day unclear; do not assign their sets to Saturday. Matt Baird and Saul Aubin are specifically Sunday guests. Johnathan Morin is an announced ministry guest, not confirmed musical billing. Ignore stale 2026 banners, hours and price text. No individual set time is published.",
+        "auditVerified": "2026-12-13",
+        "notes": "Owner approved expanding this existing listing to the April 17–18, 2027 festival weekend. Official organizer confirms Saturday April 17 music festival and Sunday April 18 Rise Up Service. Keep CJ Emulous from his own official calendar. EGR is in the Saturday introduction. Bobby Bendito, Remedy and Honor & Glory are announced on the 2027 page, but interleaved headings leave their precise day unclear; do not assign their sets to Saturday. Matt Baird and Saul Aubin are specifically Sunday guests. Johnathan Morin is an announced ministry guest, not confirmed musical billing. Ignore stale 2026 banners, hours and price text. On the official 2027 lineup page, Saturday hours and by-donation gate admission are explicitly dated April 17, 2027. The vendor checkout begins at 8 AM for vendor setup. Sunday service hours are unconfirmed. No individual set time is published.",
         "id": "manual:cj-emulous-rize-az-music-festival-2027",
         "imageSource": "Official organizer event artwork",
         "imageSourceUrl": "https://www.riseazmusicfestival.com/",
@@ -78645,8 +78669,8 @@
           "Matt Baird",
           "Saul Aubin"
         ],
-        "lastVerified": "2026-12-09T23:38:38+00:00",
-        "publicDescription": "Rise AZ’s April 17–18 weekend includes the Saturday music festival and Sunday Rise Up Service at Veterans Memorial Park. EGR and CJ Emulous perform Saturday. The organizer also bills Christian rappers Bobby Bendito and Wordplay for the weekend. Their performance days and set times are pending. Sunday guests include Matt Baird and Saul Aubin.",
+        "lastVerified": "2026-12-13T14:07:08+00:00",
+        "publicDescription": "Rise AZ’s April 17–18 weekend includes the Saturday music festival and Sunday Rise Up Service at Veterans Memorial Park. The Saturday festival runs from 11 AM to 10 PM Arizona time on April 17, with admission by donation at the gate. EGR and CJ Emulous perform Saturday. The organizer also bills Christian rappers Bobby Bendito and Wordplay for the weekend. Their performance days and set times are pending. Sunday guests include Matt Baird and Saul Aubin.",
         "legacyEventPaths": [
           "/event/rize-az-music-festival-2027-04-17-sierra-vista-f47ad6/"
         ],
@@ -78659,7 +78683,8 @@
           "name": "Rocha Planning and Promotions"
         },
         "venueUrl": "https://www.sierravistaaz.gov/our-city/tourism/event-meeting-planners/about-sierra-vista/venues",
-        "organizerWebsite": "https://www.riseazmusicfestival.com/"
+        "organizerWebsite": "https://www.riseazmusicfestival.com/",
+        "startDateTime": "2027-04-17T11:00:00-07:00"
       }
     },
     {
