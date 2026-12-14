@@ -1564,14 +1564,14 @@
     }
   },
   "latest": {
-    "runId": "49273461215",
+    "runId": "49304055467",
     "attempt": "1",
     "conclusion": "success",
-    "mode": "full",
+    "mode": "dates",
     "day": "2026-12-14",
-    "finishedAt": "2026-12-14T12:14:49.235658+00:00",
+    "finishedAt": "2026-12-14T14:37:55.931937+00:00",
     "stages": {
-      "collection": "success",
+      "collection": "skipped",
       "source_save": "success",
       "build": "success",
       "deployment": "success",
@@ -1579,8 +1579,8 @@
       "freshness": "success"
     },
     "catalogDay": "2026-12-14",
-    "savedSourceSha": "11527db8c97b78a8872778c1094e3afffbc9e3b0",
-    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/49273461215",
+    "savedSourceSha": "74a1d15266a60e3b127936857debe63e43b92ee0",
+    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/49304055467",
     "attemptedCatalogDay": "2026-12-14"
   },
   "completed": {
@@ -2906,12 +2906,12 @@
       "attemptedCatalogDay": "2026-12-13"
     },
     "dates:2026-12-14": {
-      "runId": "49247127100",
+      "runId": "49304055467",
       "attempt": "1",
       "conclusion": "success",
       "mode": "dates",
       "day": "2026-12-14",
-      "finishedAt": "2026-12-14T09:19:21.759313+00:00",
+      "finishedAt": "2026-12-14T14:37:55.931937+00:00",
       "stages": {
         "collection": "skipped",
         "source_save": "success",
@@ -2921,8 +2921,8 @@
         "freshness": "success"
       },
       "catalogDay": "2026-12-14",
-      "savedSourceSha": "aea02a129bfec2580f077460baa82586a0a0386c",
-      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/49247127100",
+      "savedSourceSha": "74a1d15266a60e3b127936857debe63e43b92ee0",
+      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/49304055467",
       "attemptedCatalogDay": "2026-12-14"
     },
     "full:2026-12-14": {
