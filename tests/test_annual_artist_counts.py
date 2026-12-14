@@ -31,6 +31,7 @@ class AnnualArtistCountsTest(unittest.TestCase):
         self.assertEqual([(r["name"], r["rank"], r["count"]) for r in after["rows"]],
                          [("Anna", 1, 1), ("Jo", 1, 1), ("Kay", None, 0)])
         self.assertEqual((after["shows"], after["artists_with_shows"]), (1, 2))
+        self.assertEqual((before["listed_shows"], after["listed_shows"]), (1, 1))
 
     def test_dropped_booking_requires_evidence_through_event_day(self):
         for day in ("2027-01-21", "2027-01-23"):
@@ -52,6 +53,27 @@ class AnnualArtistCountsTest(unittest.TestCase):
     def test_unlinked_listing_cannot_regain_an_old_credit_from_history(self):
         result = self.ranking("2027-01-23", billed=[], current=[self.show], observed=True)
         self.assertEqual(result["shows"], 0)
+        self.assertEqual(result["listed_shows"], 1)
+
+    def test_calendar_total_counts_unique_listings_independently_of_artist_credits(self):
+        canonical = "/event/community-concert/"
+        legacy = "/event/old-community-concert/"
+        show = {**self.show, "canonicalPath": canonical, "legacyEventPaths": [legacy]}
+        catalog = {"asOf": "2026-12-14", "artists": {"/artists/anna/": [canonical, legacy],
+                   "/artists/jo/": [canonical], "/artists/kay/": []}, "shows": [
+            {"path": canonical, "date": "2027-01-22"}, {"path": legacy, "date": "2027-01-22"},
+            {"path": "/event/unannounced-lineup/", "date": "2027-05-10"},
+            {"path": "/event/next-year/", "date": "2028-04-02"}]}
+        result = build_ranking(catalog, self.artists, {"events": []}, [show], [])
+        self.assertEqual((result["listed_shows"], result["shows"], result["artists_with_shows"]), (2, 1, 2))
+
+    def test_archived_calendar_total_includes_unranked_bills_and_honors_withdrawals(self):
+        for status, observed, expected in [("scheduled", True, 1), ("scheduled", False, 0),
+                                           ("cancelled", True, 0), ("postponed", True, 0)]:
+            with self.subTest(status=status, observed=observed):
+                result = self.ranking("2027-01-23", billed=None, observed=observed,
+                                      current=[{**self.show, "artists": [], "status": status}])
+                self.assertEqual((result["listed_shows"], result["shows"]), (expected, 0))
 
 
 if __name__ == "__main__":

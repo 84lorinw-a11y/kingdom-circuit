@@ -26,9 +26,12 @@ def _profile_lookup(rows):
     return names
 
 
+def _eligible_listing(event):
+    return eligible(event) and norm(event.get("status")) not in {"canceled", "cancelled", "postponed", "merged"}
+
+
 def _qualifying_paths(event, assigned, profiles):
-    if (not eligible(event)
-            or norm(event.get("status")) in {"canceled", "cancelled", "postponed", "merged"}
+    if (not _eligible_listing(event)
             or norm(event.get("billingRole")) in {"judges", "judge", "host", "speaker", "speaking"}
             or norm(event.get("eventType")) in {"speaking", "speaking engagement", "livestream", "virtual"}
             or event.get("liveCHHMusicalPerformanceConfirmed") is False
@@ -76,6 +79,7 @@ def build_ranking(catalog, roster, history, primary, supplemental, *, year=2027,
         for path in concerts:
             assignments[path].add(profile)
     concerts_by_artist = defaultdict(set)
+    listed_shows = set()
     published = set()
     for listing in catalog["shows"]:
         path = listing["path"]
@@ -84,10 +88,12 @@ def build_ranking(catalog, roster, history, primary, supplemental, *, year=2027,
         published.add(path)
         event = by_path.get(path)
         if event is None and not assignments[path]:
+            listed_shows.add(path)
             continue
         if event is None:
             raise ValueError(f"Published show has no matching source record: {path}")
         canonical = event.get("canonicalPath") or event_path(event)
+        listed_shows.add(canonical)
         published.add(canonical)
         for profile in _qualifying_paths(event, assignments[path], profiles):
             concerts_by_artist[profile].add(canonical)
@@ -112,6 +118,8 @@ def build_ranking(catalog, roster, history, primary, supplemental, *, year=2027,
             canonical = event.get("canonicalPath") or event_path(event)
             if canonical in published:
                 continue
+            if _eligible_listing(event):
+                listed_shows.add(canonical)
             names = _names(event.get("artists")) or _names(event.get("headliner"))
             assigned = {profiles[norm(name)] for name in names if norm(name) in profiles}
             for profile in _qualifying_paths(event, assigned, profiles):
@@ -128,4 +136,5 @@ def build_ranking(catalog, roster, history, primary, supplemental, *, year=2027,
         row["rank"] = rank
     return {"year": year, "as_of": as_of.isoformat(), "rows": rows,
             "artists_with_shows": sum(row["count"] > 0 for row in rows),
+            "listed_shows": len(listed_shows),
             "shows": len(set().union(*concerts_by_artist.values()))}

@@ -37,12 +37,12 @@
     nav { display:flex; align-items:center; gap:clamp(14px,3vw,32px) }
     nav a, .foot a { display:inline-flex; align-items:center; min-height:44px; font-size:.88rem; font-weight:700; text-decoration:none }
     nav a:hover, .foot a:hover { text-decoration:underline }
-    .intro { display:grid; grid-template-columns:minmax(0,2fr) minmax(200px,1fr); align-items:end; gap:clamp(24px,5vw,84px); padding-block:clamp(38px,6vw,74px) 34px }
+    .intro { display:grid; grid-template-columns:minmax(0,2fr) minmax(280px,1fr); align-items:end; gap:clamp(24px,5vw,84px); padding-block:clamp(38px,6vw,74px) 34px }
     h1, h2, p { margin:0 }
     h1 { font-size:clamp(36px,5.4vw,74px); letter-spacing:-.052em; line-height:1.02; font-weight:800; text-wrap:balance }
     h1 span { display:block; margin-top:.09em; color:var(--red) }
     .lede { margin-top:19px; max-width:54ch; color:#d6d0c9; font-size:clamp(1rem,1.6vw,1.14rem); line-height:1.52 }
-    .stats { margin:0; padding:4px 0 3px clamp(20px,3vw,40px); border-left:1px solid var(--line); display:flex; flex-wrap:wrap; align-items:flex-start; gap:clamp(18px,2vw,32px) }
+    .stats { margin:0; padding:4px 0 3px clamp(20px,3vw,40px); border-left:1px solid var(--line); display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; gap:clamp(12px,1.5vw,24px) }
     .stats div { display:flex; flex-direction:column-reverse }
     .stats dd { margin:0; font-weight:750; font-size:clamp(29px,3vw,43px); letter-spacing:-.05em; line-height:1.1; font-variant-numeric:tabular-nums }
     .stats dt { color:var(--muted); font-size:.82rem; margin-top:4px }
@@ -81,7 +81,7 @@
     @media(max-width:700px) {
       .wrap { width:calc(100% - 36px) }
       .intro { display:block; padding:32px 0 23px }
-      .stats { margin-top:21px; padding:0; border:0; gap:32px }
+      .stats { margin-top:21px; padding:0; border:0; max-width:24rem }
       .stats dd { font-size:1.65rem }
       .ranking { padding-top:18px }
       .table-top { flex-wrap:wrap; margin-bottom:13px }
@@ -106,7 +106,7 @@
       <div><h1 id="page-title">$year CHH Concerts <span>Show Totals by Artist</span></h1>
         <p class="lede">Which Christian hip hop artists have the most shows on the calendar? See projected $year totals for the US and Canada.</p>
       </div>
-      <dl class="stats"><div><dt>Artists tracked</dt><dd>$roster_size</dd></div><div><dt>With $year shows</dt><dd>$with_shows</dd></div></dl>
+      <dl class="stats"><div><dt>Artists tracked</dt><dd>$roster_size</dd></div><div><dt>With $year shows</dt><dd>$with_shows</dd></div><div><dt>Total $year shows</dt><dd>$listed_shows</dd></div></dl>
     </section>
     <section class="ranking" aria-labelledby="rank-title">
       <div class="table-top"><h2 id="rank-title" tabindex="-1">Artist rankings</h2><p class="updated">As of <time datetime="$iso_date">$display_date</time></p></div>
@@ -123,6 +123,7 @@
         <div id="buttons"><button id="prev" type="button">Previous</button> <button id="next" type="button">Next</button></div>
       </div>
       <details><summary>How we count shows</summary>
+        <p>The show total counts each $year listing once, including shows whose lineup has yet to be announced.</p>
         <p>Each artist gets one credit per listed $year show in the US or Canada where they are billed to perform. Several artists can earn credit at the same concert. The totals include announced dates and can change as we add, correct or remove listings.</p>
         <p>Artists with the same count share a rank. A zero means we have no qualifying show listed for that artist yet. Select any artist to visit their Kingdom Circuit profile.</p>
       </details>

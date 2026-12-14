@@ -50,5 +50,6 @@ def render_page(ranking):
         year=year, title=escape(title), description=escape(description, quote=True),
         canonical=canonical, schema=json.dumps(schema, ensure_ascii=False).replace("</", "<\\/"),
         iso_date=as_of.isoformat(), display_date=f"{as_of:%b} {as_of.day}, {as_of.year}",
-        roster_size=len(rows), with_shows=ranking["artists_with_shows"], rows="\n".join(rows),
+        roster_size=len(rows), with_shows=ranking["artists_with_shows"],
+        listed_shows=ranking["listed_shows"], rows="\n".join(rows),
     )
