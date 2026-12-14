@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:44:26Z",
+  "generatedAt": "2026-12-14T11:44:44Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 301,
-    "rawUpcomingUSRows": 99,
+    "rawUpcomingUSRows": 97,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 100,
-    "newEventsPublished": 16,
+    "rawUpcomingRows": 98,
+    "newEventsPublished": 14,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 539,
-    "no_events": 725,
-    "failed": 9
+    "no_events": 724,
+    "failed": 10
   },
   "newEvents": [],
   "sourceResults": [
@@ -1377,8 +1377,9 @@
       "artist": "Mike Teezy",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/6tO2zQcTIRfR2Xdsm9XnL7",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://open.spotify.com/artist/6tO2zQcTIRfR2Xdsm9XnL7: HTTP Error 500: Internal Server Error"
     },
     {
       "artist": "Porsha Love",

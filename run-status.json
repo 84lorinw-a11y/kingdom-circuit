@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-13T11:21:04Z",
-  "lastSuccessfulUpdate": "2026-12-13T11:21:04Z",
+  "lastAttempt": "2026-12-14T11:21:09Z",
+  "lastSuccessfulUpdate": "2026-12-14T11:21:09Z",
   "eventsPublished": 308,
-  "candidatesCollected": 602,
+  "candidatesCollected": 612,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,7 +15,7 @@
   "socialSearchArtistsEnabled": 487,
   "freeTextAliasesProtected": 406,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 72,
+  "officialEventsFound": 71,
   "ticketmasterEventsFound": 53,
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
@@ -576,7 +576,7 @@
     {
       "name": "Mike Teezy Apple Music concerts",
       "status": "ok",
-      "eventsFound": 3
+      "eventsFound": 2
     },
     {
       "name": "Parris Chariz Apple Music concerts",
@@ -611,7 +611,7 @@
     "Social Club Misfits Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/13345973-social-club-misfits: HTTP Error 403: Forbidden",
     "Hope Fest official venue: Unable to retrieve https://www.riverfrontesplanade.com/upcoming-events/hope-fest: HTTP Error 404: Not Found",
     "Taelor Gray official site: robots.txt does not allow automated retrieval",
-    "Manafest official tour: Unable to retrieve https://www.manafest.com/tour-dates: HTTP Error 404: Not Found",
+    "Manafest official tour: Unable to retrieve https://www.manafest.com/tour-dates: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "Manafest Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/4465-manafest: HTTP Error 403: Forbidden",
     "GRITS Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/805-grits: HTTP Error 403: Forbidden",
     "Nic D Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/11283620-nic-d: HTTP Error 403: Forbidden",
@@ -627,5 +627,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-14T08:51:40Z"
+  "artistWebsiteMergeAt": "2026-12-14T11:48:28Z"
 }
