@@ -68,6 +68,11 @@ OWNER_REJECTED_OCCURRENCES = {
         },
         "bandsintown_ids": {"109174921"},
     },
+    "2026-12-16": {
+        "event_ids": {"ottawas-only-auzi-stevens-2026-12-16"},
+        "urls": {("revelreetickets.com", "/ottawas-only-auzi-stevens")},
+        "bandsintown_ids": set(),
+    },
     "2026-12-18": {
         "urls": {("instagram.com", "/p/Dgf54LiPIYe")},
         "bandsintown_ids": {"1041116185"},

@@ -1,6 +1,6 @@
 {
   "historyVersion": 2,
-  "updatedAt": "2026-12-14T02:33:55Z",
+  "updatedAt": "2026-12-14T03:04:32+00:00",
   "events": [
     {
       "archiveKey": "id:official:df86501a61bd2659126a",
@@ -56053,86 +56053,6 @@
       }
     },
     {
-      "archiveKey": "id:manual:ottawas-only-auzi-stevens-2026-12-16",
-      "firstArchivedAt": "2026-11-21T19:45:33Z",
-      "firstSeenOnCalendar": "2026-11-21T13:13:50.251Z",
-      "lastSeenOnCalendar": "2026-12-14T02:33:55Z",
-      "calendarPresence": "present",
-      "removedFromCalendarAt": "",
-      "reappearedCount": 1,
-      "observedOnOrAfterEventDate": false,
-      "firstObservedOnOrAfterEventDate": "",
-      "dateState": "upcoming",
-      "observedInGitHistory": true,
-      "firstGitObservedAt": "2026-11-21T13:42:00-06:00",
-      "lastGitObservedAt": "2026-12-13T20:28:06-06:00",
-      "event": {
-        "id": "manual:ottawas-only-auzi-stevens-2026-12-16",
-        "title": "Ottawa’s Only Hip Hop Jam",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-16",
-        "startTime": "20:30",
-        "timezone": "America/Toronto",
-        "venue": "LIVE! on Elgin",
-        "city": "Ottawa",
-        "state": "ON",
-        "country": "CA",
-        "artists": [
-          "Capital Syndicate",
-          "Auzi Stevens"
-        ],
-        "advertisedBilling": [
-          "Capital Syndicate",
-          "Auzi Stevens"
-        ],
-        "officialBill": [
-          "Capital Syndicate",
-          "Auzi Stevens"
-        ],
-        "confirmedMusicalBilling": [
-          "Capital Syndicate",
-          "Auzi Stevens"
-        ],
-        "lineupExplicit": true,
-        "musicConfirmed": true,
-        "liveCHHMusicalPerformanceConfirmed": true,
-        "eventType": "concert",
-        "status": "scheduled",
-        "authority": "official_organizer",
-        "confidence": "high",
-        "firstSeen": "2026-11-21T13:13:50.251Z",
-        "lastVerified": "2026-11-21T19:40:12.728113+00:00",
-        "auditVerified": "2026-11-21",
-        "officialUrl": "https://www.revelreetickets.com/ottawas-only-auzi-stevens",
-        "sourceEventIds": [
-          "https://www.revelreetickets.com/ottawas-only-auzi-stevens"
-        ],
-        "sources": [
-          {
-            "name": "Official show details",
-            "url": "https://www.revelreetickets.com/ottawas-only-auzi-stevens",
-            "type": "manual_verified",
-            "authority": "official_source",
-            "priority": 125
-          }
-        ],
-        "address": "220 Elgin Street",
-        "doorsTime": "20:00",
-        "price": "CA$15 in advance plus fees, CA$20 cash at the door",
-        "publicDescription": "Capital Syndicate hosts a live band cypher at LIVE! on Elgin with featured Christian rapper Auzi Stevens. Doors open at 8 PM and the music starts at 8:30 PM.",
-        "image": "assets/events/ottawas-only-auzi-stevens-2026-12-16-original.jpg",
-        "imageType": "event_artwork",
-        "imagePosition": "center",
-        "imageOverride": true,
-        "imageSource": "Official concert series artwork from the venue ticket listing",
-        "imageSourceUrl": "https://jukmdfibltzyftgqqqvq.supabase.co/storage/v1/object/public/event-images/1795217438205-qw49od6u7ab.jpg",
-        "ticketUrl": "https://www.revelreetickets.com/ottawas-only-auzi-stevens",
-        "ticketUrlVerified": true,
-        "description": "Capital Syndicate hosts a live band cypher at LIVE! on Elgin with featured Christian rapper Auzi Stevens. Doors open at 8 PM and the music starts at 8:30 PM.",
-        "startDateTime": "2026-12-16T20:30:00-05:00"
-      }
-    },
-    {
       "archiveKey": "id:manual:camp-arnold-kid-prince-frisco-20261217",
       "firstArchivedAt": "2026-12-13T19:25:03Z",
       "firstSeenOnCalendar": "2026-12-13",
@@ -88584,11 +88504,11 @@
     }
   ],
   "summary": {
-    "totalArchived": 1026,
-    "currentlyPresent": 342,
+    "totalArchived": 1025,
+    "currentlyPresent": 341,
     "pastDated": 705,
     "observedOnOrAfterEventDate": 546,
     "gitSnapshotsScanned": 4092,
-    "gitHistoryBackfilled": 1022
+    "gitHistoryBackfilled": 1021
   }
 }
