@@ -8313,6 +8313,63 @@
           "evidence": "Artist calendar lists April 24, 2027, 6–9 PM at the same venue."
         }
       ]
+    },
+    {
+      "id": "official:cde1a2706c5bce21d85d",
+      "startDate": "2027-01-28",
+      "city": "Austell",
+      "state": "GA",
+      "country": "US",
+      "expectedVenue": "Word of Faith Cathedral",
+      "facts": {
+        "startTime": "17:30",
+        "timezone": "America/New_York",
+        "address": "212 Riverside Pkwy SW",
+        "postalCode": "30168"
+      },
+      "sources": [
+        {
+          "url": "https://www.reachrecords.com/artists/1k-phew/",
+          "fields": [
+            "startTime"
+          ],
+          "quoteOrSummary": "Reach Records identifies the January 28 Austell performance and links Bandsintown event 1041214009.",
+          "reviewedAt": "2026-12-14",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/1041214009-1k-phew-at-word-of-faith-cathedral",
+          "fields": [
+            "startTime",
+            "timezone"
+          ],
+          "quoteOrSummary": "The artist calendar lists January 28 at 5:30 PM local time.",
+          "reviewedAt": "2026-12-14",
+          "confidence": "high"
+        },
+        {
+          "url": "https://music.apple.com/us/concerts/ce.b4880a88-724b-40e5-acd6-178149753fb2",
+          "fields": [
+            "startTime",
+            "timezone",
+            "address",
+            "postalCode"
+          ],
+          "quoteOrSummary": "The concert listing provides the venue address and a structured start time of 22:30 UTC on January 28 (5:30 PM Eastern).",
+          "reviewedAt": "2026-12-14",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.woffamily.org/",
+          "fields": [
+            "address",
+            "postalCode"
+          ],
+          "quoteOrSummary": "The cathedral lists 212 Riverside Pkwy, Austell, GA 30168.",
+          "reviewedAt": "2026-12-14",
+          "confidence": "high"
+        }
+      ]
     }
   ]
 }
