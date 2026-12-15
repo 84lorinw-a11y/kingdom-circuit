@@ -99,11 +99,13 @@ UPSERTS = {
         notes="Owner requested an evening-concert listing focused on Petrina DeLacey and JBthaPreacher. The organizer's current program runs 4:30–8:05 PM, with 4:30 PM doors. Serin Oh performs in a separate afternoon block."
     ),
     "kelo-worship-after-christmas-jacksonville-2026": E(
-        "Kelo Cho Presents: The Worship After Christmas", "2026-12-26", "Jacksonville", "FL", ["Kelo"],
+        "Kelo Cho Presents: The Worship After Christmas", "2026-12-26", "Jacksonville", "FL", ["Kelo", "Legit"],
         "https://murrayhilltheatre.com/event/kelo-cho-presents-the-worship-after-christmas/", "Murray Hill Theatre official event",
-        venue="Murray Hill Theatre", address="932 Edgewood Ave S", time="19:00", doors="18:00", tz="America/New_York", price="$15",
+        venue="Murray Hill Theatre", address="932 Edgewood Ave S", time="19:00", doors="18:30", tz="America/New_York", price="$15",
         ticket="https://www.eventbrite.com/e/kelo-cho-presents-the-worship-after-christmas-tickets-1992972194483", authority="official_event",
-        advertised=["Kelo Cho"]
+        advertised=["Kelo Cho", "Legit"], auditVerified="2026-12-15",
+        publicDescription="Kelo Cho headlines this all-ages Christmas concert with a live performance by Christian rapper Legit.",
+        extra=[src("Legit confirms his live performance at Murray Hill Theatre", "https://www.instagram.com/p/Dg-1b_GjCeF/", "official_artist", 130)]
     ),
     "cj-emulous-shiloh-church-sierra-vista-2026": E(
         "Shiloh Church with CJ Emulous", "2026-09-20", "Sierra Vista", "AZ", ["CJ Emulous"],
@@ -178,18 +180,19 @@ UPSERTS = {
         venue="Casa de Los de Santa Martha", address="1815 NW North River Dr", event_type="concert", time="19:30", end_time="22:00", postalCode="33125",
         tz="America/New_York", ticket="https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491",
         authority="official_event", status="rescheduled", previousStartDate="2026-09-18",
-        rescheduleReason="Weather", auditVerified="2026-12-11", ticketUrlVerified=True,
+        rescheduleReason="Weather", auditVerified="2026-12-15", ticketUrlVerified=True,
         legacyEventPaths=[JIMMY_MIAMI_OLD_PATH, "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-12-18-miami-17834a/"],
         image=JIMMY_MIAMI_EVENT_IMAGE, image_type="event_artwork", image_override=True,
         imageSource="The Worship Wawa and Legalfiction Olracnaig’s December 18 flyer", detailImageLayout="portrait",
         imageSourceUrl=JIMMY_MIAMI_DECEMBER_POST,
         rideTimes=["17:30", "18:30", "19:30"], ageRestriction="18+ for the worship rave",
-        price="$25 general admission, $35 VIP", parking="Free on-site parking.",
+        price="Free general admission", parking="Free on-site parking.",
         organizer={"name": "The Worship Wawa", "url": "https://theworshipwawa.com/jinglebellrock/"},
         publicDescription="DJ Zamariyah and opening DJs join JIMMY ROCK at The Worship Wawa’s Christmas worship rave. JIMMY ROCK closes the night at 9 PM.",
-        scheduleNote="Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. VIP rides depart at 5:30, 6:30 and 7:30 PM.",
+        scheduleNote="Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. Optional $15 Christmas-light rides depart at 5:30, 6:30 and 7:30 PM.",
         notes="Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18.",
         extra=[
+            src("The Worship Wawa announces free general admission and optional rides", "https://www.instagram.com/p/Dg-GQdtkZMp/", "official_organizer", 130),
             src("Official weather postponement announcement", JIMMY_MIAMI_RESCHEDULE_POST, "official_event", 112),
             src("The Worship Wawa December 18 concert flyer", JIMMY_MIAMI_DECEMBER_POST, "official_event", 112),
             src("The Worship Wawa official event page", "https://www.theworshipwawa.com/jimmyrock-rave-worship", "artist_calendar", 100),
