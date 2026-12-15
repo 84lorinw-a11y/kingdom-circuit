@@ -41,9 +41,38 @@ class CoordinatedScheduleTests(unittest.TestCase):
         self.assertIn('100', second['reason'])
 
     def test_fallback_claims_missing_primary_without_a_separate_dispatcher(self):
-        result = self.claim('47 4 * * *')
+        result = self.claim('47 4 * * *', now=datetime.fromisoformat('2026-11-11T10:47:00+00:00'))
         self.assertEqual(result['run'], 'true')
         self.assertIn('Catch-up', result['reason'])
+
+    def test_early_crons_leave_the_day_available_to_the_on_time_catchup(self):
+        primary = self.claim(now=datetime.fromisoformat('2026-12-15T07:43:00+00:00'))
+        self.assertEqual((primary['day'], primary['catalog_day']), ('2026-12-15', '2026-12-14'))
+        self.assertEqual((primary['run'], primary['claim_required']), ('false', 'false'))
+        self.assertFalse((self.root / schedule.STATE).exists())
+        for stamp in ('2026-12-15T08:38:00+00:00', '2026-12-15T10:46:59+00:00'):
+            early_catchup = self.claim('47 4 * * *', run='101', now=datetime.fromisoformat(stamp))
+            self.assertEqual((early_catchup['run'], early_catchup['claim_required']), ('false', 'false'))
+            self.assertFalse((self.root / schedule.STATE).exists())
+        due = self.claim('47 4 * * *', run='102', now=datetime.fromisoformat('2026-12-15T10:47:00+00:00'))
+        self.assertEqual((due['run'], due['claim_required'], due['catalog_day']), ('true', 'true', '2026-12-15'))
+        self.assertEqual(schedule.read_state(self.root)['scheduled']['full:2026-12-15']['runId'], '102')
+
+    def test_scheduled_primary_with_daylight_time_can_claim_at_0417(self):
+        early = self.claim(now=datetime.fromisoformat('2026-07-03T09:16:59+00:00'))
+        self.assertEqual(early['run'], 'false')
+        self.assertFalse((self.root / schedule.STATE).exists())
+        due = self.claim(run='101', now=datetime.fromisoformat('2026-07-03T09:17:00+00:00'))
+        self.assertEqual((due['run'], due['catalog_day']), ('true', '2026-07-03'))
+
+    def test_watchdog_can_claim_after_a_premature_schedule_skips(self):
+        self.claim(now=datetime.fromisoformat('2026-12-15T07:43:00+00:00'))
+        watchdog_time = datetime.fromisoformat('2026-12-15T11:15:00+00:00')
+        backup = self.automatic(day='2026-12-15', now=watchdog_time)
+        self.assertEqual((backup['run'], backup['claim_required']), ('true', 'true'))
+        late_cron = self.claim('47 4 * * *', run='102', now=watchdog_time)
+        self.assertEqual(late_cron['run'], 'false')
+        self.assertIn('101', late_cron['reason'])
 
     def test_failure_and_interruption_do_not_authorize_automatic_rescan(self):
         self.claim()
@@ -121,8 +150,9 @@ class CoordinatedScheduleTests(unittest.TestCase):
         self.assertEqual(schedule.read_state(self.root)['latest']['catalogDay'], '2026-11-11')
         self.assertEqual(self.claim('15 0 * * *', run='101', now=next_day)['run'], 'true')
 
-    def test_plan_keeps_pacific_catalog_day_separate_from_central_full_claim(self):
-        result = self.claim(now=datetime.fromisoformat('2026-11-12T06:30:00+00:00'))
+    def test_explicit_plan_keeps_pacific_catalog_day_separate_from_central_full_claim(self):
+        result = self.claim(event='workflow_dispatch', mode='full', now=datetime.fromisoformat('2026-11-12T06:30:00+00:00'))
+        self.assertEqual(result['run'], 'true')
         self.assertEqual(result['day'], '2026-11-12')
         self.assertEqual(result['catalog_day'], '2026-11-11')
 

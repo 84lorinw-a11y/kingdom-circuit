@@ -140,7 +140,8 @@ def claim(root, event, schedule, requested, message, run_id, attempt, now,
             raise ValueError('Automatic fallback requires an explicit dispatch mode')
         valid_day(expected_day)
     mode = refresh_mode(event, requested, message, schedule)
-    day = now.astimezone(ZoneInfo('America/Chicago' if mode == 'full' else 'America/Los_Angeles')).date().isoformat()
+    local_now = now.astimezone(ZoneInfo('America/Chicago' if mode == 'full' else 'America/Los_Angeles'))
+    day = local_now.date().isoformat()
     required = event == 'schedule' or automatic
     result = {'run': 'true', 'mode': mode, 'discovery': str(mode == 'full').lower(), 'day': day,
               'catalog_day': now.astimezone(ZoneInfo('America/Los_Angeles')).date().isoformat(),
@@ -178,6 +179,12 @@ def claim(root, event, schedule, requested, message, run_id, attempt, now,
     if required and latest.get('mode') == mode and latest.get('day') == day and latest.get('runId'):
         result.update(run='false', reason=f"Already attempted by run {latest['runId']} ({latest.get('conclusion', 'started')}); no duplicate scan")
         return result
+    if event == 'schedule' and schedule in FULL_SCHEDULES:
+        minute, hour = map(int, schedule.split()[:2])
+        if (local_now.hour, local_now.minute) < (hour, minute):
+            result.update(run='false', claim_required='false',
+                          reason=f'Scheduled full publication is not due before {hour:02}:{minute:02} America/Chicago')
+            return result
     state['scheduled'][key] = {'runId': str(run_id), 'attempt': str(attempt), 'mode': mode,
         'day': day, 'schedule': schedule if event == 'schedule' else '',
         'trigger': 'automatic_fallback' if automatic else event,

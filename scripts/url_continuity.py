@@ -177,6 +177,30 @@ def merge_details(preferred, other):
     return public_event(result)
 
 
+def reviewed_reach_card(event, survivor, card):
+    """Recognize only the same reviewed Reach appearance after its import ID changes."""
+    if not str(event.get('id', '')).startswith('official:'):
+        return False
+    if not any(isinstance(source, dict) and source.get('type') == 'reach_records'
+               for source in event.get('sources') or []):
+        return False
+    if (norm(event.get('title')) != norm(card['title'])
+            or card['artist'] not in (event.get('artists') or [])
+            or norm(event.get('status') or 'scheduled') != 'scheduled'):
+        return False
+    if any(not event.get(key) or norm(event[key]) != norm(survivor.get(key))
+           for key in ('startDate', 'venue', 'city', 'state')):
+        return False
+    if any(event.get(key) and event[key] != survivor.get(key) for key in ('startTime', 'endDate')):
+        return False
+    # Only these reviewed ticket paths describe an event without a query string.
+    # Widget tracking parameters can vary between the label calendar and artist page.
+    url = urlsplit(str(event.get('ticketUrl') or ''))
+    expected = urlsplit(card['ticketUrl'])
+    return (url.scheme == 'https' and url.netloc.lower() == expected.netloc.lower()
+            and url.path.rstrip('/') == expected.path.rstrip('/'))
+
+
 def prepare(root):
     state = load(root / STATE_FILE, empty_state())
     rules = load(root / RULES_FILE, {})
@@ -197,6 +221,7 @@ def prepare(root):
     all_rows = source_events(root)
     by_id = {e['id']: e for e in all_rows if e.get('id')}
     identity_only_survivors = {}
+    reach_aliases = set()
     for group in rules.get('merges', []):
         keep = group['keepId']
         if group['keepPath'] in retired: continue
@@ -206,8 +231,17 @@ def prepare(root):
         if group.get('identityOnly'):
             identity_only_survivors[keep] = copy.deepcopy(preferred)
         record = state['events'].setdefault(keep, {'path': group['keepPath'], 'sourceIds': [], 'event': preferred})
-        for source_id in group['aliasIds']:
-            record['sourceIds'] = sorted(set(record['sourceIds']) | {source_id})
+        source_ids = set(group['aliasIds'])
+        if card := group.get('reachCard'):
+            # Persist known IDs even when a later import lacks all the card metadata.
+            source_ids.update(i for i in record.get('sourceIds', []) if i.startswith('official:'))
+            source_ids.update(i for i, row in by_id.items() if reviewed_reach_card(row, preferred, card))
+            for source_id in source_ids:
+                aliases[source_id] = keep
+            identity_only_aliases.update(source_ids)
+            reach_aliases.update(source_ids)
+        for source_id in sorted(source_ids):
+            record['sourceIds'] = sorted(set(record.get('sourceIds', [])) | {source_id})
             previous = state['events'].pop(source_id, None)
             if previous:
                 state['redirects'][previous['path']] = record['path']
@@ -251,7 +285,12 @@ def prepare(root):
         preferred = (preferred or by_id.get(keep) or identity_only_survivors.get(keep)
                      or state['events'].get(keep, {}).get('event') or event)
         preferred = dict(preferred, id=keep)
-        event = merge_details(preferred, {'id': event_id} if event_id in identity_only_aliases else event)
+        if event_id in identity_only_aliases:
+            identity = {'id': event_id}
+            if event_id in reach_aliases and event.get('firstSeen'):
+                identity['firstSeen'] = event['firstSeen']
+            event = identity
+        event = merge_details(preferred, event)
         old_path = generated_path(original)
         record = state['events'].setdefault(keep, {'path': generated_path(preferred), 'sourceIds': [], 'event': {}})
         record['sourceIds'] = sorted(set(record['sourceIds']) | {event_id, *event.get('mergedFromIds', [])} - {keep})
