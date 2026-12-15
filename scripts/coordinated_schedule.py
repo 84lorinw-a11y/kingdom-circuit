@@ -132,7 +132,7 @@ def remember_completed(state, receipt):
 
 
 def claim(root, event, schedule, requested, message, run_id, attempt, now,
-          automatic_fallback=False, expected_day=''):
+          automatic_fallback=False, expected_day='', push_sha=''):
     quarantine = read_run_quarantine(root)
     automatic = automatic_request(automatic_fallback)
     if automatic:
@@ -162,6 +162,13 @@ def claim(root, event, schedule, requested, message, run_id, attempt, now,
     prior = state['scheduled'].get(key)
     if prior is not None and (not isinstance(prior, dict) or not prior.get('runId')):
         raise ValueError('Malformed prior daily claim')
+    if event == 'push' and mode == 'dates' and push_sha:
+        from covered_publication import covered_push
+        release = covered_push(root, push_sha, result['catalog_day'], latest)
+        if release:
+            result.update(run='false', claim_required='false',
+                          reason=f'Push already covered by verified live release {release}')
+            return result
     if not required and prior is not None:
         return result  # Explicit recovery may run without rewriting the first claim.
     if required and mode == 'dates' and any(verified_full(receipt, day) for receipt in
@@ -236,6 +243,11 @@ def record(root, env, now):
         'catalogDay': catalog_day,
         'savedSourceSha': env.get('KC_SOURCE_SHA', ''),
         'htmlUrl': f"https://github.com/{env['GITHUB_REPOSITORY']}/actions/runs/{run_id}"}
+    for variable, field in (('KC_CHECKED_OUT_SHA', 'checkedOutSha'),
+                            ('KC_PUBLISHED_URL_STATE_BLOB', 'publishedUrlStateBlob')):
+        value = env.get(variable, '')
+        if re.fullmatch(r'[0-9a-f]{40}', value):
+            receipt[field] = value
     if 'KC_VERIFIED_CATALOG_DAY' in env:
         receipt['attemptedCatalogDay'] = valid_day(env.get('KC_CATALOG_DAY', ''))
     latest = state.get('latest', {})
@@ -281,7 +293,8 @@ def main():
         result = claim(Path.cwd(), os.getenv('GITHUB_EVENT_NAME', ''), os.getenv('KC_SCHEDULE', ''),
                        os.getenv('KC_REQUESTED_MODE', ''), os.getenv('KC_COMMIT_MESSAGE', ''),
                        os.environ['GITHUB_RUN_ID'], os.getenv('GITHUB_RUN_ATTEMPT', '1'), now,
-                       os.getenv('KC_AUTOMATIC_FALLBACK', ''), os.getenv('KC_EXPECTED_DAY', ''))
+                       os.getenv('KC_AUTOMATIC_FALLBACK', ''), os.getenv('KC_EXPECTED_DAY', ''),
+                       os.getenv('GITHUB_SHA', ''))
         output = os.getenv('GITHUB_OUTPUT')
         if output:
             with open(output, 'a') as handle:

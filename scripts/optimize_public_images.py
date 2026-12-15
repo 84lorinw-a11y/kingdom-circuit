@@ -115,8 +115,8 @@ SAME_SITE_HOSTS = {
     "www.kingdomcircuit.com",
 }
 OPTIMIZED_NAME = re.compile(r"^[0-9a-f]{24}-w[0-9]+\.webp$")
-CACHE_ENTRY_NAME = re.compile(r"^[0-9a-f]{64}\.zip$")
-CACHE_SCHEMA = 1
+CACHE_ENTRY_NAME = re.compile(r"^(?:[0-9a-f]{64}\.)?[0-9a-f]{64}\.zip$")
+CACHE_SCHEMA = 2
 MAX_CACHE_BYTES = 1024 * 1024 * 1024
 MAX_CACHE_ENTRY_BYTES = 64 * 1024 * 1024
 OBSOLETE_IMAGE_REPAIR_SCRIPT = re.compile(
@@ -738,7 +738,8 @@ def derivative_cache_identity(backend) -> dict[str, object]:
     identity: dict[str, object] = {
         "schema": CACHE_SCHEMA,
         "optimizerSha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-        "portraitFramingSha256": hashlib.sha256(PORTRAIT_FRAMING_PATH.read_bytes()).hexdigest(),
+        # Portrait-specific bytes and effective widths are already in each
+        # recipe. Changing one framing entry must not invalidate every image.
         "backend": backend.name,
         "python": sys.version,
     }
@@ -770,6 +771,8 @@ class DerivativeCache:
         self.root = root
         self.identity = identity
         self.backend = backend
+        self.generation = self.key(identity) + "."
+        self.deferred: list[tuple[dict[str, object], OptimizedImage]] = []
         self.used: set[str] = set()
         self.entries: dict[str, int] = {}
         self.stats = {"enabled": True, "hits": 0, "misses": 0, "invalidEntries": 0,
@@ -796,7 +799,7 @@ class DerivativeCache:
         return hashlib.sha256(json.dumps(recipe, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
     def restore(self, recipe: dict[str, object], staging: Path, base: str) -> Optional[OptimizedImage]:
-        key = self.key(recipe)
+        key = self.generation + self.key(recipe)
         self.used.add(key + ".zip")
         if not self.stats["enabled"]:
             return None
@@ -862,10 +865,11 @@ class DerivativeCache:
                 pass
         return None
 
-    def store(self, recipe: dict[str, object], result: OptimizedImage, staging: Path) -> None:
+    def store(self, recipe: dict[str, object], result: OptimizedImage, staging: Path,
+              *, retry: bool = False) -> None:
         if not self.stats["enabled"]:
             return
-        name = self.key(recipe) + ".zip"
+        name = self.generation + self.key(recipe) + ".zip"
         self.used.add(name)
         temporary = None
         try:
@@ -884,9 +888,14 @@ class DerivativeCache:
                     for filename, data in payloads.items():
                         archive.writestr(filename, data)
             size = temporary.stat().st_size
-            if (size > MAX_CACHE_ENTRY_BYTES or
-                    sum(self.entries.values()) - self.entries.get(name, 0) + size > MAX_CACHE_BYTES):
+            if size > min(MAX_CACHE_ENTRY_BYTES, MAX_CACHE_BYTES):
                 self.stats["capacitySkips"] += 1
+                return
+            if sum(self.entries.values()) - self.entries.get(name, 0) + size > MAX_CACHE_BYTES:
+                self.stats["capacitySkips"] += 1
+                if not retry:
+                    # Only keep the recipe and paths. The public WebPs already exist.
+                    self.deferred.append((recipe, result))
                 return
             # os.replace replaces a malicious or stale symlink itself. It
             # cannot write through the entry to an external destination.
@@ -902,18 +911,30 @@ class DerivativeCache:
                 except OSError:
                     pass
 
-    def prune_unused(self) -> None:
-        """Remove only our unused regular archives after a complete run."""
+    def finish(self, output: Path, *, complete_inventory: bool) -> None:
+        """Reclaim obsolete private derivatives and retry capacity misses after rendering."""
         if not self.stats["enabled"]:
             return
+        reclaimed = False
         for name in self.entries.keys() - self.used:
+            # An unavailable remote source may still need an entry from this
+            # encoder generation. Older encoders and legacy keys cannot hit.
+            if not complete_inventory and name.startswith(self.generation):
+                continue
             path = self.root / name
             try:
                 if stat.S_ISREG(path.lstat().st_mode):
                     path.unlink()
+                    del self.entries[name]
                     self.stats["prunedEntries"] += 1
+                    reclaimed = True
             except OSError:
                 pass
+        if reclaimed:
+            for recipe, result in self.deferred:
+                self.stats["capacitySkips"] -= 1
+                self.store(recipe, result, output, retry=True)
+        self.deferred.clear()
 
 
 def write_derivative_cache_report(root: Path, report: dict[str, object]) -> None:
@@ -1498,8 +1519,8 @@ def main(argv: Optional[list[str]] = None) -> int:
         for path, text in rewritten_json.items():
             atomic_write_text(path, text)
 
-        if cache and not failures and optimized_local_source_count == local_source_count:
-            cache.prune_unused()
+        if cache and source_results and optimized_local_source_count == local_source_count:
+            cache.finish(output, complete_inventory=not failures and len(selected) == len(optimizable_ranked))
 
         summary = {
             "backend": backend.name,

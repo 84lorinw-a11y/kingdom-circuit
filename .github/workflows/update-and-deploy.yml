@@ -105,6 +105,8 @@ jobs:
       collection: ${{ steps.discovery-receipt.outcome }}
       source_save: ${{ steps.source-save.outcome }}
       source_sha: ${{ steps.source-save.outputs.validated_source_sha }}
+      checkout_sha: ${{ steps.catalog-clock.outputs.checkout_sha }}
+      url_state_blob: ${{ steps.url-state.outputs.url_state_blob }}
       build: ${{ steps.publication-audit.outcome }}
       deployment: ${{ steps.pages-publication.outcome }}
       live: ${{ steps.live-publication-audit.outcome }}
@@ -129,7 +131,9 @@ jobs:
 
       - name: Freeze the Pacific catalog day before publication work
         id: catalog-clock
-        run: python scripts/catalog_clock.py --github-env "$GITHUB_ENV" --github-output "$GITHUB_OUTPUT"
+        run: |
+          python scripts/catalog_clock.py --github-env "$GITHUB_ENV" --github-output "$GITHUB_OUTPUT"
+          echo "checkout_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Verify the daily claim again before source work
         if: needs.plan.outputs.claim_required == 'true'
@@ -848,6 +852,7 @@ jobs:
             --summary live-publication-audit.md
 
       - name: Save successful publication URL history
+        id: url-state
         if: ${{ !cancelled() && (steps.deployment.outcome == 'success' || steps.deployment-retry.outcome == 'success') }}
         run: python scripts/publish_url_state.py
 
@@ -958,6 +963,8 @@ jobs:
           KC_COLLECTION: ${{ needs.update-and-deploy.outputs.collection }}
           KC_SOURCE_SAVE: ${{ needs.update-and-deploy.outputs.source_save }}
           KC_SOURCE_SHA: ${{ needs.update-and-deploy.outputs.source_sha }}
+          KC_CHECKED_OUT_SHA: ${{ needs.update-and-deploy.outputs.checkout_sha }}
+          KC_PUBLISHED_URL_STATE_BLOB: ${{ needs.update-and-deploy.outputs.url_state_blob }}
           KC_BUILD: ${{ needs.update-and-deploy.outputs.build }}
           KC_DEPLOYMENT: ${{ needs.update-and-deploy.outputs.deployment }}
           KC_LIVE: ${{ needs.update-and-deploy.outputs.live }}

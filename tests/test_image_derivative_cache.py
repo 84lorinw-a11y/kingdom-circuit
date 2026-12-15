@@ -31,7 +31,7 @@ class ImageDerivativeCacheTests(unittest.TestCase):
         Image.new("RGB", size, color).save(output, "PNG")
         return output.getvalue()
 
-    def build(self, images=None, cache=True, extra=(), identity=None, fail_render=False):
+    def build(self, images=None, cache=True, extra=(), identity=None, fail_render=False, remote=False):
         self.build_number += 1
         site = self.root / f"site{self.build_number}"
         site.mkdir()
@@ -40,7 +40,8 @@ class ImageDerivativeCacheTests(unittest.TestCase):
             (site / name).write_bytes(data)
         (site / "logo.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg"><path d="M0 0"/></svg>')
         (site / "index.html").write_text("".join(
-            f'<img class="artist-photo" src="/{name}">' for name in [*images, "logo.svg"]))
+            f'<img class="artist-photo" src="/{name}">' for name in [*images, "logo.svg"])
+            + ('<img class="artist-photo" src="https://example.org/unavailable.png">' if remote else ""))
         (site / "events.json").write_text(json.dumps([{"image": "/" + next(iter(images))}]))
         backend = optimizer.PillowBackend()
         argv = [str(site), "--offline", "--widths", "16,32,64", *extra]
@@ -121,13 +122,61 @@ class ImageDerivativeCacheTests(unittest.TestCase):
         self.assertEqual(1, summary["derivativeCache"]["hits"])
         self.assertIn(b'/new/assets/optimized/', files["index.html"])
 
-    def test_identity_covers_implementation_framing_and_encoder_codecs(self):
+    def test_identity_covers_implementation_and_encoder_codecs(self):
         identity = optimizer.derivative_cache_identity(optimizer.PillowBackend())
         self.assertEqual(hashlib.sha256(Path(optimizer.__file__).read_bytes()).hexdigest(), identity["optimizerSha256"])
-        self.assertEqual(hashlib.sha256(optimizer.PORTRAIT_FRAMING_PATH.read_bytes()).hexdigest(), identity["portraitFramingSha256"])
         self.assertTrue(identity["pillow"])
         self.assertTrue(identity["codecs"]["webp"])
         self.assertEqual({"PIL._imaging", "PIL._webp"}, set(identity["binaries"]))
+
+    def test_changing_one_portrait_recipe_keeps_every_other_image_warm(self):
+        images = {"one.png": self.image("red"), "two.png": self.image("blue")}
+        framing = self.root / "artist-profile-framing.json"
+        framing.write_text("{}")
+        with patch.object(optimizer, "PORTRAIT_FRAMING_PATH", framing):
+            self.build(images)
+            framing.write_text(json.dumps({"one": {
+                "responsiveCrop": True, "imageSha256": hashlib.sha256(images["one.png"]).hexdigest(),
+                "responsiveWidths": [48]}}))
+            _, changed, output, renders = self.build(images)
+            self.assertEqual(1, renders)
+            self.assertEqual(1, changed["derivativeCache"]["hits"])
+            self.assertEqual(output, self.build(images, cache=False)[2])
+            framing.write_text(framing.read_text().replace("[48]", "[48, 48]"))
+            _, unchanged, warm, renders = self.build(images)
+            self.assertEqual(0, renders)
+            self.assertEqual(2, unchanged["derivativeCache"]["hits"])
+            self.assertEqual(output, warm)
+
+    def test_full_old_generation_recovers_even_with_a_preserved_remote_source(self):
+        current, old = {"encoder": "new"}, {"encoder": "old"}
+        self.build({"other.png": self.image("blue")}, identity=current)
+        other = next(self.cache.glob("*.zip"))
+        other_bytes = other.read_bytes()
+        self.build(identity=old)
+        old_entry = next(self.cache.glob("*.zip"))
+        # The deployed v1 cache used bare recipe hashes. Exercise its migration.
+        old_entry = old_entry.rename(self.cache / ("0" * 64 + ".zip"))
+        other.write_bytes(other_bytes)
+        untouched = self.cache / "notes.txt"
+        untouched.write_text("preserve")
+        limit = old_entry.stat().st_size + len(other_bytes) + 40
+        with patch.object(optimizer, "MAX_CACHE_BYTES", limit):
+            _, seeded, output, renders = self.build(identity=current, remote=True)
+            self.assertEqual(1, seeded["failures"])
+            self.assertEqual(1, renders)
+            self.assertEqual(0, seeded["derivativeCache"]["capacitySkips"])
+            self.assertEqual(1, seeded["derivativeCache"]["prunedEntries"])
+            self.assertGreater(seeded["derivativeCache"]["bytesStored"], 0)
+            self.assertFalse(old_entry.exists())
+            self.assertEqual(other_bytes, other.read_bytes())
+            self.assertEqual("preserve", untouched.read_text())
+            self.assertLessEqual(sum(p.stat().st_size for p in self.cache.glob("*.zip")), limit)
+            _, warm, warm_files, renders = self.build(identity=current, remote=True)
+            self.assertEqual(0, renders)
+            self.assertEqual(1, warm["derivativeCache"]["hits"])
+            self.assertEqual(output, warm_files)
+            self.assertEqual(output, self.build(cache=False, remote=True)[2])
 
     def corrupt(self, mode):
         entry = next(self.cache.glob("*.zip"))
