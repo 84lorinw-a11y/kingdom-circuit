@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T08:15:56Z",
+  "generatedAt": "2026-12-16T11:48:34Z",
   "artistsChecked": 532,
-  "rawEventsFound": 0,
+  "rawEventsFound": 3,
   "newEventsPublished": 0,
   "festivalCandidates": 0,
   "bandsintown": {
@@ -9,24 +9,26 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 301,
-    "rawUpcomingUSRows": 100,
+    "rawUpcomingUSRows": 101,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 101,
-    "newEventsPublished": 17,
+    "rawUpcomingRows": 102,
+    "newEventsPublished": 18,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
   "songkick": {
     "artistsAttempted": 532,
-    "resolved": 0,
-    "blockedByRobots": 532,
-    "eventsFound": 0
+    "resolved": 1,
+    "blockedByRobots": 530,
+    "eventsFound": 3
   },
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
-    "blocked_by_robots": 537,
-    "no_events": 727,
-    "failed": 9
+    "blocked_by_robots": 536,
+    "no_events": 723,
+    "failed": 12,
+    "unmatched": 1,
+    "ok": 1
   },
   "newEvents": [],
   "sourceResults": [
@@ -2339,7 +2341,7 @@
     {
       "artist": "Linga TheBoss",
       "source": "Songkick",
-      "status": "blocked_by_robots",
+      "status": "unmatched",
       "eventsFound": 0
     },
     {
@@ -2365,8 +2367,9 @@
     {
       "artist": "Petrina DeLacey",
       "source": "Songkick",
-      "status": "blocked_by_robots",
-      "eventsFound": 0
+      "status": "ok",
+      "eventsFound": 3,
+      "artistUrl": "https://www.songkick.com/artists/10276253-petrina-delacey"
     },
     {
       "artist": "Petrina DeLacey",
@@ -2512,8 +2515,9 @@
       "artist": "Afeni",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/3x6BDfLBgSZo72lry8q2CL",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://open.spotify.com/artist/3x6BDfLBgSZo72lry8q2CL: HTTP Error 500: Internal Server Error"
     },
     {
       "artist": "Alexus Snow",
@@ -4613,8 +4617,9 @@
       "artist": "MikeySoChristian",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/006WEcVc11G2pFBmuNAjLU",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://open.spotify.com/artist/006WEcVc11G2pFBmuNAjLU: HTTP Error 500: Internal Server Error"
     },
     {
       "artist": "Arize",
@@ -6831,9 +6836,8 @@
       "artist": "Dwayne Tryumf",
       "source": "official website",
       "url": "https://tryumfant.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://tryumfant.com/: <urlopen error [Errno 101] Network is unreachable>"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Dwayne Tryumf",
@@ -8228,8 +8232,9 @@
       "artist": "Lady Cam",
       "source": "official website",
       "url": "http://www.iloveladycam.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve http://www.iloveladycam.com/: HTTP Error 429: Too Many Requests"
     },
     {
       "artist": "Lady Cam",
@@ -9758,8 +9763,9 @@
       "artist": "Mynista",
       "source": "official website",
       "url": "https://www.mynista.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.mynista.com/: HTTP Error 403: Forbidden"
     },
     {
       "artist": "Mynista",
@@ -9978,7 +9984,7 @@
       "artist": "Isaiah Flames",
       "source": "official website",
       "url": "https://solo.to/isaiahflames",
-      "status": "no_events",
+      "status": "blocked_by_robots",
       "eventsFound": 0
     },
     {

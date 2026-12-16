@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-15T07:47:27Z",
-  "lastSuccessfulUpdate": "2026-12-15T07:47:27Z",
+  "lastAttempt": "2026-12-16T11:20:56Z",
+  "lastSuccessfulUpdate": "2026-12-16T11:20:56Z",
   "eventsPublished": 321,
-  "candidatesCollected": 641,
+  "candidatesCollected": 650,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,34 +15,14 @@
   "socialSearchArtistsEnabled": 487,
   "freeTextAliasesProtected": 406,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 72,
+  "officialEventsFound": 74,
   "ticketmasterEventsFound": 77,
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
   "instagramQueriesAttempted": 487,
-  "instagramResultsFound": 5,
+  "instagramResultsFound": 0,
   "instagramEventsFound": 0,
   "instagramCandidates": [
-    {
-      "url": "https://www.instagram.com/p/DBRuYqCS572/",
-      "title": "kurtis conner | Kurtis Conner STUNS in new photos also I ...",
-      "artists": [],
-      "date": "",
-      "city": "",
-      "state": "",
-      "score": 2,
-      "reason": "official artist ownership was not clear; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
-    },
-    {
-      "url": "https://www.instagram.com/reel/Dfvikkws0SV/",
-      "title": "rarefinds | Sam’s Club is dropping exclusive Pokémon 30th celebration ...",
-      "artists": [],
-      "date": "2027-11-15",
-      "city": "",
-      "state": "",
-      "score": 2,
-      "reason": "official artist ownership was not clear; live-music language was missing; a U.S. city/state was not explicit; no tracked artist was confidently matched"
-    },
     {
       "url": "https://www.instagram.com/p/DboKM3GJM4A/",
       "title": "Official EGR 2026 schedule graphic supplied to The Kingdom Circuit and manually transcribed.",
@@ -66,36 +46,6 @@
       "state": "",
       "score": 2,
       "reason": "the known post was not publicly indexed with enough event details"
-    },
-    {
-      "url": "https://www.instagram.com/reel/Dfsx2OwOliu/",
-      "title": "PokémonDropz | SAM’S CLUB POKÉMON DROP THIS SUNDAY! 30th Celebration ...",
-      "artists": [],
-      "date": "",
-      "city": "",
-      "state": "",
-      "score": 0,
-      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
-    },
-    {
-      "url": "https://www.instagram.com/p/DaYxO6yAeOI/",
-      "title": "𝕋𝕍 𝕄𝕆ℂ𝕆ℂ𝔸 𝕆ℕ-𝕃𝕀ℕ𝔼 | MOTORISTA DE MOCOCA FICA GRAVEMENTE ...",
-      "artists": [],
-      "date": "",
-      "city": "",
-      "state": "",
-      "score": 0,
-      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
-    },
-    {
-      "url": "https://www.instagram.com/p/DepZnjskYOT/",
-      "title": "Notícias Mococa | Motorista de Mococa não paga conserto após ...",
-      "artists": [],
-      "date": "",
-      "city": "",
-      "state": "",
-      "score": 0,
-      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
@@ -456,12 +406,12 @@
     {
       "name": "ChristianHits consolidated show feed",
       "status": "ok",
-      "eventsFound": 2
+      "eventsFound": 3
     },
     {
       "name": "ChristianHits festival directory",
       "status": "ok",
-      "eventsFound": 3
+      "eventsFound": 4
     },
     {
       "name": "Konnect Concert Series - Space City Church",
@@ -677,5 +627,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-16T08:51:48Z"
+  "artistWebsiteMergeAt": "2026-12-16T11:52:40Z"
 }
