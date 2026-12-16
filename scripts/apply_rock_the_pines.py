@@ -25,8 +25,8 @@ EVENT = {
     "address": "204 Patton Lane",
     "city": "Tyler", "state": "TX", "country": "US",
     "artists": ["Lj the Messenger", "DEON"],
-    "advertisedBilling": ["Skillet", "Stephen Stanley", "Disciple", "LJ THE MESSENGER", "The Protest", "DEON"],
-    "officialBill": ["Skillet", "Stephen Stanley", "Disciple", "LJ THE MESSENGER", "The Protest", "DEON"],
+    "advertisedBilling": ["Skillet", "CAIN", "Megan Woods", "Disciple", "Stephen Stanley", "The Protest", "DEON", "LJ THE MESSENGER"],
+    "officialBill": ["Skillet", "CAIN", "Megan Woods", "Disciple", "Stephen Stanley", "The Protest", "DEON", "LJ THE MESSENGER"],
     "headliner": "Skillet",
     "eventType": "festival", "status": "scheduled",
     "officialUrl": "https://rockthepines.org/",
@@ -39,9 +39,9 @@ EVENT = {
     "organizer": "Rock The Pines / KVNE",
     "sourceName": "Rock The Pines official 2027 announcement",
     "authority": "official_festival", "confidence": "high", "lineupExplicit": True,
-    "firstSeen": "2026-09-24T17:00:00Z", "lastVerified": "2026-09-24T17:00:00Z",
-    "notes": "The current homepage announces April 24, 2027 in Tyler and these six performers. More artists are pending. The FAQ and social share banner still describe the old 2026 event; no 2027 time or price is inferred from them.",
-    "sources": [{"name": "Rock The Pines official 2027 announcement", "url": "https://rockthepines.org/", "type": "official_festival", "authority": "official_festival", "priority": 112}],
+    "firstSeen": "2026-09-24T17:00:00Z", "lastVerified": "2026-12-16T22:55:55+00:00",
+    "notes": "The official daily lineup confirms eight Saturday acts. Friday-only artists are excluded from this April 24 listing.",
+    "sources": [{"name": "Rock The Pines official Saturday lineup", "url": "https://rockthepines.org/lineup", "type": "manual_verified", "authority": "official_festival", "priority": 135}, {"name": "Rock The Pines official 2027 announcement", "url": "https://rockthepines.org/", "type": "official_festival", "authority": "official_festival", "priority": 112}],
 }
 
 
