@@ -18506,7 +18506,7 @@
     "startTime": "17:00",
     "endTime": "21:00",
     "doorsTime": "",
-    "price": "$10 donation",
+    "price": "$10 donation on the flyer, $12.51 on Eventbrite",
     "firstSeen": "2026-11-28T03:01:51.860299+00:00",
     "artists": [],
     "officialBill": [
@@ -18529,9 +18529,9 @@
     ],
     "publicDescription": "Anthony Gray, J Young, Adam Cashen and SBW Music compete in a live faith based music showcase. J. Hewitt hosts, with Chalatesoul and Pastor Purpose judging.",
     "description": "Anthony Gray, J Young, Adam Cashen and SBW Music compete in a live faith based music showcase. J. Hewitt hosts, with Chalatesoul and Pastor Purpose judging.",
-    "publicNotice": "Admission is a $10 donation.",
-    "lastVerified": "2026-11-28T23:24:37.185830+00:00",
-    "auditVerified": "2026-11-28",
+    "publicNotice": "Eventbrite lists $12.51 online. The flyer lists a $10 donation. Original tickets will be honored at no extra cost. Tickets are also available at the door. Parking is free.",
+    "lastVerified": "2026-12-16T14:49:20+00:00",
+    "auditVerified": "2026-12-16",
     "confidence": "high",
     "authority": "official_artist",
     "status": "scheduled",
@@ -18539,8 +18539,8 @@
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "lineupExplicit": true,
-    "ticketUrl": "",
-    "ticketUrlVerified": false,
+    "ticketUrl": "https://www.eventbrite.com/e/shine-showcase-tickets-2006359338792",
+    "ticketUrlVerified": true,
     "officialUrl": "https://www.instagram.com/p/Df5ZKzrSW4U/",
     "image": "assets/events/shine-showcase-los-angeles-2027-01-16-original.jpg",
     "imagePosition": "center",
@@ -18567,6 +18567,13 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 129
+      },
+      {
+        "name": "SHINE Showcase tickets and admission details from China Knox",
+        "url": "https://www.eventbrite.com/e/shine-showcase-tickets-2006359338792",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
       }
     ],
     "organizer": {
@@ -18578,7 +18585,8 @@
     "endDateTime": "2027-01-16T21:00:00-08:00",
     "hosts": [
       "J. Hewitt"
-    ]
+    ],
+    "ageRestriction": "All ages"
   },
   {
     "id": "manual:new-year-new-fire-pomona-2026-12-30",
