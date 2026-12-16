@@ -14944,16 +14944,16 @@
     "musicConfirmed": true,
     "eventType": "festival",
     "status": "scheduled",
-    "officialUrl": "https://thebiggamefestival.com/",
-    "ticketUrl": "https://www.eventbrite.com/e/godflow-fest-the-big-game-edition-tickets-2004243732958",
+    "officialUrl": "https://godflowfest.com/",
+    "ticketUrl": "https://posh.vip/e/godflow-fest-the-big-game-edition",
     "ticketUrlVerified": true,
     "organizer": "The Man Up Club",
     "organizerUrl": "https://themanupclub.org/",
     "organizerWebsite": "https://themanupclub.org/",
-    "eventInstagram": "https://www.instagram.com/thebiggamefest/",
+    "eventInstagram": "https://www.instagram.com/godflow_fest/",
     "publicNotice": "The festival has announced its first performers. More artists may follow.",
-    "publicDescription": "Godflow Fest brings Christian hip-hop and urban gospel performances, athlete faith stories and community activities to Los Angeles. Presented by The Man Up Club in partnership with Releve’ Entertainment and Youth Edutainment League.",
-    "refundPolicy": "The official ticket listing states no refunds.",
+    "publicDescription": "Sis N Lil Bro host Godflow Fest in Los Angeles. Ayzha Nyree, TYTIST and Celena Lena perform. The Man Up Club presents the festival with Releve’ Entertainment and Youth Edutainment League. The program also includes athlete faith stories and community activities.",
+    "refundPolicy": "Check the current refund terms on POSH before buying tickets.",
     "image": "assets/events/DfvAblBFlch-portrait-dc4663f6ac.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -14961,12 +14961,12 @@
     "detailImageLayout": "portrait",
     "imageSource": "Organizer or artist Instagram event artwork",
     "imageSourceUrl": "https://www.instagram.com/p/DfvAblBFlch/",
-    "sourceName": "Godflow Fest official website, The Man Up Club and Eventbrite",
+    "sourceName": "Godflow Fest, The Man Up Club and POSH",
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-07",
-    "lastVerified": "2026-12-10T16:18:23+00:00",
-    "auditVerified": "2026-12-10",
+    "lastVerified": "2026-12-16T14:21:34+00:00",
+    "auditVerified": "2026-12-16",
     "editorialBatch": "2026-11-07-three-owner-approved-shows",
     "sourceEventIds": [
       "eventbrite:2004243732958",
@@ -14976,18 +14976,18 @@
     ],
     "sources": [
       {
-        "name": "Official festival website",
-        "url": "https://thebiggamefestival.com/",
+        "name": "Godflow Fest official website",
+        "url": "https://godflowfest.com/",
+        "authority": "official_organizer",
         "type": "manual_verified",
-        "authority": "official_event",
-        "priority": 120
+        "priority": 135
       },
       {
-        "name": "Official festival tickets",
-        "url": "https://www.eventbrite.com/e/godflow-fest-the-big-game-edition-tickets-2004243732958",
+        "name": "Godflow Fest tickets on POSH",
+        "url": "https://posh.vip/e/godflow-fest-the-big-game-edition",
+        "authority": "official_organizer",
         "type": "manual_verified",
-        "authority": "official_event",
-        "priority": 120
+        "priority": 135
       },
       {
         "name": "The Man Up Club festival announcement",
@@ -15016,14 +15016,29 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 122
+      },
+      {
+        "name": "Godflow Fest hosts and announced artists",
+        "url": "https://godflowfest.com/lineup",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 135
+      },
+      {
+        "name": "Festival admission and POSH link",
+        "url": "https://godflowfest.com/tickets",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 135
       }
     ],
-    "notes": "Owner approved November 7 despite lineup TBA. CHH/urban gospel performances explicitly confirmed by organizer. No fabricated TBA performer or XROSS performer: XROSS is an organizer contact only. No numeric ticket price, age limit or venue website verified. Preserve authentic landscape artwork without generating/reconstructing a portrait. On December 3, the organizer’s ticket and replacement event flyer identified this event as Godflow Fest - The Big Game Edition. The Man Up Club also names it The Big Game Festival. As of December 10, the organizer and performers have announced live sets by Ayzha Nyree, TYTIST and Celena Lena.",
+    "notes": "Owner approved November 7 despite lineup TBA. CHH/urban gospel performances explicitly confirmed by organizer. No fabricated TBA performer or XROSS performer: XROSS is an organizer contact only. No numeric ticket price, age limit or venue website verified. Preserve authentic landscape artwork without generating/reconstructing a portrait. On December 3, the organizer’s ticket and replacement event flyer identified this event as Godflow Fest - The Big Game Edition. The Man Up Club also names it The Big Game Festival. As of December 10, the organizer and performers have announced live sets by Ayzha Nyree, TYTIST and Celena Lena. On December 16 the festival linked to POSH. Eventbrite returned 404. Its no-refunds language was specific to that listing. The organizer identifies Sis N Lil Bro as hosts and confirms $50 GA and $100 VIP.",
     "confirmedMusicalBilling": [
       "Ayzha Nyree",
       "TYTIST",
       "Celena Lena"
-    ]
+    ],
+    "price": "$50 general admission, $100 VIP"
   },
   {
     "id": "hookd-on-god-sacramento-2026-11-20",
@@ -26474,7 +26489,9 @@
       "Set for the Fall",
       "Keep Warm",
       "Jamie MacDonald",
-      "Jon Keith"
+      "Jon Keith",
+      "Bodie.",
+      "Madison Ryann Ward"
     ],
     "advertisedBilling": [
       "for KING + COUNTRY",
@@ -26485,7 +26502,9 @@
       "Set for the Fall",
       "Keep Warm",
       "Jamie MacDonald",
-      "Jon Keith"
+      "Jon Keith",
+      "Bodie.",
+      "Madison Ryann Ward"
     ],
     "confirmedMusicalBilling": [
       "for KING + COUNTRY",
@@ -26496,27 +26515,29 @@
       "Set for the Fall",
       "Keep Warm",
       "Jamie MacDonald",
-      "Jon Keith"
+      "Jon Keith",
+      "Bodie.",
+      "Madison Ryann Ward"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "festival",
     "status": "scheduled",
-    "description": "Jon Keith headlines the Next Gen Stage on Saturday, July 17. Alex Jean performs twice at Alive Music Festival. His Thursday set runs from 2:30 to 3:30 PM on the Next Gen Stage. He returns Friday from 4 to 4:45 PM on the Main Stage. The announced lineup also includes for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm and Jamie MacDonald.",
-    "publicDescription": "Jon Keith headlines the Next Gen Stage on Saturday, July 17. Alex Jean performs twice at Alive Music Festival. His Thursday set runs from 2:30 to 3:30 PM on the Next Gen Stage. He returns Friday from 4 to 4:45 PM on the Main Stage. The announced lineup also includes for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm and Jamie MacDonald.",
+    "description": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
+    "publicDescription": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
     "scheduleDetails": [
       {
         "label": "Thursday, July 15",
-        "text": "Alex Jean plays the Next Gen Stage from 2:30 to 3:30 PM. Thursday also features Set for the Fall, Gable Price & Friends, DOE and for KING + COUNTRY."
+        "text": "Set for the Fall plays the Woods Stage at 11:15 AM. Gable Price & Friends play the Next Gen Stage at noon and the Main Stage at 5:15 PM. Alex Jean plays the Next Gen Stage from 2:30 to 3:30 PM, while DOE plays the Woods Stage. for KING + COUNTRY plays the Main Stage from 9:30 to 11 PM."
       },
       {
         "label": "Friday, July 16",
-        "text": "Alex Jean plays the Main Stage from 4 to 4:45 PM. Keep Warm plays the Next Gen Stage and Jamie MacDonald plays the Main Stage."
+        "text": "Keep Warm plays the Next Gen Stage at 1:15 PM, followed by Bodie. from 2:30 to 3:30 PM. Alex Jean plays the Main Stage from 4 to 4:45 PM. Jamie MacDonald takes the Main Stage at 7:30 PM."
       },
       {
         "label": "Saturday, July 17",
-        "text": "Jon Keith headlines the Next Gen Stage. Joe L Barnes headlines the Woods Stage."
+        "text": "Jon Keith headlines the Next Gen Stage from 2:30 to 3:30 PM. Joe L Barnes plays the Woods Stage at the same time. On the Main Stage, Bodie. performs from 3:30 to 4 PM and Madison Ryann Ward from 4 to 4:50 PM."
       },
       {
         "label": "Entry",
@@ -26541,8 +26562,8 @@
     "imageSourceUrl": "https://www.instagram.com/p/DgyPkHDjbkN/?img_index=2",
     "authority": "official_organizer",
     "confidence": "high",
-    "lastVerified": "2026-12-10T23:26:24+00:00",
-    "auditVerified": "2026-12-10",
+    "lastVerified": "2026-12-16T14:21:34+00:00",
+    "auditVerified": "2026-12-16",
     "firstSeen": "2026-12-01T18:32:52.712912+00:00",
     "sources": [
       {
@@ -26628,6 +26649,20 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 131
+      },
+      {
+        "name": "Bodie. performances",
+        "url": "https://www.alive.org/lineup/bodie",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 135
+      },
+      {
+        "name": "Madison Ryann Ward performance",
+        "url": "https://www.alive.org/lineup/madison-ryann-ward",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 135
       }
     ],
     "sourceEventIds": [
