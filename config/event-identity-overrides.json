@@ -277,6 +277,18 @@
     {
       "keepId": "manual:miles-minnick-christlike-christmas-berkeley-2026-12-17",
       "keepPath": "/event/miles-minnick-christlike-christmas-tour-2026-12-17-berkeley-a34ea1/",
+      "identityOnly": true,
+      "aliasIds": [
+        "bandsintown:109295208"
+      ],
+      "aliasPaths": [
+        "/event/tay-stunna-at-cornerstone-craft-beer-and-live-music-2026-12-17-berkeley-a08f18/"
+      ],
+      "evidence": "December 16, 2026: Tay Stunna’s December 17 Cornerstone listing names Miles Minnick and the Christlike Christmas artists. The venue’s ticket page confirms the same 7 PM show. Retain Tay Stunna on the reviewed bill and the October 24 flyer’s artists. Sources: https://www.bandsintown.com/e/109295208 and https://www.prekindle.com/event/52416-miles-minnick-berkeley."
+    },
+    {
+      "keepId": "manual:miles-minnick-christlike-christmas-berkeley-2026-12-17",
+      "keepPath": "/event/miles-minnick-christlike-christmas-tour-2026-12-17-berkeley-a34ea1/",
       "aliasIds": [
         "ticketmaster:Z7r9jZ1AA79aJ"
       ],
@@ -541,6 +553,18 @@
         "/event/forrest-frank-the-jesus-generation-tour-2027-06-18-washington-d-c-event-info-buy-tickets-jun-21-2027-7-00pm-louisville-8acdae/"
       ],
       "evidence": "Reviewed December 5, 2026 after the owner authorized repair: the TPR collection importer at https://tprlive.co/collections/forrest-frank-the-jesus-generation-tour created this duplicate of the retained, manually verified World Tour performance. The collection lists June 18, 2027 Washington D.C. followed by June 21 Louisville KY. A page-wide regex swallowed both rows and assigned KY to the Washington duplicate. Preserve Nationals Park, Washington DC, and the existing city-specific official source. Resolve only this exact source identity and redirect its published path. Do not copy the alias title, location, venue, ticket URL, artwork or other facts. Keep all accepted canonical details and original discovery history; retain unrelated dates and performances. The repaired row parser normalizes D.C. to DC and yields exact source ID official:f6f8988ca41ea75aa4d2, with the same June 18 date and city-specific official product URL as this survivor. Treat that corrected collection identity as an alias too, while retaining the reviewed venue, full lineup, artwork, admission and other accepted details."
+    },
+    {
+      "keepId": "manual:forrest-frank-jesus-generation-world-tour-chicago-2027-07-27",
+      "identityOnly": true,
+      "keepPath": "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-27-chicago-4b076e/",
+      "aliasIds": [
+        "ticketmaster:Z7r9jZ1AAAVqs"
+      ],
+      "aliasPaths": [
+        "/event/forrest-frank-w-phil-wickham-2027-07-27-chicago-32269c/"
+      ],
+      "evidence": "Reviewed December 16, 2026. The Cubs and TPR confirm Forrest Frank with Phil Wickham and Tauren Wells at Wrigley Field on July 27, 2027. Ticketmaster Z7r9jZ1AAAVqs represents the same concert. Keep the full local lineup and original Chicago URL. Sources: https://www.mlb.com/cubs/tickets/concerts/forrest-frank and https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-chicago-il-july-27-2027."
     },
     {
       "keepId": "manual:forrest-frank-jesus-generation-world-tour-st-louis-2027-08-02",
