@@ -81,9 +81,14 @@ class September13LiveSiteFixTests(unittest.TestCase):
             event = matches[0]
             self.assertEqual("2026-12-18", event.get("startDate"))
             self.assertEqual("2026-09-18", event.get("previousStartDate"))
-            self.assertEqual("rescheduled", event.get("status"))
+            self.assertEqual("postponed", event.get("status"))
+            self.assertEqual("postponed", event.get("ticketAvailability"))
+            self.assertFalse(event.get("ticketUrl"))
+            self.assertIn("2027", event["publicNotice"])
             self.assertEqual("Weather", event.get("rescheduleReason"))
-            self.assertEqual("https://theworshipwawa.com/jinglebellrock/", event.get("officialUrl"))
+            self.assertEqual("https://www.instagram.com/p/DhB8rfhDQnQ/", event.get("officialUrl"))
+            self.assertIn("https://theworshipwawa.com/jinglebellrock/",
+                          {source.get("url") for source in event["sources"]})
             self.assertEqual("19:30", event.get("startTime"))
             self.assertEqual("22:00", event.get("endTime"))
             self.assertEqual("Casa de Los de Santa Martha", event.get("venue"))
@@ -98,11 +103,20 @@ class September13LiveSiteFixTests(unittest.TestCase):
 
         wanted = requested.UPSERTS["jimmy-rock-worship-wawa-miami-2026"]
         self.assertEqual("2026-12-18", wanted["startDate"])
-        self.assertEqual("Rescheduled", builder.event_status_label(wanted))
-        self.assertIn("due to weather", builder.rescheduled_notice(wanted))
+        self.assertEqual("Postponed", builder.event_status_label(wanted))
+        self.assertEqual("2026-09-18", wanted["previousStartDate"])
+        self.assertFalse(wanted["ticketUrl"])
+        self.assertEqual("https://www.instagram.com/p/DhB8rfhDQnQ/", wanted["officialUrl"])
         schema = builder.event_schema(dict(wanted, id="manual:jimmy-rock-worship-wawa-miami-2026"))
-        self.assertEqual("https://schema.org/EventRescheduled", schema["eventStatus"])
-        self.assertEqual("2026-09-18", schema["previousStartDate"])
+        self.assertEqual("https://schema.org/EventPostponed", schema["eventStatus"])
+
+        # The earlier weather move still has a separate history.
+        september_move = dict(wanted, status="rescheduled", id="manual:jimmy-rock-worship-wawa-miami-2026")
+        self.assertEqual("Rescheduled", builder.event_status_label(september_move))
+        self.assertIn("due to weather", builder.rescheduled_notice(september_move))
+        previous = builder.event_schema(september_move)
+        self.assertEqual("https://schema.org/EventRescheduled", previous["eventStatus"])
+        self.assertEqual("2026-09-18", previous["previousStartDate"])
 
     def test_jimmy_rock_profile_uses_local_official_portrait(self):
         artist = next(a for a in load(ROOT / "config" / "artists.json") if a.get("name") == "JIMMY ROCK")
