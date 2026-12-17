@@ -63,6 +63,8 @@ class September24RegressionTests(unittest.TestCase):
         cards = []
         for key in ("jimmy-rock-worship-wawa-miami-2026", "jimmy-rock-rave-worship-centennial-2026", "boise-invasion-2026", "jimmy-rock-rave-worship-dallas-2026"):
             event = dict(audit_module.requested_events.UPSERTS[key], id="manual:" + key)
+            if not builder.scheduled(event):
+                continue
             patch_reviewed_artwork(event)
             cards.append(builder.event_card(dict(event, image="assets/optimized/poster.webp"), []))
         return "".join(cards)

@@ -24,6 +24,8 @@ class HomepageAuditRolloverTests(unittest.TestCase):
             "jimmy-rock-rave-worship-dallas-2026",
         ):
             event = dict(verifier.requested_events.UPSERTS[event_id], id="manual:" + event_id)
+            if not builder.scheduled(event):
+                continue
             jimmy_cards.append(
                 f'<article data-event-card><a href="{builder.event_path(event)}">Show</a>'
                 '<img class="event-artwork" src="/assets/optimized/jimmy.webp"></article>'
@@ -94,8 +96,26 @@ class HomepageAuditRolloverTests(unittest.TestCase):
     def test_unrelated_current_artist_listing_guard_is_still_enforced(self):
         pages = self.pages()
         pages.pop(Path("artists/jimmy-rock/index.html"))
+        # Use a date when the reviewed Boise, Dallas and Centennial concerts were upcoming.
         self.assertTrue(any("Jimmy Rock repaired listing missing" in error
-                            for error in self.audit(pages).failures))
+                            for error in self.audit(pages, date(2026, 9, 15)).failures))
+
+    def test_postponed_miami_is_absent_even_before_the_original_show_date(self):
+        pages = self.pages()
+        day = date(2026, 12, 17)
+        self.assertEqual([], self.audit(pages, day).failures)
+        event_id = "jimmy-rock-worship-wawa-miami-2026"
+        event = dict(verifier.requested_events.UPSERTS[event_id], id="manual:" + event_id)
+        self.assertEqual("postponed", event["status"])
+        for href in [builder.event_path(event), *event["legacyEventPaths"]]:
+            with self.subTest(href=href):
+                stale = dict(pages)
+                stale[Path("artists/jimmy-rock/index.html")] += (
+                    f'<article data-event-card><a href="{href}">Show</a>'
+                    '<img class="event-artwork" src="/assets/optimized/jimmy.webp"></article>'
+                )
+                self.assertTrue(any("Postponed Miami show appears" in error
+                                    for error in self.audit(stale, day).failures))
 
 
 if __name__ == "__main__":
