@@ -430,7 +430,14 @@ def verify_jimmy_artwork(jimmy: str, audit: Audit) -> None:
         event = dict(requested_events.UPSERTS[event_id], id="manual:" + event_id)
         href = builder.event_path(event)
         matches = [card for card in cards if href in card]
-        if builder.current(event):
+        if event_id == "jimmy-rock-worship-wawa-miami-2026" and event.get("status") == "postponed":
+            # The December show now belongs on its retained page, outside upcoming artist cards.
+            audit.expect(event.get("ticketAvailability") == "postponed" and not event.get("ticketUrl"),
+                         "Postponed Miami show still offers tickets")
+            paths = [href, *event.get("legacyEventPaths", [])]
+            audit.expect(not any(url in card for card in cards for url in paths),
+                         "Postponed Miami show appears on the JIMMY ROCK upcoming calendar")
+        elif builder.current(event):
             audit.expect(bool(matches), f"Jimmy Rock repaired listing missing: {event_id}")
         for card in matches:
             image = re.search(r"<img\b[^>]*>", card, re.I | re.S)
