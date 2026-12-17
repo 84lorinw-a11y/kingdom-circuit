@@ -85,6 +85,20 @@ def verify(site: Path):
                 else builder.event_path(event))
         targets[href] = pin
         text = (site / href.strip("/") / "index.html").read_text()
+        if (pin["id"] == "jimmy-rock-worship-wawa-miami-2026"
+                and pin["startDate"] == "2026-12-18" and pin.get("status") == "postponed"):
+            # Before URL preservation the original Rave and Worship slug points to
+            # Jingle Bell Rock. Check the notice and the actual poster at its target.
+            # After preservation the original permalink itself holds the detail.
+            assert href == "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-12-18-miami-17834a/", "Miami permanent URL changed"
+            detail = builder.event_path(dict(event, id="manual:" + pin["id"]))
+            assert detail == "/event/jingle-bell-rock-with-jimmy-rock-2026-12-18-miami-17834a/", "Miami archive identity changed"
+            targets[detail] = pin
+            if "location.replace" in text and detail in text:
+                assert href in event["legacyEventPaths"] and "postponed" in text.lower(), "Miami alias notice"
+                assert ('href="' + detail + '"') in text or ('href="https://kingdomcircuit.com' + detail + '"') in text, "Miami alias link"
+                text = (site / detail.strip("/") / "index.html").read_text()
+            assert "Jingle Bell Rock" in text and "postponed" in text.lower(), "Miami event notice"
         if builder.norm(pin.get("status")) in RETAINED_STATUSES:
             postponed = builder.norm(pin.get("status")) == "postponed"
             expected = {"postponed"} if postponed else {"cancelled", "canceled"}
