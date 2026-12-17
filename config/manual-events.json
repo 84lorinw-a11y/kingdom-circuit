@@ -8964,18 +8964,18 @@
     ],
     "headliner": "JIMMY ROCK",
     "eventType": "concert",
-    "status": "rescheduled",
-    "ticketUrl": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491",
-    "officialUrl": "https://theworshipwawa.com/jinglebellrock/",
+    "status": "postponed",
+    "ticketUrl": "",
+    "officialUrl": "https://www.instagram.com/p/DhB8rfhDQnQ/",
     "image": "assets/events/jingle-bell-rock-miami-2026-12-18-326977080d.webp",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
-    "price": "Free general admission",
+    "price": "",
     "lineupExplicit": true,
     "authority": "official_event",
     "confidence": "high",
-    "sourceName": "The Worship Wawa official event schedule",
+    "sourceName": "The Worship Wawa postponement announcement",
     "sources": [
       {
         "name": "The Worship Wawa official event schedule",
@@ -9025,36 +9025,39 @@
         "type": "manual_verified",
         "authority": "artist_calendar",
         "priority": 74
+      },
+      {
+        "name": "The Worship Wawa postponement notice",
+        "url": "https://www.instagram.com/p/DhB8rfhDQnQ/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
       }
     ],
-    "auditVerified": "2026-12-15",
+    "auditVerified": "2026-12-17",
     "previousStartDate": "2026-09-18",
     "rescheduleReason": "Weather",
     "legacyEventPaths": [
       "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-09-18-miami-17834a/",
       "/event/jimmy-rock-s-rave-and-worship-the-worship-wawa-2026-12-18-miami-17834a/"
     ],
-    "notes": "Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18.",
-    "rideTimes": [
-      "17:30",
-      "18:30",
-      "19:30"
-    ],
+    "notes": "Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18. The organizer reports a postponement to 2027 and VIP refunds. Eventbrite has cancelled the original ticket occurrence only.",
     "id": "jimmy-rock-worship-wawa-miami-2026",
     "imageSource": "The Worship Wawa and Legalfiction Olracnaig’s December 18 flyer",
     "imageSourceUrl": "https://www.instagram.com/p/Dg0SY0UMTtQ/",
     "postalCode": "33125",
     "endTime": "22:00",
-    "ticketUrlVerified": true,
-    "ageRestriction": "18+ for the worship rave",
-    "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. Optional $15 Christmas-light rides depart at 5:30, 6:30 and 7:30 PM.",
-    "publicDescription": "DJ Zamariyah and opening DJs join JIMMY ROCK at The Worship Wawa’s Christmas worship rave. JIMMY ROCK closes the night at 9 PM.",
+    "ticketUrlVerified": false,
+    "scheduleNote": "The December 18 program has been postponed. The 2027 schedule is pending.",
+    "publicDescription": "JIMMY ROCK and DJ Zamariyah were on the original December 18 bill. The organizer will announce a new date in 2027.",
     "detailImageLayout": "portrait",
-    "parking": "Free on-site parking.",
     "organizer": {
       "name": "The Worship Wawa",
       "url": "https://theworshipwawa.com/jinglebellrock/"
-    }
+    },
+    "lastVerified": "2026-12-17T14:11:03+00:00",
+    "publicNotice": "The Worship Wawa has postponed the December 18 Miami show to 2027. The new date has not been announced. VIP tickets have been refunded.",
+    "ticketAvailability": "postponed"
   },
   {
     "title": "Kelo Cho Presents: The Worship After Christmas",
@@ -24329,10 +24332,10 @@
     "imageSourceUrl": "https://www.cogyd.org/s/Northeast_Slide.jpg",
     "organizerName": "Church of God Youth and Discipleship",
     "organizerUrl": "https://www.cogyd.org/mywinterfest",
-    "price": "$119 conference ticket without hotel, plus 5% processing fee.",
+    "price": "Sold out. Conference registration was $119 plus a 5% processing fee, without lodging.",
     "ageRestriction": "",
-    "publicNotice": "Dates shown cover the conference. The artist performance day and time are unannounced. Church or youth-group conference registration is required.",
-    "publicDescription": "Northeast Winterfest 2027 takes place at DoubleTree by Hilton Stamford in Stamford, CT. The official artist bill includes EGR, Lizzie Morgan, Soul Cry. Dates shown cover the full conference; exact artist performance days and times have not been announced. Conference registration through a church or youth group is required. The registration form requires church and pastor information and payment by church credit card. $119 conference ticket without hotel, plus 5% processing fee. Standalone concert admission is unconfirmed.",
+    "publicNotice": "Northeast Winterfest is sold out. Registration is closed. January 15–17 covers the full conference. EGR’s performance day and time have not been announced.",
+    "publicDescription": "EGR, Lizzie Morgan and Soul Cry are on the bill for Northeast Winterfest 2027 at DoubleTree by Hilton Stamford. Conference registration through a church or youth group has closed. No separate concert tickets have been announced.",
     "notes": "Owner authorized recommended show additions November4. Current official 2027 poster and organizer-linked CSA registration verify dates, venue and artist bill. Publication as one conference-window music appearance is an editorial judgment from the rapper's placement among musical acts; no explicit set assignment is published. Do not create one show for each conference day or infer check-in as concert time. Other billed conference guests, not counted as musical performers: Manouchka Charles, Javon Ruff, Chris Estrada, Kaci Stewart. Original landscape flyer preserved intact; no portrait found in bounded official website/current Instagram review. Fee-inclusive numeric ticket price not supplied; price description retains the advertised base and5% processing fee. No new artist profiles or verification statuses. Premier CJ Emulous remains held for schedule conflict, separate from this record.",
     "sourceName": "Church of God Youth and Discipleship official current flyer and CSA registration",
     "sources": [
@@ -24363,6 +24366,13 @@
         "type": "manual_verified",
         "authority": "official_source",
         "priority": 115
+      },
+      {
+        "name": "Northeast Winterfest registration update",
+        "url": "https://www.instagram.com/p/DhBU0OIkQHE/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
       }
     ],
     "eventType": "concert",
@@ -24372,8 +24382,13 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-04",
-    "lastVerified": "2026-12-02T14:42:43+00:00",
-    "auditVerified": "2026-12-02"
+    "lastVerified": "2026-12-17T14:11:03+00:00",
+    "auditVerified": "2026-12-17",
+    "soldOut": true,
+    "ticketAvailability": "sold_out",
+    "soldOutSourceUrl": "https://www.instagram.com/p/DhBU0OIkQHE/",
+    "soldOutVerifiedAt": "2026-12-17T14:11:03+00:00",
+    "prominentSoldOut": true
   },
   {
     "title": "Ozark Winterfest 2027 — EGR",
@@ -30259,8 +30274,8 @@
     "authority": "official_organizer",
     "confidence": "high",
     "firstSeen": "2026-11-21T13:23:01.398202+00:00",
-    "lastVerified": "2026-11-21T19:40:12.728113+00:00",
-    "auditVerified": "2026-11-21",
+    "lastVerified": "2026-12-17T14:11:03+00:00",
+    "auditVerified": "2026-12-17",
     "officialUrl": "https://www.eventbrite.com/e/cadillacs-and-coffee-houston-toy-drive-giveaway-tickets-2003841847909",
     "sourceEventIds": [
       "https://www.eventbrite.com/e/cadillacs-and-coffee-houston-toy-drive-giveaway-tickets-2003841847909",
@@ -30303,7 +30318,13 @@
     "ticketUrlVerified": true,
     "description": "Tre’Shawn, Neo The Disciple, K Throwed, YNSRed, Pasquale and Reb713 perform at this free Houston toy drive. All ages are welcome.",
     "startDateTime": "2026-12-19T12:00:00-06:00",
-    "endDateTime": "2026-12-19T17:00:00-06:00"
+    "endDateTime": "2026-12-19T17:00:00-06:00",
+    "publicNotice": "Free admission tickets are sold out on Eventbrite. Toys are first come, first served. Children must be present to choose a toy.",
+    "soldOut": true,
+    "ticketAvailability": "sold_out",
+    "soldOutSourceUrl": "https://www.eventbrite.com/e/cadillacs-and-coffee-houston-toy-drive-giveaway-tickets-2003841847909",
+    "soldOutVerifiedAt": "2026-12-17T14:11:03+00:00",
+    "prominentSoldOut": true
   },
   {
     "id": "a-night-of-musical-magic-san-antonio-2026-11-28",
@@ -31833,8 +31854,8 @@
     "lineupExplicit": true,
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
-    "publicDescription": "J. Monty performs live at The Gathering. YHWH’s Image also presents a fashion show and an open mic.",
-    "description": "J. Monty performs live at The Gathering. YHWH’s Image also presents a fashion show and an open mic.",
+    "publicDescription": "J. Monty performs live at The Gathering. YHWH’s Image also presents a fashion show and an open mic. Doors open at 4:30 PM Eastern. Ticket sales close January 11 at 11:59 PM.",
+    "description": "J. Monty performs live at The Gathering. YHWH’s Image also presents a fashion show and an open mic. Doors open at 4:30 PM Eastern. Ticket sales close January 11 at 11:59 PM.",
     "organizer": {
       "name": "YHWH’s Image",
       "url": "https://www.eventbrite.com/o/michael-burnett-121891704758"
@@ -31848,8 +31869,8 @@
     "authority": "official_organizer",
     "confidence": "high",
     "firstSeen": "2026-11-22T13:25:49.749404+00:00",
-    "auditVerified": "2026-11-22",
-    "lastVerified": "2026-11-22T16:47:34.979228+00:00",
+    "auditVerified": "2026-12-17",
+    "lastVerified": "2026-12-17T14:11:03+00:00",
     "sourceEventIds": [
       "https://www.eventbrite.com/e/yhwhs-image-night-the-gathering-tickets-2003754875773",
       "https://www.instagram.com/p/Dfz4ZlypGvu/",
@@ -31892,7 +31913,7 @@
     "imageOverride": true,
     "imageSource": "Original J. Monty concert flyer from YHWH’s Image",
     "imageSourceUrl": "https://www.instagram.com/p/Dfz4ZlypGvu/",
-    "doorsTime": "16:15",
+    "doorsTime": "16:30",
     "price": "$12.51 to $29.58",
     "ageRestriction": "All ages"
   },
@@ -46220,8 +46241,8 @@
     "liveCHHMusicalPerformanceConfirmed": true,
     "lineupExplicit": true,
     "firstSeen": "2026-12-08",
-    "auditVerified": "2026-12-16",
-    "lastVerified": "2026-12-16T22:55:55+00:00",
+    "auditVerified": "2026-12-17",
+    "lastVerified": "2026-12-17T14:11:03+00:00",
     "image": "assets/events/admfa-houston-20261221-dec15.jpg",
     "imageOverride": true,
     "imageType": "event_artwork",
@@ -46235,8 +46256,8 @@
       "Emanuel Jay"
     ],
     "headliner": "Justin Gambino",
-    "ageRestriction": "All ages",
-    "price": "$10 advance / $20 regular. Up to two children free with each paid adult online. Children $5 at the door, ages 2 and under free."
+    "ageRestriction": "Under 18 with a parent or legal guardian",
+    "price": "$5 standing or $10 seated in advance. At the door, $10 standing or $20 VIP. The organizer offers 20 free standing tickets with registration and a wrapped toy. See Eventbrite for check-in requirements and children’s admission."
   },
   {
     "id": "symphonie-de-noel-conozco-longueuil-20261212",
@@ -47033,9 +47054,10 @@
     "address": "1507 Walsh Drive",
     "postalCode": "78681",
     "artists": [
-      "Lovelea"
+      "Lovelea",
+      "Ciena Robinson"
     ],
-    "description": "Christian hip-hop artist Lovelea performs at the Inspire Music & Art Show at R’vayah Life. Doors open at 6 PM, and the show runs from 6:30 to 8:30 PM Central. Admission is $10 at the door.",
+    "description": "Lovelea and Ciena Robinson perform at the Inspire Music & Art Show at R’vayah Life. Doors open at 6 PM, and the show runs from 6:30 to 8:30 PM Central. Admission is $10 at the door.",
     "price": "$10 at the door",
     "organizerName": "Victoria Shomba / Kingdom Creatives",
     "organizerUrl": "https://www.instagram.com/kingdomcreatives2.0/",
@@ -47071,6 +47093,13 @@
         "authority": "official_venue",
         "priority": 130,
         "type": "manual_verified"
+      },
+      {
+        "name": "Ciena Robinson and Kingdom Creatives",
+        "url": "https://www.instagram.com/p/DhCZvHShNZ9/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
       }
     ],
     "startDateTime": "2026-12-19T18:30:00-06:00",
@@ -47080,15 +47109,18 @@
     "eventType": "concert",
     "country": "US",
     "officialBill": [
-      "Lovelea"
+      "Lovelea",
+      "Ciena Robinson"
     ],
     "confirmedMusicalBilling": [
-      "Lovelea"
+      "Lovelea",
+      "Ciena Robinson"
     ],
     "advertisedBilling": [
-      "Lovelea"
+      "Lovelea",
+      "Ciena Robinson"
     ],
-    "publicDescription": "Christian hip-hop artist Lovelea performs at the Inspire Music & Art Show at R’vayah Life. Doors open at 6 PM, and the show runs from 6:30 to 8:30 PM Central. Admission is $10 at the door.",
+    "publicDescription": "Lovelea and Ciena Robinson perform at the Inspire Music & Art Show at R’vayah Life. Doors open at 6 PM, and the show runs from 6:30 to 8:30 PM Central. Admission is $10 at the door.",
     "authority": "official_event",
     "image": "assets/events/inspire-music-art-show-round-rock-2026-12-19.jpg",
     "imageOverride": true,
@@ -47106,8 +47138,8 @@
     "lineupExplicit": true,
     "confidence": "high",
     "firstSeen": "2026-12-13",
-    "lastVerified": "2026-12-14T02:28:00+00:00",
-    "auditVerified": "2026-12-13"
+    "lastVerified": "2026-12-17T14:11:03+00:00",
+    "auditVerified": "2026-12-17"
   },
   {
     "city": "Cincinnati",
@@ -47128,7 +47160,7 @@
     ],
     "headliner": "Vickie Winans",
     "description": "Gospel singer Vickie Winans and Christian rapper PROLIFIK (Prolifik Verse) perform at Serve Church on New Year’s Eve. The reception begins at 7 PM Eastern. The worship service runs from 8:30 PM until 12:30 AM on New Year’s Day.",
-    "price": "Free",
+    "price": "Free. Online registration is full, but the church still welcomes attendees.",
     "organizerName": "Serve Church",
     "organizerUrl": "https://www.servechurch.net/",
     "venueWebsite": "https://www.servechurch.net/",
@@ -47189,9 +47221,10 @@
     "lineupExplicit": true,
     "confidence": "high",
     "firstSeen": "2026-12-13",
-    "lastVerified": "2026-12-14T02:28:00+00:00",
-    "auditVerified": "2026-12-13",
-    "ticketUrlVerified": true
+    "lastVerified": "2026-12-17T14:11:03+00:00",
+    "auditVerified": "2026-12-17",
+    "ticketUrlVerified": true,
+    "publicNotice": "Free Eventbrite registration is full. Serve Church still welcomes attendees and requests red-carpet formal attire."
   },
   {
     "city": "Rancho Cordova",
@@ -48022,9 +48055,12 @@
     "artists": [
       "YahMade Tez",
       "TaeDuhJefe",
-      "KAAJAIFRMTHA4"
+      "KAAJAIFRMTHA4",
+      "Jared Blaine",
+      "TNB",
+      "RELLSTAYUP"
     ],
-    "description": "Christian rapper YahMade Tez performs at Sounds of the City, an independent hip-hop showcase in downtown Phoenix. Artist Tour USA also lists TaeDuhJefe and KAAJAIFRMTHA4 as performers. The show runs from 7 to 11 PM. Entry is $20 and open to ages 18 and up.",
+    "description": "Christian rapper YahMade Tez performs at Sounds of the City, an independent hip-hop showcase in downtown Phoenix. The lineup also includes TaeDuhJefe, KAAJAIFRMTHA4, Jared Blaine, TNB and RELLSTAYUP. The show runs from 7 to 11 PM. Entry is $20 for ages 18 and up.",
     "imageSourceUrl": "https://www.instagram.com/p/Dg9X1I3mD0Y/",
     "imageSource": "YahMade Music’s official concert flyer",
     "sources": [
@@ -48055,6 +48091,27 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 130
+      },
+      {
+        "name": "Artist Tour USA official performer card",
+        "url": "https://www.instagram.com/p/DhBJVEgmN_4/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "Artist Tour USA official performer card",
+        "url": "https://www.instagram.com/p/DhBPhglgFe-/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "Artist Tour USA official performer card",
+        "url": "https://www.instagram.com/p/DhBdZQ4ijqr/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
       }
     ],
     "eventType": "concert",
@@ -48071,27 +48128,36 @@
     "organizerName": "YahMade Music",
     "organizerWebsite": "https://www.instagram.com/yahmade_tez/",
     "sourceName": "YahMade Music",
-    "publicDescription": "Christian rapper YahMade Tez performs at Sounds of the City, an independent hip-hop showcase in downtown Phoenix. Artist Tour USA also lists TaeDuhJefe and KAAJAIFRMTHA4 as performers. The show runs from 7 to 11 PM. Entry is $20 and open to ages 18 and up.",
+    "publicDescription": "Christian rapper YahMade Tez performs at Sounds of the City, an independent hip-hop showcase in downtown Phoenix. The lineup also includes TaeDuhJefe, KAAJAIFRMTHA4, Jared Blaine, TNB and RELLSTAYUP. The show runs from 7 to 11 PM. Entry is $20 for ages 18 and up.",
     "startDateTime": "2026-12-17T19:00:00-07:00",
     "endDateTime": "2026-12-17T23:00:00-07:00",
     "officialBill": [
       "YahMade Tez",
       "TaeDuhJefe",
-      "KAAJAIFRMTHA4"
+      "KAAJAIFRMTHA4",
+      "Jared Blaine",
+      "TNB",
+      "RELLSTAYUP"
     ],
     "advertisedBilling": [
       "YahMade Tez",
       "TaeDuhJefe",
-      "KAAJAIFRMTHA4"
+      "KAAJAIFRMTHA4",
+      "Jared Blaine",
+      "TNB",
+      "RELLSTAYUP"
     ],
     "confirmedMusicalBilling": [
       "YahMade Tez",
       "TaeDuhJefe",
-      "KAAJAIFRMTHA4"
+      "KAAJAIFRMTHA4",
+      "Jared Blaine",
+      "TNB",
+      "RELLSTAYUP"
     ],
     "firstSeen": "2026-12-15",
-    "auditVerified": "2026-12-16",
-    "lastVerified": "2026-12-16T14:42:51+00:00",
+    "auditVerified": "2026-12-17",
+    "lastVerified": "2026-12-17T14:11:03+00:00",
     "musicConfirmed": true,
     "lineupExplicit": true,
     "status": "scheduled",

@@ -1678,13 +1678,9 @@
         },
         "startTime": "19:30",
         "endTime": "22:00",
-        "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. Optional $15 Christmas-light rides depart at 5:30, 6:30 and 7:30 PM.",
-        "publicDescription": "DJ Zamariyah and opening DJs join JIMMY ROCK at The Worship Wawa’s Christmas worship rave. JIMMY ROCK closes the night at 9 PM.",
-        "ageRestriction": "18+ for the worship rave",
-        "ticketUrl": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491",
-        "ticketUrlVerified": true,
-        "price": "Free general admission",
-        "parking": "Free on-site parking.",
+        "scheduleNote": "The December 18 program has been postponed. The 2027 schedule is pending.",
+        "publicDescription": "JIMMY ROCK and DJ Zamariyah were on the original December 18 bill. The organizer will announce a new date in 2027.",
+        "ticketUrlVerified": false,
         "venue": "Casa de Los de Santa Martha",
         "address": "1815 NW North River Dr",
         "postalCode": "33125"
@@ -1703,40 +1699,6 @@
             "address": "1815 NW North River Dr",
             "postalCode": "33125"
           }
-        },
-        {
-          "expected": {
-            "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/?full-items=yes"
-          },
-          "facts": {
-            "ticketUrl": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491"
-          }
-        },
-        {
-          "expected": {
-            "ticketUrl": "https://fareharbor.com/embeds/book/theworshipwawa/items/754096/?full-items=yes"
-          },
-          "facts": {
-            "ticketUrl": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491"
-          }
-        },
-        {
-          "expected": {
-            "price": "$25 general admission, $35 VIP"
-          },
-          "facts": {
-            "price": "Free general admission"
-          },
-          "reviewedAt": "2026-12-15"
-        },
-        {
-          "expected": {
-            "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. VIP rides depart at 5:30, 6:30 and 7:30 PM."
-          },
-          "facts": {
-            "scheduleNote": "Family activities run from 5 to 7 PM for all ages. The 18+ worship rave runs from 7:30 to 10 PM. Optional $15 Christmas-light rides depart at 5:30, 6:30 and 7:30 PM."
-          },
-          "reviewedAt": "2026-12-15"
         }
       ],
       "sources": [
@@ -1832,6 +1794,17 @@
           "quoteOrSummary": "The organizer announces free general admission and optional $15 Wawa Christmas-light rides at 5:30, 6:30 and 7:30 PM.",
           "confidence": "high",
           "reviewedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhB8rfhDQnQ/",
+          "fields": [
+            "publicDescription",
+            "scheduleNote",
+            "ticketUrlVerified"
+          ],
+          "quoteOrSummary": "The organizer reports a postponement to 2027 and VIP refunds. Eventbrite has cancelled the original ticket occurrence only.",
+          "reviewedAt": "2026-12-17",
+          "confidence": "high"
         }
       ]
     },
