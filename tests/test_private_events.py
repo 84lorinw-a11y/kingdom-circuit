@@ -134,6 +134,52 @@ class PrivateEventsTests(unittest.TestCase):
                 enriched = Document(enrich_row(row, site, '/'))
                 self.assertEqual(expected, enriched.text(enriched.one(lambda n: n.has('kc-rd-event-title'))))
 
+    def test_private_booking_outside_retreat_config_preserves_url_and_expires(self):
+        from mobile_discovery import Document
+        from location_navigation import public_cards
+        from national_discovery import card_records, feature_eligible, home_calendar
+        event = dict(id='manual:hog-mob-built-by-the-bid-aiea-2027-01-15',
+                     title='Built by the Bid — HOG MOB Prison Concert',
+                     startDate='2027-01-15', city='Aiea', state='HI', artists=['Sevin'],
+                     admission='private', status='private', officialUrl='https://example.org/flyer')
+        path = '/event/built-by-the-bid-hog-mob-prison-concert-2027-01-15-aiea-ee3860/'
+        self.assertEqual(event_path(event), path)
+        other = dict(event, id='public', city='Honolulu', title='Public concert',
+                     status='scheduled', admission='public')
+        title = private.display_title(event)
+        raw = event_card(event, []) + event_card(other, [])
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            site = root / 'site'
+            detail = site / path.strip('/') / 'index.html'
+            detail.parent.mkdir(parents=True)
+            detail.write_text('<h1>' + event['title'] + '</h1><p>Original details</p>')
+            data = json.dumps([event])
+            (root / 'events.json').write_text(data)
+            private.write_pages(site, root)
+            self.assertEqual(detail.read_text(), '<h1>' + title + '</h1><p>Original details</p>')
+            self.assertEqual((root / 'events.json').read_text(), data)
+            html = private.label_cards(raw, root)
+            self.assertEqual(private.label_cards(html, root), html)
+            self.assertIn(event_card(other, []), html)
+            self.assertEqual(set(public_cards(html)), {event_path(other)})
+            cards = card_records(html)
+            self.assertFalse(feature_eligible(cards[0]))
+            self.assertTrue(feature_eligible(cards[1]))
+            self.assertEqual(len(home_calendar({'active': cards})), 2)
+            link = next(n for n in Document(html).nodes if n.has('official-button'))
+            self.assertEqual(link.attrs['href'], path)
+            catalog = {'asOf': '2027-01-15', 'shows': [{'path': path, 'name': title}]}
+            self.assertEqual(private.verify_listing_labels(catalog, html, root), 1)
+            with self.assertRaises(AssertionError):
+                private.verify_listing_labels(catalog, raw, root)
+            with self.assertRaises(AssertionError):
+                private.verify_listing_labels(dict(catalog, shows=[]), html, root)
+            (root / 'events.json').rename(root / 'supplemental-events.json')
+            self.assertEqual(private.label_cards(raw, root), html)
+            catalog = {'asOf': '2027-01-16', 'shows': []}
+            self.assertEqual(private.verify_listing_labels(catalog, '', root), 0)
+
     def test_existing_private_title_label_is_not_duplicated(self):
         self.assertEqual(private.display_title({'title': 'AMPLIFY (Private Event)'}),
                          'AMPLIFY (Private Event)')

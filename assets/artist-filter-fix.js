@@ -140,7 +140,10 @@
     const date = /^\d{4}-\d{2}-\d{2}$/.test(raw)
       ? new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${raw}T12:00:00Z`))
       : raw;
-    return [date, [event?.city, event?.state].filter(Boolean).join(", ")].filter(Boolean).join(" · ");
+    const place = [event?.city, event?.state].filter(Boolean).join(", ");
+    const isPrivate = event?.private === true || [event?.admission, event?.status, event?.admissionRestriction]
+      .some(value => norm(value) === "private") || /\(Private Event\)$/i.test(event?.title || "");
+    return [date, place, isPrivate && "Private Event"].filter(Boolean).join(" · ");
   }
 
   function syncDirectoryFilters(controls, apply, browser) {
@@ -336,8 +339,9 @@
       const label = document.createElement("a");
       label.className = "seo-card-next-link text-link";
       label.href = eventHref(nextShow, catalog, card.querySelector("h2 a")?.getAttribute("href"));
-      label.setAttribute("aria-label", `Open ${cardArtistName(card) || "artist"} next${filtered ? " matching" : ""} show`);
       label.textContent = nextShowLabel(nextShow);
+      const admission = label.textContent.endsWith("Private Event") ? ", Private Event" : "";
+      label.setAttribute("aria-label", `Open ${cardArtistName(card) || "artist"} next${filtered ? " matching" : ""} show${admission}`);
       line.replaceChildren(strong, document.createTextNode(" "), label);
   }
 

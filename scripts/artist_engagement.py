@@ -100,6 +100,28 @@ def reconcile_artist_counts(text, ctx):
             changes.append((tile.start, tile.opening_end, opening[:-1] + ' hidden>'))
     return replace_spans(text, changes)
 
+def label_private_directory_dates(text, ctx):
+    """Use the same first upcoming show as the profile, including its admission."""
+    upcoming = {show['path']: show for show in ctx['shows']
+                if (show.get('end') or show['date']) >= ctx['asOf']}
+    private_next = set()
+    for artist in ctx['artists'].values():
+        first = next((upcoming[path] for path in artist['shows'] if path in upcoming), None)
+        if first and first['name'].endswith(' (Private Event)'):
+            private_next.add(artist['path'])
+    if not private_next:
+        return text
+    doc = Document(text)
+    changes = []
+    for body in (node for node in doc.nodes if node.has('artist-card-body')):
+        profile = next((link.attrs.get('href') for heading in body.children if heading.tag == 'h2'
+                        for link in heading.children if link.tag == 'a'), None)
+        if profile in private_next:
+            for line in body.children:
+                if line.has('seo-card-next') and 'Private Event' not in doc.text(line):
+                    changes.append((line.closing_start, line.closing_start, ' · Private Event'))
+    return replace_spans(text, changes)
+
 def transform(relative, data, ctx):
     rel = str(relative)
     if rel == 'app.js':
@@ -131,7 +153,7 @@ def transform(relative, data, ctx):
     if not rel.endswith('.html'):
         return data
     text = reconcile_artist_counts(data.decode(), ctx)
-    text = re.sub(r'(/assets/artist-filter-fix\.js)(?:\?[^"\s]*)?', r'\1?v=' + VERSION, text)
+    text = re.sub(r'(/assets/artist-filter-fix\.js)(?:\?[^"\s]*)?', r'\1?v=20261217-private-dates', text)
     config = {'mode': 'production', 'base': BASE, 'version': VERSION, 'pageType': 'other', 'artist': '', 'show': '', 'statePaths': ctx.get('statePaths', {})}
     if rel in ctx['artists']:
         artist = ctx['artists'][rel]
@@ -162,6 +184,7 @@ def transform(relative, data, ctx):
         config['pageType'] = 'show_list'
     elif rel == 'artists/index.html':
         config['pageType'] = 'artist_directory'
+        text = label_private_directory_dates(text, ctx)
     config_json = json.dumps(config, ensure_ascii=True).replace('<','\\u003c')
     head = f'<link rel="stylesheet" href="{BASE}assets/fan-engagement.css?v={VERSION}"><script id="kc-fan-config" type="application/json">{config_json}</script><script defer src="{BASE}assets/fan-engagement.js?v={VERSION}"></script>'
     return once(text, '</head>', head + '</head>').encode()

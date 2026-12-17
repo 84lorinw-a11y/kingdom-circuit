@@ -190,7 +190,7 @@ def feature_eligible(record):
     # available, but do not automatically promote them as public shows on home.
     text = (record['name'] + ' ' + ' '.join(record['meta'].values()) + ' ' + record['badges']).lower()
     return not any(x in text for x in ('cancelled', 'canceled', 'sold out', 'details pending',
-                                     'postponed', 'invite only', 'school', 'venue to be announced', 'venue not provided'))
+                                     'postponed', 'invite only', 'private event', 'school', 'venue to be announced', 'venue not provided'))
 
 
 def search_portrait(image):

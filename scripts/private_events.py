@@ -131,11 +131,28 @@ def apply(root=ROOT, as_of=None):
     return changed_files
 
 
-def label_cards(source, root=ROOT):
+def listing_records(root=ROOT):
+    """Use the calendar's merge rules. Pinned retreats are only a subset."""
+    from build_seo_site import event_path, merge_events, scheduled
+
+    def rows(name):
+        path = root / name
+        return json.loads(path.read_text()) if path.is_file() else []
+
+    events = merge_events(rows('events.json'), rows('supplemental-events.json'))
+    private = {event_path(e): e for e in events if scheduled(e) and is_private_event(e)}
+    private.update({event_path(e): e for e in records(root)})
+    return private
+
+
+def label_cards(source, root=ROOT, *, paths=None):
     """Apply admission to cards after imported templates, before discovery builds."""
-    from build_seo_site import event_path, esc
+    from build_seo_site import esc
     from mobile_discovery import Document, replace_spans
-    paths = {event_path(e): e for e in records(root)}
+    if paths is None:
+        paths = listing_records(root)
+    if not any(path in source for path in paths):
+        return source
     doc = Document(source)
     changes = []
     for card in doc.nodes:
@@ -165,10 +182,11 @@ def label_cards(source, root=ROOT):
 
 
 def label_listings(site, root=ROOT):
+    paths = listing_records(root)
     changed = 0
     for path in site.rglob('*.html'):
         before = path.read_text()
-        after = label_cards(before, root)
+        after = label_cards(before, root, paths=paths)
         if before != after:
             path.write_text(after)
             changed += 1
@@ -186,8 +204,27 @@ def accessible_page(document):
 
 def write_pages(site, root=ROOT):
     from build_seo_site import page, esc, event_path, format_date, image_url, breadcrumb_schema
+    from mobile_discovery import Document, replace_spans
     written = []
-    for event in records(root):
+    # Keep each ordinary detail page and its URL. The artist rows and the
+    # fan catalog must derive the same title before discovery is generated.
+    pinned = records(root)
+    pinned_paths = {event_path(e) for e in pinned}
+    for path, event in listing_records(root).items():
+        if path in pinned_paths:
+            continue
+        if not re.fullmatch(r'/event/[a-z0-9-]+/', path):
+            raise ValueError('Invalid private event path: ' + path)
+        target = site / path.strip('/') / 'index.html'
+        if not target.exists():
+            continue
+        source = target.read_text()
+        heading = Document(source).one(lambda n: n.tag == 'h1')
+        updated = replace_spans(source, [(heading.opening_end, heading.closing_start,
+                                           esc(display_title(event)))])
+        if updated != source:
+            target.write_text(updated)
+    for event in pinned:
         title = display_title(event)
         canonical = event_path(event)
         paths = [canonical, *event.get('legacyEventPaths', [])]
@@ -217,6 +254,26 @@ def write_pages(site, root=ROOT):
     return written
 
 
+def verify_listing_labels(catalog, html, root=ROOT):
+    """Fail publication if a private booking is advertised as public."""
+    from national_discovery import card_records
+    from location_navigation import public_cards
+    cards = {r['href']: r for r in card_records(html)}
+    public = public_cards(html)
+    by_path = {show['path']: show for show in catalog['shows']}
+    checked = 0
+    for path, event in listing_records(root).items():
+        if event_is_past(event, catalog['asOf']):
+            continue
+        expected = display_title(event)
+        assert by_path.get(path, {}).get('name') == expected, f'Private listing missing or unlabeled: {path}'
+        card = cards.get(path)
+        assert card and card['name'] == expected and 'Private Event' in card['badges'], path
+        assert 'Not open to the public.' in card['html'] and path not in public, path
+        checked += 1
+    return checked
+
+
 def verify(site, root=ROOT):
     from build_seo_site import event_path
     from calendar_maintenance import artist_errors
@@ -226,9 +283,7 @@ def verify(site, root=ROOT):
     paths = {path for event in private for path in
              [event_path(event), *event.get('legacyEventPaths', [])]}
     upcoming = [event for event in private if not event_is_past(event, catalog['asOf'])]
-    by_path = {show['path']: show for show in catalog['shows']}
-    for event in upcoming:
-        assert 'Private Event' in by_path[event_path(event)]['name'], 'Private listing missing or unlabeled'
+    labeled = verify_listing_labels(catalog, (site / 'shows/index.html').read_text(), root)
     for name in ('events.json', 'supplemental-events.json'):
         rows = json.loads((site / name).read_text())
         for held in upcoming:
@@ -256,7 +311,7 @@ def verify(site, root=ROOT):
             assert 'bandsintown.com' not in card['html'], relative
     assert not artist_errors(artist, catalog['shows'], catalog['asOf'])
     return {'privateBookings': len(private), 'retainedUrls': len(paths),
-            'listedWithPrivateLabels': True, 'upcoming': len(catalog['shows'])}
+            'currentPrivateListingsChecked': labeled, 'listedWithPrivateLabels': True, 'upcoming': len(catalog['shows'])}
 
 
 def public_history(target, root=ROOT):
