@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T11:48:34Z",
+  "generatedAt": "2026-12-17T11:47:37Z",
   "artistsChecked": 532,
-  "rawEventsFound": 3,
+  "rawEventsFound": 0,
   "newEventsPublished": 0,
   "festivalCandidates": 0,
   "bandsintown": {
@@ -12,23 +12,21 @@
     "rawUpcomingUSRows": 101,
     "rawUpcomingCARows": 1,
     "rawUpcomingRows": 102,
-    "newEventsPublished": 18,
+    "newEventsPublished": 15,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
   "songkick": {
     "artistsAttempted": 532,
-    "resolved": 1,
-    "blockedByRobots": 530,
-    "eventsFound": 3
+    "resolved": 0,
+    "blockedByRobots": 532,
+    "eventsFound": 0
   },
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
-    "blocked_by_robots": 536,
-    "no_events": 723,
-    "failed": 12,
-    "unmatched": 1,
-    "ok": 1
+    "blocked_by_robots": 538,
+    "no_events": 725,
+    "failed": 10
   },
   "newEvents": [],
   "sourceResults": [
@@ -2341,7 +2339,7 @@
     {
       "artist": "Linga TheBoss",
       "source": "Songkick",
-      "status": "unmatched",
+      "status": "blocked_by_robots",
       "eventsFound": 0
     },
     {
@@ -2367,9 +2365,8 @@
     {
       "artist": "Petrina DeLacey",
       "source": "Songkick",
-      "status": "ok",
-      "eventsFound": 3,
-      "artistUrl": "https://www.songkick.com/artists/10276253-petrina-delacey"
+      "status": "blocked_by_robots",
+      "eventsFound": 0
     },
     {
       "artist": "Petrina DeLacey",
@@ -2515,9 +2512,8 @@
       "artist": "Afeni",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/3x6BDfLBgSZo72lry8q2CL",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/3x6BDfLBgSZo72lry8q2CL: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Alexus Snow",
@@ -4617,9 +4613,8 @@
       "artist": "MikeySoChristian",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/006WEcVc11G2pFBmuNAjLU",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/006WEcVc11G2pFBmuNAjLU: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Arize",
@@ -8232,9 +8227,8 @@
       "artist": "Lady Cam",
       "source": "official website",
       "url": "http://www.iloveladycam.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve http://www.iloveladycam.com/: HTTP Error 429: Too Many Requests"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Lady Cam",
@@ -9623,8 +9617,9 @@
       "artist": "Sb Tone",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/6PeEYBD8V5B27HU5TKiCwr",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://open.spotify.com/artist/6PeEYBD8V5B27HU5TKiCwr: HTTP Error 500: Internal Server Error"
     },
     {
       "artist": "Chris Elijah",

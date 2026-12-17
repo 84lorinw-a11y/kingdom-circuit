@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-16T11:20:56Z",
-  "lastSuccessfulUpdate": "2026-12-16T11:20:56Z",
+  "lastAttempt": "2026-12-17T11:21:55Z",
+  "lastSuccessfulUpdate": "2026-12-17T11:21:55Z",
   "eventsPublished": 325,
-  "candidatesCollected": 650,
+  "candidatesCollected": 655,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -20,9 +20,19 @@
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
   "instagramQueriesAttempted": 487,
-  "instagramResultsFound": 0,
+  "instagramResultsFound": 1,
   "instagramEventsFound": 0,
   "instagramCandidates": [
+    {
+      "url": "https://www.instagram.com/p/DAI2AB-JTzH/",
+      "title": "ZACOE Performance | At the heart of innovation is the ... - Instagram",
+      "artists": [],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 2,
+      "reason": "official artist ownership was not clear; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
+    },
     {
       "url": "https://www.instagram.com/p/DboKM3GJM4A/",
       "title": "Official EGR 2026 schedule graphic supplied to The Kingdom Circuit and manually transcribed.",
@@ -627,5 +637,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-17T08:51:32Z"
+  "artistWebsiteMergeAt": "2026-12-17T11:51:08Z"
 }
