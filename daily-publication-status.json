@@ -1710,24 +1710,24 @@
     }
   },
   "latest": {
-    "runId": "50072392366",
+    "runId": "50073795931",
     "attempt": "1",
     "conclusion": "failure",
     "mode": "dates",
     "day": "2026-12-17",
-    "finishedAt": "2026-12-17T14:15:51.386072+00:00",
+    "finishedAt": "2026-12-17T14:31:31.590500+00:00",
     "stages": {
       "collection": "skipped",
-      "source_save": "skipped",
+      "source_save": "success",
       "build": "skipped",
       "deployment": "skipped",
       "live": "skipped",
       "freshness": "skipped"
     },
     "catalogDay": "",
-    "savedSourceSha": "",
-    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/50072392366",
-    "checkedOutSha": "b99b0ce0283a3a68aee5bc5ae1b64e5566bed975",
+    "savedSourceSha": "d4c020b2324c546fce182ee6ca5ed81b497d7e17",
+    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/50073795931",
+    "checkedOutSha": "3185ae4c9e2986423c625d61a6c851dcf5ffbb3f",
     "attemptedCatalogDay": "2026-12-17"
   },
   "completed": {
@@ -3179,24 +3179,24 @@
       "attemptedCatalogDay": "2026-12-16"
     },
     "dates:2026-12-17": {
-      "runId": "50072392366",
+      "runId": "50073795931",
       "attempt": "1",
       "conclusion": "failure",
       "mode": "dates",
       "day": "2026-12-17",
-      "finishedAt": "2026-12-17T14:15:51.386072+00:00",
+      "finishedAt": "2026-12-17T14:31:31.590500+00:00",
       "stages": {
         "collection": "skipped",
-        "source_save": "skipped",
+        "source_save": "success",
         "build": "skipped",
         "deployment": "skipped",
         "live": "skipped",
         "freshness": "skipped"
       },
       "catalogDay": "",
-      "savedSourceSha": "",
-      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/50072392366",
-      "checkedOutSha": "b99b0ce0283a3a68aee5bc5ae1b64e5566bed975",
+      "savedSourceSha": "d4c020b2324c546fce182ee6ca5ed81b497d7e17",
+      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/50073795931",
+      "checkedOutSha": "3185ae4c9e2986423c625d61a6c851dcf5ffbb3f",
       "attemptedCatalogDay": "2026-12-17"
     },
     "full:2026-12-17": {
