@@ -141,6 +141,57 @@ class EventHistoryArchiveTests(unittest.TestCase):
         event = {"id": "submitted:example", "title": "Example"}
         self.assertEqual("id:submitted:example", archive.archive_key(event))
 
+    def test_ticketmaster_case_collision_keeps_each_original_url_and_history(self):
+        from build_seo_site import event_path
+        portland = dict(id="ticketmaster:Z7r9jZ1AAAVqS", city="Portland", state="OR",
+                        title="Forrest Frank w/ Phil Wickham", startDate="2027-09-01")
+        chicago = dict(id="ticketmaster:Z7r9jZ1AAAVqs", city="Chicago", state="IL",
+                       title="Forrest Frank w/ Phil Wickham", startDate="2027-07-27")
+        snapshots = [("2026-12-12T11:49:13Z", [portland]), ("2026-12-16T11:55:15Z", [chicago])]
+        for first, second in ((portland, chicago), (chicago, portland)):
+            with self.subTest(first=first["city"]), tempfile.TemporaryDirectory() as tmp:
+                feed = pathlib.Path(tmp) / "events.json"
+                history = pathlib.Path(tmp) / "event-history.json"
+                def run(day, events, versions):
+                    feed.write_text(json.dumps(events))
+                    with patch.object(archive, "EVENT_FILES", (feed,)), patch.object(
+                        archive, "HISTORY_FILE", history
+                    ), patch.object(archive, "git_event_snapshots", return_value=versions), patch.dict(
+                        os.environ, {"KC_CATALOG_DAY": day}
+                    ), patch.object(archive, "now_iso", return_value=day + "T12:00:00Z"):
+                        archive.main()
+                    rows = json.loads(history.read_text())["events"]
+                    self.assertEqual(len(rows), len({row["archiveKey"] for row in rows}))
+                    return {row["event"]["city"]: row for row in rows}
+
+                if first == portland:
+                    # The live migration starts with Portland in the legacy
+                    # slot. Chicago is recoverable only from the Git feed.
+                    before = run("2026-12-17", [portland], [snapshots[0]])
+                    rows = run("2026-12-17", [portland], snapshots)
+                    self.assertEqual(rows["Portland"], before["Portland"])
+                    self.assertEqual(rows["Chicago"]["calendarPresence"], "absent")
+                    self.assertFalse(rows["Chicago"]["observedOnOrAfterEventDate"])
+                    self.assertEqual(run("2026-12-17", [portland], snapshots), rows)
+                rows = run("2026-12-17", [first, second], [])
+                self.assertEqual(set(rows), {"Portland", "Chicago"})
+                self.assertEqual(rows[first["city"]]["archiveKey"], "id:ticketmaster:z7r9jz1aaavqs")
+                self.assertTrue(all(r["calendarPresence"] == "present" for r in rows.values()))
+                keys = {city: row["archiveKey"] for city, row in rows.items()}
+                for day, state in (("2027-07-27", "today"), ("2027-07-28", "past")):
+                    rows = run(day, [portland], snapshots)
+                    self.assertEqual(keys, {city: row["archiveKey"] for city, row in rows.items()})
+                    self.assertEqual(rows["Portland"]["calendarPresence"], "present")
+                    self.assertEqual(rows["Chicago"]["calendarPresence"], "absent")
+                    self.assertEqual(rows["Chicago"]["dateState"], state)
+                    self.assertEqual(rows["Portland"]["dateState"], "upcoming")
+                    self.assertEqual(rows["Portland"]["firstGitObservedAt"], snapshots[0][0])
+                    self.assertEqual(rows["Chicago"]["firstGitObservedAt"], snapshots[1][0])
+                    self.assertEqual(event_path(rows["Chicago"]["event"]),
+                                     "/event/forrest-frank-w-phil-wickham-2027-07-27-chicago-32269c/")
+                    self.assertEqual(event_path(rows["Portland"]["event"]),
+                                     "/event/forrest-frank-w-phil-wickham-2027-09-01-portland-5226ce/")
+
     def test_known_silver_spring_provider_geocode_is_repaired(self) -> None:
         repaired = archive.canonicalize_known_event_identity(
             {

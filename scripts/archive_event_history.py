@@ -138,6 +138,22 @@ def archive_key(event: dict[str, Any]) -> str:
     return "sig:" + hashlib.sha1(signature.encode("utf-8")).hexdigest()
 
 
+def resolved_archive_key(event: dict[str, Any], by_key: dict[str, dict[str, Any]]) -> str:
+    """Preserve existing keys without folding distinct Ticketmaster IDs together."""
+    legacy = archive_key(event)
+    if not legacy.startswith("id:ticketmaster:"):
+        return legacy
+    provider_id = str(event["id"]).strip().partition(":")[2]
+    exact = "id-exact:ticketmaster:" + provider_id.encode("utf-8").hex()
+    if exact in by_key:
+        return exact
+    if legacy in by_key:
+        stored = str(by_key[legacy]["event"].get("id") or "").strip().partition(":")[2]
+        if stored and stored != provider_id:
+            return exact
+    return legacy
+
+
 def parse_event_date(event: dict[str, Any]) -> date | None:
     raw = str(event.get("startDate") or "").strip()
     try:
@@ -236,7 +252,7 @@ def upsert_snapshot(
         event = canonicalize_known_event_identity(raw_event)
         if is_test_event(event) or rejected_event(event):
             continue
-        key = archive_key(event)
+        key = resolved_archive_key(event, by_key)
         record = by_key.get(key)
         if record is None:
             record = {
@@ -342,7 +358,6 @@ def main() -> None:
             from_git=True,
         )
 
-    current_keys = {archive_key(event) for event in current_events}
     previously_absent = {
         key for key, record in by_key.items() if record.get("calendarPresence") == "absent"
     }
@@ -355,6 +370,9 @@ def main() -> None:
         from_git=False,
     )
 
+    # Resolve after insertion so two new case variants in the same feed
+    # can both be present, even when neither appeared in a Git snapshot.
+    current_keys = {resolved_archive_key(event, by_key) for event in current_events}
     reappeared = 0
     removed = 0
     for record in records:
