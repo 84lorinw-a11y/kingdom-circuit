@@ -1803,14 +1803,28 @@
     "sourceName": "The Worship Wawa postponement announcement",
     "sources": [
       {
-        "name": "The Worship Wawa official event schedule",
+        "name": "The Worship Wawa postponement announcement",
+        "url": "https://www.instagram.com/p/DhB8rfhDQnQ/",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 112
+      },
+      {
+        "name": "The Worship Wawa postponement and VIP refunds",
+        "url": "https://www.instagram.com/p/DhB8rfhDQnQ/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 130
+      },
+      {
+        "name": "Previous December program",
         "url": "https://theworshipwawa.com/jinglebellrock/",
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 112
       },
       {
-        "name": "Official ticket / RSVP",
+        "name": "Closed December ticket listing",
         "url": "https://www.eventbrite.com/e/jimmyrocks-jingle-bell-rock-tickets-2006101801491",
         "type": "manual_verified",
         "authority": "venue_ticket",
@@ -1850,13 +1864,6 @@
         "type": "manual_verified",
         "authority": "artist_calendar",
         "priority": 74
-      },
-      {
-        "name": "The Worship Wawa postponement notice",
-        "url": "https://www.instagram.com/p/DhB8rfhDQnQ/",
-        "type": "manual_verified",
-        "authority": "official_organizer",
-        "priority": 130
       }
     ],
     "lastVerified": "2026-12-17T14:11:03+00:00",
@@ -1870,7 +1877,7 @@
     "authority": "official_event",
     "auditVerified": "2026-12-17",
     "endTime": "22:00",
-    "notes": "Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18. The organizer reports a postponement to 2027 and VIP refunds. Eventbrite has cancelled the original ticket occurrence only.",
+    "notes": "Originally scheduled for September 18, 2026, postponed due to weather and rescheduled for December 18. The organizer has since postponed the December show to 2027.",
     "postalCode": "33125",
     "previousStartDate": "2026-09-18",
     "rescheduleReason": "Weather",
@@ -1884,7 +1891,7 @@
     "imageSourceUrl": "https://www.instagram.com/p/Dg0SY0UMTtQ/",
     "organizer": {
       "name": "The Worship Wawa",
-      "url": "https://theworshipwawa.com/jinglebellrock/"
+      "url": "https://theworshipwawa.com/"
     },
     "publicDescription": "JIMMY ROCK and DJ Zamariyah were on the original December 18 bill. The organizer will announce a new date in 2027.",
     "scheduleNote": "The December 18 program has been postponed. The 2027 schedule is pending.",
@@ -13560,6 +13567,11 @@
     "firstSeen": "2026-11-04",
     "lastVerified": "2026-12-17T14:11:03+00:00",
     "auditVerified": "2026-12-17",
+    "soldOut": true,
+    "ticketAvailability": "sold_out",
+    "soldOutSourceUrl": "https://www.instagram.com/p/DhBU0OIkQHE/",
+    "soldOutVerifiedAt": "2026-12-17T14:11:03+00:00",
+    "prominentSoldOut": true,
     "scheduleDetails": [
       {
         "label": "Conference check-in",
@@ -13568,12 +13580,7 @@
     ],
     "organizerInstagram": "https://www.instagram.com/cogyd",
     "organizerWebsite": "https://www.cogyd.org/mywinterfest",
-    "venueUrl": "https://www.hilton.com/en/hotels/bdrsfdt-doubletree-stamford/",
-    "soldOut": true,
-    "ticketAvailability": "sold_out",
-    "soldOutSourceUrl": "https://www.instagram.com/p/DhBU0OIkQHE/",
-    "soldOutVerifiedAt": "2026-12-17T14:11:03+00:00",
-    "prominentSoldOut": true
+    "venueUrl": "https://www.hilton.com/en/hotels/bdrsfdt-doubletree-stamford/"
   },
   {
     "title": "Ozark Winterfest 2027 — EGR",
