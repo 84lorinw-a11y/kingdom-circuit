@@ -8399,6 +8399,113 @@
           "confidence": "high"
         }
       ]
+    },
+    {
+      "id": "manual:jackie-hill-perry-blameless-memphis-2027-02-16",
+      "startDate": "2027-02-16",
+      "city": "Memphis",
+      "state": "TN",
+      "country": "US",
+      "expectedVenue": "Minglewood Hall",
+      "expectedAddress": "1555 Madison Avenue",
+      "facts": {
+        "doorsTime": "18:15",
+        "ageRestriction": "All Ages",
+        "ticketUrl": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-memphis-tennessee-02-16-2027/event/1B006569D22CE0A0",
+        "ticketUrlVerified": true
+      },
+      "corrections": [
+        {
+          "expected": {
+            "startTime": null,
+            "startDateTime": null
+          },
+          "facts": {
+            "startTime": "19:00",
+            "startDateTime": "2027-02-16T19:00:00-06:00"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-memphis-tennessee-02-16-2027/event/1B006569D22CE0A0",
+          "evidence": "Official Blameless tour listing and event ticket details. Added the event ticket link and verified 7 PM show, 6:15 PM general entry, all ages.",
+          "reviewedAt": "2026-12-18"
+        },
+        {
+          "url": "https://minglewoodhallmemphis.com/event/blameless-the-tour-with-jackie-hill-perry/",
+          "evidence": "Official Blameless tour listing and event ticket details. Added the event ticket link and verified 7 PM show, 6:15 PM general entry, all ages.",
+          "reviewedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "manual:jackie-hill-perry-blameless-charlotte-2027-02-18",
+      "startDate": "2027-02-18",
+      "city": "Charlotte",
+      "state": "NC",
+      "country": "US",
+      "expectedVenue": "The Fillmore Charlotte",
+      "expectedAddress": "820 Hamilton Street",
+      "facts": {
+        "doorsTime": "18:15",
+        "ageRestriction": "All Ages",
+        "ticketUrl": "https://www.ticketmaster.com/event/2D006567F17534A5",
+        "ticketUrlVerified": true
+      },
+      "corrections": [
+        {
+          "expected": {
+            "startTime": null,
+            "startDateTime": null
+          },
+          "facts": {
+            "startTime": "19:00",
+            "startDateTime": "2027-02-18T19:00:00-05:00"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ticketmaster.com/event/2D006567F17534A5",
+          "evidence": "Official Blameless tour listing and event ticket details. Added the event ticket link and verified 7 PM show, 6:15 PM general entry, all ages.",
+          "reviewedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "manual:jackie-hill-perry-blameless-new-york-2027-02-24",
+      "startDate": "2027-02-24",
+      "city": "New York",
+      "state": "NY",
+      "country": "US",
+      "expectedVenue": "Irving Plaza",
+      "expectedAddress": "17 Irving Place",
+      "facts": {
+        "doorsTime": "19:00",
+        "ageRestriction": "16+ unless accompanied by a guardian",
+        "ticketUrl": "https://www.ticketmaster.com/event/00006568A78A5A6F",
+        "ticketUrlVerified": true
+      },
+      "corrections": [
+        {
+          "expected": {
+            "startTime": null,
+            "startDateTime": null
+          },
+          "facts": {
+            "startTime": "19:30",
+            "startDateTime": "2027-02-24T19:30:00-05:00"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ticketmaster.com/event/00006568A78A5A6F",
+          "evidence": "Official Blameless tour listing and event ticket details. Added the event ticket link and verified 7:30 PM show, 7 PM general entry. Under 16s must be with a guardian.",
+          "reviewedAt": "2026-12-18"
+        }
+      ]
     }
   ]
 }

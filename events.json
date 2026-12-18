@@ -14095,19 +14095,22 @@
       "QWillis",
       "BishopDaPlugg",
       "That1Kid",
-      "London Ya Dig"
+      "London Ya Dig",
+      "Kaliyah"
     ],
     "advertisedBilling": [
       "QWillis",
       "BishopDaPlugg",
       "That1Kid",
-      "London Ya Dig"
+      "London Ya Dig",
+      "Kaliyah"
     ],
     "officialBill": [
       "QWillis",
       "BishopDaPlugg",
       "That1Kid",
-      "London Ya Dig"
+      "London Ya Dig",
+      "Kaliyah"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
@@ -14116,8 +14119,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-08",
-    "lastVerified": "2026-11-08",
-    "auditVerified": "2026-11-08",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-08-gio-qwillis",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -14137,7 +14140,7 @@
     },
     "admissionRestriction": "All ages",
     "scheduleNote": "Doors open at 7 PM MST. Performance start time has not been announced.",
-    "publicDescription": "QWillis and BishopDaPlugg perform live at The Roxy Theatre, featuring That1Kid and London Ya Dig. All ages. Tickets are $20 online or $25 on the day of the show.",
+    "publicDescription": "QWillis and BishopDaPlugg perform at The Roxy Theatre with That1Kid, London Ya Dig and Kaliyah. BishopDaPlugg announced that Kaliyah will sing gospel, pop and alternative music. All ages. Tickets are $20 online or $25 on the day of the show.",
     "image": "assets/events/qwillis-bishopdaplugg-denver-2026-12-18.png",
     "imageSource": "Original Qoncert promoter flyer",
     "imageSourceUrl": "https://qoncertdash.com/storage/program/program_banner_63715_28-10-2026-04-21-28.png",
@@ -14160,6 +14163,13 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "BishopDaPlugg confirms Kaliyah in Denver",
+        "url": "https://www.instagram.com/p/DhDdVjLgCFL/",
+        "authority": "official_artist",
+        "type": "manual_verified",
+        "priority": 130
       }
     ],
     "notes": "Owner explicitly approved November8 after mixed-musical-scope review. Official ticket confirmsDecember18,2026 and originalflyer fullfour-artistmusicalbill. QWillis self-identifiesasChristianmulti-genrehiphopartist; repertoire notstrictlyChristian. OtherperformersCHHstatusunverified; preserve approvedbill without labeling everyactCHH or addingartistprofiles. Doors19:00MST only; separateperformance-start unknown. Do not copy ticket19:00 into startTime. PrimaryAllrestriction supportsallages. Fees and distinctshowend unconfirmed. FirstKCdiscoveryNovember8; ticketcreation/artworkfilename not treated asfirstpublicannouncement."
@@ -14266,8 +14276,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14279,8 +14289,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://minglewoodhallmemphis.com/",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Minglewood Hall in Memphis. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Minglewood Hall in Memphis.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14295,9 +14304,29 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-memphis-tennessee-02-16-2027/event/1B006569D22CE0A0",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
+      },
+      {
+        "name": "Minglewood Hall schedule",
+        "url": "https://minglewoodhallmemphis.com/event/blameless-the-tour-with-jackie-hill-perry/",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official calendar pages readable; no Jackie entry exposed in fetched pages. Page two cache was six days old; absence is not cancellation."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official calendar pages readable; no Jackie entry exposed in fetched pages. Page two cache was six days old; absence is not cancellation.",
+    "startTime": "19:00",
+    "startDateTime": "2027-02-16T19:00:00-06:00",
+    "ticketUrl": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-memphis-tennessee-02-16-2027/event/1B006569D22CE0A0",
+    "ticketUrlVerified": true,
+    "doorsTime": "18:15",
+    "ageRestriction": "All Ages"
   },
   {
     "startDate": "2027-02-18",
@@ -14327,8 +14356,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14340,8 +14369,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://www.fillmorenc.com/visit",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Fillmore Charlotte in Charlotte. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Fillmore Charlotte in Charlotte.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14356,9 +14384,22 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.ticketmaster.com/event/2D006567F17534A5",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue calendar/visit readable. Third-party presale page says 19:00, but no primary event-specific time verified; omit start time."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue calendar/visit readable. Third-party presale page says 19:00, but no primary event-specific time verified; omit start time.",
+    "startTime": "19:00",
+    "startDateTime": "2027-02-18T19:00:00-05:00",
+    "ticketUrl": "https://www.ticketmaster.com/event/2D006567F17534A5",
+    "ticketUrlVerified": true,
+    "doorsTime": "18:15",
+    "ageRestriction": "All Ages"
   },
   {
     "startDate": "2027-02-19",
@@ -14388,8 +14429,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14401,8 +14442,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://canneryhall.com/contact/",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Cannery Hall - Mainstage in Nashville. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Cannery Hall - Mainstage in Nashville.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14417,9 +14457,22 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.axs.com/events/1695339/blameless-the-tour-with-jackie-hill-perry-tickets",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official calendar/contact pages readable; event-specific ticket details not obtained."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official calendar/contact pages readable; event-specific ticket details not obtained.",
+    "startTime": "19:00",
+    "startDateTime": "2027-02-19T19:00:00-06:00",
+    "ticketUrl": "https://www.axs.com/events/1695339/blameless-the-tour-with-jackie-hill-perry-tickets",
+    "ticketUrlVerified": true,
+    "doorsTime": "18:15",
+    "ageRestriction": "All Ages"
   },
   {
     "startDate": "2027-02-20",
@@ -14449,8 +14502,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14462,8 +14515,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://ironcitybham.com/contact/",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Iron City in Birmingham. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Iron City in Birmingham.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14478,9 +14530,20 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-birmingham-alabama-02-20-2027/event/200065691E876CAC",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue calendar/contact pages readable; newly announced event not exposed in returned inventory."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue calendar/contact pages readable; newly announced event not exposed in returned inventory.",
+    "startTime": "19:00",
+    "startDateTime": "2027-02-20T19:00:00-06:00",
+    "ticketUrl": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-birmingham-alabama-02-20-2027/event/200065691E876CAC",
+    "ticketUrlVerified": true
   },
   {
     "startDate": "2027-02-22",
@@ -14510,8 +14573,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14528,7 +14591,7 @@
     "startDateTime": "2027-02-22T19:00:00-05:00",
     "ageRestriction": "All ages",
     "ticketUrl": "https://www.ticketweb.com/event/blameless-the-tour-with-jackie-howard-theatre-tickets/14431784?pl=howardtheatre&refid=site",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Howard Theatre in Washington. Presale begins November 12, 2026; email-list signup is available through the official tour page. Preston Perry is also billed as a guest; his role has not been specified.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Howard Theatre in Washington. Preston Perry is also billed as a guest; his role has not been specified.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14578,8 +14641,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14591,8 +14654,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://utphilly.com/ticket-info/",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Union Transfer in Philadelphia. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Union Transfer in Philadelphia.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14607,9 +14669,22 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.axs.com/events/1694863/blameless-the-tour-with-jackie-hill-perry-tickets",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue address/ticket provider readable. Calendar listings are not exposed in returned page text; not proof of no event."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue address/ticket provider readable. Calendar listings are not exposed in returned page text; not proof of no event.",
+    "startTime": "19:00",
+    "startDateTime": "2027-02-23T19:00:00-05:00",
+    "ticketUrl": "https://www.axs.com/events/1694863/blameless-the-tour-with-jackie-hill-perry-tickets",
+    "ticketUrlVerified": true,
+    "doorsTime": "18:15",
+    "ageRestriction": "All Ages"
   },
   {
     "startDate": "2027-02-24",
@@ -14639,8 +14714,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14652,8 +14727,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://www.irvingplaza.com/visit",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Irving Plaza in New York. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Irving Plaza in New York. General admission starts at 7 PM. The show starts at 7:30 PM. Guests under 16 must be accompanied by a guardian.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14668,9 +14742,22 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.ticketmaster.com/event/00006568A78A5A6F",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue calendar/visit readable. Third-party pages say 18:00 but primary event-specific time unverified; omit start time."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue calendar/visit readable. Third-party pages say 18:00 but primary event-specific time unverified; omit start time.",
+    "startTime": "19:30",
+    "startDateTime": "2027-02-24T19:30:00-05:00",
+    "ticketUrl": "https://www.ticketmaster.com/event/00006568A78A5A6F",
+    "ticketUrlVerified": true,
+    "doorsTime": "19:00",
+    "ageRestriction": "16+ unless accompanied by a guardian"
   },
   {
     "startDate": "2027-02-26",
@@ -14700,8 +14787,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14722,7 +14809,7 @@
       "name": "TPR.",
       "url": "https://tprlive.co/"
     },
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Vic Theatre in Chicago. Presale begins November 12, 2026; email-list signup is available through the official tour page. Preston Perry is also billed as a guest; his role has not been specified.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Vic Theatre in Chicago. Preston Perry is also billed as a guest; his role has not been specified.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14779,8 +14866,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14792,8 +14879,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://www.majesticdetroit.com/",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Majestic Theatre in Detroit. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Majestic Theatre in Detroit.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14808,9 +14894,22 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.axs.com/events/1694888/blameless-the-tour-with-jackie-hill-perry-tickets",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue contact/footer address is4140 Woodward, not4120. Visible venue calendar initialpage only extends toDecember6. No target event page found; this is a coverage limitation, not event absence."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue contact/footer address is4140 Woodward, not4120. Visible venue calendar initialpage only extends toDecember6. No target event page found; this is a coverage limitation, not event absence.",
+    "startTime": "19:00",
+    "startDateTime": "2027-02-27T19:00:00-05:00",
+    "ticketUrl": "https://www.axs.com/events/1694888/blameless-the-tour-with-jackie-hill-perry-tickets",
+    "ticketUrlVerified": true,
+    "doorsTime": "18:15",
+    "ageRestriction": "All Ages"
   },
   {
     "startDate": "2027-02-28",
@@ -14840,8 +14939,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14859,7 +14958,7 @@
     "ageRestriction": "All Ages",
     "ticketUrl": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-cincinnati-ohio-02-28-2027/event/160065651C56193F",
     "ticketUrlVerified": true,
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Bogart's in Cincinnati. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Bogart's in Cincinnati.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14916,8 +15015,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14929,8 +15028,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://warehouselivemidtown.com/",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Warehouse Live Midtown in Houston. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Warehouse Live Midtown in Houston. Early entry starts at 6 PM. General admission starts at 6:15 PM.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -14945,9 +15043,22 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://wl.eventim.us/event/jackie-hill-perry/710786?afflky=warehouselive",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Current official venue homepage/about/calendar identify2600 Travis Street,77006. About page explainsDecember2023 rebrand fromRiseRooftop and continuity with formerWarehouseLive. Older AXS/EnglishTicketmaster venue results point toEmanuel Street; do not use those stale addresses. Official calendar March2027 currently has no target entry. Exact tour stop event page not found; artist tour confirmsWarehouseLive but event-level physical address not independently crosslinked. If requiring event-specific venue match, hold address pending organizer rather than oldEmanuel."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Current official venue homepage/about/calendar identify2600 Travis Street,77006. About page explainsDecember2023 rebrand fromRiseRooftop and continuity with formerWarehouseLive. Older AXS/EnglishTicketmaster venue results point toEmanuel Street; do not use those stale addresses. Official calendar March2027 currently has no target entry. Exact tour stop event page not found; artist tour confirmsWarehouseLive but event-level physical address not independently crosslinked. If requiring event-specific venue match, hold address pending organizer rather than oldEmanuel.",
+    "startTime": "19:00",
+    "startDateTime": "2027-03-03T19:00:00-06:00",
+    "ticketUrl": "https://wl.eventim.us/event/jackie-hill-perry/710786?afflky=warehouselive",
+    "ticketUrlVerified": true,
+    "doorsTime": "18:15",
+    "ageRestriction": "All Ages"
   },
   {
     "startDate": "2027-03-04",
@@ -14977,8 +15088,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -14990,8 +15101,7 @@
     "officialUrl": "https://stillblameless.com/tour",
     "venueUrl": "https://www.thebombfactory.com/",
     "sourceName": "Official artist tour announcement and venue listings",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Studio at The Bomb Factory in Dallas. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
-    "scheduleNote": "Show time to be announced.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Studio at The Bomb Factory in Dallas.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -15006,9 +15116,22 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
+      },
+      {
+        "name": "Official Blameless tickets and show details",
+        "url": "https://www.axs.com/events/1695092/blameless-the-tour-with-jackie-hill-perry-tickets",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 120
       }
     ],
-    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue FAQ and footer distinguish The Studio2727 Canton from mainBombFactory2713 Canton. 2700Commerce isparking, notvenue. Visiblecalendar onlyinitialpage throughDec2; AXS pagination returnedsamefirstresults. No target directeventfound. Generic16-and-underparentpolicy was not copied into event age."
+    "notes": "Owner requested all 15 official Blameless tour stops November 9, 2026. Date/year/venue and headline verified on current official tour page. Presale signup is not a ticket purchase. Unknown performance start, ending time, support lineup, pricing and age policies are not inferred. Additional billed Preston Perry is kept in description only where explicitly advertised; musical role unconfirmed. First KC discovery November 9, 2026; original announcement date unknown. Official venue FAQ and footer distinguish The Studio2727 Canton from mainBombFactory2713 Canton. 2700Commerce isparking, notvenue. Visiblecalendar onlyinitialpage throughDec2; AXS pagination returnedsamefirstresults. No target directeventfound. Generic16-and-underparentpolicy was not copied into event age.",
+    "startTime": "19:00",
+    "startDateTime": "2027-03-04T19:00:00-06:00",
+    "ticketUrl": "https://www.axs.com/events/1695092/blameless-the-tour-with-jackie-hill-perry-tickets",
+    "ticketUrlVerified": true,
+    "doorsTime": "18:15",
+    "ageRestriction": "All Ages"
   },
   {
     "startDate": "2027-03-06",
@@ -15038,8 +15161,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -15061,7 +15184,7 @@
       "url": "https://tprlive.co/"
     },
     "price": "Venue-advertised $45.39–$164.90; see ticket options",
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Plaza Live in Orlando. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Plaza Live in Orlando.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -15118,8 +15241,8 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-09",
-    "lastVerified": "2026-11-09",
-    "auditVerified": "2026-11-09",
+    "lastVerified": "2026-12-18T14:27:41+00:00",
+    "auditVerified": "2026-12-18",
     "editorialBatch": "2026-11-09-jackie-blameless-tour",
     "image": "assets/events/jackie-hill-perry-blameless-tour-2027.jpg",
     "imageType": "event_artwork",
@@ -15128,7 +15251,7 @@
     "detailImageLayout": "portrait",
     "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageSourceUrl": "https://stillblameless.com/tour",
-    "officialUrl": "https://fivejax.com/tickets/jackie-hill-perry",
+    "officialUrl": "https://www.fivejax.com/shows/detail/blameless-the-tour-with-jackie-hill-perry",
     "venueUrl": "https://fivejax.com/",
     "sourceName": "Official artist tour announcement and venue listings",
     "startTime": "19:00",
@@ -15137,7 +15260,7 @@
     "ageRestriction": "All Ages",
     "ticketUrl": "https://www.axs.com/events/1695089/blameless-the-tour-with-jackie-hill-perry-tickets?skin=five",
     "ticketUrlVerified": true,
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to FIVE in Jacksonville. Presale begins November 12, 2026; email-list signup is available through the official tour page.",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to FIVE in Jacksonville.",
     "sources": [
       {
         "name": "Official artist tour dates and poster",
@@ -15148,7 +15271,7 @@
       },
       {
         "name": "Official event details",
-        "url": "https://fivejax.com/tickets/jackie-hill-perry",
+        "url": "https://www.fivejax.com/shows/detail/blameless-the-tour-with-jackie-hill-perry",
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 120
