@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:47:37Z",
+  "generatedAt": "2026-12-18T11:47:28Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -8,11 +8,11 @@
     "discoveryMode": "structured_rest",
     "status": "ok",
     "artistsAttempted": 532,
-    "resolved": 301,
-    "rawUpcomingUSRows": 101,
+    "resolved": 300,
+    "rawUpcomingUSRows": 98,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 102,
-    "newEventsPublished": 15,
+    "rawUpcomingRows": 99,
+    "newEventsPublished": 16,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 538,
-    "no_events": 725,
-    "failed": 10
+    "no_events": 726,
+    "failed": 9
   },
   "newEvents": [],
   "sourceResults": [
@@ -9617,9 +9617,8 @@
       "artist": "Sb Tone",
       "source": "Spotify profile",
       "url": "https://open.spotify.com/artist/6PeEYBD8V5B27HU5TKiCwr",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://open.spotify.com/artist/6PeEYBD8V5B27HU5TKiCwr: HTTP Error 500: Internal Server Error"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Chris Elijah",
