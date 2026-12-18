@@ -160,10 +160,11 @@ def archive_status(event: dict) -> str:
 
 
 def superseded_archive_ids(root: pathlib.Path) -> set[str]:
-    """Old provider identities for reviewed reschedules are not past performances."""
+    """Old provider identities for reviewed reschedules and postponements are not past performances."""
     rules_file = root / "config/event-identity-overrides.json"
     rules = json.loads(rules_file.read_text()) if rules_file.is_file() else {}
-    return {alias for group in rules.get("merges", []) if group.get("rescheduled")
+    return {alias for group in rules.get("merges", [])
+            if group.get("rescheduled") or group.get("postponed")
             for alias in group["aliasIds"]}
 
 
