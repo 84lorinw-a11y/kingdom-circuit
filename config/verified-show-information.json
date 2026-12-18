@@ -8351,12 +8351,58 @@
       "country": "US",
       "expectedVenue": "Word of Faith Cathedral",
       "facts": {
-        "startTime": "17:30",
         "timezone": "America/New_York",
-        "address": "212 Riverside Pkwy SW",
-        "postalCode": "30168"
+        "doorsTime": "17:30",
+        "primaryTimeKind": "doors",
+        "endTime": "22:15",
+        "endDateTime": "2027-01-28T22:15:00-05:00",
+        "address": "135 Riverside Pkwy SW",
+        "postalCode": "30168",
+        "venueUrl": "https://riversideepicenter.com/about/visit",
+        "registrationUrl": "https://www.wofignite.org/events/ignite-the-epic-takeover-event",
+        "registrationUrlVerified": true,
+        "ageRestriction": "Ages 11–23",
+        "price": "Free",
+        "publicDescription": "1K Phew headlines IGNITE at Riverside EpiCenter. This free youth event for ages 11–23 includes live music, games and food. Doors open at 5:30 PM and the event ends at 10:15 PM. The organizer has not announced a separate set time for 1K Phew.",
+        "publicNotice": "Use 135 Riverside Pkwy SW for Riverside EpiCenter. The venue also lists this address under Mableton, GA 30168."
       },
       "sources": [
+        {
+          "url": "https://www.wofignite.org/events/ignite-the-epic-takeover-event",
+          "fields": [
+            "venue",
+            "doorsTime",
+            "ageRestriction",
+            "registrationUrl",
+            "price",
+            "endTime"
+          ],
+          "quoteOrSummary": "The organizer confirms live music with 1K Phew at Riverside EpiCenter on January 28. The free event is for ages 11–23. Doors are at 5:30 PM and the program ends at 10:15 PM Eastern.",
+          "confidence": "high",
+          "reviewedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhDhi-Dyh_f/",
+          "fields": [
+            "title",
+            "venue",
+            "address",
+            "doorsTime"
+          ],
+          "quoteOrSummary": "Word of Faith’s event-specific flyer gives 135 Riverside Parkway in Austell and identifies 5:30 PM as doors. It supersedes the earlier cathedral address and provider time.",
+          "confidence": "high",
+          "reviewedAt": "2026-12-18"
+        },
+        {
+          "url": "https://riversideepicenter.com/about/visit",
+          "fields": [
+            "address",
+            "postalCode"
+          ],
+          "quoteOrSummary": "The venue gives 135 Riverside Pkwy SW with Mableton as its city. The event organizer lists Austell at the same street address and ZIP.",
+          "confidence": "high",
+          "reviewedAt": "2026-12-18"
+        },
         {
           "url": "https://www.reachrecords.com/artists/1k-phew/",
           "fields": [
@@ -8397,6 +8443,79 @@
           "quoteOrSummary": "The cathedral lists 212 Riverside Pkwy, Austell, GA 30168.",
           "reviewedAt": "2026-12-14",
           "confidence": "high"
+        }
+      ],
+      "expectedAddress": "212 Riverside Pkwy SW",
+      "corrections": [
+        {
+          "expected": {
+            "title": "1K Phew — Live at Word of Faith Cathedral"
+          },
+          "facts": {
+            "title": "1K Phew at IGNITE — The Epic Takeover"
+          }
+        },
+        {
+          "expected": {
+            "venue": "Word of Faith Cathedral"
+          },
+          "facts": {
+            "venue": "Riverside EpiCenter"
+          }
+        },
+        {
+          "expected": {
+            "address": "212 Riverside Pkwy SW"
+          },
+          "facts": {
+            "address": "135 Riverside Pkwy SW"
+          }
+        },
+        {
+          "expected": {
+            "officialUrl": "https://www.reachrecords.com/artists/1k-phew/"
+          },
+          "facts": {
+            "officialUrl": "https://www.wofignite.org/events/ignite-the-epic-takeover-event"
+          }
+        },
+        {
+          "expected": {
+            "ticketUrl": "https://www.bandsintown.com/e/1041214009?app_id=01df058d58993b0aa9bad03067b3503e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event"
+          },
+          "facts": {
+            "ticketUrl": ""
+          }
+        },
+        {
+          "expected": {
+            "startTime": "17:30",
+            "startDateTime": null
+          },
+          "facts": {
+            "startTime": "",
+            "startDateTime": ""
+          }
+        },
+        {
+          "expected": {
+            "startTime": "17:30",
+            "startDateTime": "2027-01-28T17:30:00-05:00"
+          },
+          "facts": {
+            "startTime": "",
+            "startDateTime": ""
+          }
+        },
+        {
+          "expected": {
+            "startTime": "17:30",
+            "startDateTime": "2027-01-28T22:30:00Z"
+          },
+          "facts": {
+            "startTime": "",
+            "startDateTime": ""
+          }
         }
       ]
     },
