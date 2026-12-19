@@ -106,6 +106,14 @@ def removed_artist(name):
 
 
 def misattributed_event(event):
+    # The provider describes the Marv supporting Saxsquatch as a house act.
+    # A name alone cannot connect this booking to @marvrogers. Retain history.
+    # https://www.bandsintown.com/e/1041284150-marv-at-mercury-ballroom
+    if (event.get("id") == "bandsintown:1041284150"
+            and event.get("startDate") == "2027-02-11"
+            and str(event.get("bandsintownArtistId")) == "213893"
+            and event.get("bandsintownIdentity") == "exact_name_or_alias"):
+        return True
     # The owner already rejected this Miami provider match in the Stixx
     # removal workflow. Apply that decision to archive rendering too, so a
     # clean rebuild cannot recreate the page or links to the wrong performer.
@@ -315,6 +323,13 @@ def public_event(event):
     the independent publication copy, using the exact dated identity above.
     """
     result = deepcopy(event)
+    # The Reach reimport reset this published IGNITE date's discovery clock.
+    # Preserve the earlier timestamp from its archive and Dec 18 release.
+    if (event.get("id") == "official:cde1a2706c5bce21d85d"
+            and event.get("startDate") == "2027-01-28"
+            and event.get("city") == "Austell" and event.get("state") == "GA"):
+        original = "2026-12-12T11:19:38Z"
+        result["firstSeen"] = min(original, event.get("firstSeen") or original)
     # YAM's official address is 9850 Walnut Hill #427, Dallas, TX 75238:
     # https://yoga-art-music.com/ . The provider substituted a neighborhood
     # for the accepted municipality. Scope the correction to this booking.

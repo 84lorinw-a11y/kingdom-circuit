@@ -373,6 +373,17 @@ def apply_past_show_archives(root: pathlib.Path) -> dict:
 
     for event in events:
         target = root / event_path(event).strip("/") / "index.html"; target.parent.mkdir(parents=True, exist_ok=True); target.write_text(past_page(root, event, known_slugs), encoding="utf-8")
+        # Once the show leaves the feed the base builder stops creating its
+        # legacy links. Keep those notices until URL continuity promotes the
+        # archive detail to its permanent address after the artwork checks.
+        if archive_status(event) == "Postponed" and event.get("legacyEventPaths"):
+            from build_seo_site import render_event_pages
+            pages = render_event_pages(event, [])
+            for legacy in event["legacyEventPaths"]:
+                alias = root / legacy.strip("/") / "index.html"
+                if legacy != event_path(event) and not alias.exists():
+                    alias.parent.mkdir(parents=True, exist_ok=True)
+                    alias.write_text(pages[legacy], encoding="utf-8")
 
     history = root / "event-history.json"
     if history.is_file(): history.unlink()
