@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-18T11:21:52Z",
-  "lastSuccessfulUpdate": "2026-12-18T11:21:52Z",
-  "eventsPublished": 315,
-  "candidatesCollected": 647,
+  "lastAttempt": "2026-12-19T11:19:59Z",
+  "lastSuccessfulUpdate": "2026-12-19T11:19:59Z",
+  "eventsPublished": 318,
+  "candidatesCollected": 654,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -16,7 +16,7 @@
   "freeTextAliasesProtected": 406,
   "artistsMatchedOnTicketmaster": 61,
   "officialEventsFound": 67,
-  "ticketmasterEventsFound": 76,
+  "ticketmasterEventsFound": 79,
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
   "instagramQueriesAttempted": 487,
@@ -49,7 +49,7 @@
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
-  "sourcesChecked": 608,
+  "sourcesChecked": 607,
   "unmatchedArtists": [
     "Scootie Wop",
     "Mike Malagies",
@@ -560,7 +560,7 @@
     },
     {
       "name": "LifeLight Sioux Falls official lineup",
-      "status": "ok",
+      "status": "warning",
       "eventsFound": 0
     },
     {
@@ -596,7 +596,7 @@
       "queriesRun": 489
     }
   ],
-  "warningCount": 22,
+  "warningCount": 23,
   "errorCount": 0,
   "warnings": [
     "Reach Records - Hulvey: Unable to retrieve https://www.reachrecords.com/artists/hulvey/: HTTP Error 404: Not Found",
@@ -620,12 +620,13 @@
     "FLAME Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/16627-flame: HTTP Error 403: Forbidden",
     "Alex Jean Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/15570394-alex-jean: HTTP Error 403: Forbidden",
     "KB Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/165768-kb: HTTP Error 403: Forbidden",
-    "Anike Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/4673148-anike: HTTP Error 403: Forbidden"
+    "Anike Bandsintown public calendar: Unable to retrieve https://www.bandsintown.com/a/4673148-anike: HTTP Error 403: Forbidden",
+    "LifeLight Sioux Falls official lineup: Unable to retrieve https://lifelight.org/sffestival/: <urlopen error timed out>"
   ],
   "errors": [],
   "message": "Verified U.S. music listings updated across the 300-artist monitoring roster with identity-safe matching, source health, duplicate merging, and protected manual listings.",
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-19T08:50:17Z"
+  "artistWebsiteMergeAt": "2026-12-19T12:05:41Z"
 }
