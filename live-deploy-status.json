@@ -1,15 +1,15 @@
 {
-  "run_id": 50491579143,
-  "conclusion": "success",
-  "head_sha": "ccb8abf00885ea3556222e8e67a16ca03271cb7f",
-  "html_url": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/50491579143",
-  "captured_at": "2026-12-19T13:34:15.669855+00:00",
+  "run_id": 50497267754,
+  "conclusion": "failure",
+  "head_sha": "ed372b33a5f9a92fa794c577db3319f329b80c5d",
+  "html_url": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/50497267754",
+  "captured_at": "2026-12-19T14:23:06.617323+00:00",
   "stages": {
     "collection": "skipped",
     "source_save": "success",
-    "build": "success",
-    "deployment": "success",
-    "live": "success",
-    "freshness": "success"
+    "build": "skipped",
+    "deployment": "skipped",
+    "live": "skipped",
+    "freshness": "skipped"
   }
 }
