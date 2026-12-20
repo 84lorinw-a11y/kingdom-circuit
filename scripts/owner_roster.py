@@ -34,7 +34,18 @@ def removed_names():
 
 
 def reapproved_occurrence(row):
-    """Honor the November 16 show request without restoring an artist profile."""
+    """Keep individually approved bookings without restoring artist profiles."""
+    if str(row.get("id") or "").removeprefix("manual:") == "christmas-sunday-angie-rose-tampa-2026-12-20":
+        return (
+            row.get("startDate") == "2026-12-20"
+            and norm(row.get("city")) == "tampa"
+            and row.get("state") == "FL"
+            and row.get("country") == "US"
+            and row.get("venue") == "Crossover Church"
+            and row.get("artists") == ["Angie Rose"]
+            and row.get("officialUrl") == "https://www.instagram.com/p/Dg_CzIko7Jk/"
+        )
+
     return (
         str(row.get("id") or "").removeprefix("manual:") == "madiel-lara-columbus-2026-12-12"
         and row.get("startDate") == "2026-12-12"

@@ -39,6 +39,20 @@ class OwnerRosterTests(unittest.TestCase):
         kept = {"artist": "Lecrae"}
         self.assertEqual(filter_source_records([shared, deleted, kept]), [shared, kept])
 
+    def test_christmas_sunday_approval_is_limited_to_the_tampa_booking(self):
+        seeds = json.loads((ROOT / "config/oct3-verified-concerts.json").read_text())
+        event = next(e for e in seeds if e["id"] == "christmas-sunday-angie-rose-tampa-2026-12-20")
+        versions = [event, dict(event, id="manual:" + event["id"])]
+        self.assertEqual(filter_events(versions), versions)
+        for change in ({"id": "a-different-show"}, {"startDate": "2026-12-21"},
+                       {"city": "Orlando"}, {"state": "GA"}, {"country": "CA"},
+                       {"venue": "Another Church"}, {"artists": ["MC Jin"]},
+                       {"officialUrl": "https://www.instagram.com/crossover813/"}):
+            with self.subTest(change=change):
+                self.assertEqual(filter_events([dict(event, **change)]), [])
+        self.assertEqual(filter_source_records([{"artist": "Angie Rose"}]), [])
+        self.assertNotIn("angie rose", {a["name"].casefold() for a in snapshot()})
+
     def test_owner_reapproved_madiel_booking_does_not_restore_artist_or_other_shows(self):
         event = next(e for e in json.loads((ROOT / "config/oct3-verified-concerts.json").read_text())
                      if e['id'] == 'madiel-lara-columbus-2026-12-12')
