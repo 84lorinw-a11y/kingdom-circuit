@@ -51,6 +51,29 @@ class ProductionNewShowsTests(unittest.TestCase):
         document = '<p data-results-count>1 show</p>' + (card or self.card)
         return self.redesign.transform_new_shows(document, keys)
 
+    def test_date_only_keeps_original_url_for_seven_pacific_dates(self):
+        path = "/event/change-conference-british-columbia-2027-2027-03-05-surrey-26ec3b/"
+        card = (f'<article data-event-card data-date="2027-03-05"><h3><a href="{path}">'
+                'Change Conference</a></h3><dt>Location</dt><dd>Surrey, BC</dd></article>')
+        event = dict(title="Change Conference", city="Surrey", startDate="2027-03-05",
+                     firstSeen="2026-12-14")
+        for day in range(13, 22):
+            output = self.render(card, event, dt.date(2026, 12, day))
+            if 14 <= day <= 20:
+                self.assertEqual(output, '<p data-results-count>1 show</p>' + card)
+            else:
+                self.assertEqual(output, '<p data-results-count>0 shows</p>')
+        self.assertEqual(event["firstSeen"], "2026-12-14")
+        for status in ("cancelled", "postponed", "merged"):
+            self.assertNotIn(path, self.render(card, dict(event, status=status), dt.date(2026, 12, 20)))
+
+    def test_discovery_instant_keeps_real_pacific_day(self):
+        today = dt.date(2026, 12, 20)
+        for value, visible in (("2026-12-14T07:59:59Z", False), ("2026-12-14T08:00:00Z", True),
+                               ("2026-12-14T00:00:00-08:00", True), ("2026-12-32", False)):
+            output = self.render(event=dict(self.event, firstSeen=value), today=today)
+            self.assertEqual(self.card in output, visible)
+
     def test_recent_unconfirmed_show_keeps_its_exact_card_and_canonical(self):
         self.assertEqual(self.render(), '<p data-results-count>1 show</p>' + self.card)
 
