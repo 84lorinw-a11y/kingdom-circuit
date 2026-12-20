@@ -22,6 +22,28 @@ class EventHistoryArchiveTests(unittest.TestCase):
         self.catalog_day = dt.date(2026, 11, 22)
         self.enterContext(patch.dict(os.environ, {'KC_CATALOG_DAY': self.catalog_day.isoformat()}))
 
+    def test_replay_preserves_original_discovery_and_links_across_rollover(self):
+        cases = [
+            ("manual:nye-holy-ghost-party-mcdonough-2026-12-31", "2026-12-31", "10215907364152336",
+             "2026-12-09", "2026-12-18T23:23:13+00:00",
+             "/event/new-year-s-eve-holy-ghost-party-2026-12-31-mcdonough-8f2989/"),
+            ("manual:upper-room-tour-2k27-marysville-2027-01-16", "2027-01-16", "30101689279417595",
+             "2026-11-22T21:56:42.387733+00:00", "2026-12-19T12:22:21+00:00",
+             "/event/the-upper-room-tour-2k27-2027-01-16-marysville-d7efe7/"),
+        ]
+        for key, start, photo, wrong, correct, path in cases:
+            original = dict(id=key, startDate=start, title="Live concert", firstSeen=correct,
+                            officialUrl="https://www.facebook.com/photo/?fbid=" + photo, path=path)
+            records, by_key = [], {}
+            for day, row in ((19, original), (20, dict(original, firstSeen=wrong))):
+                archive.upsert_snapshot([row], f"2026-12-{day}T20:00:00Z", by_key, records,
+                                        dt.date(2026, 12, day), from_git=True)
+            self.assertEqual(len(records), 1)
+            self.assertEqual(records[0]["firstSeenOnCalendar"], correct)
+            self.assertEqual(records[0]["event"], original)
+            earlier = dict(original, firstSeen="2026-11-01")
+            self.assertEqual(archive.canonicalize_known_event_identity(earlier), earlier)
+
     def test_cancelled_future_show_is_archived_once_without_marking_it_performed(self) -> None:
         date = (self.catalog_day + dt.timedelta(days=3)).isoformat()
         event = dict(id="cancelled-rooftop", title="Rooftop concert", startDate=date,

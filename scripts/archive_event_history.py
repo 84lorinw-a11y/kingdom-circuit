@@ -68,11 +68,27 @@ def normalize(value: Any) -> str:
     return re.sub(r"\s+", " ", text)
 
 
+REPLAY_DISCOVERY_CORRECTIONS = {
+    "manual:nye-holy-ghost-party-mcdonough-2026-12-31": (
+        "2026-12-09", "2026-12-18T23:23:13+00:00",
+    ),
+    "manual:upper-room-tour-2k27-marysville-2027-01-16": (
+        "2026-11-22T21:56:42.387733+00:00", "2026-12-19T12:22:21+00:00",
+    ),
+}
+
+
 def canonicalize_known_event_identity(event: dict[str, Any]) -> dict[str, Any]:
     """Repair stable provider identity mistakes before they enter show history."""
     repaired = dict(event)
     from apply_verified_date_corrections import patch_event as patch_verified_dates
     patch_verified_dates(repaired)
+    # The Dec 20 importer (ddbc4baa) conflated distinct Facebook flyers.
+    # Correct only those two exact stamps during Git replay, preserving any
+    # genuine earlier evidence and every original URL.
+    correction = REPLAY_DISCOVERY_CORRECTIONS.get(repaired.get("id"))
+    if correction and repaired.get("firstSeen") == correction[0]:
+        repaired["firstSeen"] = correction[1]
     urls = " ".join(
         str(repaired.get(field) or "")
         for field in ("ticketUrl", "officialUrl")

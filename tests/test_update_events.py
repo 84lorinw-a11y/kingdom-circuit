@@ -214,6 +214,24 @@ class KingdomCircuitV7Tests(unittest.TestCase):
         self.assertEqual(final[0]["imageType"], "artist")
         self.assertEqual(final[0]["imagePosition"], "50% 0%")
 
+    def test_distinct_facebook_flyers_do_not_share_discovery_dates(self):
+        url = "https://www.facebook.com/photo/?fbid=10215907364152336"
+        other_url = "https://www.facebook.com/photo/?fbid=1133174279038628"
+        other = dict(id="yazoo", startDate="2026-12-31", city="Yazoo City",
+                     state="MS", officialUrl=other_url, firstSeen="2026-12-09")
+        show = dict(id="mcdonough", startDate="2026-12-31", city="McDonough",
+                    state="GA", officialUrl=url)
+        seen = "2026-12-18T23:23:13+00:00"
+        self.assertFalse(MODULE.events_are_duplicates(other, show))
+        self.assertFalse(MODULE.event_url_identity("https://www.facebook.com/photo/"))
+        self.assertEqual(MODULE.event_url_identity(url), MODULE.event_url_identity(
+            "https://m.facebook.com/photo.php?ref=share&fbid=10215907364152336"))
+        self.assertFalse(MODULE.events_are_duplicates(show, dict(show, startDate="2027-01-01")))
+        for moment in ("2026-12-19T23:59:59-08:00", "2026-12-20T00:00:00-08:00"):
+            for fallback in (other, dict(other, officialUrl=url)):
+                updated = MODULE.apply_first_seen([dict(show)], [fallback, dict(show, firstSeen=seen)], moment)
+                self.assertEqual(updated[0], dict(show, firstSeen=seen))
+
     def test_first_seen_marks_only_genuinely_new_events(self):
         existing = candidate(title="Existing Show", artists=["KB"], url="https://example.com/existing")
         existing["firstSeen"] = "2097-12-01T00:00:00Z"

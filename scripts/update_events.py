@@ -2610,6 +2610,14 @@ def event_url_identity(value: Any) -> str:
     host = parsed.netloc.lower().removeprefix("www.")
     path = re.sub(r"/+", "/", parsed.path).rstrip("/").lower()
 
+    # Distinct flyers share /photo/. Dropping fbid matched unrelated cities
+    # on the same day. A photo is still only evidence for a single date.
+    if (host == "facebook.com" or host.endswith(".facebook.com")) and path in {"/photo", "/photo.php"}:
+        ids = {v for k, v in parse_qsl(parsed.query) if k.lower() == "fbid" and v.strip()}
+        if len(ids) != 1:
+            return ""
+        return "url:https://facebook.com/photo?" + urlencode({"fbid": ids.pop()})
+
     patterns = (
         ("bandsintown.com", r"/(?:e|t)/(\d+)", "bandsintown"),
         ("ticketmaster.com", r"/event/([^/]+)", "ticketmaster"),
@@ -3187,11 +3195,15 @@ def apply_first_seen(
     except ValueError:
         checked_date = now_utc().date()
 
+    # A stable catalog ID outranks a shared flyer or other same-day match.
+    by_id = {row["id"]: row for row in existing_events if isinstance(row, dict) and row.get("id")}
     for event in events:
-        match = next(
-            (existing for existing in existing_events if isinstance(existing, dict) and events_are_duplicates(existing, event)),
-            None,
-        )
+        match = by_id.get(event.get("id"))
+        if match is None:
+            match = next(
+                (row for row in existing_events if isinstance(row, dict) and events_are_duplicates(row, event)),
+                None,
+            )
         if match and match.get("firstSeen"):
             event["firstSeen"] = str(match["firstSeen"])
         elif match or checked_date < JUST_ANNOUNCED_START_DATE:
