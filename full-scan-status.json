@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:53:53Z",
+  "generatedAt": "2026-12-20T11:47:15Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,9 +9,9 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 301,
-    "rawUpcomingUSRows": 97,
+    "rawUpcomingUSRows": 95,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 98,
+    "rawUpcomingRows": 96,
     "newEventsPublished": 15,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 538,
-    "no_events": 720,
-    "failed": 15
+    "no_events": 726,
+    "failed": 9
   },
   "newEvents": [],
   "sourceResults": [
@@ -254,9 +254,8 @@
       "artist": "Jon Keith",
       "source": "official website",
       "url": "https://alienzalive.com/artist/jon-keith/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://alienzalive.com/artist/jon-keith/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Jon Keith",
@@ -482,9 +481,8 @@
       "artist": "Jackie Hill Perry",
       "source": "official website",
       "url": "https://www.jackiehillperry.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://www.jackiehillperry.com/: <urlopen error timed out>"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Jackie Hill Perry",
@@ -2590,9 +2588,8 @@
       "artist": "Alex Jean",
       "source": "official website",
       "url": "https://alienzalive.com/artist/alex-jean/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://alienzalive.com/artist/alex-jean/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Alex Jean",
@@ -2643,9 +2640,8 @@
       "artist": "Torey D'Shaun",
       "source": "official website",
       "url": "https://toreydshaun.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://toreydshaun.com/: <urlopen error timed out>"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Torey D'Shaun",
@@ -6617,9 +6613,8 @@
       "artist": "Fresh IE",
       "source": "official website",
       "url": "https://freshmusic.ca/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://freshmusic.ca/: <urlopen error timed out>"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Fresh IE",
@@ -8232,9 +8227,8 @@
       "artist": "Lady Cam",
       "source": "official website",
       "url": "http://www.iloveladycam.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve http://www.iloveladycam.com/: HTTP Error 429: Too Many Requests"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Lady Cam",
