@@ -1957,7 +1957,11 @@
         "postalCode": "60123",
         "organizer": {
           "name": "Ignition Youth Conference"
-        }
+        },
+        "ageRestriction": "Student conference for grades 7–12 and college students.",
+        "timezone": "America/Chicago",
+        "price": "Student registration is $20 and includes meals, the night market and snacks.",
+        "publicDescription": "Ignition Chicago is in Elgin on March 19–20. The artist calendar lists 1K Phew on Saturday at 9:45 AM. The organizer lists Saturday conference hours of 10 AM to 8 PM and has not confirmed his set time."
       },
       "sources": [
         {
@@ -1978,10 +1982,35 @@
           "url": "https://www.ignitionstudents.org/",
           "evidence": "Official website lists Chicago/Elgin March 19–20, 2027, features 1K Phew, and directly links Instagram @ignitionstudents.",
           "reviewedAt": "2026-11-06"
+        },
+        {
+          "url": "https://www.ignitionstudents.org/chicago",
+          "fields": [
+            "ageRestriction",
+            "timezone",
+            "price",
+            "publicDescription",
+            "officialUrl"
+          ],
+          "quoteOrSummary": "Ignition Chicago is in Elgin on March 19–20. The artist calendar lists 1K Phew on Saturday at 9:45 AM. The organizer lists Saturday conference hours of 10 AM to 8 PM and has not confirmed his set time. Students in grades 7–12 and college may register for $20.",
+          "reviewedAt": "2026-12-20",
+          "confidence": "high"
         }
       ],
       "expectedVenue": "AYM Student Center",
-      "expectedAddress": "1000 N Randall Rd"
+      "expectedAddress": "1000 N Randall Rd",
+      "corrections": [
+        {
+          "expected": {
+            "officialUrl": "https://www.bandsintown.com/e/1040596451?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event"
+          },
+          "facts": {
+            "officialUrl": "https://www.ignitionstudents.org/chicago"
+          },
+          "reviewedAt": "2026-12-20",
+          "reason": "Registration and conference hours from Ignition Chicago. The Elgin booking on the artist calendar is for Saturday only."
+        }
+      ]
     },
     {
       "id": "supplemental:skema-boy-2026-11-06-nashville-tn",
@@ -7860,7 +7889,8 @@
           "name": "Ignition Student Conference",
           "url": "https://www.ignitionstudents.org/"
         },
-        "publicDescription": "Ignition is a Christian student conference for grades 7–12. Student admission includes meals, a night market and snacks. This listing tracks 1K Phew’s appearance during the conference."
+        "publicDescription": "Ignition is a Christian student conference for grades 7–12. Student admission includes meals, a night market and snacks. This listing tracks 1K Phew’s appearance during the conference.",
+        "timezone": "America/New_York"
       },
       "sources": [
         {
@@ -7920,6 +7950,20 @@
           "url": "https://www.reachrecords.com/events/",
           "evidence": "See combined evidence below.",
           "reviewedAt": "2026-11-06"
+        },
+        {
+          "url": "https://www.ignitionstudents.org/new-york",
+          "fields": [
+            "venue",
+            "address",
+            "postalCode",
+            "ageRestriction",
+            "publicDescription",
+            "title"
+          ],
+          "quoteOrSummary": "The organizer confirms the New York venue, address and eligibility for grades 7–12 and college students. The artist calendar lists 9:45 AM without a separate set time.",
+          "reviewedAt": "2026-12-20",
+          "confidence": "high"
         }
       ],
       "corrections": [
@@ -7941,6 +7985,72 @@
           },
           "reviewedAt": "2026-11-05",
           "reason": "Fresh official-source follow-up resolves or supplements previously unknown facts."
+        },
+        {
+          "expected": {
+            "venue": "TBD",
+            "address": "TBD"
+          },
+          "facts": {
+            "venue": "Calvary Baptist Church NYC",
+            "address": "123 W 57th St"
+          },
+          "reviewedAt": "2026-12-20",
+          "reason": "The organizer confirms the New York venue, address and eligibility for grades 7–12 and college students. The artist calendar lists 9:45 AM without a separate set time."
+        },
+        {
+          "expected": {
+            "address": "123 W 57th St",
+            "postalCode": null
+          },
+          "facts": {
+            "address": "123 W 57th St",
+            "postalCode": "10019"
+          },
+          "reviewedAt": "2026-12-20",
+          "reason": "The organizer confirms the New York venue, address and eligibility for grades 7–12 and college students. The artist calendar lists 9:45 AM without a separate set time."
+        },
+        {
+          "expected": {
+            "address": "123 W 57th St",
+            "postalCode": ""
+          },
+          "facts": {
+            "address": "123 W 57th St",
+            "postalCode": "10019"
+          },
+          "reviewedAt": "2026-12-20",
+          "reason": "The organizer confirms the New York venue, address and eligibility for grades 7–12 and college students. The artist calendar lists 9:45 AM without a separate set time."
+        },
+        {
+          "expected": {
+            "title": "1K Phew at TBD"
+          },
+          "facts": {
+            "title": "1K Phew at Ignition New York"
+          },
+          "reviewedAt": "2026-12-20",
+          "reason": "The organizer confirms the New York venue, address and eligibility for grades 7–12 and college students. The artist calendar lists 9:45 AM without a separate set time."
+        },
+        {
+          "expected": {
+            "ageRestriction": "Student conference for grades 7–12."
+          },
+          "facts": {
+            "ageRestriction": "Student conference for grades 7–12 and college students."
+          },
+          "reviewedAt": "2026-12-20",
+          "reason": "The organizer confirms the New York venue, address and eligibility for grades 7–12 and college students. The artist calendar lists 9:45 AM without a separate set time."
+        },
+        {
+          "expected": {
+            "publicDescription": "Ignition is a Christian student conference for grades 7–12. Student admission includes meals, a night market and snacks. This listing tracks 1K Phew’s appearance during the conference."
+          },
+          "facts": {
+            "publicDescription": "1K Phew is scheduled to appear at Ignition New York. Registration includes meals, snacks and the night market. The artist calendar lists 9:45 AM. The organizer has not announced a separate set time."
+          },
+          "reviewedAt": "2026-12-20",
+          "reason": "The organizer confirms the New York venue, address and eligibility for grades 7–12 and college students. The artist calendar lists 9:45 AM without a separate set time."
         }
       ]
     },
