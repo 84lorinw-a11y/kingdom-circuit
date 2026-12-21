@@ -1820,7 +1820,7 @@
           "name": "Kelo Cho / Murray Hill Theatre"
         },
         "ageRestriction": "All ages",
-        "publicDescription": "Kelo Cho headlines this all-ages Christmas concert with a live performance by Christian rapper Legit.",
+        "publicDescription": "Kelo Cho headlines this all-ages Christmas concert with a live performance by Christian rapper Legit. Bishop Haynes is the special guest.",
         "refundPolicy": "The event’s ticket listing states that refunds are not available.",
         "accessibility": "The venue states that it is accessible. Guests needing assistance should contact management in advance at 904-388-3179.",
         "endTime": "22:00"
@@ -1881,6 +1881,14 @@
           "quoteOrSummary": "Legit identifies his live performance with Kelo Cho on December 26, 6:30 PM doors and a 7–10 PM show, matching Murray Hill Theatre’s Eventbrite listing.",
           "confidence": "high",
           "reviewedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhNsjC5iKXZ/",
+          "reviewedAt": "2026-12-21",
+          "fields": [
+            "publicDescription"
+          ],
+          "quoteOrSummary": "Kelo Cho features Bishop Haynes as the special guest on the December 26 Jacksonville poster."
         }
       ],
       "expectedVenue": "Murray Hill Theatre",
@@ -1909,9 +1917,18 @@
             "publicDescription": "Kelo Cho and special guests lead a family-friendly evening of worship and music celebrating the birth of Jesus and keeping the Christmas season centered on Christ."
           },
           "facts": {
+            "publicDescription": "Kelo Cho headlines this all-ages Christmas concert with a live performance by Christian rapper Legit. Bishop Haynes is the special guest."
+          },
+          "reviewedAt": "2026-12-21"
+        },
+        {
+          "expected": {
             "publicDescription": "Kelo Cho headlines this all-ages Christmas concert with a live performance by Christian rapper Legit."
           },
-          "reviewedAt": "2026-12-15"
+          "facts": {
+            "publicDescription": "Kelo Cho headlines this all-ages Christmas concert with a live performance by Christian rapper Legit. Bishop Haynes is the special guest."
+          },
+          "reviewedAt": "2026-12-21"
         }
       ]
     },

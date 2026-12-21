@@ -4204,10 +4204,19 @@
     "state": "NC",
     "postalCode": "27616",
     "country": "US",
-    "artists": [],
+    "artists": [
+      "DJ Byrd",
+      "That Boy EJay"
+    ],
     "headliner": "",
-    "advertisedBilling": [],
-    "officialBill": [],
+    "advertisedBilling": [
+      "DJ Byrd",
+      "That Boy EJay"
+    ],
+    "officialBill": [
+      "DJ Byrd",
+      "That Boy EJay"
+    ],
     "organizer": "Passion Fest",
     "officialUrl": "https://givebutter.com/center-stage-2027-dudtjq",
     "ticketUrl": "https://givebutter.com/center-stage-2027-dudtjq",
@@ -4215,7 +4224,7 @@
     "imageSource": "Passion Fest official May 8 poster on Givebutter",
     "imageSourceUrl": "https://media.givebuttercdn.com/media/At1UhkgOKRF3YRSBOAUGZxB0eXtC1aUQ0Cn6Ci3f.jpg",
     "sourceName": "Passion Fest official announcement and presale page",
-    "publicDescription": "Passion Fest presents a Christian rap festival at Vision Church RDU in Raleigh. The event calendar runs from 2 PM to 9 PM Eastern. The outdoor Fan Fest begins at 3 PM with food trucks, vendors and activities. Doors for the main festival open at 5 PM. Passion Fest has yet to announce the performing artists.",
+    "publicDescription": "DJ Byrd and That Boy EJay return as the DJ duo for Center Stage at Vision Church RDU. The festival has yet to announce the rappers. The event calendar runs from 2 to 9 PM Eastern. The outdoor Fan Fest begins at 3 PM with food trucks, vendors and activities. Doors for the main festival open at 5 PM.",
     "publicNotice": "Passion Fest moved the festival from March 20 to May 8. The organizer describes the May date as tentative.",
     "notes": "The current organizer feed, Givebutter campaign headline, event calendar and revised poster agree on May 8, 2027. The campaign description labels the date tentative. The calendar runs from 2 PM to 9 PM Eastern, the Fan Fest begins at 3 PM and doors for the main festival open at 5 PM. The older campaign biography refers to the prior March date. No individual set times or performer names have been released.",
     "sources": [
@@ -4239,20 +4248,33 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 115
+      },
+      {
+        "name": "Passion Fest returning DJs announcement",
+        "url": "https://www.instagram.com/p/DhMakX5OyrX/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Passion Fest DJ Byrd introduction",
+        "url": "https://www.instagram.com/p/DhDgGmzO7Qk/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
       }
     ],
     "eventType": "festival",
     "status": "rescheduled",
-    "lineupExplicit": false,
-    "lineupStatus": "to_be_announced",
+    "lineupExplicit": true,
     "musicConfirmed": true,
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
     "authority": "official_event",
     "confidence": "high",
-    "auditVerified": "2026-12-02",
-    "lastVerified": "2026-12-02T21:18:28Z",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
     "firstSeen": "2026-10-18T00:58:06Z",
     "endTime": "21:00",
     "endDateTime": "2027-05-08T21:00:00-04:00",
@@ -13823,12 +13845,12 @@
       "Lizzie Morgan",
       "Soul Cry"
     ],
-    "image": "assets/events/northeast-winterfest-stamford-2027-01-15.jpg",
+    "image": "assets/events/northeast-winterfest-stamford-2027-01-15-ig-DhBU0OIkQHE.jpg",
     "imageType": "event_artwork",
     "imageOverride": true,
     "imagePosition": "center",
-    "imageSource": "Church of God Youth and Discipleship official 2027 conference flyer",
-    "imageSourceUrl": "https://www.cogyd.org/s/Northeast_Slide.jpg",
+    "imageSource": "Church of God Youth and Discipleship Northeast Winterfest sold-out poster",
+    "imageSourceUrl": "https://www.instagram.com/p/DhBU0OIkQHE/",
     "organizerName": "Church of God Youth and Discipleship",
     "organizerUrl": "https://www.cogyd.org/mywinterfest",
     "price": "Sold out. Conference registration was $119 plus a 5% processing fee, without lodging.",
@@ -13881,13 +13903,14 @@
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-04",
-    "lastVerified": "2026-12-17T14:11:03+00:00",
-    "auditVerified": "2026-12-17",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
     "soldOut": true,
     "ticketAvailability": "sold_out",
     "soldOutSourceUrl": "https://www.instagram.com/p/DhBU0OIkQHE/",
     "soldOutVerifiedAt": "2026-12-17T14:11:03+00:00",
-    "prominentSoldOut": true
+    "prominentSoldOut": true,
+    "detailImageLayout": "portrait"
   },
   {
     "title": "Ozark Winterfest 2027 — EGR",
@@ -18908,22 +18931,26 @@
     "postalCode": "21113",
     "country": "US",
     "artists": [
-      "MAYIA"
+      "MAYIA",
+      "Durell Comedy"
     ],
     "headliner": "",
     "advertisedBilling": [
-      "MAYIA"
+      "MAYIA",
+      "Durell Comedy"
     ],
     "officialBill": [
-      "MAYIA"
+      "MAYIA",
+      "Durell Comedy"
     ],
-    "confirmedMusicalBilling": [],
-    "unconfirmedArtists": [
-      "MAYIA"
+    "confirmedMusicalBilling": [
+      "MAYIA",
+      "Durell Comedy"
     ],
-    "lineupExplicit": false,
-    "musicConfirmed": false,
-    "liveCHHMusicalPerformanceConfirmed": false,
+    "unconfirmedArtists": [],
+    "lineupExplicit": true,
+    "musicConfirmed": true,
+    "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "church",
     "status": "scheduled",
     "authority": "official_artist",
@@ -18932,8 +18959,8 @@
     "ticketUrl": "",
     "ticketUrlVerified": false,
     "firstSeen": "2026-11-17T02:49:10.600899+00:00",
-    "lastVerified": "2026-11-17T20:45:23.312952+00:00",
-    "auditVerified": "2026-11-17",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
     "editorialBatch": "2026-11-17-mayia-approved",
     "image": "assets/artists/mayia-saved.webp",
     "imageType": "artist_photo",
@@ -18942,8 +18969,8 @@
     "imageSource": "Existing approved MAYIA artist portrait",
     "imageSourceUrl": "https://www.instagram.com/mayiawarren/?hl=en",
     "detailImageLayout": "portrait",
-    "publicDescription": "New Year's Eve service with MAYIA at Crossover Church East in Odenton, Maryland. The service begins at 8 PM Eastern on December 31, 2026.",
-    "description": "New Year's Eve service with MAYIA at Crossover Church East in Odenton, Maryland. The service begins at 8 PM Eastern on December 31, 2026.",
+    "publicDescription": "MAYIA and worship pastor Durell Comedy are the musical guests for the New Year’s Eve service at Crossover Church East in Odenton, Maryland. The service begins at 8 PM Eastern.",
+    "description": "MAYIA and worship pastor Durell Comedy are the musical guests for the New Year’s Eve service at Crossover Church East in Odenton, Maryland. The service begins at 8 PM Eastern.",
     "detailsPending": true,
     "scheduleNote": "The service begins at 8 PM Eastern. The ending time and full program are not confirmed.",
     "scheduleDetails": [
@@ -18961,7 +18988,8 @@
       "https://mayiawarren.org/events",
       "https://mayiawarren.org/go/bandsintown/21578/event/109161896",
       "https://www.bandsintown.com/e/109161896",
-      "109161896"
+      "109161896",
+      "https://www.crossoverchurch.tv/"
     ],
     "sources": [
       {
@@ -26734,7 +26762,8 @@
       "Bodie.",
       "Madison Ryann Ward",
       "De La Cruz",
-      "Madalyn Rae"
+      "Madalyn Rae",
+      "Gabe Von Oven"
     ],
     "advertisedBilling": [
       "for KING + COUNTRY",
@@ -26749,7 +26778,8 @@
       "Bodie.",
       "Madison Ryann Ward",
       "De La Cruz",
-      "Madalyn Rae"
+      "Madalyn Rae",
+      "Gabe Von Oven"
     ],
     "confirmedMusicalBilling": [
       "for KING + COUNTRY",
@@ -26764,19 +26794,20 @@
       "Bodie.",
       "Madison Ryann Ward",
       "De La Cruz",
-      "Madalyn Rae"
+      "Madalyn Rae",
+      "Gabe Von Oven"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "festival",
     "status": "scheduled",
-    "description": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. De La Cruz and Madalyn Rae are also on Thursday’s Next Gen Stage lineup. Madalyn Rae plays from 11 to 11:45 AM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
-    "publicDescription": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. De La Cruz and Madalyn Rae are also on Thursday’s Next Gen Stage lineup. Madalyn Rae plays from 11 to 11:45 AM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
+    "description": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. Thursday’s Next Gen Stage lineup also features De La Cruz at 10:15 AM, Madalyn Rae at 11 AM and Gabe Von Oven at 1:15 PM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
+    "publicDescription": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. Thursday’s Next Gen Stage lineup also features De La Cruz at 10:15 AM, Madalyn Rae at 11 AM and Gabe Von Oven at 1:15 PM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
     "scheduleDetails": [
       {
         "label": "Thursday, July 15",
-        "text": "Madalyn Rae plays the Next Gen Stage from 11 to 11:45 AM. De La Cruz is also on the Next Gen Stage, with a set time to be announced. Set for the Fall plays the Woods Stage at 11:15 AM. Gable Price & Friends play the Next Gen Stage at noon and the Main Stage at 5:15 PM. Alex Jean plays the Next Gen Stage from 2:30 to 3:30 PM, while DOE plays the Woods Stage. for KING + COUNTRY plays the Main Stage from 9:30 to 11 PM."
+        "text": "De La Cruz plays the Next Gen Stage from 10:15 to 10:55 AM, followed by Madalyn Rae from 11 to 11:45 AM. Set for the Fall plays the Woods Stage at 11:15 AM. Gable Price & Friends play the Next Gen Stage at noon and the Main Stage at 5:15 PM. Gabe Von Oven performs on the Next Gen Stage from 1:15 to 2:05 PM. Alex Jean follows from 2:30 to 3:30 PM, while DOE plays the Woods Stage. for KING + COUNTRY plays the Main Stage from 9:30 to 11 PM."
       },
       {
         "label": "Friday, July 16",
@@ -26800,17 +26831,17 @@
       "name": "Alive Music Festival",
       "url": "https://www.alive.org/"
     },
-    "image": "assets/events/alive-music-festival-2027-dec10-lineup.jpg",
+    "image": "assets/events/alive-music-festival-mineral-city-2027-07-15-ig-DhGPZEHpex9.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
     "detailImageLayout": "portrait",
-    "imageSource": "Alive Music Festival official three-day lineup, December 10",
-    "imageSourceUrl": "https://www.instagram.com/p/DgyPkHDjbkN/?img_index=2",
+    "imageSource": "Alive Festival full July 15–17 lineup with Gabe Von Oven, December 18 update",
+    "imageSourceUrl": "https://www.instagram.com/p/DhGPZEHpex9/?img_index=2",
     "authority": "official_organizer",
     "confidence": "high",
-    "lastVerified": "2026-12-18T14:03:37+00:00",
-    "auditVerified": "2026-12-18",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
     "firstSeen": "2026-12-01T18:32:52.712912+00:00",
     "sources": [
       {
@@ -26931,6 +26962,13 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 130
+      },
+      {
+        "name": "Alive Festival full July 15–17 lineup with Gabe Von Oven, December 18 update",
+        "url": "https://www.instagram.com/p/DhGPZEHpex9/?img_index=2",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
       }
     ],
     "sourceEventIds": [
@@ -26942,7 +26980,9 @@
       "https://www.alive.org/lineup/joe-l-barnes",
       "https://www.instagram.com/p/DggJy_eJTDN/",
       "https://www.alive.org/schedule/",
-      "https://www.instagram.com/p/DgyPkHDjbkN/"
+      "https://www.instagram.com/p/DgyPkHDjbkN/",
+      "https://www.alive.org/lineup/",
+      "https://www.instagram.com/p/DhGPZEHpex9/?img_index=2"
     ]
   },
   {
@@ -27442,8 +27482,8 @@
     "primaryTimeKind": "doors",
     "ageRestriction": "All ages",
     "headliner": "Marcus Young",
-    "scheduleNote": "Doors open at 5 PM. The venue schedule lists a 6 PM start. Its flyer and event description say 7 PM. Please check with Murray Hill Theatre before heading out.",
-    "publicDescription": "Marcus Young brings his family and a live band to Murray Hill Theatre for Still Breathing, Chapter XXXIV. Doors open at 5 PM. The venue schedule lists a 6 PM start. Its flyer and event description say 7 PM. Please check with Murray Hill Theatre before heading out.",
+    "scheduleNote": "Doors open at 5 PM. Murray Hill Theatre’s schedule lists a 6 PM start, but its event description says 7 PM. Please confirm the start time with the venue.",
+    "publicDescription": "Marcus Young brings his family and a live band to Murray Hill Theatre for Still Breathing, Chapter XXXIV. Doors open at 5 PM. Murray Hill Theatre’s schedule lists a 6 PM start, but its event description says 7 PM. Please confirm the start time with the venue.",
     "officialUrl": "https://murrayhilltheatre.com/shows/marcus-young-friends-i-m-still-breathing-february-12-2027-799102/",
     "ticketUrl": "https://app.opendate.io/confirms/799102/web_orders/new",
     "ticketUrlVerified": true,
@@ -27465,24 +27505,24 @@
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "concert",
     "status": "scheduled",
-    "description": "Marcus Young brings his family and a live band to Murray Hill Theatre for Still Breathing, Chapter XXXIV. Doors open at 5 PM. The venue schedule lists a 6 PM start. Its flyer and event description say 7 PM. Please check with Murray Hill Theatre before heading out.",
+    "description": "Marcus Young brings his family and a live band to Murray Hill Theatre for Still Breathing, Chapter XXXIV. Doors open at 5 PM. Murray Hill Theatre’s schedule lists a 6 PM start, but its event description says 7 PM. Please confirm the start time with the venue.",
     "organizer": {
       "name": "Marcus Young & Family and Breathe Nation",
       "url": "https://www.instagram.com/iammarcusyoung/"
     },
     "organizerWebsite": "https://www.instagram.com/iammarcusyoung/",
-    "image": "assets/events/kc-approved-dec3-marcus-young-and-friends-jacksonville-2027-02-12.jpg",
+    "image": "assets/events/marcus-young-and-friends-jacksonville-2027-02-12-ig-Dg-I8cgzjUN.jpg",
     "imageType": "event_artwork",
     "imageOverride": true,
     "imagePosition": "center",
-    "detailImageLayout": "landscape",
-    "imageSource": "Murray Hill Theatre concert flyer",
-    "imageSourceUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/799/102/compressed/open-uri20261109-933-80bi90.jpg?1794246448",
+    "detailImageLayout": "portrait",
+    "imageSource": "Marcus Young official Still Breathing Chapter XXXIV concert poster",
+    "imageSourceUrl": "https://www.instagram.com/p/Dg-I8cgzjUN/",
     "confidence": "high",
     "authority": "official_organizer",
     "firstSeen": "2026-12-03T00:32:57.641470+00:00",
-    "auditVerified": "2026-12-03",
-    "lastVerified": "2026-12-03T15:45:46Z",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
     "sources": [
       {
         "name": "Murray Hill Theatre official event and original flyer",
@@ -27496,6 +27536,13 @@
         "url": "https://app.opendate.io/confirms/799102/web_orders/new",
         "type": "manual_verified",
         "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Marcus Young official Still Breathing Chapter XXXIV concert poster",
+        "url": "https://www.instagram.com/p/Dg-I8cgzjUN/",
+        "type": "manual_verified",
+        "authority": "official_artist",
         "priority": 125
       }
     ]
@@ -28990,9 +29037,8 @@
     "musicConfirmed": true,
     "eventType": "concert",
     "doorsTime": "17:00",
-    "description": "Forrest Frank brings The Jesus Generation World Tour to the new Nissan Stadium with Phil Wickham, Kari Jobe and Cody Carnes. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to the new Nissan Stadium with Phil Wickham, Kari Jobe and Cody Carnes. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "description": "Forrest Frank brings The Jesus Generation World Tour to the new Nissan Stadium with Phil Wickham, Kari Jobe and Cody Carnes. The stadium announced that standard tickets sold out, with premium suites and studio boxes still available at the time of the announcement.",
+    "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to the new Nissan Stadium with Phil Wickham, Kari Jobe and Cody Carnes. The stadium announced that standard tickets sold out, with premium suites and studio boxes still available at the time of the announcement.",
     "sourceName": "TPR.",
     "confidence": "high",
     "authority": "official_organizer",
@@ -29001,7 +29047,8 @@
     "sourceEventIds": [
       "https://tprlive.co/products/forrest-frank-the-jesus-generation-world-tour-nashville-tn-june-26-2027",
       "seated:7c49ac19-db20-47a0-b323-1a07f366ef46",
-      "https://www.facebook.com/events/1632151462021628"
+      "https://www.facebook.com/events/1632151462021628",
+      "https://www.instagram.com/p/DhI1YEihXOj/"
     ],
     "sources": [
       {
@@ -29031,19 +29078,27 @@
         "type": "official_venue",
         "authority": "official_venue",
         "priority": 120
+      },
+      {
+        "name": "Nissan Stadium Nashville concert poster announcing standard tickets sold out",
+        "url": "https://www.instagram.com/p/DhI1YEihXOj/",
+        "type": "manual_verified",
+        "authority": "official_venue",
+        "priority": 125
       }
     ],
     "firstSeen": "2026-12-04T16:02:00+00:00",
-    "auditVerified": "2026-12-04",
-    "lastVerified": "2026-12-04T16:09:34+00:00",
-    "image": "assets/events/forrest-frank-jesus-generation-world-tour-nashville-2027-06-26.jpg",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "image": "assets/events/forrest-frank-jesus-generation-world-tour-nashville-2027-06-26-ig-DhI1YEihXOj.jpg",
     "imageType": "event_artwork",
     "imageOverride": true,
     "imagePosition": "center",
     "detailImageLayout": "portrait",
-    "imageSource": "Original city showcard shared by nissanstadium on Instagram.",
-    "imageSourceUrl": "https://www.instagram.com/p/Dgh-iczxeom/",
-    "venueUrl": "https://nissanstadium.com/event/forrest-frank-june-26-2027/"
+    "imageSource": "Nissan Stadium Nashville concert poster announcing standard tickets sold out",
+    "imageSourceUrl": "https://www.instagram.com/p/DhI1YEihXOj/",
+    "venueUrl": "https://nissanstadium.com/event/forrest-frank-june-26-2027/",
+    "publicNotice": "Nissan Stadium announced that standard tickets sold out. Check with the venue for premium suites and studio boxes."
   },
   {
     "title": "Forrest Frank — The Jesus Generation World Tour",
@@ -32729,17 +32784,17 @@
     "organizerWebsite": "https://www.dantepride.com/",
     "officialUrl": "https://www.instagram.com/p/DgtZizoMor6/",
     "ticketUrl": "https://www.eventbrite.com/e/dante-pride-friends-come-as-you-are-concert-tickets-2006099986061",
-    "image": "assets/events/dante-pride-friends-stone-mountain-2027-01-08-official-portrait.jpg",
+    "image": "assets/events/dante-pride-friends-come-as-you-are-stone-mountain-2027-01-08-ig-DhIdPH_syuH.jpg",
     "imageType": "event_artwork",
     "imageOverride": true,
     "imagePosition": "center",
     "detailImageLayout": "portrait",
-    "imageSource": "Dante’ Pride official Come As You Are concert flyer",
-    "imageSourceUrl": "https://www.instagram.com/p/DgtZizoMor6/",
+    "imageSource": "Dante’ Pride and CèJae full Come As You Are Night group poster",
+    "imageSourceUrl": "https://www.instagram.com/p/DhIdPH_syuH/",
     "confidence": "high",
     "authority": "official_artist",
-    "auditVerified": "2026-12-19",
-    "lastVerified": "2026-12-19T14:11:16+00:00",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
     "firstSeen": "2026-12-08T14:12:47Z",
     "sources": [
       {
@@ -32790,6 +32845,13 @@
         "type": "manual_verified",
         "authority": "official_artist",
         "priority": 130
+      },
+      {
+        "name": "Dante’ Pride and CèJae full Come As You Are Night group poster",
+        "url": "https://www.instagram.com/p/DhIdPH_syuH/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 125
       }
     ],
     "hosts": [
@@ -32954,8 +33016,8 @@
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "concert",
     "status": "scheduled",
-    "publicDescription": "The eighth annual Get Up Go Get It showcase brings live Christian hip-hop, dance and worship to Orlando. LaTanya Thomas and Derek Tavernier are billed together, and the organizer also advertises a surprise guest. General admission is $20 for all ages.",
-    "description": "The eighth annual Get Up Go Get It showcase brings live Christian hip-hop, dance and worship to Orlando. LaTanya Thomas and Derek Tavernier are billed together, and the organizer also advertises a surprise guest. General admission is $20 for all ages.",
+    "publicDescription": "The eighth annual Get Up Go Get It showcase brings live Christian hip-hop, dance and worship to Orlando. LaTanya Thomas and Derek Tavernier are billed together. LC James performs a pantomime, and the organizer also advertises a surprise guest. General admission is $20 for all ages.",
+    "description": "The eighth annual Get Up Go Get It showcase brings live Christian hip-hop, dance and worship to Orlando. LaTanya Thomas and Derek Tavernier are billed together. LC James performs a pantomime, and the organizer also advertises a surprise guest. General admission is $20 for all ages.",
     "organizer": {
       "name": "Get Up Go Get It",
       "url": "https://www.instagram.com/g.u.g.g.i.llc/"
@@ -32972,8 +33034,8 @@
     "imageSourceUrl": "https://res.cloudinary.com/eventservice/image/upload/q_auto,f_auto/v1796784783/saas/logos/image_1796784773556_b96xnnhqx.webp",
     "confidence": "high",
     "authority": "official_organizer",
-    "auditVerified": "2026-12-09",
-    "lastVerified": "2026-12-09T20:08:16Z",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
     "firstSeen": "2026-12-09",
     "sources": [
       {
@@ -33000,6 +33062,13 @@
       {
         "name": "Official Jubilee poster",
         "url": "https://res.cloudinary.com/eventservice/image/upload/q_auto,f_auto/v1796784783/saas/logos/image_1796784773556_b96xnnhqx.webp",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "G.U.G.G.I. Jubilee pantomime announcement",
+        "url": "https://www.instagram.com/p/DhLiHbMRUuv/",
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 125
@@ -34219,7 +34288,7 @@
     "id": "caps-community-celebration-concert-san-angelo-2027-01-17",
     "title": "CAPS Community Celebration Concert",
     "startDate": "2027-01-17",
-    "startTime": "",
+    "startTime": "18:00",
     "timezone": "America/Chicago",
     "venue": "Elta Joyce Murphey Performance Hall",
     "address": "72 W College Ave",
@@ -34228,16 +34297,20 @@
     "postalCode": "76903",
     "country": "US",
     "artists": [
-      "C.J. Luckey"
+      "C.J. Luckey",
+      "The C.A.P.S. Band"
     ],
     "advertisedBilling": [
-      "C.J. Luckey"
+      "C.J. Luckey",
+      "The C.A.P.S. Band"
     ],
     "officialBill": [
-      "C.J. Luckey"
+      "C.J. Luckey",
+      "The C.A.P.S. Band"
     ],
     "confirmedMusicalBilling": [
-      "C.J. Luckey"
+      "C.J. Luckey",
+      "The C.A.P.S. Band"
     ],
     "sourceName": "The C.A.P.S. Tour",
     "organizer": {
@@ -34288,10 +34361,24 @@
         "authority": "official_ticketing",
         "type": "manual_verified",
         "priority": 130
+      },
+      {
+        "name": "C.A.P.S. Tour live band announcement",
+        "url": "https://www.instagram.com/p/Dg2yCJPBSVU/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Separate preshow meet and greet",
+        "url": "https://www.sanangelopac.org/show/caps-vip-experience/",
+        "type": "manual_verified",
+        "authority": "official_venue",
+        "priority": 125
       }
     ],
-    "publicDescription": "C.J. Luckey performs a family hip-hop concert about perseverance for students and their families. Tickets are $15 and all ages are welcome.",
-    "description": "C.J. Luckey performs a family hip-hop concert about perseverance for students and their families. Tickets are $15 and all ages are welcome.",
+    "publicDescription": "C.J. Luckey performs with The C.A.P.S. Band at this family hip-hop concert about perseverance. The concert starts at 6 PM. The 4 PM VIP meet and greet requires a separate ticket. Concert tickets are $15 and all ages are welcome.",
+    "description": "C.J. Luckey performs with The C.A.P.S. Band at this family hip-hop concert about perseverance. The concert starts at 6 PM. The 4 PM VIP meet and greet requires a separate ticket. Concert tickets are $15 and all ages are welcome.",
     "status": "scheduled",
     "eventType": "concert",
     "authority": "official_organizer",
@@ -34300,8 +34387,8 @@
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "firstSeen": "2026-12-11",
-    "lastVerified": "2026-12-12T13:24:54+00:00",
-    "auditVerified": "2026-12-12",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
     "image": "assets/events/caps-community-celebration-concert-san-angelo-2027-01-17.png",
     "imageType": "event_artwork",
     "imageOverride": true,
@@ -34312,7 +34399,7 @@
     "ticketUrl": "https://www.sanangelopac.org/show/caps-community-celebration-concert/",
     "price": "$15",
     "ageRestriction": "All ages",
-    "scheduleNote": "Please confirm the start time with the box office. The venue has published conflicting times."
+    "startDateTime": "2027-01-17T18:00:00-06:00"
   },
   {
     "id": "house-party-vibe-night-orlando-2027-01-30",
@@ -34436,10 +34523,17 @@
         "authority": "official_organizer",
         "type": "manual_verified",
         "priority": 130
+      },
+      {
+        "name": "G Squad Ministries free admission and food announcement",
+        "url": "https://www.instagram.com/p/DhA_LChxkub/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
       }
     ],
-    "publicDescription": "GavoTheDisciple headlines alongside MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii at this 90s-themed House Party MIA and Vibe Night collaboration. Chris Vibes, G.E.S. and Megan Tossi also perform. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
-    "description": "GavoTheDisciple headlines alongside MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii at this 90s-themed House Party MIA and Vibe Night collaboration. Chris Vibes, G.E.S. and Megan Tossi also perform. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
+    "publicDescription": "GavoTheDisciple headlines alongside MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii at this 90s-themed House Party MIA and Vibe Night collaboration. Chris Vibes, G.E.S. and Megan Tossi also perform. Admission and food are free. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
+    "description": "GavoTheDisciple headlines alongside MercyyMyles, Renzo Santoro, iPinkie and CoolieBabii at this 90s-themed House Party MIA and Vibe Night collaboration. Chris Vibes, G.E.S. and Megan Tossi also perform. Admission and food are free. The organizers’ flyers give 6:30 PM Eastern. The venue calendar lists 8 PM.",
     "status": "scheduled",
     "eventType": "concert",
     "authority": "official_organizer",
@@ -34448,8 +34542,8 @@
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "firstSeen": "2026-12-05",
-    "lastVerified": "2026-12-14T18:15:03+00:00",
-    "auditVerified": "2026-12-14",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
     "image": "assets/events/house-party-vibe-night-orlando-2027-01-30.jpg",
     "imageType": "event_artwork",
     "imageOverride": true,
@@ -34459,7 +34553,8 @@
     "imageSourceUrl": "https://www.instagram.com/p/DglE4xWO4fS/",
     "scheduleNote": "The organizer’s event and artist flyers advertise 6:30 PM Eastern. The venue calendar lists 8 PM. Check with the organizer before traveling.",
     "startDateTime": "2027-01-30T18:30:00-05:00",
-    "headliner": "GavoTheDisciple"
+    "headliner": "GavoTheDisciple",
+    "price": "Free"
   },
   {
     "id": "uproar-conference-pennsylvania-brenno-blakely-2027-02-12",
@@ -35947,6 +36042,13 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 135
+      },
+      {
+        "name": "ADMFA Foundation updated Christmas Gospel Benefit lineup and toy entry flyer",
+        "url": "https://www.instagram.com/p/DhDlz6WFtrw/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
       }
     ],
     "description": "Justin Gambino headlines this ADMFA Foundation benefit with Houston gospel rapper II Crunk 4 Jesus, Bles-Sed, LAILA, Keri Lewis and Michael Little. Emanuel Jay hosts and performs. Babatunde Ogunseinde is the special guest. Doors open at 7 PM Central. The concert runs from 7:30 to 9:30 PM and supports free audio and video production training.",
@@ -35958,15 +36060,15 @@
     "liveCHHMusicalPerformanceConfirmed": true,
     "lineupExplicit": true,
     "firstSeen": "2026-12-08",
-    "auditVerified": "2026-12-18",
-    "lastVerified": "2026-12-18T14:03:37+00:00",
-    "image": "assets/events/admfa-houston-20261221-dec15.jpg",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "image": "assets/events/admfa-houston-20261221-ig-DhDlz6WFtrw.jpg",
     "imageOverride": true,
     "imageType": "event_artwork",
     "imagePosition": "center",
     "detailImageLayout": "portrait",
-    "imageSource": "ADMFA Foundation official December 15 portrait flyer",
-    "imageSourceUrl": "https://cdn.evbuc.com/images/1199841061/257064660012/1/original.20261215-164024",
+    "imageSource": "ADMFA Foundation updated Christmas Gospel Benefit lineup and toy entry flyer",
+    "imageSourceUrl": "https://www.instagram.com/p/DhDlz6WFtrw/",
     "officialUrl": "https://admfaaudio.com/events/gospel2026/",
     "doorsTime": "19:00",
     "hosts": [
@@ -38143,7 +38245,8 @@
       "Essence of Praise",
       "Rev Grimm and C4G",
       "Mahagony Fawn",
-      "One Big Production"
+      "One Big Production",
+      "CHOCOBLUUU’"
     ],
     "officialBill": [
       "Love Little",
@@ -38156,7 +38259,8 @@
       "Essence of Praise",
       "Rev Grimm and C4G",
       "Mahagony Fawn",
-      "One Big Production"
+      "One Big Production",
+      "CHOCOBLUUU’"
     ],
     "advertisedBilling": [
       "Love Little",
@@ -38169,15 +38273,16 @@
       "Essence of Praise",
       "Rev Grimm and C4G",
       "Mahagony Fawn",
-      "One Big Production"
+      "One Big Production",
+      "CHOCOBLUUU’"
     ],
     "hosts": [
       "William T Starzz",
       "Courtney Carr",
       "Grandma Christmas"
     ],
-    "description": "Rev Grimm and C4G perform at this community Christmas showcase alongside local singers and other performers. William T Starzz, Courtney Carr and Grandma Christmas host the evening at The Sanctuary of Hope.",
-    "publicDescription": "Rev Grimm and C4G perform at this community Christmas showcase alongside local singers and other performers. William T Starzz, Courtney Carr and Grandma Christmas host the evening at The Sanctuary of Hope.",
+    "description": "CHOCOBLUUU’ joins Rev Grimm and C4G and the other featured performers at The Sanctuary of Hope. William T Starzz, Courtney Carr and Grandma Christmas host the Christmas showcase.",
+    "publicDescription": "CHOCOBLUUU’ joins Rev Grimm and C4G and the other featured performers at The Sanctuary of Hope. William T Starzz, Courtney Carr and Grandma Christmas host the Christmas showcase.",
     "organizer": {
       "name": "Portsmouth Rock the Bells",
       "url": "https://www.instagram.com/p/Dg3ixbjBgMY/"
@@ -38207,6 +38312,13 @@
         "authority": "official_artist",
         "priority": 125,
         "type": "manual_verified"
+      },
+      {
+        "name": "CHOCOBLUUU’ featured performer announcement",
+        "url": "https://www.instagram.com/p/DhBGKsGx4km/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 125
       }
     ],
     "image": "assets/events/pull-up-with-your-people-portsmouth-2026-12-21.jpg",
@@ -38222,8 +38334,8 @@
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "firstSeen": "2026-12-15",
-    "lastVerified": "2026-12-15T17:04:44+00:00",
-    "auditVerified": "2026-12-15",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
     "authority": "official_organizer",
     "confidence": "high",
     "confirmedMusicalBilling": [
@@ -38760,8 +38872,8 @@
     "organizerWebsite": "https://citywideclub.com/",
     "organizerName": "City Wide Club",
     "firstSeen": "2026-12-17T01:59:53+00:00",
-    "lastVerified": "2026-12-17T01:59:53+00:00",
-    "auditVerified": "2026-12-16",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
     "description": "Derek Wallace, 2Xclusive Reloaded, Stevin Marsh, CASHGIRL, Fina and Alex Demuchest perform at the CW39 Super Santa Toy Drive. Kalum Johnson (KDOG) serves as MC.",
     "publicDescription": "Derek Wallace, 2Xclusive Reloaded, Stevin Marsh, CASHGIRL, Fina and Alex Demuchest perform at the CW39 Super Santa Toy Drive. Kalum Johnson (KDOG) serves as MC.",
     "publicNotice": "The drive runs from 7 AM to 7 PM. The stage is in Lobby C at the convention center. Individual set times have not been announced.",
@@ -38773,12 +38885,12 @@
     "liveCHHMusicalPerformanceConfirmed": true,
     "lineupExplicit": true,
     "headliner": "",
-    "image": "assets/events/super-santa-toy-drive-houston-2026-12-21.jpg",
+    "image": "assets/events/super-santa-toy-drive-houston-2026-12-21-ig-Dg9HCl_DJzM.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
-    "imageSource": "City Wide Club and CW39 Super Santa Toy Drive flyer",
-    "imageSourceUrl": "https://citywideclub.com/wp-content/uploads/2026/12/Super-Santa-Toy-Drive-Poster-A.jpg",
+    "imageSource": "CW39 Super Santa Toy Drive featured artists flyer shared by event MC Kalum Johnson",
+    "imageSourceUrl": "https://www.instagram.com/p/Dg9HCl_DJzM/",
     "detailImageLayout": "portrait",
     "artists": [
       "Derek Wallace",
@@ -39490,16 +39602,26 @@
     "postalCode": "30253",
     "country": "US",
     "artists": [
-      "SSnLITE"
+      "SSnLITE",
+      "FRSHNP",
+      "GPHM Miss Overcome",
+      "God’s Powerful Kids"
     ],
     "advertisedBilling": [
-      "SSnLITE"
+      "SSnLITE",
+      "FRSHNP",
+      "GPHM Miss Overcome",
+      "God’s Powerful Kids"
     ],
     "officialBill": [
-      "SSnLITE"
+      "SSnLITE",
+      "FRSHNP",
+      "GPHM Miss Overcome",
+      "God’s Powerful Kids"
     ],
     "confirmedMusicalBilling": [
-      "SSnLITE"
+      "SSnLITE",
+      "FRSHNP"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
@@ -39512,15 +39634,19 @@
     "ticketUrl": "",
     "ticketUrlVerified": false,
     "firstSeen": "2026-12-18T23:23:13+00:00",
-    "lastVerified": "2026-12-19T12:17:19+00:00",
-    "auditVerified": "2026-12-19",
-    "publicDescription": "Gospel rap duo SSnLITE performs at the New Year’s Eve Holy Ghost Party at God’s Powerful Hands Ministries. Doors open at 8:30 PM. A light breakfast is scheduled for 9 PM.",
-    "description": "Gospel rap duo SSnLITE performs at the New Year’s Eve Holy Ghost Party at God’s Powerful Hands Ministries. Doors open at 8:30 PM. A light breakfast is scheduled for 9 PM.",
+    "lastVerified": "2026-12-21T17:09:09+00:00",
+    "auditVerified": "2026-12-21",
+    "publicDescription": "SSnLITE and FRSHNP perform at the New Year’s Eve Holy Ghost Party. GPHM Miss Overcome and God’s Powerful Kids are also billed to perform. Reggie Sparks and Walter Woodruff are guest speakers. Doors open at 8:30 PM, with a light breakfast at 9 PM.",
+    "description": "SSnLITE and FRSHNP perform at the New Year’s Eve Holy Ghost Party. GPHM Miss Overcome and God’s Powerful Kids are also billed to perform. Reggie Sparks and Walter Woodruff are guest speakers. Doors open at 8:30 PM, with a light breakfast at 9 PM.",
     "sourceName": "SSnLITE performance announcement",
     "sourceEventIds": [
       "nye-holy-ghost-party-mcdonough-2026-12-31",
       "https://www.facebook.com/photo/?fbid=10215907364152336",
-      "https://www.instagram.com/p/DhF1m0TBFkX/"
+      "https://www.instagram.com/p/DhF1m0TBFkX/",
+      "https://www.instagram.com/p/DhMWqX_Rxj6/",
+      "https://www.instagram.com/p/DhMBr7oh3KV/",
+      "https://www.instagram.com/p/DhDvMA7hzDX/",
+      "https://www.instagram.com/p/DhMc8kuhc6d/"
     ],
     "sources": [
       {
@@ -39536,6 +39662,34 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 130
+      },
+      {
+        "name": "God’s Powerful Hands Ministries announces FRSHNP",
+        "url": "https://www.instagram.com/p/DhMWqX_Rxj6/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "God’s Powerful Kids performance flyer",
+        "url": "https://www.instagram.com/p/DhMBr7oh3KV/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "GPHM Miss Overcome performance flyer",
+        "url": "https://www.instagram.com/p/DhDvMA7hzDX/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
+      },
+      {
+        "name": "Organizer’s guest speaker announcement",
+        "url": "https://www.instagram.com/p/DhMc8kuhc6d/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 125
       }
     ],
     "organizer": {
