@@ -1,0 +1,62 @@
+name: Morning calendar health
+on:
+  schedule:
+    - cron: "39 5 * * *"
+      timezone: America/Chicago
+  workflow_dispatch:
+
+# No publishing rights. The separate publication workflow owns all changes.
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: morning-calendar-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 13
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/monitor/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check monitor invariants
+        run: python -m unittest discover -s .github/monitor -p 'test_*.py'
+      - name: Verify daily attempts, source, audit artifacts and live deployment
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python .github/monitor/morning.py prepare
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.plan.outputs.source }}
+          persist-credentials: false
+          path: source
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /config/*.json
+            /events.json
+            /supplemental-events.json
+            /*-status.json
+      - name: Verify current roster and independent live calendar
+        run: python .github/monitor/morning.py calendar
+      - name: Check mobile counts with and without the catalog, priority artists and More
+        run: |
+          python -m pip install --quiet 'selenium>=4.24,<5'
+          python .github/monitor/morning.py browser
+      - name: Keep compact monitoring evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: morning-health-${{ github.run_id }}-${{ github.run_attempt }}
+          path: morning.json
+          if-no-files-found: warn
+          retention-days: 10
