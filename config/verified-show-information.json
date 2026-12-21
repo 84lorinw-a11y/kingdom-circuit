@@ -5102,7 +5102,7 @@
         "scheduleDetails": [
           {
             "label": "Festival window",
-            "text": "Organizer registration lists August 27 at noon through August 29 at 1 PM. Individual daily performance schedules and the 2027 lineup are unannounced."
+            "text": "Registration covers August 27 at noon through August 29 at 1 PM. Emerson Day lists Friday, August 27. The festival has yet to publish its full daily schedule."
           }
         ]
       },
@@ -5148,6 +5148,24 @@
           "quoteOrSummary": "The page mixes a 2027 ticket card with a 2026 lineup grid: Friday 8/28, Saturday 8/29, Sunday 8/30. Do not reuse that lineup or set days for 2027.",
           "reviewedAt": "2026-11-05",
           "confidence": "high"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg_gmFiNvFY/",
+          "fields": [
+            "scheduleDetails"
+          ],
+          "quoteOrSummary": "RURAL announces The Afters as its first 2027 act.",
+          "reviewedAt": "2026-12-21",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/109098608-emerson-day-at-redemption-hill?came_from=700",
+          "fields": [
+            "scheduleDetails"
+          ],
+          "quoteOrSummary": "Emerson Day lists the festival at Redemption Hill on Friday August 27, 2027.",
+          "reviewedAt": "2026-12-21",
+          "confidence": "high"
         }
       ],
       "corrections": [
@@ -5170,12 +5188,31 @@
             "scheduleDetails": [
               {
                 "label": "Festival window",
+                "text": "Registration covers August 27 at noon through August 29 at 1 PM. Emerson Day lists Friday, August 27. The festival has yet to publish its full daily schedule."
+              }
+            ]
+          },
+          "reviewedAt": "2026-12-21",
+          "reason": "Fresh official-source follow-up resolves or supplements previously unknown facts."
+        },
+        {
+          "expected": {
+            "scheduleDetails": [
+              {
+                "label": "Festival window",
                 "text": "Organizer registration lists August 27 at noon through August 29 at 1 PM. Individual daily performance schedules and the 2027 lineup are unannounced."
               }
             ]
           },
-          "reviewedAt": "2026-11-05",
-          "reason": "Fresh official-source follow-up resolves or supplements previously unknown facts."
+          "facts": {
+            "scheduleDetails": [
+              {
+                "label": "Festival window",
+                "text": "Registration covers August 27 at noon through August 29 at 1 PM. Emerson Day lists Friday, August 27. The festival has yet to publish its full daily schedule."
+              }
+            ]
+          },
+          "reviewedAt": "2026-12-21"
         }
       ]
     },

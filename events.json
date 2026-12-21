@@ -5747,10 +5747,19 @@
     "state": "MN",
     "postalCode": "56342",
     "country": "US",
-    "artists": [],
+    "artists": [
+      "The Afters",
+      "Emerson Day"
+    ],
     "headliner": "",
-    "advertisedBilling": [],
-    "officialBill": [],
+    "advertisedBilling": [
+      "The Afters",
+      "Emerson Day"
+    ],
+    "officialBill": [
+      "The Afters",
+      "Emerson Day"
+    ],
     "organizer": "RURAL Music Ministries",
     "officialUrl": "https://www.ruralmusic.org/",
     "ticketUrl": "",
@@ -5758,9 +5767,9 @@
     "imageSource": "Official RURAL Music Ministries 2027 announcement flyer",
     "imageSourceUrl": "https://www.facebook.com/ruralmusicministries/posts/pfbid02zg6G5CYRFPDYxgvY2VwqSDbDCRUKVHk1aBShoy6QXWSjdEPu7n36eeCtye6prDWml",
     "sourceName": "RURAL Music Ministries",
-    "publicDescription": "Rural Music Festival returns to Redemption Hill in Isle, Minnesota, August 27–29, 2027. The three-day Christian music festival is free to attend. Artist announcements and daily times are still to come.",
-    "publicNotice": "August 27–29, 2027. Free admission. Lineup and daily times to be announced.",
-    "notes": "Owner requested addition from the official October 26, 2026 Facebook announcement. Flyer confirms August 27–29, 2027, Redemption Hill, Isle, MN, and free admission. Organizer comment explicitly says artist and lineup announcements are to come. Street address corroborated on the official Rural website. Do not inherit the 2026 lineup or 12 PM–8 PM times.",
+    "publicDescription": "The Afters and Emerson Day are on the lineup for Rural Music Festival at Redemption Hill in Isle, Minnesota. The free festival runs August 27–29, 2027. Emerson Day lists a Friday performance.",
+    "publicNotice": "Free admission. More artists and daily set times to come.",
+    "notes": "Owner requested addition from the official October 26, 2026 Facebook announcement. Flyer confirms August 27–29, 2027, Redemption Hill, Isle, MN, and free admission. Organizer comment explicitly says artist and lineup announcements are to come. Street address corroborated on the official Rural website. Do not inherit the 2026 lineup or 12 PM–8 PM times. December 21 update: RURAL announced The Afters for 2027. Emerson Day lists Rural Music Festival at Redemption Hill on August 27. No set time is assigned to the festival as a whole.",
     "sources": [
       {
         "name": "RURAL Music Ministries — official 2027 announcement",
@@ -5775,12 +5784,25 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 105
+      },
+      {
+        "name": "RURAL Music Ministries announces The Afters for 2027",
+        "url": "https://www.instagram.com/p/Dg_gmFiNvFY/",
+        "authority": "official_organizer",
+        "priority": 125,
+        "type": "manual_verified"
+      },
+      {
+        "name": "Emerson Day’s Rural Music Festival listing for August 27",
+        "url": "https://www.bandsintown.com/e/109098608-emerson-day-at-redemption-hill?came_from=700",
+        "authority": "official_artist",
+        "priority": 125,
+        "type": "manual_verified"
       }
     ],
     "eventType": "festival",
     "status": "scheduled",
-    "lineupExplicit": false,
-    "lineupStatus": "to_be_announced",
+    "lineupExplicit": true,
     "musicConfirmed": true,
     "detailsPending": true,
     "price": "Free",
@@ -5790,17 +5812,21 @@
     "authority": "official_event",
     "confidence": "high",
     "editorialBatch": "2026-10-27-approved-shows",
-    "auditVerified": "2026-10-27",
-    "lastVerified": "2026-10-27T19:03:05Z",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:16:59+00:00",
     "firstSeen": "2026-10-27T19:03:05Z",
     "ageRestriction": "All ages",
     "scheduleDetails": [
       {
         "label": "Festival window",
-        "text": "Organizer registration lists August 27 at noon through August 29 at 1 PM. Individual daily performance schedules and the 2027 lineup are unannounced."
+        "text": "Registration covers August 27 at noon through August 29 at 1 PM. Emerson Day lists Friday, August 27. The festival has yet to publish its full daily schedule."
       }
     ],
-    "organizerWebsite": "https://www.ruralmusic.org/"
+    "organizerWebsite": "https://www.ruralmusic.org/",
+    "confirmedMusicalBilling": [
+      "The Afters",
+      "Emerson Day"
+    ]
   },
   {
     "id": "official:3eb0ba952f58900ff29e",
@@ -25844,10 +25870,17 @@
         "authority": "official_organizer",
         "priority": 130,
         "type": "manual_verified"
+      },
+      {
+        "name": "Junado and Gavo The Disciple publish updated party hours",
+        "url": "https://www.instagram.com/p/DhMYjbytgfe/",
+        "authority": "official_artist",
+        "priority": 125,
+        "type": "manual_verified"
       }
     ],
-    "description": "Gavo The Disciple and Junado perform live, and DJ Jada plays a DJ set at DUO58. Pajamas and onesies are welcome. The organizers list 7–10 PM Eastern on the ticket page and in their December 9 announcement. The original flyer lists a 7:30 PM start.",
-    "publicDescription": "Gavo The Disciple and Junado perform live, and DJ Jada plays a DJ set at DUO58. Pajamas and onesies are welcome. The organizers list 7–10 PM Eastern on the ticket page and in their December 9 announcement. The original flyer lists a 7:30 PM start.",
+    "description": "Gavo The Disciple and Junado perform live, with a DJ set by DJ Jada. Pajamas and onesies are welcome. Eventbrite and the artists’ latest announcement both give a 7 PM Eastern start. The original flyer says 7:30 PM. Eventbrite lists a 10 PM finish, while the artists list 10:30 PM.",
+    "publicDescription": "Gavo The Disciple and Junado perform live, with a DJ set by DJ Jada. Pajamas and onesies are welcome. Eventbrite and the artists’ latest announcement both give a 7 PM Eastern start. The original flyer says 7:30 PM. Eventbrite lists a 10 PM finish, while the artists list 10:30 PM.",
     "status": "scheduled",
     "eventType": "concert",
     "confidence": "high",
@@ -25855,8 +25888,8 @@
     "liveCHHMusicalPerformanceConfirmed": true,
     "lineupExplicit": true,
     "firstSeen": "2026-12-12",
-    "auditVerified": "2026-12-12",
-    "lastVerified": "2026-12-13T03:17:53+00:00",
+    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-21T17:16:59+00:00",
     "image": "assets/events/ascetic-new-years-house-party-orlando-20270101.jpg",
     "imageOverride": true,
     "imageType": "event_artwork",
