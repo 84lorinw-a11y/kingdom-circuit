@@ -199,6 +199,38 @@ class VerifiedShowArtworkTests(unittest.TestCase):
         self.assertNotIn('Bre Black', incoming['artists'])
         self.assertIn('Bre Black', incoming['advertisedBilling'])
 
+    def test_ignition_new_york_placeholder_retains_reviewed_show_across_rollover(self):
+        from build_seo_site import event_path
+        label = dict(id='official:b240438b7b7f8a82189d', title='1K Phew — Live at TBD',
+                     startDate='2027-02-20', startTime='', venue='TBD', city='New York',
+                     state='NY', country='US', artists=['1K Phew'], firstSeen='2026-10-17')
+        original = '/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/'
+        reviewed = dict(label, id='bandsintown:1040597655', title='1K Phew at Ignition New York',
+                        venue='Calvary Baptist Church NYC', address='123 W 57th St', startTime='09:45',
+                        firstSeen='2026-10-15T15:24:10Z', canonicalPath=original,
+                        officialUrl='https://www.ignitionstudents.org/new-york')
+        history = [{'event': copy.deepcopy(reviewed)}]
+        for day in ('2026-12-20', '2026-12-21', '2027-02-20', '2027-02-21'):
+            with self.subTest(day=day), patch.dict('os.environ', KC_CATALOG_DAY=day):
+                feeds = {'primary': [dict(label)]}
+                self.assertEqual(1, artwork.reconcile_provider_duplicates(feeds, history))
+                survivor, = feeds['primary']
+                self.assertEqual({k: survivor[k] for k in reviewed}, reviewed)
+                self.assertIn(event_path(label), survivor['legacyEventPaths'])
+                self.assertEqual(survivor['canonicalPath'], original)
+                empty = {'primary': []}
+                self.assertEqual(0, artwork.reconcile_provider_duplicates(empty, history))
+                self.assertEqual(empty['primary'], [])
+        self.assertEqual(history, [{'event': reviewed}])
+        for change in (dict(venue='Another venue'), dict(state='NJ'), dict(city='Albany'),
+                       dict(country='CA'), dict(startDate='2027-02-21'), dict(startTime='13:00'),
+                       dict(artists=['Someone Else'])):
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, 'identity conflict'):
+                artwork.reconcile_provider_duplicates({'primary': [dict(label, **change)]}, history)
+        feeds = {'primary': [dict(label, status='postponed'), dict(reviewed)]}
+        self.assertEqual(1, artwork.reconcile_provider_duplicates(feeds))
+        self.assertEqual([r['status'] for r in feeds['primary']], ['postponed'])
+
     def test_ignition_atlanta_label_placeholder_matches_only_the_reviewed_school(self):
         from apply_verified_show_information import enrich
         root = Path(__file__).resolve().parents[1]

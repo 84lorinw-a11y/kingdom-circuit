@@ -55,6 +55,13 @@ def provider_place(row):
     if (row.get('id') in {'bandsintown:1040595947', 'official:540ae4cdd11793a36815'}
             and row.get('startDate') == '2027-02-13' and place == ('tbd', 'atlanta', 'ga')):
         return ('peachtree ridge high school', 'suwanee', 'ga')
+    # Reach still reports TBD for this one Ignition date. The organizer
+    # confirms Calvary Baptist Church NYC: https://www.ignitionstudents.org/new-york
+    if (row.get('id') in {'bandsintown:1040597655', 'official:b240438b7b7f8a82189d'}
+            and row.get('startDate') == '2027-02-20' and place == ('tbd', 'new york', 'ny')
+            and norm(row.get('country') or 'US') == 'us'
+            and {norm(a) for a in row.get('artists', [])} == {'1k phew'}):
+        return ('calvary baptist church nyc', 'new york', 'ny')
     return place
 
 
