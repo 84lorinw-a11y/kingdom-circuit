@@ -1,0 +1,53 @@
+name: Eventbrite search pilot
+
+on:
+  workflow_dispatch:
+    inputs:
+      live_search:
+        description: Run up to 20 Tavily searches for Eventbrite listings
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eventbrite-index-pilot
+  cancel-in-progress: false
+
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/search_eventbrite_index_pilot.py
+            /tests/test_eventbrite_index_pilot.py
+            /config/artists.json
+            /config/manual-events.json
+            /events.json
+            /supplemental-events.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check request limits, deduplication and failure handling
+        run: python -m unittest discover -s tests -p test_eventbrite_index_pilot.py -v
+      - name: Prepare queries with no API requests
+        run: python scripts/search_eventbrite_index_pilot.py
+      - name: Run the bounded API sample
+        if: inputs.live_search
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: python scripts/search_eventbrite_index_pilot.py --search
+      - name: Save the review sample
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eventbrite-search-pilot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: eventbrite-pilot.json
+          retention-days: 30
+          if-no-files-found: error
