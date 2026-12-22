@@ -33,6 +33,25 @@ class Receipts(unittest.TestCase):
         self.status["scheduled"] = {}
         self.assertRaises(ValueError, self.plan)
 
+    def test_later_verified_full_recovers_failed_overnight_date_publication(self):
+        self.rows["dates:" + self.date]["conclusion"] = "failure"
+        selected = self.plan()
+        self.assertEqual(selected["dates"], self.full)
+        self.assertEqual(self.rows["dates:" + self.date]["conclusion"], "failure")
+
+    def test_full_collection_is_still_required_for_date_recovery(self):
+        self.rows["dates:" + self.date]["conclusion"] = "failure"
+        self.full["stages"]["collection"] = "skipped"
+        self.assertRaises(ValueError, self.plan)
+
+    def test_newer_failed_date_run_is_not_hidden_by_older_full_run(self):
+        self.rows["dates:" + self.date].update(conclusion="failure", runId="3")
+        self.assertRaises(ValueError, self.plan)
+
+    def test_unfinished_date_claim_is_not_success(self):
+        self.rows["dates:" + self.date]["conclusion"] = "started"
+        self.assertRaises(ValueError, self.plan)
+
     def test_claim_is_not_completion(self):
         self.rows.pop("full:" + self.date)
         self.assertRaises(ValueError, self.plan)

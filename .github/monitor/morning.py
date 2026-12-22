@@ -82,12 +82,23 @@ def validate(row, mode, date):
 
 def plan(status, deployed, date):
     selected = {}
-    for mode in ("dates", "full"):
+    for mode in ("full", "dates"):
         key = f"{mode}:{date}"
         claimed = status["scheduled"].get(key, {})
         row = status["completed"].get(key, {})
         check(claimed.get("runId"), f"Missing scheduled {mode} attempt")
-        validate(row, mode, date)
+        # A later fully verified collection/build also performs the day's date
+        # refresh. Keep the failed overnight attempt in the report, but do not
+        # require a redundant date-only deployment merely to clear this audit.
+        recovered_dates = (mode == "dates" and row.get("mode") == "dates" and
+                           row.get("day") == date and row.get("conclusion") in
+                           ("failure", "cancelled", "timed_out", "action_required") and
+                           str(row.get("runId", "")).isdigit() and
+                           int(selected["full"]["runId"]) > int(row["runId"]))
+        if recovered_dates:
+            row = selected["full"]
+        else:
+            validate(row, mode, date)
         selected[mode] = row
     latest = status["latest"]
     check(latest["mode"] in selected, "Unexpected latest mode")
@@ -149,6 +160,10 @@ def prepare(r):
         return json.loads(get(f"contents/{filename}?ref={head}", raw=True))
     status = read("daily-publication-status.json")
     selected = plan(status, read("live-deploy-status.json"), r["day"])
+    r["datesCoveredByFull"] = selected["dates"]["mode"] == "full"
+    if r["datesCoveredByFull"]:
+        original = status["completed"]["dates:" + r["day"]]
+        r["originalDatesAttempt"] = {k: original[k] for k in ("runId", "conclusion", "day", "mode")}
     r["release"] = release(selected["latest"])
     r["claims"] = {mode: status["scheduled"][mode + ":" + r["day"]]["runId"] for mode in ("dates", "full")}
     verify_release(r)

@@ -12,6 +12,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / '.github/workflows'
 PUBLISHER = 'update-and-deploy.yml'
+READ_ONLY_MONITOR = 'morning-health.yml'
 LOCK = {'group': 'kingdom-circuit-pages', 'cancel-in-progress': 'false', 'queue': 'max'}
 MANUAL_SOURCE_TOOLS = {
     'archive-event-history.yml', 'artist-website-refresh.yml', 'bandsintown-daily.yml',
@@ -71,11 +72,11 @@ def schedules(text):
         if not line.strip() or line.lstrip().startswith('#'):
             continue
         cron = re.fullmatch(r'    - cron: ["\']([^"\']+)["\']', line)
-        timezone = re.fullmatch(r'      timezone: ["\']([^"\']+)["\']', line)
+        timezone = re.fullmatch(r'      timezone: (?:["\']([^"\']+)["\']|([A-Za-z_]+/[A-Za-z_]+))', line)
         if cron:
             entries.append({'cron': cron[1]})
         elif timezone and entries and 'timezone' not in entries[-1]:
-            entries[-1]['timezone'] = timezone[1]
+            entries[-1]['timezone'] = timezone[1] or timezone[2]
         else:
             raise AssertionError('Unsupported schedule entry: ' + line)
     return entries
@@ -96,6 +97,35 @@ def named_step(text, name):
     if not match:
         raise AssertionError('Missing workflow step: ' + name)
     return match[1]
+
+
+def read_only_monitor_contract(text):
+    """Allow the approved health schedule only while it cannot publish or dispatch."""
+    if triggers(text) != {'schedule', 'workflow_dispatch'}:
+        raise AssertionError('The health monitor has an unexpected trigger')
+    if schedules(text) != [{'cron': '39 5 * * *', 'timezone': 'America/Chicago'}]:
+        raise AssertionError('The health monitor schedule changed')
+    if mapping_fields(section(text, 'permissions')) != {'actions': 'read', 'contents': 'read'}:
+        raise AssertionError('The health monitor must have read-only permissions')
+    if re.search(r'^ +permissions:', text, re.M) or 'secrets.' in text:
+        raise AssertionError('The health monitor cannot override permissions or use stored credentials')
+    if can_write_or_dispatch(text):
+        raise AssertionError('The health monitor cannot write or dispatch')
+    if re.search(r'actions/(?:deploy-pages|upload-pages-artifact)@|'
+                 r'python scripts/(?:update_events|run_full_discovery_scan|coordinated_schedule)\.py', text):
+        raise AssertionError('The health monitor cannot collect or publish')
+
+
+def publication_schedule_owners(workflows):
+    owners = set()
+    for name, text in workflows.items():
+        if 'schedule' not in triggers(text):
+            continue
+        if name == READ_ONLY_MONITOR:
+            read_only_monitor_contract(text)
+        else:
+            owners.add(name)
+    return owners
 
 
 class CoordinatedWorkflowTests(unittest.TestCase):
@@ -126,13 +156,42 @@ class CoordinatedWorkflowTests(unittest.TestCase):
                 self.assertFalse(re.search(r'^ +concurrency:', text, re.M))
 
     def test_one_workflow_owns_date_primary_and_missing_start_schedules(self):
-        owners = {name for name, text in self.workflows.items() if 'schedule' in triggers(text)}
+        owners = publication_schedule_owners(self.workflows)
         self.assertEqual(owners, {PUBLISHER})
         self.assertEqual(schedules(self.workflows[PUBLISHER]), [
             {'cron': '15 0 * * *', 'timezone': 'America/Los_Angeles'},
             {'cron': '17 4 * * *', 'timezone': 'America/Chicago'},
             {'cron': '47 4 * * *', 'timezone': 'America/Chicago'},
         ])
+
+    def test_health_monitor_schedule_is_separate_and_read_only(self):
+        self.assertIn(READ_ONLY_MONITOR, self.workflows)
+        read_only_monitor_contract(self.workflows[READ_ONLY_MONITOR])
+        self.assertEqual(publication_schedule_owners(self.workflows), {PUBLISHER})
+
+    def test_health_monitor_exception_rejects_writes_dispatches_and_schedule_changes(self):
+        text = self.workflows[READ_ONLY_MONITOR]
+        mutations = [
+            text.replace('actions: read', 'actions: write'),
+            text.replace('contents: read', 'contents: write'),
+            text.replace('  check:\n', '  check:\n    permissions:\n      contents: write\n'),
+            text.replace('github.token', 'secrets.PUBLISH_TOKEN'),
+            text + '\n# gh workflow run update-and-deploy.yml\n',
+            text.replace('39 5 * * *', '17 4 * * *'),
+            text.replace('  workflow_dispatch:', '  push:\n  workflow_dispatch:'),
+            text.replace('actions/upload-artifact@v4', 'actions/deploy-pages@v4'),
+            text.replace('python .github/monitor/morning.py prepare', 'python scripts/update_events.py'),
+        ]
+        for index, mutated in enumerate(mutations):
+            with self.subTest(mutation=index):
+                self.assertNotEqual(mutated, text)
+                with self.assertRaises(AssertionError):
+                    read_only_monitor_contract(mutated)
+
+    def test_unknown_scheduled_workflow_is_never_implicitly_exempt(self):
+        workflows = dict(self.workflows)
+        workflows['unreviewed-monitor.yml'] = workflows[READ_ONLY_MONITOR]
+        self.assertEqual(publication_schedule_owners(workflows), {PUBLISHER, 'unreviewed-monitor.yml'})
 
     def test_collector_completion_cannot_start_another_publication(self):
         self.assertNotIn('workflow_run', triggers(self.workflows[PUBLISHER]))
