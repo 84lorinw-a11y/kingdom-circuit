@@ -65,43 +65,6 @@
         "confidence": "medium"
       }
     },
-    "bandsintown:1040595947": {
-      "path": "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
-      "sourceIds": [
-        "official:540ae4cdd11793a36815"
-      ],
-      "event": {
-        "id": "bandsintown:1040595947",
-        "title": "1K Phew at Ignition Atlanta",
-        "startDate": "2027-02-13",
-        "startTime": "",
-        "timezone": "America/New_York",
-        "city": "Suwanee",
-        "state": "GA",
-        "country": "US",
-        "venue": "Peachtree Ridge High School",
-        "address": "1555 Old Peachtree Rd NW",
-        "postalCode": "30024",
-        "artists": [
-          "1K Phew"
-        ],
-        "headliner": "1K Phew",
-        "status": "scheduled",
-        "eventType": "concert",
-        "officialUrl": "https://www.ignitionstudents.org/atlanta",
-        "ticketUrl": "https://www.bandsintown.com/e/1040595947?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-        "image": "assets/events/ignition-students-2027-tour-portrait-f9478027ec.jpg",
-        "imageType": "event_artwork",
-        "confidence": "medium",
-        "publicDescription": "1K Phew is scheduled to perform on Saturday at Ignition Atlanta. Student registration includes meals, a night market and snacks.",
-        "mergedFromIds": [
-          "official:540ae4cdd11793a36815"
-        ],
-        "legacyEventPaths": [
-          "/event/1k-phew-live-at-tbd-2027-02-13-atlanta-2deb7a/"
-        ]
-      }
-    },
     "bandsintown:1040597655": {
       "path": "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
       "sourceIds": [
@@ -4349,10 +4312,10 @@
         "eventType": "festival",
         "officialUrl": "https://events.humanitix.com/flowfest",
         "ticketUrl": "https://events.humanitix.com/flowfest",
-        "image": "assets/events/flowfest-greenwood-2026-12-31-portrait.webp",
+        "image": "assets/events/flowfest-greenwood-2026-12-31-ig-DhOo14NBWMF.jpg",
         "imageType": "event_artwork",
         "confidence": "high",
-        "publicDescription": "Altar Ego hosts FlowFest at Real Life Church in Greenwood from 6 to 10 PM. Redeemed, Trustie, Infiltrate, Justo Chalaire and Bo Fisher of Altar Ego, #Hero, J.List, Free Will and Alexa Michele perform live. Justo Chalaire’s event listing also names 3hre on the lineup.",
+        "publicDescription": "Altar Ego hosts FlowFest at Real Life Church in Greenwood from 6 to 10 PM. The latest flyer names #Hero, Justo Chalaire, Bo Fisher, Redeemed, J.List, Trustie, Free Will, Just Junn and Alexa Michele. Earlier announcements also billed Infiltrate and 3hre.",
         "mergedFromIds": []
       }
     },
@@ -25342,6 +25305,37 @@
         "publicDescription": "Private event for the school community. Joe Melendrez gives a keynote and performs a concert during the Catholic Schools Week assembly at Archbishop Wood High School.",
         "mergedFromIds": []
       }
+    },
+    "manual:salt-and-light-nights-tampa-2027-01-23": {
+      "path": "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/",
+      "sourceIds": [],
+      "event": {
+        "id": "manual:salt-and-light-nights-tampa-2027-01-23",
+        "title": "Salt and Light Nights",
+        "startDate": "2027-01-23",
+        "endDate": "2027-01-23",
+        "startTime": "18:00",
+        "endTime": "19:30",
+        "timezone": "America/New_York",
+        "city": "Tampa",
+        "state": "FL",
+        "country": "US",
+        "venue": "Cafe Hey",
+        "address": "1540 N Franklin St",
+        "postalCode": "33602",
+        "artists": [
+          "Zenwi"
+        ],
+        "status": "scheduled",
+        "eventType": "concert",
+        "officialUrl": "https://zenwi.me/salt-and-light-nights",
+        "ticketUrl": "",
+        "image": "assets/events/salt-and-light-nights-tampa-2027-01-23.png",
+        "imageType": "event_artwork",
+        "confidence": "high",
+        "publicDescription": "Azenwi 4 Africa hosts a fundraiser at Cafe Hey with coffee, tea and live music. Doors open at 5:30 PM. Zenwi’s event page gives a 6 PM start. The artist lineup is still to be announced.",
+        "mergedFromIds": []
+      }
     }
   },
   "redirects": {
@@ -25402,7 +25396,6 @@
     "/event/miles-minnick-glovember-2026-11-14-los-angeles-5d45ea/": "/event/miles-minnick-glovember-2026-11-14-los-angeles-5d10ab/",
     "/event/alex-jean-2026-11-29-atlanta-dcb3e7/": "/event/the-welcome-home-tour-atlanta-2026-11-29-atlanta-83beb3/",
     "/event/hhwg-and-new-hope-baptist-church-christmas-extravaganza-2026-12-12-royse-city-11c4a2/": "/event/hhwg-and-new-hope-baptist-church-christmas-extravaganza-2026-12-12-royse-city-ad893d/",
-    "/event/1k-phew-live-at-tbd-2027-02-13-atlanta-2deb7a/": "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
     "/event/1k-phew-live-at-tbd-2027-02-20-new-york-6a06a2/": "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
     "/event/1k-phew-live-at-aym-student-center-2027-03-20-elgin-cc81c1/": "/event/1k-phew-at-aym-student-center-2027-03-20-elgin-f19632/",
     "/event/beyond-the-walls-2026-11-07-cleveland-91b8a7/": "/event/beyond-the-walls-2026-2026-11-07-cleveland-3fa023/",
@@ -25485,7 +25478,6 @@
     "/event/hulvey-live-at-first-financial-center-2026-12-29-cincinnati-e3eb5e/": "/event/hulvey-live-at-duke-energy-convention-center-2026-12-29-cincinnati-e3eb5e/",
     "/event/from-the-dust-2027-02-06-dallas-7fb117/": "/event/issac-mansfield-at-the-gallery-at-yam-2027-02-06-dallas-7fb117/",
     "/event/ury-youth-and-young-adult-christmas-party-2026-12-12-charlotte-2f014b/": "/event/ury-youth-and-young-adult-christmas-party-2026-12-11-charlotte-2f014b/",
-    "/event/1k-phew-at-ignition-atlanta-2027-02-13-suwanee-af4207/": "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
     "/event/eden-s-place-2027-01-21-newark-d72723/": "/event/eden-s-place-2027-01-21-bayonne-d72723/",
     "/event/alex-jean-ages-21-2026-12-27-philadelphia-6c0cee/": "/event/alex-jean-at-underground-arts-2026-12-27-philadelphia-4f80d7/",
     "/event/center-stage-2027-passion-fest-2027-05-08-raleigh-2f0f47/": "/event/center-stage-2027-passion-fest-2027-03-20-raleigh-2f0f47/",
@@ -25603,14 +25595,13 @@
       "eventPaths": []
     },
     "/artists/1k-phew/": {
-      "fingerprint": "25efc0b92d5ded3ff07e6ad5f5a8e2cffc8a4dbe9d84357f3b722d107fdf43e7",
-      "lastmod": "2026-12-20",
+      "fingerprint": "5a72d4a5a93974f0f3a10c7fdee45b1cef155a1d85fb5aadf06e70a69c11934e",
+      "lastmod": "2026-12-22",
       "title": "1K Phew Concerts & Tour Dates 2027 | Kingdom Circuit",
       "heading": "1K Phew",
       "eventPaths": [
         "/event/1k-phew-at-aym-student-center-2027-03-20-elgin-f19632/",
         "/event/1k-phew-at-big-spring-international-park-2026-10-04-huntsville-eb07e2/",
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
         "/event/1k-phew-live-at-1k-phew-field-day-2026-08-29-atlanta-cd3ace/",
         "/event/1k-phew-live-at-fastivalle-2026-2026-09-26-indianapolis-d60ea0/",
@@ -25633,7 +25624,7 @@
       ]
     },
     "/": {
-      "fingerprint": "9df6356f85a7aecb9af71ed96f7c142c69213a966bdeae41b118aef9bdd7f008",
+      "fingerprint": "0dd2cef8776296916fdfb6137f130bb7c922d263774d6de794c54cee8dcc8bbe",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Shows & Festivals | Kingdom Circuit",
       "heading": "Find CHH Shows Near You!",
@@ -25678,19 +25669,18 @@
       ]
     },
     "/artists/": {
-      "fingerprint": "11c717407d386a961e66265e35ce41be5413054340386a7928aa74a88536e93e",
+      "fingerprint": "9353bb6e0551993decc7f2ee0ea4c522d95c75a3a19e775d5b4b6d46883b6537",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Artists, Rappers & Concerts | Kingdom Circuit",
       "heading": "Christian Hip-Hop Artists",
       "eventPaths": []
     },
     "/artists/1k-phew/georgia/": {
-      "fingerprint": "331fc5993d78951561746cd0d37daaa38838b4b2da0f556b89865c5ffbe227d8",
-      "lastmod": "2026-12-20",
+      "fingerprint": "01ab917f40b8204ca0107b4806c043cbeaeb9f99f33f1632cd48b50cb2db6542",
+      "lastmod": "2026-12-22",
       "title": "1K Phew Concerts in Georgia | Upcoming Shows",
       "heading": "1K Phew Concerts in Georgia",
       "eventPaths": [
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-live-at-1k-phew-field-day-2026-08-29-atlanta-cd3ace/",
         "/event/1k-phew-live-at-impact-church-youth-talent-expo-2026-08-08-atlanta-1b5573/",
         "/event/1k-phew-live-at-word-of-faith-cathedral-2027-01-28-austell-f99ff0/",
@@ -26196,8 +26186,8 @@
       ]
     },
     "/artists/altar-ego/": {
-      "fingerprint": "53f57287b7ecea1d4d9065217e8fc6d73e0e8ce45daefbb04b94cb9ca1e77ca4",
-      "lastmod": "2026-12-16",
+      "fingerprint": "39b1c49e983b151242f215cabf3fa69f7ff3c9ea3a090f38f7db867d6e593386",
+      "lastmod": "2026-12-22",
       "title": "Altar Ego Concerts & Tour Dates 2026 | Kingdom Circuit",
       "heading": "Altar Ego",
       "eventPaths": [
@@ -26231,8 +26221,8 @@
       "eventPaths": []
     },
     "/artists/altar-ego/south-carolina/": {
-      "fingerprint": "d9a95505ef7275fdfb23b8eff5b51f06cd22d0d90ee6f2218f6ea430b42b3ef7",
-      "lastmod": "2026-12-16",
+      "fingerprint": "ad5e36644699cdfa99f477e5f6f566a1b587a982f4cdd243da0d4aea6944c881",
+      "lastmod": "2026-12-22",
       "title": "Altar Ego Concerts in South Carolina | Upcoming Shows",
       "heading": "Altar Ego Concerts in South Carolina",
       "eventPaths": [
@@ -26778,8 +26768,8 @@
       ]
     },
     "/artists/bo-fisher/": {
-      "fingerprint": "ddae190b815376e022ce9f05771f663c4d11b8eb476a7f13547afdef9a5731e2",
-      "lastmod": "2026-12-16",
+      "fingerprint": "019259a633c799306cda22ecb5120c893356eccdb8141580c3df538b45c57007",
+      "lastmod": "2026-12-22",
       "title": "Bo Fisher Concerts & Tour Dates 2026–2027 | Kingdom Circuit",
       "heading": "Bo Fisher",
       "eventPaths": [
@@ -26816,8 +26806,8 @@
       ]
     },
     "/artists/bo-fisher/south-carolina/": {
-      "fingerprint": "41143d94f1ac700ebe720dfa40a4a58423300abb32269ff21fbf5f905ac4b16b",
-      "lastmod": "2026-12-16",
+      "fingerprint": "f07545546d22896fb390a96972134f9917d2886dd853e320fb76b710810bf887",
+      "lastmod": "2026-12-22",
       "title": "Bo Fisher Concerts in South Carolina | Upcoming Shows",
       "heading": "Bo Fisher Concerts in South Carolina",
       "eventPaths": [
@@ -29178,8 +29168,8 @@
       "eventPaths": []
     },
     "/artists/justo-chalaire/": {
-      "fingerprint": "cb3d1f90a782e22b42e2422212ee51e9ef3668a364b2f223b8a281df0c30ebf2",
-      "lastmod": "2026-12-16",
+      "fingerprint": "82f8daab8db40753be5ba8dbae3bd8012defc7f5fa2cbf1f0e16f1b05b0c19ff",
+      "lastmod": "2026-12-22",
       "title": "Justo Chalaire Concerts & Tour Dates 2026–2027 | Kingdom Circuit",
       "heading": "Justo Chalaire",
       "eventPaths": [
@@ -29209,8 +29199,8 @@
       ]
     },
     "/artists/justo-chalaire/south-carolina/": {
-      "fingerprint": "b79ecb06f6bb4cef33870cf5f9df14527c5064a17abe78944ebdb3abad9d950d",
-      "lastmod": "2026-12-16",
+      "fingerprint": "09b3369df86e053658e78861cc2bb966c3298cc00d0312c17cc747c48eaa9208",
+      "lastmod": "2026-12-22",
       "title": "Justo Chalaire Concerts in South Carolina | Upcoming Shows",
       "heading": "Justo Chalaire Concerts in South Carolina",
       "eventPaths": [
@@ -32504,13 +32494,14 @@
       ]
     },
     "/artists/zenwi/": {
-      "fingerprint": "f2ed9227fa7d4792c7de90df9a86c99496b90ac8ddc2d6b9279204192b7a19f1",
-      "lastmod": "2026-12-07",
+      "fingerprint": "2e9333a30a76d066b1d68404dbabca161730c62383451b242d30293c4f59d175",
+      "lastmod": "2026-12-22",
       "title": "Zenwi Concerts & Tour Dates 2027 | Kingdom Circuit",
       "heading": "Zenwi",
       "eventPaths": [
         "/event/adrenaline-tampa-christian-music-concert-2026-10-17-valrico-d3561a/",
-        "/event/god-s-kingdom-2027-01-09-brandon-655f8a/"
+        "/event/god-s-kingdom-2027-01-09-brandon-655f8a/",
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/"
       ]
     },
     "/event/1k-phew-at-aym-student-center-2027-03-20-elgin-f19632/": {
@@ -32530,17 +32521,6 @@
       "title": "1K Phew at Big Spring International Park — Huntsville, AL — Oct 4, 2026 | Kingdom Circuit",
       "heading": "1K Phew at Big Spring International Park",
       "eventPaths": []
-    },
-    "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/": {
-      "fingerprint": "d722a85c9328843e63f8aab424f3b8eea25248d44049a99996bf34b28f258cfb",
-      "lastmod": "2026-12-20",
-      "title": "1K Phew at Ignition Atlanta — Suwanee, GA — Sat, Feb 13, 2027 | Kingdom Circuit",
-      "heading": "1K Phew at Ignition Atlanta",
-      "eventPaths": [
-        "/event/1k-phew-live-at-word-of-faith-cathedral-2027-01-28-austell-f99ff0/",
-        "/event/hip-hop-nights-at-the-rock-box-1k-phew-2027-01-30-san-antonio-3f1b73/",
-        "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/"
-      ]
     },
     "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/": {
       "fingerprint": "7e40167eba22136786159d10455946a81109f04c7d4a05049831ef3eeda344d5",
@@ -33571,8 +33551,8 @@
       "eventPaths": []
     },
     "/event/flowfest-2026-12-31-greenwood-eb5665/": {
-      "fingerprint": "cb15f403000735904a84431812f0fa932c920fcabb766cef9922467efe9c1aab",
-      "lastmod": "2026-12-19",
+      "fingerprint": "ee5a08cc1b707c3861cc2ea2d25b68f2b04083ea5d75d2961c96f534e3530551",
+      "lastmod": "2026-12-22",
       "title": "FlowFest — Greenwood, SC — Thu, Dec 31, 2026 - 6:00 PM | Kingdom Circuit",
       "heading": "FlowFest",
       "eventPaths": [
@@ -33771,14 +33751,14 @@
       "eventPaths": []
     },
     "/event/hip-hop-nights-at-the-rock-box-1k-phew-2027-01-30-san-antonio-3f1b73/": {
-      "fingerprint": "369523dc562b08359ef9414e46729edbdbd74d09778ff9410c8a3333e33434ff",
-      "lastmod": "2026-12-20",
+      "fingerprint": "e79c77959b65d997e352443ab0ad4106fe9c266238c6f71cc8ab161da7d78cb7",
+      "lastmod": "2026-12-22",
       "title": "Hip Hop Nights at The Rock Box — 1K Phew — San Antonio, TX — Sat, Jan 30, 2027 - 8:00 PM | Kingdom Circuit",
       "heading": "Hip Hop Nights at The Rock Box — 1K Phew",
       "eventPaths": [
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-live-at-word-of-faith-cathedral-2027-01-28-austell-f99ff0/",
-        "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/"
+        "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/",
+        "/event/the-big-game-festival-2027-02-13-los-angeles-4c1de2/"
       ]
     },
     "/event/hoj-25th-anniversary-saturday-night-concert-2026-10-24-tallahassee-f6aea8/": {
@@ -34966,14 +34946,14 @@
       ]
     },
     "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/": {
-      "fingerprint": "cb38ccec7c0652856f82108d7e05c9fa11e1fc1245c2163428efd4e16e444ff4",
-      "lastmod": "2026-12-20",
+      "fingerprint": "6ad749d4b3db7ab1b0bde20f69a0ad6e28a0a9279f30a81feed2fea5cfc28301",
+      "lastmod": "2026-12-22",
       "title": "Rock the Universe 2027 — Orlando, FL — Fri, Jan 22–23, 2027 | Kingdom Circuit",
       "heading": "Rock the Universe 2027",
       "eventPaths": [
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-live-at-word-of-faith-cathedral-2027-01-28-austell-f99ff0/",
-        "/event/hip-hop-nights-at-the-rock-box-1k-phew-2027-01-30-san-antonio-3f1b73/"
+        "/event/hip-hop-nights-at-the-rock-box-1k-phew-2027-01-30-san-antonio-3f1b73/",
+        "/event/the-big-game-festival-2027-02-13-los-angeles-4c1de2/"
       ]
     },
     "/event/rural-music-festival-2026-2026-08-28-isle-aa0202/": {
@@ -36029,8 +36009,8 @@
       "eventPaths": []
     },
     "/festivals/": {
-      "fingerprint": "3d82267749bdea687c769df72dc4e77e19f193fa1e5ce8e1cf385ab36f7deee4",
-      "lastmod": "2026-12-21",
+      "fingerprint": "8fdb9e89a2b52b7fe10fea248fd4c43606f17a37bc70b409d16a2ebe47ca1161",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Festivals | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Festivals",
       "eventPaths": [
@@ -36056,13 +36036,12 @@
       ]
     },
     "/shows/": {
-      "fingerprint": "cf4d9bf1ad69587b84046f7c58e30de13ee62722fb63d1952415238a3a37c330",
+      "fingerprint": "4074e84ff927254a899a78dfa4ca6154e19722f64a4ce9a32955364b597c11dc",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Shows & Concerts | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows",
       "eventPaths": [
         "/event/1k-phew-at-aym-student-center-2027-03-20-elgin-f19632/",
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
         "/event/1k-phew-live-at-word-of-faith-cathedral-2027-01-28-austell-f99ff0/",
         "/event/39th-annual-blockbuster-showdown-gold-cup-awards-2027-03-13-florence-1c73cb/",
@@ -36231,6 +36210,7 @@
         "/event/rwg-tour-2027-2027-01-05-arcola-48978c/",
         "/event/rwg-tour-2027-2027-01-06-minooka-df00c7/",
         "/event/rwg-tour-2027-2027-01-08-perryville-6a061f/",
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/",
         "/event/sam-purpose-at-zion-baptist-church-2027-01-30-reidsville-f65aca/",
         "/event/scootie-wop-at-match-2026-11-14-houston-939e4b/",
         "/event/semo-food-bank-benefit-2027-01-09-cape-girardeau-9360da/",
@@ -36328,7 +36308,7 @@
       ]
     },
     "/new-shows/": {
-      "fingerprint": "5483df4676a21f02c2e229c94fba0d17f5256ac6d2a8d07b432a02f4d52968ba",
+      "fingerprint": "a2ab75b35f8b972a4498022d7aa30b83bbd072bcd44c47b1b69e710b7377e73b",
       "lastmod": "2026-12-22",
       "title": "New Christian Hip-Hop Shows | The Kingdom Circuit",
       "heading": "New to Kingdom Circuit",
@@ -36346,6 +36326,7 @@
         "/event/new-year-s-eve-holy-ghost-party-2026-12-31-mcdonough-8f2989/",
         "/event/new-year-s-eve-with-bobby-bendito-2026-12-31-carson-f3dd69/",
         "/event/pepperdine-worship-summit-with-forrest-frank-2027-01-23-malibu-dbd25d/",
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/",
         "/event/student-evangelism-conference-2027-2027-04-09-murfreesboro-25c4bc/",
         "/event/the-loft-sessions-skema-boy-2027-04-24-spokane-0cc5f6/",
         "/event/the-upper-room-tour-2k27-2027-01-16-marysville-d7efe7/"
@@ -36905,8 +36886,8 @@
       ]
     },
     "/shows/deland-florida/": {
-      "fingerprint": "88ad03e074a4a8e03f47f49218e0713e209ccede904fe3f8c4194a7f6dd77c1e",
-      "lastmod": "2026-12-21",
+      "fingerprint": "111c17f8c9fc84a92eb06fdaa0a9be51bd555b6d5f893b20c977a1189401cf41",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in DeLand, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in DeLand",
       "eventPaths": [
@@ -36915,7 +36896,7 @@
       ]
     },
     "/shows/december-2026/": {
-      "fingerprint": "90b9d531031fe6202911eb76bb7c21fea02b2bfb568e382724d21d8fb775e266",
+      "fingerprint": "270169767b1bc039dd9f4f595f2e803372c4d325368dc641711e0cd1083d2622",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Shows in December 2026 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows in December 2026",
@@ -37085,12 +37066,11 @@
       ]
     },
     "/shows/february-2027/": {
-      "fingerprint": "6f6e66596e093aefae22dc64c382d5fc9fbe5171685dbdd2e480598510212362",
-      "lastmod": "2026-12-21",
+      "fingerprint": "2d5e256e31627d3b561c1bcfdda96153d1f938ea8f03cac66ab88799c63b65ed",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Shows in February 2027 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows in February 2027",
       "eventPaths": [
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-at-tbd-2027-02-20-new-york-d4abcd/",
         "/event/amplify-2027-02-12-north-canton-5cb562/",
         "/event/amplify-2027-02-13-north-canton-5eb327/",
@@ -37165,7 +37145,7 @@
       ]
     },
     "/shows/florida/": {
-      "fingerprint": "50d22a1837956d96acf81ea8b7cd9f861625c17bfbf2e8940c1e374b7e7c9d4b",
+      "fingerprint": "ab2870ecd53246f06a43d28abe63c90a0a4a1786e7755982c8cff4eeb271506a",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Florida | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Florida",
@@ -37235,6 +37215,7 @@
         "/event/prodigal-christian-gospel-music-tour-2026-11-29-largo-3a9681/",
         "/event/revival-night-2026-10-23-trinity-5cb419/",
         "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/",
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/",
         "/event/saved-by-grace-2026-10-03-orlando-8ff28e/",
         "/event/scootie-wop-at-armor-of-god-shop-2026-11-28-orlando-ad2046/",
         "/event/serve-sessions-ryan-trey-album-release-party-2026-10-24-orlando-017aed/",
@@ -37319,12 +37300,11 @@
       ]
     },
     "/shows/georgia/": {
-      "fingerprint": "e26a274c4144ef8076a4f7eb8773ef2c556ac42eceb0725b798ed1612369917d",
+      "fingerprint": "d328026eabc68b7b80e82ffacc9267fb520b1c0833a9bba2d7bdbf495a214489",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Georgia | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Georgia",
       "eventPaths": [
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/1k-phew-live-at-1k-phew-field-day-2026-08-29-atlanta-cd3ace/",
         "/event/1k-phew-live-at-impact-church-youth-talent-expo-2026-08-08-atlanta-1b5573/",
         "/event/1k-phew-live-at-word-of-faith-cathedral-2027-01-28-austell-f99ff0/",
@@ -37417,8 +37397,8 @@
       ]
     },
     "/shows/greenwood-south-carolina/": {
-      "fingerprint": "e76807e244132ed55fdce15087cdb5f2550c3aedacbe7ef3756ab4e206fa2b69",
-      "lastmod": "2026-12-19",
+      "fingerprint": "52206cdbb3c7abf25f4836540988e24302d5634ea082327efc0b3e8a26b3b3d8",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Greenwood, SC | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Greenwood",
       "eventPaths": [
@@ -37587,8 +37567,8 @@
       "eventPaths": []
     },
     "/shows/jacksonville-florida/": {
-      "fingerprint": "f8b481de1e5a66a7aecb46b588028a622d79049d24791cceea648dc3d8b667f0",
-      "lastmod": "2026-12-21",
+      "fingerprint": "e92d9ab645d7394a5e956d0d5ffb71827ab094269ba4141fb15c0e33cbe48e77",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Jacksonville, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Jacksonville",
       "eventPaths": [
@@ -37606,7 +37586,7 @@
       ]
     },
     "/shows/january-2027/": {
-      "fingerprint": "3ecdace715fcbf434efecdbddd75145644c445f90ed7cd40d279f81bf6e47a6b",
+      "fingerprint": "41647c5a733ff986c7d5411c4805ed1483f56fca1d7c577554dd3562c58f0fe8",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Shows in January 2027 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows in January 2027",
@@ -37648,6 +37628,7 @@
         "/event/rwg-tour-2027-2027-01-05-arcola-48978c/",
         "/event/rwg-tour-2027-2027-01-06-minooka-df00c7/",
         "/event/rwg-tour-2027-2027-01-08-perryville-6a061f/",
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/",
         "/event/sam-purpose-at-zion-baptist-church-2027-01-30-reidsville-f65aca/",
         "/event/semo-food-bank-benefit-2027-01-09-cape-girardeau-9360da/",
         "/event/set-an-example-theatrical-concert-2027-01-02-knoxville-9bfa38/",
@@ -37975,8 +37956,8 @@
       ]
     },
     "/shows/miami-florida/": {
-      "fingerprint": "6ff081bba43d63cecfcc826dd32fc6d5e953bf49c7d8400db4bb334b885df27b",
-      "lastmod": "2026-12-21",
+      "fingerprint": "af6b4c12ecaa3399235298080e02cea3bf28c7a3f355dfeb598d71da218ab55a",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Miami, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Miami",
       "eventPaths": [
@@ -38695,8 +38676,8 @@
       ]
     },
     "/shows/south-carolina/": {
-      "fingerprint": "1bf9bbd53cb7a63dc03891ce30535963d76d497fb167fb0da57e921dc98e151e",
-      "lastmod": "2026-12-19",
+      "fingerprint": "eee7a983fe3baee4fe12a2628f901d29e0ed6fc88a3cbbe5e0ec16439c57dc71",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in South Carolina | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in South Carolina",
       "eventPaths": [
@@ -38788,8 +38769,8 @@
       ]
     },
     "/shows/tampa-florida/": {
-      "fingerprint": "fcfd2a908afd19456a873f225ba24d79fad6f1acd173490a3945e67c9e3b0be7",
-      "lastmod": "2026-12-21",
+      "fingerprint": "38fcdef2991cd68ea433d53a58d86fbe8e2a0404e9003943c4f680080cf5c6bd",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Tampa, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Tampa",
       "eventPaths": [
@@ -38800,6 +38781,7 @@
         "/event/forrest-frank-the-jesus-generation-world-tour-2027-07-09-tampa-91352c/",
         "/event/kingdom-hop-worship-jesus-through-hip-hop-and-latin-music-2027-01-15-tampa-66b9e8/",
         "/event/night-of-worship-worshipping-beyond-the-walls-2026-10-31-tampa-242cc9/",
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/",
         "/event/the-believers-social-official-flavor-fest-kickoff-party-2026-11-05-tampa-c02576/",
         "/event/winter-jam-2027-2027-01-16-tampa-d3ea7c/",
         "/event/zauntee-god-remembers-tour-with-skema-boy-2026-11-11-tampa-83fcb0/"
@@ -38927,7 +38909,7 @@
       ]
     },
     "/shows/this-month/": {
-      "fingerprint": "c69850bc697d981604382a7358ce6076a009fe0a8b3f4ffecc8406da743242ed",
+      "fingerprint": "4a92ceb840d5176be1f9608544d061de871a466b73cf8aeab74cca47f2f8740a",
       "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop Shows in December 2026 | The Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows This Month",
@@ -38979,7 +38961,7 @@
       ]
     },
     "/shows/this-weekend/": {
-      "fingerprint": "1a47ae6b422c605361d51d05a78fc0b185f050d4837a8b0f876e82ec44dd4441",
+      "fingerprint": "18c80d8bb75896677f9ffc89c07245ec965ee4b704a11085f33fedf894936fce",
       "lastmod": "2026-12-22",
       "title": "CHH Concerts & Shows This Weekend | Kingdom Circuit",
       "heading": "Christian Hip-Hop Shows This Weekend",
@@ -39205,8 +39187,8 @@
       ]
     },
     "/shows/lakeland-florida/": {
-      "fingerprint": "7a9ba442e71a82ef4c4d8e99a1307829333f98088b5b8a9c7661b20478526316",
-      "lastmod": "2026-12-21",
+      "fingerprint": "386c53a35f9005d8b28459a3161df05f47578bf3390fb35fb9ae1405f465aebf",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Lakeland, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Lakeland",
       "eventPaths": [
@@ -41897,14 +41879,14 @@
       ]
     },
     "/shows/cities/": {
-      "fingerprint": "44f20cec125595c9b6d0409ea76052283a214838000cd76ab36adaee9f1285d0",
+      "fingerprint": "29e86154df6e0f276a3a36a67f75d5e476dd0ea84a78ce393a68f66557814dfa",
       "lastmod": "2026-12-22",
       "title": "CHH shows by city | Kingdom Circuit",
       "heading": "CHH shows by city",
       "eventPaths": []
     },
     "/shows/states/": {
-      "fingerprint": "4cd03d9d505b0127fff54d3bb0312534cab2b10a3ace9710ad5eb46e6319849a",
+      "fingerprint": "593b26c97d7b30447cea1d30fe6a8a6bd787c37158155ecd1f343e794c969fb6",
       "lastmod": "2026-12-22",
       "title": "CHH shows by state | Kingdom Circuit",
       "heading": "CHH shows by state",
@@ -43391,13 +43373,14 @@
       ]
     },
     "/artists/zenwi/florida/": {
-      "fingerprint": "9473a7960b056e9b6760419986747ad3c9912e460fb22b5d410f06b481291804",
-      "lastmod": "2026-12-07",
+      "fingerprint": "3c20ce31e570fc4e6d40083c089cc36777b451e42ed02208cd251ce3991db1e1",
+      "lastmod": "2026-12-22",
       "title": "Zenwi Concerts in Florida | Upcoming Shows",
       "heading": "Zenwi Concerts in Florida",
       "eventPaths": [
         "/event/adrenaline-tampa-christian-music-concert-2026-10-17-valrico-d3561a/",
-        "/event/god-s-kingdom-2027-01-09-brandon-655f8a/"
+        "/event/god-s-kingdom-2027-01-09-brandon-655f8a/",
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/"
       ]
     },
     "/artists/b4l-lil-don/texas/": {
@@ -44972,8 +44955,8 @@
       ]
     },
     "/shows/longwood-florida/": {
-      "fingerprint": "480d360064e06a7f04b2d9d4acd49e80f45120d3d6d954b309c80f5c7b5fab99",
-      "lastmod": "2026-12-21",
+      "fingerprint": "0a35ba4b219dc0673ab81c402206936131e8d55ba43cd4b2bfc009c66dd9a355",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Longwood, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Longwood",
       "eventPaths": [
@@ -44990,8 +44973,8 @@
       ]
     },
     "/shows/st-augustine-florida/": {
-      "fingerprint": "c97d4760b6eed8daf7f87347c7195b7d2128430ff5c406dcb1f79d184bafcaa4",
-      "lastmod": "2026-12-21",
+      "fingerprint": "0a746a62eabc14c5b91843712bb277cd6046da5d46b52f81e007c1fda7371295",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in St. Augustine, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in St. Augustine",
       "eventPaths": [
@@ -45581,13 +45564,11 @@
       ]
     },
     "/shows/suwanee-georgia/": {
-      "fingerprint": "6624ca3228bd35a1f560cd99f10c6974f70df2b44d932bb3f6b69cd719a53461",
-      "lastmod": "2026-12-21",
-      "title": "Christian Hip-Hop & Rap Concerts in Suwanee, GA | Kingdom Circuit",
+      "fingerprint": "d6073f88ebb8cc49c6007071cc44327b722d42f4cf52248e62f1dad132096e26",
+      "lastmod": "2026-12-22",
+      "title": "Christian Hip-Hop & Rap Concerts in Suwanee | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Suwanee",
-      "eventPaths": [
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/"
-      ]
+      "eventPaths": []
     },
     "/event/the-club-third-anniversary-2026-12-04-jacksonville-e4c12d/": {
       "fingerprint": "8d4c99cc09d3e34d221546045f04290e02d83932fb4ea6ef4748e0957985d9cd",
@@ -48175,8 +48156,8 @@
       ]
     },
     "/shows/hallandale-beach-florida/": {
-      "fingerprint": "6b861941e9fc68a0c8dc015958e42b4301997d922df0e38e8128cfa5bcac148f",
-      "lastmod": "2026-12-21",
+      "fingerprint": "de250419de91269b0007b1328d1a6650f09fa1c5e0280bc1c4d38d460cbdabcb",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Hallandale Beach, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Hallandale Beach",
       "eventPaths": [
@@ -48298,14 +48279,14 @@
       ]
     },
     "/event/god-s-kingdom-2027-01-09-brandon-655f8a/": {
-      "fingerprint": "42098c994ba07eb0ae86d2814e3d6bfdfba7b36d5a0ef3bd7b5d71f3687a690b",
-      "lastmod": "2026-12-21",
+      "fingerprint": "c3483c95732df16fec89f5221c346401effc175c4ef13ea627accef784ec2355",
+      "lastmod": "2026-12-22",
       "title": "God’s Kingdom — Brandon, FL — Sat, Jan 9, 2027 - 7:00 PM | Kingdom Circuit",
       "heading": "God’s Kingdom",
       "eventPaths": [
         "/event/christmas-eve-block-party-2026-12-24-hallandale-beach-fb8c88/",
         "/event/kelo-cho-presents-the-worship-after-christmas-2026-12-26-jacksonville-3eca8b/",
-        "/event/kingdom-takeover-2027-2026-12-31-jacksonville-bb12c1/"
+        "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/"
       ]
     },
     "/event/uniti-tour-2026-new-year-s-eve-celebration-2026-12-31-stone-mountain-265672/": {
@@ -48320,8 +48301,8 @@
       ]
     },
     "/shows/brandon-florida/": {
-      "fingerprint": "6bea09d19c068d6c20f73e929dd44e3fff647592f01678997293d79ed3589958",
-      "lastmod": "2026-12-21",
+      "fingerprint": "531d044f75e875cfb866c4eaf08204c44357ec33844c75cd5d8da45a36edff6e",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Brandon, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Brandon",
       "eventPaths": [
@@ -48340,7 +48321,7 @@
       ]
     },
     "/chh/shows/2027/totals/": {
-      "fingerprint": "c4b82e4e385c1d85c093d00f546b98aa6271569562215e78e7f9647b8a0d35a7",
+      "fingerprint": "655e67b77fb1a503d274573f00b936adb22bbd75608a052f117f64e3b852201f",
       "lastmod": "2026-12-22",
       "title": "2027 Christian Hip Hop Concerts | Show Totals by Artist",
       "heading": "2027 CHH Concerts Show Totals by Artist",
@@ -48819,14 +48800,14 @@
       ]
     },
     "/event/1k-phew-live-at-word-of-faith-cathedral-2027-01-28-austell-f99ff0/": {
-      "fingerprint": "3f37c01a51f68b4872a796a85259ee0e703799c7e4f3ed40c2ae8f443e732179",
-      "lastmod": "2026-12-20",
+      "fingerprint": "ddd430904ea6e47669c603cc430e11342878ca62915463b98185658984af4318",
+      "lastmod": "2026-12-22",
       "title": "1K Phew at IGNITE — The Epic Takeover — Austell, GA — Thu, Jan 28, 2027 | Kingdom Circuit",
       "heading": "1K Phew at IGNITE — The Epic Takeover",
       "eventPaths": [
-        "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
         "/event/hip-hop-nights-at-the-rock-box-1k-phew-2027-01-30-san-antonio-3f1b73/",
-        "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/"
+        "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/",
+        "/event/the-big-game-festival-2027-02-13-los-angeles-4c1de2/"
       ]
     },
     "/event/forrest-frank-w-phil-wickham-2027-06-09-raleigh-400601/": {
@@ -49577,8 +49558,8 @@
       ]
     },
     "/shows/deerfield-beach-florida/": {
-      "fingerprint": "b9250630a65e5a6c212e197d595de7c696d7ce2cc8b20983818761640c38a076",
-      "lastmod": "2026-12-21",
+      "fingerprint": "cb1b888641dcf37303a386e1e76c47c1996817d2e66639663cfb0514e32f8922",
+      "lastmod": "2026-12-22",
       "title": "Christian Hip-Hop & Rap Concerts in Deerfield Beach, FL | Kingdom Circuit",
       "heading": "Christian Hip-Hop & Rap Concerts in Deerfield Beach",
       "eventPaths": [
@@ -50220,9 +50201,23 @@
       "eventPaths": [
         "/event/joe-melendrez-catholic-schools-week-assembly-2027-02-03-warminster-d6eb15/"
       ]
+    },
+    "/event/salt-and-light-nights-2027-01-23-tampa-bc60bb/": {
+      "fingerprint": "bf986cdb2f12b19bfe2d547d5642a536ade65224b4093458ea9693b6a947bef1",
+      "lastmod": "2026-12-22",
+      "title": "Salt and Light Nights — Tampa, FL — Sat, Jan 23, 2027 - 6:00 PM | Kingdom Circuit",
+      "heading": "Salt and Light Nights",
+      "eventPaths": [
+        "/event/christmas-eve-block-party-2026-12-24-hallandale-beach-fb8c88/",
+        "/event/god-s-kingdom-2027-01-09-brandon-655f8a/",
+        "/event/kelo-cho-presents-the-worship-after-christmas-2026-12-26-jacksonville-3eca8b/"
+      ]
     }
   },
   "retiredPaths": [
+    "/event/1k-phew-at-ignition-atlanta-2027-02-13-suwanee-af4207/",
+    "/event/1k-phew-at-tbd-2027-02-13-atlanta-af4207/",
+    "/event/1k-phew-live-at-tbd-2027-02-13-atlanta-2deb7a/",
     "/event/altar-ego-at-clear-skies-meadery-2027-01-23-rockville-3e2bbf/",
     "/event/egr-live-jamestown-2026-12-12-jamestown-03d26e/",
     "/event/good-companie-s-3rd-annual-toy-drive-2026-12-19-pomona-b959c2/",
@@ -50238,5 +50233,5 @@
     "/event/stixx-aka-conejo-at-zeyzey-2026-10-15-miami-b00619/",
     "/event/winterslam-charity-tournament-5th-anniversary-2026-12-05-forest-park-eb8be2/"
   ],
-  "publishedAt": "2026-12-22T14:59:29.166369+00:00"
+  "publishedAt": "2026-12-22T15:58:26.353728+00:00"
 }
