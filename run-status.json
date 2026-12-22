@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-21T12:18:07Z",
-  "lastSuccessfulUpdate": "2026-12-21T12:18:07Z",
-  "eventsPublished": 317,
-  "candidatesCollected": 663,
+  "lastAttempt": "2026-12-22T13:59:21Z",
+  "lastSuccessfulUpdate": "2026-12-22T13:59:21Z",
+  "eventsPublished": 314,
+  "candidatesCollected": 670,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,26 +15,14 @@
   "socialSearchArtistsEnabled": 487,
   "freeTextAliasesProtected": 406,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 66,
+  "officialEventsFound": 67,
   "ticketmasterEventsFound": 79,
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
   "instagramQueriesAttempted": 487,
-  "instagramResultsFound": 2,
+  "instagramResultsFound": 0,
   "instagramEventsFound": 0,
   "instagramCandidates": [
-    {
-      "url": "https://www.instagram.com/reel/DgZ8nGcxKny/",
-      "title": "RepJesus | Gawvi » Ride Trending on RepJesus.com https ...",
-      "artists": [
-        "GAWVI"
-      ],
-      "date": "",
-      "city": "",
-      "state": "",
-      "score": 3,
-      "reason": "live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit"
-    },
     {
       "url": "https://www.instagram.com/p/DboKM3GJM4A/",
       "title": "Official EGR 2026 schedule graphic supplied to The Kingdom Circuit and manually transcribed.",
@@ -58,16 +46,6 @@
       "state": "",
       "score": 2,
       "reason": "the known post was not publicly indexed with enough event details"
-    },
-    {
-      "url": "https://www.instagram.com/reel/DK7mqxtpZvk/",
-      "title": "JAYY on Instagram: \"okay isn’t this adorable Hey guys i’m ...",
-      "artists": [],
-      "date": "",
-      "city": "",
-      "state": "",
-      "score": 0,
-      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
@@ -588,7 +566,7 @@
     {
       "name": "Kaden Jordan official tour / Songkick",
       "status": "ok",
-      "eventsFound": 3
+      "eventsFound": 4
     },
     {
       "name": "FLAME Plano official registration",
@@ -649,5 +627,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-21T17:53:34Z"
+  "artistWebsiteMergeAt": "2026-12-22T14:28:31Z"
 }
