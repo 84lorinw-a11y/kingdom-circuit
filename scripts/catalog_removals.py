@@ -218,6 +218,15 @@ def owner_rejected_occurrence(event):
 def withheld_event(event):
     if owner_rejected_occurrence(event):
         return True
+    # The Feb 13 Los Angeles lineup confirms 1K Phew; Suwanee's set is still unverified.
+    # Keep this exact occurrence in review without suppressing other Ignition stops.
+    if event.get("startDate") == "2027-02-13" and (
+        str(event.get("id") or "").removeprefix("manual:") in {
+            "bandsintown:1040595947", "official:540ae4cdd11793a36815",
+        }
+        or str(event.get("bandsintownEventId") or "") == "1040595947"
+    ):
+        return True
     # Artist's November 7 listing explicitly says he is a beat-battle judge,
     # not a performer. Keep the real Flavor Fest concert and other K-Drama sets.
     if event.get("startDate") == "2026-11-07" and (

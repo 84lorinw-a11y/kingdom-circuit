@@ -997,5 +997,99 @@
       ],
       "officialUrl": "https://www.revelreetickets.com/ottawas-only-auzi-stevens"
     }
+  },
+  {
+    "reviewedAt": "2026-12-22",
+    "reviewStatus": "unresolved_schedule_conflict",
+    "publish": false,
+    "excludedEventId": "bandsintown:1040595947",
+    "conflictingEventId": "manual:the-big-game-festival-los-angeles-2027-02-13",
+    "providerEventIds": [
+      "1040595947"
+    ],
+    "reason": "1K Phew remains on Reach Records’ February 13 Atlanta calendar with venue TBD. Ignition’s Atlanta page and official flyer confirm the February 12–13 conference but do not confirm his performance. Godflow’s lineup names him in Los Angeles on February 13. Hold the Suwanee performance pending a confirmed set.",
+    "sources": [
+      "https://www.ignitionstudents.org/atlanta",
+      "https://www.ignitionstudents.org/s/Ignition-Main.png",
+      "https://www.reachrecords.com/artists/1k-phew/",
+      "https://godflowfest.com/",
+      "https://posh.vip/e/godflow-fest-the-big-game-edition"
+    ],
+    "scope": "Only the February 13, 2027 Suwanee performance.",
+    "event": {
+      "id": "bandsintown:1040595947",
+      "title": "1K Phew at Ignition Atlanta",
+      "startDate": "2027-02-13",
+      "startTime": "",
+      "timezone": "America/New_York",
+      "venue": "Peachtree Ridge High School",
+      "address": "1555 Old Peachtree Rd NW",
+      "city": "Suwanee",
+      "state": "GA",
+      "country": "US",
+      "artists": [
+        "1K Phew"
+      ],
+      "headliner": "1K Phew",
+      "eventType": "concert",
+      "status": "scheduled",
+      "ticketUrl": "https://www.bandsintown.com/e/1040595947?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+      "officialUrl": "https://www.ignitionstudents.org/atlanta",
+      "image": "assets/events/ignition-students-2027-tour-portrait-f9478027ec.jpg",
+      "price": "Student registration $20; includes meals, night market and snacks.",
+      "sourceName": "Bandsintown",
+      "sources": [
+        {
+          "name": "Bandsintown",
+          "url": "https://www.bandsintown.com/e/1040595947?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+          "type": "bandsintown_rest",
+          "authority": "artist_calendar",
+          "priority": 74
+        },
+        {
+          "name": "Reach Records - 1K Phew",
+          "url": "https://www.reachrecords.com/artists/1k-phew/",
+          "type": "reach_records",
+          "authority": "artist_label",
+          "priority": 86
+        },
+        {
+          "name": "Reach Records consolidated calendar",
+          "url": "https://www.reachrecords.com/events/",
+          "type": "reach_records",
+          "authority": "artist_label",
+          "priority": 84
+        }
+      ],
+      "confidence": "medium",
+      "bandsintownEventId": "1040595947",
+      "bandsintownArtistId": "12546964",
+      "bandsintownResolvedName": "1K Phew",
+      "bandsintownIdentity": "exact_name_or_alias",
+      "trackedArtist": "1K Phew",
+      "firstSeen": "2026-10-15T15:24:10Z",
+      "legacyEventPaths": [
+        "/event/1k-phew-live-at-tbd-2027-02-13-atlanta-2deb7a/"
+      ],
+      "mergedFromIds": [
+        "official:540ae4cdd11793a36815"
+      ],
+      "ageRestriction": "Student conference for grades 7 through 12 and college students.",
+      "organizer": {
+        "name": "Ignition Student Conference",
+        "url": "https://www.ignitionstudents.org/"
+      },
+      "publicDescription": "1K Phew is scheduled to perform on Saturday at Ignition Atlanta. Student registration includes meals, a night market and snacks.",
+      "eventInstagram": "https://www.instagram.com/ignitionstudents/",
+      "organizerInstagram": "https://www.instagram.com/ignitionstudents/",
+      "scheduleNote": "Saturday conference hours are 9 AM to 8 PM Eastern. The organizer has not announced a performance time for 1K Phew.",
+      "postalCode": "30024",
+      "imageType": "event_artwork",
+      "imageOverride": true,
+      "imagePosition": "center",
+      "detailImageLayout": "portrait",
+      "imageSource": "Official organizer event artwork",
+      "imageSourceUrl": "https://www.ignitionstudents.org/atlanta"
+    }
   }
 ]

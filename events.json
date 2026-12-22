@@ -2708,7 +2708,7 @@
     "status": "scheduled",
     "ticketUrl": "https://events.humanitix.com/flowfest",
     "officialUrl": "https://events.humanitix.com/flowfest",
-    "image": "assets/events/flowfest-greenwood-2026-12-31-portrait.webp",
+    "image": "assets/events/flowfest-greenwood-2026-12-31-ig-DhOo14NBWMF.jpg",
     "price": "Donation-based general admission.",
     "sourceName": "FlowFest official Humanitix listing",
     "sources": [
@@ -2746,9 +2746,16 @@
         "type": "artist_calendar",
         "authority": "artist_calendar",
         "priority": 100
+      },
+      {
+        "name": "Altar Ego Records updated FlowFest lineup flyer",
+        "url": "https://www.instagram.com/p/DhOo14NBWMF/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 125
       }
     ],
-    "lastVerified": "2026-12-16T15:01:50+00:00",
+    "lastVerified": "2026-12-22T15:29:59+00:00",
     "confidence": "high",
     "endDate": "2026-12-31",
     "imageType": "event_artwork",
@@ -2767,7 +2774,8 @@
       "J.List",
       "Free Will",
       "Alexa Michele",
-      "3hre"
+      "3hre",
+      "Just Junn"
     ],
     "officialBill": [
       "Redeemed",
@@ -2779,17 +2787,18 @@
       "J.List",
       "Free Will",
       "Alexa Michele",
-      "3hre"
+      "3hre",
+      "Just Junn"
     ],
     "lineupExplicit": true,
     "imageOverride": true,
     "detailImageLayout": "portrait",
-    "imageSource": "FlowFest official Humanitix portrait flyer",
-    "imageSourceUrl": "https://events.humanitix.com/flowfest",
+    "imageSource": "Altar Ego Records official FlowFest 2026 portrait flyer",
+    "imageSourceUrl": "https://www.instagram.com/p/DhOo14NBWMF/",
     "organizer": "Altar Ego",
-    "publicDescription": "Altar Ego hosts FlowFest at Real Life Church in Greenwood from 6 to 10 PM. Redeemed, Trustie, Infiltrate, Justo Chalaire and Bo Fisher of Altar Ego, #Hero, J.List, Free Will and Alexa Michele perform live. Justo Chalaire’s event listing also names 3hre on the lineup.",
+    "publicDescription": "Altar Ego hosts FlowFest at Real Life Church in Greenwood from 6 to 10 PM. The latest flyer names #Hero, Justo Chalaire, Bo Fisher, Redeemed, J.List, Trustie, Free Will, Just Junn and Alexa Michele. Earlier announcements also billed Infiltrate and 3hre.",
     "authority": "official_event",
-    "auditVerified": "2026-12-16",
+    "auditVerified": "2026-12-22",
     "notes": "October 8: Bo Fisher directly confirmed December 31 in Greenwood to the site owner. Live Humanitix page and its rendered time datetime attribute confirm December 31, 2026 at 6 PM EST, ending 10 PM the same day. Current description names Justo Chalaire and Bo Fisher, with an unnamed surprise guest. Older search snippets naming REDEEMED and Steven Perez are superseded by the current page; do not add unnamed guests. Altar Ego official Instagram bio confirms Justo Chalaire and Bo Fisher as members. Preserve individual billing on this event and associate verified Bo Fisher and Justo Chalaire profiles; no automatic group alias. October 23: owner verified the separate Altar Ego group profile; associate this date with the duo as well as its two confirmed performers. Keep the advertised individual billing intact; do not globally alias solo appearances to the group. December 3: On October 27, organizer Altar Ego explicitly named nine performers, including Redeemed. The artist names supplement the shorter ticket-page description. The November 24 performance post further supports Alexa Michele. The main flyer carries the original event details. December 16: Justo Chalaire’s event 109166484 names 3hre on this bill. Preserve the organizer’s Infiltrate credit without claiming a separate solo set or naming the surprise guest.",
     "confirmedMusicalBilling": [
       "Redeemed",
@@ -2801,7 +2810,8 @@
       "J.List",
       "Free Will",
       "Alexa Michele",
-      "3hre"
+      "3hre",
+      "Just Junn"
     ],
     "sourceEventIds": [
       "https://events.humanitix.com/flowfest",
@@ -3237,81 +3247,6 @@
       "/event/amplify-2027-02-12-north-canton-03cabc/"
     ],
     "legacyEventNotice": "This retreat booking is a private event and is not open to the public."
-  },
-  {
-    "id": "bandsintown:1040595947",
-    "title": "1K Phew at Ignition Atlanta",
-    "startDate": "2027-02-13",
-    "startTime": "",
-    "timezone": "America/New_York",
-    "venue": "Peachtree Ridge High School",
-    "address": "1555 Old Peachtree Rd NW",
-    "city": "Suwanee",
-    "state": "GA",
-    "country": "US",
-    "artists": [
-      "1K Phew"
-    ],
-    "headliner": "1K Phew",
-    "eventType": "concert",
-    "status": "scheduled",
-    "ticketUrl": "https://www.bandsintown.com/e/1040595947?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-    "officialUrl": "https://www.ignitionstudents.org/atlanta",
-    "image": "assets/events/ignition-students-2027-tour-portrait-f9478027ec.jpg",
-    "price": "Student registration $20; includes meals, night market and snacks.",
-    "sourceName": "Bandsintown",
-    "sources": [
-      {
-        "name": "Bandsintown",
-        "url": "https://www.bandsintown.com/e/1040595947?app_id=js_kingdomcircuit.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-        "type": "bandsintown_rest",
-        "authority": "artist_calendar",
-        "priority": 74
-      },
-      {
-        "name": "Reach Records - 1K Phew",
-        "url": "https://www.reachrecords.com/artists/1k-phew/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 86
-      },
-      {
-        "name": "Reach Records consolidated calendar",
-        "url": "https://www.reachrecords.com/events/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 84
-      }
-    ],
-    "confidence": "medium",
-    "bandsintownEventId": "1040595947",
-    "bandsintownArtistId": "12546964",
-    "bandsintownResolvedName": "1K Phew",
-    "bandsintownIdentity": "exact_name_or_alias",
-    "trackedArtist": "1K Phew",
-    "firstSeen": "2026-10-15T15:24:10Z",
-    "legacyEventPaths": [
-      "/event/1k-phew-live-at-tbd-2027-02-13-atlanta-2deb7a/"
-    ],
-    "mergedFromIds": [
-      "official:540ae4cdd11793a36815"
-    ],
-    "ageRestriction": "Student conference for grades 7 through 12 and college students.",
-    "organizer": {
-      "name": "Ignition Student Conference",
-      "url": "https://www.ignitionstudents.org/"
-    },
-    "publicDescription": "1K Phew is scheduled to perform on Saturday at Ignition Atlanta. Student registration includes meals, a night market and snacks.",
-    "eventInstagram": "https://www.instagram.com/ignitionstudents/",
-    "organizerInstagram": "https://www.instagram.com/ignitionstudents/",
-    "scheduleNote": "Saturday conference hours are 9 AM to 8 PM Eastern. The organizer has not announced a performance time for 1K Phew.",
-    "postalCode": "30024",
-    "imageType": "event_artwork",
-    "imageOverride": true,
-    "imagePosition": "center",
-    "detailImageLayout": "portrait",
-    "imageSource": "Official organizer event artwork",
-    "imageSourceUrl": "https://www.ignitionstudents.org/atlanta"
   },
   {
     "id": "manual:808-beezy-bandsintown-108856576",
@@ -27412,6 +27347,81 @@
     "imageSource": "Pepperdine University’s 2027 Worship Summit artwork",
     "imageSourceUrl": "https://www.pepperdine.edu/newsroom/images/main/2027-worship-summit-550x550.png",
     "detailImageLayout": "square"
+  },
+  {
+    "id": "manual:salt-and-light-nights-tampa-2027-01-23",
+    "title": "Salt and Light Nights",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "startTime": "18:00",
+    "doorsTime": "17:30",
+    "endTime": "19:30",
+    "startDateTime": "2027-01-23T18:00:00-05:00",
+    "endDateTime": "2027-01-23T19:30:00-05:00",
+    "timezone": "America/New_York",
+    "venue": "Cafe Hey",
+    "address": "1540 N Franklin St",
+    "postalCode": "33602",
+    "city": "Tampa",
+    "state": "FL",
+    "country": "US",
+    "artists": [
+      "Zenwi"
+    ],
+    "unconfirmedArtists": [
+      "Zenwi"
+    ],
+    "advertisedBilling": [],
+    "officialBill": [],
+    "confirmedMusicalBilling": [],
+    "organizer": "Azenwi 4 Africa",
+    "organizerWebsite": "https://zenwi.me/salt-and-light-nights",
+    "eventType": "concert",
+    "status": "scheduled",
+    "lineupExplicit": false,
+    "lineupStatus": "to_be_announced",
+    "musicConfirmed": true,
+    "detailsPending": true,
+    "officialUrl": "https://zenwi.me/salt-and-light-nights",
+    "ticketUrl": "",
+    "price": "$20 according to the organizer’s flyer.",
+    "ageRestriction": "Ages 16 and up. Guests under 18 must attend with a guardian over 18.",
+    "publicDescription": "Azenwi 4 Africa hosts a fundraiser at Cafe Hey with coffee, tea and live music. Doors open at 5:30 PM. Zenwi’s event page gives a 6 PM start. The artist lineup is still to be announced.",
+    "scheduleDetails": [
+      {
+        "label": "Event hours",
+        "text": "Doors at 5:30 PM. Zenwi’s event page lists a 6 PM start, and the Instagram flyer lists a 7:30 PM end."
+      }
+    ],
+    "sourceName": "Zenwi’s official event page and Azenwi 4 Africa flyer",
+    "authority": "official_event",
+    "confidence": "high",
+    "firstSeen": "2026-12-22",
+    "lastVerified": "2026-12-22T15:29:59+00:00",
+    "auditVerified": "2026-12-22",
+    "sources": [
+      {
+        "name": "Zenwi official event details",
+        "url": "https://zenwi.me/salt-and-light-nights",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 135
+      },
+      {
+        "name": "Zenwi shares the fundraiser flyer",
+        "url": "https://www.instagram.com/p/DhPFcpMs2of/",
+        "authority": "official_organizer",
+        "type": "manual_verified",
+        "priority": 125
+      }
+    ],
+    "image": "assets/events/salt-and-light-nights-tampa-2027-01-23.png",
+    "imageType": "event_artwork",
+    "imagePosition": "center",
+    "imageOverride": true,
+    "detailImageLayout": "portrait",
+    "imageSource": "Official Salt and Light Nights flyer on Zenwi’s event page",
+    "imageSourceUrl": "https://zenwi.me/salt-and-light-nights"
   },
   {
     "id": "manual:christian-rap-celebration-nashville-20261226",
