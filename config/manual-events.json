@@ -25319,7 +25319,9 @@
       "Travy",
       "Apflex",
       "Tay Stunna",
-      "Andres Calles"
+      "Andres Calles",
+      "Christian Lane",
+      "Kidd Kaiden"
     ],
     "advertisedBilling": [
       "zealous.",
@@ -25327,7 +25329,9 @@
       "Travy",
       "Apflex",
       "Tay Stunna",
-      "Andres Calles"
+      "Andres Calles",
+      "Christian Lane",
+      "Kidd Kaiden"
     ],
     "officialBill": [
       "zealous.",
@@ -25335,28 +25339,37 @@
       "Travy",
       "Apflex",
       "Tay Stunna",
-      "Andres Calles"
+      "Andres Calles",
+      "Christian Lane",
+      "Kidd Kaiden"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "eventType": "festival",
     "status": "scheduled",
-    "officialUrl": "https://journeydowntown.com/catering-inventory/p/encounter-festival-8-january-2027",
-    "ticketUrl": "https://journeydowntown.com/catering-inventory/p/encounter-festival-8-january-2027",
+    "officialUrl": "https://app.eventuallyticketing.com/e/22352",
+    "ticketUrl": "https://app.eventuallyticketing.com/e/22352",
     "image": "assets/events/encounter-festival-vacaville-2027-01-08-original.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
     "imageSource": "Journey Downtown official event page original artwork",
     "imageSourceUrl": "https://journeydowntown.com/catering-inventory/p/encounter-festival-8-january-2027",
-    "sourceName": "Journey Downtown official event page",
+    "sourceName": "Journey Downtown tickets and Encounter Festival announcements",
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-04",
-    "lastVerified": "2026-11-07",
-    "auditVerified": "2026-11-24",
+    "lastVerified": "2026-12-23T20:09:55+00:00",
+    "auditVerified": "2026-12-23",
     "editorialBatch": "2026-11-07-owner-approved-missing-shows",
     "sources": [
+      {
+        "name": "Journey Downtown ticket listing and schedule",
+        "url": "https://app.eventuallyticketing.com/e/22352",
+        "type": "manual_verified",
+        "authority": "official_event",
+        "priority": 145
+      },
       {
         "name": "Encounter Festival artist flyers",
         "url": "https://www.youtube.com/post/UgkxGxvvl7htkvAVHbXpv7eqbYlHG-ToLE1s",
@@ -25377,6 +25390,27 @@
         "type": "manual_verified",
         "authority": "official_event",
         "priority": 125
+      },
+      {
+        "name": "Christian Lane’s eight-artist lineup",
+        "url": "https://www.instagram.com/p/DhTTyj2FE4e/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 135
+      },
+      {
+        "name": "Encounter Festival announces Kidd Kaiden",
+        "url": "https://www.instagram.com/p/DgX6qA0zN33/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
+      },
+      {
+        "name": "Encounter Festival announces Christian Lane",
+        "url": "https://www.instagram.com/reel/DgFjea2zD5T/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
       }
     ],
     "startDateTime": "2027-01-08T18:00:00-08:00",
@@ -25385,17 +25419,29 @@
     "ageRestriction": "All ages",
     "detailImageLayout": "portrait",
     "venueUrl": "https://journeydowntown.com/",
-    "publicDescription": "Encounter Festival brings Christian rap, hip hop, pop and indie music to Journey Downtown. Andres Calles opens. The lineup features headliner zealous. alongside Elijah Sosa, Travy, Apflex and Tay Stunna. Doors open at 5:30 PM and music starts at 6 PM. All ages are welcome.",
-    "notes": "Owner approved addition November 7. The FULL original official venue-linked flyer explicitly says January 8, 2027, doors 5:30 PM and starts 6:00 PM. Earlier cropped screenshot review missed the start line; the full original is authoritative. The artist flyers confirm six performers. The end time and checkout total are unannounced. Price from current venue page is display-only. Preserve November 4 discovery.",
+    "publicDescription": "Christian Lane and Kidd Kaiden join zealous., Elijah Sosa, Travy, Apflex, Tay Stunna and Andres Calles at Journey Downtown. The all-ages festival features Christian rap, hip-hop, pop and indie music. Doors open at 5:30 PM. The venue lists music from 6 to 10:30 PM Pacific.",
+    "notes": "Owner approved addition November 7. The FULL original official venue-linked flyer explicitly says January 8, 2027, doors 5:30 PM and starts 6:00 PM. Earlier cropped screenshot review missed the start line; the full original is authoritative. The artist flyers confirm six performers. The end time and checkout total are unannounced. Price from current venue page is display-only. Preserve November 4 discovery. December 23 update. Christian Lane’s flyer and the festival confirm eight acts. Journey Downtown’s ticket listing and its original flyer both distinguish 5:30 PM doors from the 6 PM start. The artist’s setlist graphic uses the earlier time. Use the ticketed hours.",
     "confirmedMusicalBilling": [
       "zealous.",
       "Elijah Sosa",
       "Travy",
       "Apflex",
       "Tay Stunna",
-      "Andres Calles"
+      "Andres Calles",
+      "Christian Lane",
+      "Kidd Kaiden"
     ],
-    "headliner": "zealous."
+    "headliner": "zealous.",
+    "ticketUrlVerified": true,
+    "eventInstagram": "https://www.instagram.com/encounter_festival/",
+    "endTime": "22:30",
+    "endDateTime": "2027-01-08T22:30:00-08:00",
+    "sourceEventIds": [
+      "https://app.eventuallyticketing.com/e/22352",
+      "https://www.instagram.com/p/DhTTyj2FE4e/",
+      "https://www.instagram.com/p/DgX6qA0zN33/",
+      "https://www.instagram.com/reel/DgFjea2zD5T/"
+    ]
   },
   {
     "id": "gospel-melodies-virginia-beach-2027-03-27",
@@ -25676,19 +25722,25 @@
     "state": "CA",
     "country": "US",
     "artists": [
-      "1K Phew"
+      "1K Phew",
+      "Yasmine Jinelle",
+      "WHATUPRG"
     ],
     "advertisedBilling": [
       "1K Phew",
       "Ayzha Nyree",
       "TYTIST",
-      "Celena Lena"
+      "Celena Lena",
+      "Yasmine Jinelle",
+      "WHATUPRG"
     ],
     "officialBill": [
       "1K Phew",
       "Ayzha Nyree",
       "TYTIST",
-      "Celena Lena"
+      "Celena Lena",
+      "Yasmine Jinelle",
+      "WHATUPRG"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
@@ -25701,28 +25753,31 @@
     "organizerUrl": "https://themanupclub.org/",
     "organizerWebsite": "https://themanupclub.org/",
     "eventInstagram": "https://www.instagram.com/godflow_fest/",
-    "publicNotice": "The festival has announced its first performers. More artists may follow.",
-    "publicDescription": "1K Phew, Ayzha Nyree, TYTIST and Celena Lena perform at Godflow Fest in Los Angeles. Sis N Lil Bro host the festival. The Man Up Club presents the event with Releve’ Entertainment and Youth Edutainment League. The program also includes athlete faith stories and community activities.",
+    "publicNotice": "The festival plans to announce more artists.",
+    "publicDescription": "1K Phew, Yasmine Jinelle, WHATUPRG, Ayzha Nyree, TYTIST and Celena Lena perform at Godflow Fest in Los Angeles. Sis N Lil Bro host the festival. The Man Up Club presents the event with Releve’ Entertainment and Youth Edutainment League. The program also includes athlete testimonies and community activities.",
     "refundPolicy": "Check the current refund terms on POSH before buying tickets.",
     "image": "assets/events/DfvAblBFlch-portrait-dc4663f6ac.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
     "detailImageLayout": "portrait",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "imageSource": "The Man Up Club’s original Instagram event flyer",
     "imageSourceUrl": "https://www.instagram.com/p/DfvAblBFlch/",
     "sourceName": "Godflow Fest, The Man Up Club and POSH",
     "authority": "official_event",
     "confidence": "high",
     "firstSeen": "2026-11-07",
-    "lastVerified": "2026-12-16T22:55:55+00:00",
-    "auditVerified": "2026-12-16",
+    "lastVerified": "2026-12-23T20:09:55+00:00",
+    "auditVerified": "2026-12-23",
     "editorialBatch": "2026-11-07-three-owner-approved-shows",
     "sourceEventIds": [
       "eventbrite:2004243732958",
       "https://www.instagram.com/p/DgtObkQn70P/",
       "https://www.instagram.com/p/DglfpaTkmUm/",
-      "https://www.instagram.com/p/DgjBhLMEizf/"
+      "https://www.instagram.com/p/DgjBhLMEizf/",
+      "https://www.instagram.com/p/DhQoKYBEkBb/",
+      "https://www.instagram.com/p/DhRcpaznjbP/",
+      "https://www.instagram.com/p/DhB2vbmnizV/"
     ],
     "sources": [
       {
@@ -25780,17 +25835,40 @@
         "authority": "official_organizer",
         "type": "manual_verified",
         "priority": 135
+      },
+      {
+        "name": "Godflow Fest announces Yasmine Jinelle",
+        "url": "https://www.instagram.com/p/DhQoKYBEkBb/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
+      },
+      {
+        "name": "Godflow Fest announces WHATUPRG",
+        "url": "https://www.instagram.com/p/DhRcpaznjbP/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
+      },
+      {
+        "name": "Godflow Fest announces 1K Phew",
+        "url": "https://www.instagram.com/p/DhB2vbmnizV/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
       }
     ],
-    "notes": "Owner approved November 7 despite lineup TBA. CHH/urban gospel performances explicitly confirmed by organizer. No fabricated TBA performer or XROSS performer: XROSS is an organizer contact only. No numeric ticket price, age limit or venue website verified. Preserve authentic landscape artwork without generating/reconstructing a portrait. On December 3, the organizer’s ticket and replacement event flyer identified this event as Godflow Fest - The Big Game Edition. The Man Up Club also names it The Big Game Festival. As of December 10, the organizer and performers have announced live sets by Ayzha Nyree, TYTIST and Celena Lena. On December 16 the festival linked to POSH. Eventbrite returned 404. Its no-refunds language was specific to that listing. The organizer identifies Sis N Lil Bro as hosts and confirms $50 GA and $100 VIP. The official festival lineup now bills 1K Phew. Sis N Lil Bro are credited as hosts.",
+    "notes": "Owner approved November 7 despite lineup TBA. CHH/urban gospel performances explicitly confirmed by organizer. No fabricated TBA performer or XROSS performer: XROSS is an organizer contact only. No numeric ticket price, age limit or venue website verified. Preserve authentic landscape artwork without generating/reconstructing a portrait. On December 3, the organizer’s ticket and replacement event flyer identified this event as Godflow Fest - The Big Game Edition. The Man Up Club also names it The Big Game Festival. As of December 10, the organizer and performers have announced live sets by Ayzha Nyree, TYTIST and Celena Lena. On December 16 the festival linked to POSH. Eventbrite returned 404. Its no-refunds language was specific to that listing. The organizer identifies Sis N Lil Bro as hosts and confirms $50 GA and $100 VIP. The official festival lineup now bills 1K Phew. Sis N Lil Bro are credited as hosts. December 23 update. Godflow’s Los Angeles lineup and December 22 announcements confirm Yasmine Jinelle and WHATUPRG. Sis N Lil Bro remain the hosts.",
     "confirmedMusicalBilling": [
       "1K Phew",
       "Ayzha Nyree",
       "TYTIST",
-      "Celena Lena"
+      "Celena Lena",
+      "Yasmine Jinelle",
+      "WHATUPRG"
     ],
     "price": "$50 general admission, $100 VIP",
-    "description": "1K Phew, Ayzha Nyree, TYTIST and Celena Lena perform at Godflow Fest in Los Angeles. Sis N Lil Bro host the festival. The Man Up Club presents the event with Releve’ Entertainment and Youth Edutainment League. The program also includes athlete faith stories and community activities."
+    "description": "1K Phew, Yasmine Jinelle, WHATUPRG, Ayzha Nyree, TYTIST and Celena Lena perform at Godflow Fest in Los Angeles. Sis N Lil Bro host the festival. The Man Up Club presents the event with Releve’ Entertainment and Youth Edutainment League. The program also includes athlete testimonies and community activities."
   },
   {
     "id": "hookd-on-god-sacramento-2026-11-20",
@@ -37394,7 +37472,8 @@
     "artists": [
       "Alex Jean",
       "Jon Keith",
-      "De La Cruz"
+      "De La Cruz",
+      "Kaden Jordan"
     ],
     "officialBill": [
       "for KING + COUNTRY",
@@ -37410,7 +37489,10 @@
       "Madison Ryann Ward",
       "De La Cruz",
       "Madalyn Rae",
-      "Gabe Von Oven"
+      "Gabe Von Oven",
+      "Hailey Hutcheson",
+      "Kaden Jordan",
+      "Grace Runkle"
     ],
     "advertisedBilling": [
       "for KING + COUNTRY",
@@ -37426,7 +37508,10 @@
       "Madison Ryann Ward",
       "De La Cruz",
       "Madalyn Rae",
-      "Gabe Von Oven"
+      "Gabe Von Oven",
+      "Hailey Hutcheson",
+      "Kaden Jordan",
+      "Grace Runkle"
     ],
     "confirmedMusicalBilling": [
       "for KING + COUNTRY",
@@ -37442,27 +37527,30 @@
       "Madison Ryann Ward",
       "De La Cruz",
       "Madalyn Rae",
-      "Gabe Von Oven"
+      "Gabe Von Oven",
+      "Hailey Hutcheson",
+      "Kaden Jordan",
+      "Grace Runkle"
     ],
     "lineupExplicit": true,
     "musicConfirmed": true,
     "liveCHHMusicalPerformanceConfirmed": true,
     "eventType": "festival",
     "status": "scheduled",
-    "description": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. Thursday’s Next Gen Stage lineup also features De La Cruz at 10:15 AM, Madalyn Rae at 11 AM and Gabe Von Oven at 1:15 PM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
-    "publicDescription": "Jon Keith headlines the Next Gen Stage on Saturday, July 17, from 2:30 to 3:30 PM Eastern. Alex Jean plays the Next Gen Stage on Thursday from 2:30 to 3:30 PM and the Main Stage on Friday from 4 to 4:45 PM. Thursday’s Next Gen Stage lineup also features De La Cruz at 10:15 AM, Madalyn Rae at 11 AM and Gabe Von Oven at 1:15 PM. Other performers include for KING + COUNTRY, DOE, Joe L Barnes, Gable Price & Friends, Set for the Fall, Keep Warm, Jamie MacDonald, Bodie. and Madison Ryann Ward.",
+    "description": "Kaden Jordan opens the Next Gen Stage on Friday, July 16, at 10:15 AM. Jon Keith plays that stage on Saturday at 2:30 PM. Alex Jean plays the Next Gen Stage on Thursday at 2:30 PM and the Main Stage on Friday at 4 PM. De La Cruz opens Thursday at 10:15 AM. All times are Eastern.",
+    "publicDescription": "Kaden Jordan opens the Next Gen Stage on Friday, July 16, at 10:15 AM. Jon Keith plays that stage on Saturday at 2:30 PM. Alex Jean plays the Next Gen Stage on Thursday at 2:30 PM and the Main Stage on Friday at 4 PM. De La Cruz opens Thursday at 10:15 AM. All times are Eastern.",
     "scheduleDetails": [
       {
         "label": "Thursday, July 15",
-        "text": "De La Cruz plays the Next Gen Stage from 10:15 to 10:55 AM, followed by Madalyn Rae from 11 to 11:45 AM. Set for the Fall plays the Woods Stage at 11:15 AM. Gable Price & Friends play the Next Gen Stage at noon and the Main Stage at 5:15 PM. Gabe Von Oven performs on the Next Gen Stage from 1:15 to 2:05 PM. Alex Jean follows from 2:30 to 3:30 PM, while DOE plays the Woods Stage. for KING + COUNTRY plays the Main Stage from 9:30 to 11 PM."
+        "text": "De La Cruz plays the Next Gen Stage from 10:15 to 10:55 AM, followed by Madalyn Rae from 11 to 11:45 AM. Set for the Fall plays the Woods Stage at 11:15 AM. Gable Price & Friends play the Next Gen Stage at noon and the Main Stage at 5:15 PM. Gabe Von Oven performs on the Next Gen Stage from 1:15 to 2:05 PM. Alex Jean follows from 2:30 to 3:30 PM, while DOE plays the Woods Stage. for KING + COUNTRY plays the Main Stage from 9:15 to 11 PM."
       },
       {
         "label": "Friday, July 16",
-        "text": "Keep Warm plays the Next Gen Stage at 1:15 PM, followed by Bodie. from 2:30 to 3:30 PM. Alex Jean plays the Main Stage from 4 to 4:45 PM. Jamie MacDonald takes the Main Stage at 7:30 PM."
+        "text": "Kaden Jordan plays the Next Gen Stage from 10:15 to 10:55 AM. Grace Runkle follows at noon, Keep Warm at 1:15 PM and Bodie. at 2:30 PM. Alex Jean plays the Main Stage from 4 to 4:45 PM. Jamie MacDonald closes the Main Stage from 7:30 to 8:40 PM."
       },
       {
         "label": "Saturday, July 17",
-        "text": "Jon Keith headlines the Next Gen Stage from 2:30 to 3:30 PM. Joe L Barnes plays the Woods Stage at the same time. On the Main Stage, Bodie. performs from 3:30 to 4 PM and Madison Ryann Ward from 4 to 4:50 PM."
+        "text": "Hailey Hutcheson plays the Next Gen Stage from 1:15 to 2:05 PM. Jon Keith follows from 2:30 to 3:30 PM while Joe L Barnes plays the Woods Stage. On the Main Stage, Bodie. performs from 3:30 to 4 PM and Madison Ryann Ward from 4 to 4:50 PM."
       },
       {
         "label": "Entry",
@@ -37478,17 +37566,17 @@
       "name": "Alive Music Festival",
       "url": "https://www.alive.org/"
     },
-    "image": "assets/events/alive-music-festival-mineral-city-2027-07-15-ig-DhGPZEHpex9.jpg",
+    "image": "assets/events/alive-music-festival-mineral-city-2027-07-15-ig-DhTHXbjFnJv.jpg",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "imageOverride": true,
     "detailImageLayout": "portrait",
-    "imageSource": "Alive Festival full July 15–17 lineup with Gabe Von Oven, December 18 update",
-    "imageSourceUrl": "https://www.instagram.com/p/DhGPZEHpex9/?img_index=2",
-    "authority": "official_organizer",
+    "imageSource": "Alive Music Festival’s July 15–17 lineup flyer published December 23, 2026",
+    "imageSourceUrl": "https://www.instagram.com/p/DhTHXbjFnJv/?img_index=2",
+    "authority": "official_festival",
     "confidence": "high",
-    "lastVerified": "2026-12-21T17:09:09+00:00",
-    "auditVerified": "2026-12-21",
+    "lastVerified": "2026-12-23T20:09:55+00:00",
+    "auditVerified": "2026-12-23",
     "firstSeen": "2026-12-01T18:32:52.712912+00:00",
     "sources": [
       {
@@ -37616,6 +37704,27 @@
         "type": "manual_verified",
         "authority": "official_organizer",
         "priority": 125
+      },
+      {
+        "name": "Alive announces Hailey Hutcheson",
+        "url": "https://www.instagram.com/p/DhN9yjYlkYn/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
+      },
+      {
+        "name": "Alive announces Kaden Jordan",
+        "url": "https://www.instagram.com/p/DhQilTplqVp/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
+      },
+      {
+        "name": "Alive announces Grace Runkle and shares updated lineup",
+        "url": "https://www.instagram.com/p/DhTHXbjFnJv/?img_index=2",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 135
       }
     ],
     "sourceEventIds": [
@@ -37629,7 +37738,10 @@
       "https://www.alive.org/schedule/",
       "https://www.instagram.com/p/DgyPkHDjbkN/",
       "https://www.alive.org/lineup/",
-      "https://www.instagram.com/p/DhGPZEHpex9/?img_index=2"
+      "https://www.instagram.com/p/DhGPZEHpex9/?img_index=2",
+      "https://www.instagram.com/p/DhN9yjYlkYn/",
+      "https://www.instagram.com/p/DhQilTplqVp/",
+      "https://www.instagram.com/p/DhTHXbjFnJv/?img_index=2"
     ]
   },
   {
@@ -51636,5 +51748,94 @@
     "imageSource": "Joe Melendrez official artist portrait",
     "imageSourceUrl": "https://images.squarespace-cdn.com/content/v1/5b2c9edb36099bba38755ef6/1b820e09-f4ff-4a46-b80f-73ad37802125/Joe_2021-17+copy.jpg?format=1500w",
     "detailImageLayout": "portrait"
+  },
+  {
+    "id": "new-years-revival-watch-night-corbin-2026-12-31",
+    "title": "New Year’s Revival Watch Night with J. TRUTH",
+    "startDate": "2026-12-31",
+    "endDate": "2027-01-01",
+    "startTime": "21:00",
+    "endTime": "00:00",
+    "timezone": "America/New_York",
+    "startDateTime": "2026-12-31T21:00:00-05:00",
+    "endDateTime": "2027-01-01T00:00:00-05:00",
+    "venue": "Upper Room Revival Center",
+    "address": "109 Fairview Street",
+    "city": "Corbin",
+    "state": "KY",
+    "postalCode": "40701",
+    "country": "US",
+    "artists": [
+      "J. TRUTH"
+    ],
+    "headliner": "",
+    "advertisedBilling": [
+      "J. TRUTH"
+    ],
+    "officialBill": [
+      "J. TRUTH"
+    ],
+    "confirmedMusicalBilling": [],
+    "unconfirmedArtists": [
+      "J. TRUTH"
+    ],
+    "lineupExplicit": false,
+    "musicConfirmed": false,
+    "liveCHHMusicalPerformanceConfirmed": false,
+    "eventType": "church",
+    "status": "scheduled",
+    "authority": "official_artist",
+    "confidence": "high",
+    "officialUrl": "https://www.instagram.com/p/DhR1L_wOetk/",
+    "ticketUrl": "",
+    "ticketUrlVerified": false,
+    "firstSeen": "2026-12-23T20:09:55+00:00",
+    "lastVerified": "2026-12-23T20:09:55+00:00",
+    "auditVerified": "2026-12-23",
+    "publicDescription": "Christian hip-hop artist J. TRUTH joins evangelist Patrick J. Stanley for worship and preaching at Upper Room Revival Center in Corbin. The Watch Night service runs from 9 PM Eastern on New Year’s Eve until midnight.",
+    "publicNotice": "J. TRUTH is a featured guest. The organizers have not announced a separate rap set.",
+    "detailsPending": true,
+    "sourceEventIds": [
+      "new-years-revival-watch-night-corbin-2026-12-31",
+      "https://www.instagram.com/p/DhR1L_wOetk/"
+    ],
+    "sources": [
+      {
+        "name": "J. TRUTH and Patrick J. Stanley announce Watch Night",
+        "url": "https://www.instagram.com/p/DhR1L_wOetk/",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 135
+      },
+      {
+        "name": "Upper Room Revival Center address",
+        "url": "https://urrcministries.org/",
+        "type": "manual_verified",
+        "authority": "official_organizer",
+        "priority": 120
+      },
+      {
+        "name": "Watch Night announcement on Facebook",
+        "url": "https://www.facebook.com/pastorpatrickjstanley/posts/pfbid0ZE3LdMv8qykownQz9BBWja9PNse81TyW3vttriMeJN8potpFUx9HCPYLgj2ZMKEYl",
+        "type": "manual_verified",
+        "authority": "official_artist",
+        "priority": 120
+      }
+    ],
+    "organizer": {
+      "name": "Upper Room Revival Center",
+      "url": "https://urrcministries.org/"
+    },
+    "organizerWebsite": "https://urrcministries.org/",
+    "venueUrl": "https://urrcministries.org/",
+    "sourceName": "J. TRUTH and evangelist Patrick J. Stanley",
+    "description": "Christian hip-hop artist J. TRUTH joins evangelist Patrick J. Stanley for worship and preaching at Upper Room Revival Center in Corbin. The Watch Night service runs from 9 PM Eastern on New Year’s Eve until midnight.",
+    "image": "assets/events/new-years-revival-watch-night-corbin-2026-12-31-ig-DhR1L_wOetk.jpg",
+    "imageSource": "Watch Night flyer shared by Patrick J. Stanley and J. TRUTH",
+    "imageSourceUrl": "https://www.instagram.com/p/DhR1L_wOetk/",
+    "detailImageLayout": "portrait",
+    "imageOverride": true,
+    "imagePosition": "center",
+    "imageType": "event_artwork"
   }
 ]
