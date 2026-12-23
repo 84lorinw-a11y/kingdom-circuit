@@ -81,6 +81,9 @@ def validate(row, mode, date):
 
 
 def plan(status, deployed, date):
+    latest = status["latest"]
+    check(latest.get("mode") in ("full", "dates"), "Unexpected latest mode")
+    validate(latest, latest["mode"], date)
     selected = {}
     for mode in ("full", "dates"):
         key = f"{mode}:{date}"
@@ -94,15 +97,27 @@ def plan(status, deployed, date):
                            row.get("day") == date and row.get("conclusion") in
                            ("failure", "cancelled", "timed_out", "action_required") and
                            str(row.get("runId", "")).isdigit() and
+                           selected["full"].get("conclusion") == "success" and
                            int(selected["full"]["runId"]) > int(row["runId"]))
+        # A successful build-only recovery can publish a saved full scan. This
+        # selects evidence only; prepare() still requires the original discovery
+        # artifact, saved-source ancestry and every gate on the live recovery.
+        recovered_full = (mode == "full" and latest["mode"] == "dates" and
+                          row.get("mode") == "full" and row.get("day") == date and
+                          row.get("attemptedCatalogDay") == date and
+                          row.get("conclusion") in ("failure", "cancelled", "timed_out") and
+                          row.get("stages", {}).get("collection") == "success" and
+                          row.get("stages", {}).get("source_save") == "success" and
+                          str(row.get("runId", "")).isdigit() and
+                          int(latest["runId"]) > int(row["runId"]))
         if recovered_dates:
             row = selected["full"]
+        elif recovered_full:
+            release(row)
+            row = {**row, "publicationRecoveredBy": release(latest)}
         else:
             validate(row, mode, date)
         selected[mode] = row
-    latest = status["latest"]
-    check(latest["mode"] in selected, "Unexpected latest mode")
-    validate(latest, latest["mode"], date)
     check(str(deployed["run_id"]) == str(latest["runId"]) and
           deployed["conclusion"] == "success" and deployed["stages"] == latest["stages"],
           "Deploy and daily receipts disagree")
@@ -116,7 +131,10 @@ def audit(row):
     base = f"actions/runs/{run}"
     steps = {s["name"]: s["conclusion"] for j in get(f"{base}/attempts/{attempt}/jobs")["jobs"]
              for s in j["steps"]}
-    for gate in GATES:
+    collection_only = bool(row.get("publicationRecoveredBy"))
+    required = ("Verify every collection stage belongs to this pass and current roster",
+                "Validate refreshed source before publication", "Save refreshed event data") if collection_only else GATES
+    for gate in required:
         check(steps.get(gate) == "success", f"Run {run} missing gate {gate}")
     listing = get(base + "/artifacts?per_page=100")["artifacts"]
     match = [a for a in listing if a["name"] == f"publication-audit-{run}-{attempt}" and not a["expired"]]
@@ -127,15 +145,20 @@ def audit(row):
             item, = [i for i in z.infolist() if Path(i.filename).name == name]
             check(item.file_size < 20_000_000, "Unexpected size of " + name)
             return json.loads(z.read(item))
-        build = file("publication-audit.json")
-        live = file("live-publication-audit.json")
-        for test in (build, live):
-            check(test["status"] in ("pass", "passed") and not test["errors"] and
-                  test["releaseId"] == release(row) and test["asOf"] == row["catalogDay"],
-                  f"Release artifact failed for run {run}")
-        capacity = build["artifactCapacity"]
-        check(0 < capacity["bytes"] <= 900_000_000 and not capacity.get("errors"), "Invalid artifact capacity")
-        result = {"bytes": capacity["bytes"], "shows": build["currentEvents"], "release": release(row)}
+        result = {"release": release(row)}
+        if collection_only:
+            result["publicationRecoveredBy"] = row["publicationRecoveredBy"]
+            result["originalConclusion"] = row["conclusion"]
+        else:
+            build = file("publication-audit.json")
+            live = file("live-publication-audit.json")
+            for test in (build, live):
+                check(test["status"] in ("pass", "passed") and not test["errors"] and
+                      test["releaseId"] == release(row) and test["asOf"] == row["catalogDay"],
+                      f"Release artifact failed for run {run}")
+            capacity = build["artifactCapacity"]
+            check(0 < capacity["bytes"] <= 900_000_000 and not capacity.get("errors"), "Invalid artifact capacity")
+            result.update(bytes=capacity["bytes"], shows=build["currentEvents"])
         if row["mode"] == "full":
             receipt = file("discovery-receipt.json")
             check(receipt["status"] in ("complete", "complete_with_limitations") and not receipt["errors"],
@@ -161,6 +184,7 @@ def prepare(r):
     status = read("daily-publication-status.json")
     selected = plan(status, read("live-deploy-status.json"), r["day"])
     r["datesCoveredByFull"] = selected["dates"]["mode"] == "full"
+    r["fullPublicationRecovered"] = bool(selected["full"].get("publicationRecoveredBy"))
     if r["datesCoveredByFull"]:
         original = status["completed"]["dates:" + r["day"]]
         r["originalDatesAttempt"] = {k: original[k] for k in ("runId", "conclusion", "day", "mode")}
@@ -177,7 +201,7 @@ def prepare(r):
     if full != current:
         relation = get(f"compare/{full}...{current}?per_page=1")
         check(relation["merge_base_commit"]["sha"] == full, "Latest source does not include full discovery")
-    r["capacityWarning"] = max(a["bytes"] for a in results.values()) >= 750_000_000
+    r["capacityWarning"] = max(a["bytes"] for a in results.values() if "bytes" in a) >= 750_000_000
     if "GITHUB_OUTPUT" in os.environ:
         with open(os.environ["GITHUB_OUTPUT"], "a") as out:
             print("source=" + current, file=out)
