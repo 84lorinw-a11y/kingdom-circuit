@@ -1892,7 +1892,7 @@
         "priority": 130
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -2532,7 +2532,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "artist",
     "imagePosition": "center",
@@ -2823,58 +2823,9 @@
     "organizerInstagram": "https://www.instagram.com/altaregorecords/"
   },
   {
-    "id": "official:43efdc42cce513805331",
+    "id": "manual:rock-the-universe-orlando-2027",
     "title": "Rock the Universe 2027",
     "startDate": "2027-01-22",
-    "startTime": "",
-    "timezone": "",
-    "venue": "Universal Studios Florida",
-    "address": "",
-    "city": "Orlando",
-    "state": "FL",
-    "country": "US",
-    "artists": [
-      "1K Phew",
-      "gio.",
-      "Torey D'Shaun",
-      "DJ Bryce G"
-    ],
-    "headliner": "1K Phew",
-    "eventType": "festival",
-    "status": "scheduled",
-    "ticketUrl": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe",
-    "officialUrl": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe",
-    "image": "assets/events/rock-the-universe-2027.jpg",
-    "price": "",
-    "sourceName": "Universal Orlando official Rock the Universe page",
-    "sources": [
-      {
-        "name": "Universal Orlando official Rock the Universe page",
-        "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe",
-        "type": "manual_verified",
-        "authority": "official_festival",
-        "priority": 112
-      },
-      {
-        "name": "Reach Records - 1K Phew",
-        "url": "https://www.reachrecords.com/artists/1k-phew/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 86
-      }
-    ],
-    "lastVerified": "2026-12-22T13:59:21Z",
-    "confidence": "high",
-    "endDate": "2027-01-23",
-    "imageType": "event_artwork",
-    "imagePosition": "center",
-    "verifiedVersion": 9,
-    "firstSeen": "2026-08-09T00:00:00Z"
-  },
-  {
-    "title": "Rock the Universe 2027",
-    "startDate": "2027-01-22",
-    "endDate": "2027-01-23",
     "startTime": "",
     "timezone": "America/New_York",
     "venue": "Universal Studios Florida",
@@ -2894,13 +2845,41 @@
     "ticketUrl": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe",
     "officialUrl": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe",
     "image": "assets/events/rock-the-universe-2027.jpg",
+    "price": "Individual event-only tickets: US$109.99 for one night or US$154.99 for both nights, plus tax.",
+    "sourceName": "Universal Orlando official Rock the Universe page",
+    "sources": [
+      {
+        "name": "Universal Orlando official Rock the Universe page",
+        "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe",
+        "type": "manual_verified",
+        "authority": "official_festival",
+        "priority": 112
+      },
+      {
+        "name": "FOX 35 lineup report citing Universal Orlando",
+        "url": "https://www.fox35orlando.com/news/universal-orlando-reveals-rock-universe-2027-concert-lineup",
+        "type": "manual_verified",
+        "authority": "supporting_press",
+        "priority": 112
+      },
+      {
+        "name": "DJ Bryce G / The Joyful Noize official announcement — both nights on Fan Stage",
+        "url": "https://www.instagram.com/thejoyfulnoize/p/DdyNmnoIqmE/",
+        "type": "manual_verified",
+        "authority": "artist_calendar",
+        "priority": 115
+      }
+    ],
+    "lastVerified": "2026-12-23T11:20:47Z",
+    "confidence": "high",
+    "endDate": "2027-01-23",
     "imageType": "event_artwork",
     "imagePosition": "center",
+    "verifiedVersion": 9,
+    "firstSeen": "2026-08-09T00:00:00Z",
     "imageOverride": true,
     "lineupExplicit": true,
     "authority": "official_festival",
-    "confidence": "high",
-    "sourceName": "Universal Orlando official Rock the Universe page",
     "performerDays": {
       "2027-01-22": [
         "1K Phew",
@@ -2933,29 +2912,6 @@
       "Torey D'Shaun",
       "DJ Bryce G (The Joyful Noize)"
     ],
-    "sources": [
-      {
-        "name": "Universal Orlando official Rock the Universe page",
-        "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe",
-        "type": "manual_verified",
-        "authority": "official_festival",
-        "priority": 112
-      },
-      {
-        "name": "FOX 35 lineup report citing Universal Orlando",
-        "url": "https://www.fox35orlando.com/news/universal-orlando-reveals-rock-universe-2027-concert-lineup",
-        "type": "manual_verified",
-        "authority": "supporting_press",
-        "priority": 112
-      },
-      {
-        "name": "DJ Bryce G / The Joyful Noize official announcement — both nights on Fan Stage",
-        "url": "https://www.instagram.com/thejoyfulnoize/p/DdyNmnoIqmE/",
-        "type": "manual_verified",
-        "authority": "artist_calendar",
-        "priority": 115
-      }
-    ],
     "auditVerified": "2026-10-08",
     "advertisedBilling": [
       "1K Phew",
@@ -2970,12 +2926,10 @@
       "DJ Bryce G"
     ],
     "notes": "October 8 official-source review: DJ Bryce G / The Joyful Noize announced both January 22 and 23, 2027 on the Fan Stage in the September 27 collaborative artist post. Preserve existing festival identity, artwork and other confirmed day-specific billing. Exact individual set time not announced; do not substitute the 4 PM park-entry time.",
-    "id": "manual:rock-the-universe-orlando-2027",
     "postalCode": "32819",
     "doorsTime": "16:00",
     "ageRestriction": "All ages",
     "scheduleNote": "Event-ticket holders may enter after 4 PM; each night runs until 1 AM. Individual performance times have not been announced.",
-    "price": "Individual event-only tickets: US$109.99 for one night or US$154.99 for both nights, plus tax.",
     "scheduleDetails": [
       {
         "label": "Friday, January 22",
@@ -2996,72 +2950,40 @@
     "id": "manual:salt-and-light-nights-tampa-2027-01-23",
     "title": "Salt and Light Nights",
     "startDate": "2027-01-23",
-    "endDate": "2027-01-23",
     "startTime": "18:00",
-    "doorsTime": "17:30",
-    "endTime": "19:30",
-    "startDateTime": "2027-01-23T18:00:00-05:00",
-    "endDateTime": "2027-01-23T19:30:00-05:00",
-    "timezone": "America/New_York",
+    "timezone": "",
     "venue": "Cafe Hey",
     "address": "1540 N Franklin St",
-    "postalCode": "33602",
     "city": "Tampa",
     "state": "FL",
     "country": "US",
     "artists": [
       "Zenwi"
     ],
-    "unconfirmedArtists": [
-      "Zenwi"
-    ],
-    "advertisedBilling": [],
-    "officialBill": [],
-    "confirmedMusicalBilling": [],
-    "organizer": "Azenwi 4 Africa",
-    "organizerWebsite": "https://zenwi.me/salt-and-light-nights",
+    "headliner": "Zenwi",
     "eventType": "concert",
     "status": "scheduled",
-    "lineupExplicit": false,
-    "lineupStatus": "to_be_announced",
-    "musicConfirmed": true,
-    "detailsPending": true,
+    "ticketUrl": "https://zenwi.me/salt-and-light-nights",
     "officialUrl": "https://zenwi.me/salt-and-light-nights",
-    "ticketUrl": "",
+    "image": "assets/events/salt-and-light-nights-tampa-2027-01-23.png",
     "price": "$20 according to the organizer’s flyer.",
-    "ageRestriction": "Ages 16 and up. Guests under 18 must attend with a guardian over 18.",
-    "publicDescription": "Azenwi 4 Africa hosts a fundraiser at Cafe Hey with coffee, tea and live music. Doors open at 5:30 PM. Zenwi’s event page gives a 6 PM start. The artist lineup is still to be announced.",
-    "scheduleDetails": [
-      {
-        "label": "Event hours",
-        "text": "Doors at 5:30 PM. Zenwi’s event page lists a 6 PM start, and the Instagram flyer lists a 7:30 PM end."
-      }
-    ],
     "sourceName": "Zenwi’s official event page and Azenwi 4 Africa flyer",
-    "authority": "official_event",
-    "confidence": "high",
-    "firstSeen": "2026-12-22",
-    "lastVerified": "2026-12-22T15:29:59+00:00",
-    "auditVerified": "2026-12-22",
     "sources": [
       {
-        "name": "Zenwi official event details",
+        "name": "Zenwi’s official event page and Azenwi 4 Africa flyer",
         "url": "https://zenwi.me/salt-and-light-nights",
-        "authority": "official_organizer",
         "type": "manual_verified",
-        "priority": 135
-      },
-      {
-        "name": "Zenwi shares the fundraiser flyer",
-        "url": "https://www.instagram.com/p/DhPFcpMs2of/",
-        "authority": "official_organizer",
-        "type": "manual_verified",
-        "priority": 125
+        "authority": "official_event",
+        "priority": 112
       }
     ],
-    "image": "assets/events/salt-and-light-nights-tampa-2027-01-23.png",
+    "lastVerified": "2026-12-23T11:20:47Z",
+    "confidence": "high",
+    "endDate": "2027-01-23",
     "imageType": "event_artwork",
     "imagePosition": "center",
+    "verifiedVersion": 9,
+    "firstSeen": "2026-12-22",
     "imageOverride": true,
     "detailImageLayout": "portrait",
     "imageSource": "Official Salt and Light Nights flyer on Zenwi’s event page",
@@ -3085,18 +3007,11 @@
     "eventType": "concert",
     "status": "scheduled",
     "ticketUrl": "",
-    "officialUrl": "https://www.wofignite.org/events/ignite-the-epic-takeover-event",
+    "officialUrl": "https://www.reachrecords.com/events/",
     "image": "assets/events/ignite-the-epic-takeover-austell-2027-01-28-original.jpg",
     "price": "Free",
-    "sourceName": "Reach Records - 1K Phew",
+    "sourceName": "Reach Records consolidated calendar",
     "sources": [
-      {
-        "name": "Reach Records - 1K Phew",
-        "url": "https://www.reachrecords.com/artists/1k-phew/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 86
-      },
       {
         "name": "Reach Records consolidated calendar",
         "url": "https://www.reachrecords.com/events/",
@@ -3105,7 +3020,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -3408,7 +3323,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-15",
     "imageType": "event_artwork",
@@ -3454,7 +3369,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-16",
     "imageType": "event_artwork",
@@ -3500,7 +3415,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-18",
     "imageType": "event_artwork",
@@ -3526,18 +3441,11 @@
     "eventType": "concert",
     "status": "scheduled",
     "ticketUrl": "https://www.bandsintown.com/e/1041216075?app_id=01df058d58993b0aa9bad03067b3503e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-    "officialUrl": "https://www.reachrecords.com/artists/1k-phew/",
+    "officialUrl": "https://www.reachrecords.com/events/",
     "image": "assets/artists/1k-phew-owner-oct13.png",
     "price": "",
-    "sourceName": "Reach Records - 1K Phew",
+    "sourceName": "Reach Records consolidated calendar",
     "sources": [
-      {
-        "name": "Reach Records - 1K Phew",
-        "url": "https://www.reachrecords.com/artists/1k-phew/",
-        "type": "reach_records",
-        "authority": "artist_label",
-        "priority": 86
-      },
       {
         "name": "Reach Records consolidated calendar",
         "url": "https://www.reachrecords.com/events/",
@@ -3546,7 +3454,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "artist",
     "imagePosition": "50% 0%",
@@ -3665,7 +3573,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-20",
     "imageType": "event_artwork",
@@ -3711,7 +3619,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-23",
     "imageType": "event_artwork",
@@ -3757,7 +3665,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-24",
     "imageType": "event_artwork",
@@ -3803,7 +3711,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-26",
     "imageType": "event_artwork",
@@ -3842,7 +3750,7 @@
         "priority": 74
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-27",
     "endTime": "19:00",
@@ -3884,7 +3792,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-02-28",
     "imageType": "event_artwork",
@@ -3930,7 +3838,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-03-03",
     "imageType": "event_artwork",
@@ -4132,7 +4040,7 @@
         "priority": 115
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "endDate": "2027-05-01",
     "imageType": "event_artwork",
@@ -4198,7 +4106,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4243,7 +4151,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4302,7 +4210,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4369,7 +4277,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4407,7 +4315,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4467,7 +4375,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4505,7 +4413,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4565,7 +4473,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4624,7 +4532,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4662,7 +4570,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4707,7 +4615,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4766,7 +4674,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4825,7 +4733,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4884,7 +4792,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4943,7 +4851,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4981,7 +4889,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5026,7 +4934,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5085,7 +4993,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5145,7 +5053,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5183,7 +5091,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5242,7 +5150,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5287,7 +5195,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5347,7 +5255,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5407,7 +5315,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5467,7 +5375,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5505,7 +5413,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5550,7 +5458,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5609,7 +5517,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5668,7 +5576,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5727,7 +5635,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5882,7 +5790,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5927,7 +5835,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5972,7 +5880,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6031,7 +5939,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6090,7 +5998,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6150,7 +6058,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6188,7 +6096,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6248,7 +6156,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6286,7 +6194,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6345,7 +6253,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6405,7 +6313,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6443,7 +6351,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6503,7 +6411,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2026-12-22T13:59:21Z",
+    "lastVerified": "2026-12-23T11:20:47Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",

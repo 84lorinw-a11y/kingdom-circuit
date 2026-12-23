@@ -1,6 +1,6 @@
 {
   "policyVersion": 7,
-  "generatedAt": "2026-12-08T15:17:33Z",
+  "generatedAt": "2026-12-23T12:04:10Z",
   "highRiskArtists": [
     {
       "artist": "Mike Malagies",
@@ -50,6 +50,16 @@
       "reason": "At least one dedicated artist source failed, but another artist calendar or Ticketmaster channel remains available."
     },
     {
+      "artist": "1K Phew",
+      "healthyDedicatedSources": [],
+      "failedDedicatedSources": [
+        "Reach Records - 1K Phew"
+      ],
+      "ticketmasterUnmatched": false,
+      "ticketmasterFailed": false,
+      "reason": "At least one dedicated artist source failed, but another artist calendar or Ticketmaster channel remains available."
+    },
+    {
       "artist": "FLAME",
       "healthyDedicatedSources": [
         "FLAME Plano official registration"
@@ -62,11 +72,20 @@
       "reason": "At least one dedicated artist source failed, but another artist calendar or Ticketmaster channel remains available."
     },
     {
-      "artist": "Anike",
-      "healthyDedicatedSources": [
-        "Reach Records - Anike"
-      ],
+      "artist": "WHATUPRG",
+      "healthyDedicatedSources": [],
       "failedDedicatedSources": [
+        "Reach Records - WHATUPRG"
+      ],
+      "ticketmasterUnmatched": false,
+      "ticketmasterFailed": false,
+      "reason": "At least one dedicated artist source failed, but another artist calendar or Ticketmaster channel remains available."
+    },
+    {
+      "artist": "Anike",
+      "healthyDedicatedSources": [],
+      "failedDedicatedSources": [
+        "Reach Records - Anike",
         "Anike Bandsintown public calendar"
       ],
       "ticketmasterUnmatched": false,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:24:27Z",
+  "generatedAt": "2026-12-23T11:54:41Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 301,
-    "rawUpcomingUSRows": 93,
+    "rawUpcomingUSRows": 98,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 94,
-    "newEventsPublished": 14,
+    "rawUpcomingRows": 99,
+    "newEventsPublished": 17,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -403,8 +403,9 @@
       "artist": "WHATUPRG",
       "source": "official website",
       "url": "https://www.reachrecords.com/artists/whatuprg/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.reachrecords.com/artists/whatuprg/: The read operation timed out"
     },
     {
       "artist": "WHATUPRG",
@@ -8227,9 +8228,8 @@
       "artist": "Lady Cam",
       "source": "official website",
       "url": "http://www.iloveladycam.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve http://www.iloveladycam.com/: HTTP Error 429: Too Many Requests"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Lady Cam",
