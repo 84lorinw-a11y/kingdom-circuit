@@ -22,6 +22,7 @@ import sys
 import time
 import unicodedata
 from dataclasses import dataclass
+from copy import deepcopy
 from difflib import SequenceMatcher
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
@@ -60,6 +61,25 @@ STALE_GRACE_DAYS = int(os.getenv("STALE_GRACE_DAYS", "3"))
 LOOKAHEAD_DAYS = int(os.getenv("LOOKAHEAD_DAYS", "550"))
 JUST_ANNOUNCED_START_DATE = date.fromisoformat(os.getenv("JUST_ANNOUNCED_START_DATE", "2026-08-10"))
 BASELINE_FIRST_SEEN = "2026-08-09T00:00:00Z"
+
+# These are reviewed publication facts, not collector evidence. Preserve
+# explicit false/empty values too: an empty billing or ticket URL is meaningful.
+MANUAL_DETAIL_FIELDS = {
+    "timezone", "startDateTime", "endDateTime", "endTime", "doorsTime",
+    "postalCode", "address2", "organizer", "organizerName", "organizerWebsite",
+    "organizerInstagram", "organizerLinkName", "organizerWebsiteName",
+    "organizerInstagramName", "venueUrl", "venueInstagram", "eventInstagram",
+    "registrationTime", "registrationLocation", "registrationUrl",
+    "registrationUrlVerified", "ticketUrl", "ticketUrlVerified",
+    "publicDescription", "publicNotice", "ageRestriction", "admissionRestriction",
+    "parking", "accessibility", "entryRequirements", "refundPolicy",
+    "scheduleNote", "scheduleDetails", "primaryTimeKind",
+    "unconfirmedArtists", "advertisedBilling", "officialBill",
+    "confirmedMusicalBilling", "lineupStatus", "detailsPending",
+    "artistRoles", "private", "isPrivate", "admission", "attendance",
+    "imageOverride", "detailImageLayout", "imageSource", "imageSourceUrl",
+    "auditVerified", "lastVerified",
+}
 
 US_STATE_CODES = {
     "AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA", "HI",
@@ -2849,6 +2869,15 @@ def merge_two_events(existing: dict[str, Any], incoming: dict[str, Any]) -> dict
             sources.append(source)
     sources.sort(key=lambda item: int(item.get("priority") or 0), reverse=True)
     merged["sources"] = sources
+    # Manual details must survive either deduplication order. Provider defaults
+    # must not promote an unconfirmed artist or replace a reviewed empty URL.
+    reviewed = deepcopy(existing.get("_reviewedManualDetails", {}))
+    for key, value in incoming.get("_reviewedManualDetails", {}).items():
+        if key not in reviewed or prefer_incoming:
+            reviewed[key] = deepcopy(value)
+    if reviewed:
+        merged["_reviewedManualDetails"] = reviewed
+        merged.update(deepcopy(reviewed))
     if sources:
         merged["sourceName"] = str(sources[0].get("name") or "")
         merged["sourceAuthority"] = str(sources[0].get("authority") or "")
@@ -3002,7 +3031,7 @@ def finalize_event(
     result = {key: value for key, value in event.items() if key not in {
         "artistEvidence", "artworkEvidence", "eventArtwork", "requiresCorroboration",
         "festivalLineupAuthoritative", "lineupExplicit", "musicConfirmed", "sourcePriority",
-        "sourceAuthority", "externalIds",
+        "sourceAuthority", "externalIds", "_reviewedManualDetails",
     }}
     clean_venue = public_venue(event)
     clean_title = public_event_title(event, artists, headliner, clean_venue)
@@ -3092,6 +3121,9 @@ def normalize_manual_event(event: Any, checked_at: str) -> dict[str, Any] | None
         external_ids={"manual": identifier},
     )
     result["id"] = f"manual:{identifier}"
+    reviewed = {key: deepcopy(event[key]) for key in MANUAL_DETAIL_FIELDS if key in event}
+    result.update(deepcopy(reviewed))
+    result["_reviewedManualDetails"] = reviewed
     return result
 
 def normalize_social_event(event: Any, checked_at: str) -> dict[str, Any] | None:
