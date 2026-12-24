@@ -223,6 +223,8 @@ def withheld_event(event):
     if event.get("startDate") == "2027-02-13" and (
         str(event.get("id") or "").removeprefix("manual:") in {
             "bandsintown:1040595947", "official:540ae4cdd11793a36815",
+            # Same dated ticket identity on Reach's individual artist page.
+            "official:02cce103d49360fdb9be",
         }
         or str(event.get("bandsintownEventId") or "") == "1040595947"
     ):

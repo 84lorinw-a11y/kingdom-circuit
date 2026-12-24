@@ -1167,6 +1167,30 @@ def collect_jsonld_source_from_html(
                             event[field + "Time"] = instant.astimezone(ZoneInfo(venue_timezone)).isoformat()
     return events
 
+def reach_calendar_ticket_url(
+    links: list[tuple[str, str]], source_url: str, start_date: str,
+    title: str, city: str, state: str, artist_text: str,
+) -> str:
+    """Bind a ticket link to its dated card, never another stop on the page."""
+    day = date.fromisoformat(start_date)
+    place = normalize_name(f"{title} {city} {state}")
+    artist = normalize_name(artist_text)
+    candidates = set()
+    for href, label in links:
+        text = normalize_whitespace(label)
+        match = re.match(rf"^({MONTH_PATTERN})\s+(\d{{1,2}})\s*[–—-]", text, re.I)
+        if not match or (month_number(match[1]), int(match[2])) != (day.month, day.day):
+            continue
+        normalized = f" {normalize_name(text)} "
+        if f" {place} " not in normalized or (artist and f" {artist} " not in normalized):
+            continue
+        target = safe_url(urljoin(source_url, href))
+        if target:
+            candidates.add(target)
+    # An absent/ambiguous card link is not evidence for a different event's ID.
+    return next(iter(candidates)) if len(candidates) == 1 else source_url
+
+
 def collect_reach_records_source(
     source: dict[str, Any],
     url: str,
@@ -1222,7 +1246,8 @@ def collect_reach_records_source(
         if not start_date:
             continue
 
-        ticket_url = find_best_link(page.links, url, title, city, "tickets") or url
+        ticket_url = reach_calendar_ticket_url(
+            page.links, url, start_date, title, city, state, artist_text)
         venue = "Venue not provided" if detect_event_type(title) == "festival" else title
         events.append(make_source_event(
             source=source,
