@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-23T11:20:47Z",
-  "lastSuccessfulUpdate": "2026-12-23T11:20:47Z",
-  "eventsPublished": 313,
-  "candidatesCollected": 667,
+  "lastAttempt": "2026-12-24T12:54:26Z",
+  "lastSuccessfulUpdate": "2026-12-24T12:54:26Z",
+  "eventsPublished": 316,
+  "candidatesCollected": 674,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,7 +15,7 @@
   "socialSearchArtistsEnabled": 487,
   "freeTextAliasesProtected": 406,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 63,
+  "officialEventsFound": 69,
   "ticketmasterEventsFound": 79,
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
@@ -49,7 +49,7 @@
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
-  "sourcesChecked": 605,
+  "sourcesChecked": 608,
   "unmatchedArtists": [
     "Scootie Wop",
     "Mike Malagies",
@@ -191,16 +191,16 @@
     {
       "name": "Reach Records consolidated calendar",
       "status": "ok",
-      "eventsFound": 14
+      "eventsFound": 16
     },
     {
       "name": "Reach Records - 1K Phew",
-      "status": "warning",
-      "eventsFound": 0
+      "status": "ok",
+      "eventsFound": 4
     },
     {
       "name": "Reach Records - Anike",
-      "status": "warning",
+      "status": "ok",
       "eventsFound": 0
     },
     {
@@ -235,7 +235,7 @@
     },
     {
       "name": "Reach Records - WHATUPRG",
-      "status": "warning",
+      "status": "ok",
       "eventsFound": 0
     },
     {
@@ -596,13 +596,10 @@
       "queriesRun": 489
     }
   ],
-  "warningCount": 25,
+  "warningCount": 22,
   "errorCount": 0,
   "warnings": [
-    "Reach Records - 1K Phew: Unable to retrieve https://www.reachrecords.com/artists/1k-phew/: The read operation timed out",
-    "Reach Records - Anike: Unable to retrieve https://www.reachrecords.com/artists/wande/: The read operation timed out",
-    "Reach Records - Hulvey: Unable to retrieve https://www.reachrecords.com/artists/hulvey/: The read operation timed out",
-    "Reach Records - WHATUPRG: Unable to retrieve https://www.reachrecords.com/artists/whatuprg/: The read operation timed out",
+    "Reach Records - Hulvey: Unable to retrieve https://www.reachrecords.com/artists/hulvey/: HTTP Error 404: Not Found",
     "Holy Smoke official festival: Unable to retrieve https://indietribe.us/products/holy-smoke-2026: HTTP Error 404: Not Found",
     "Uprise Festival official 2026 page: Unable to retrieve https://www.uprisefest.com/uprise-2026: HTTP Error 404: Not Found",
     "Mike Malagies official events: Unable to retrieve https://www.mikemalagiesofficial.com/event-list: HTTP Error 404: Not Found",
@@ -630,5 +627,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-24T08:50:05Z"
+  "artistWebsiteMergeAt": "2026-12-24T13:25:21Z"
 }
