@@ -81,11 +81,7 @@ def reconcile_provider_duplicates(feeds, history=()):
     changed = 0
     reconciled = set()
     for alias, canonical_id in PROVIDER_ALIASES.items():
-        # A refreshed provider can repeat a deliberately withheld occurrence
-        # after its canonical record was excluded. Preserve that raw evidence
-        # for the central publication filter; never restore it from history or
-        # demand a canonical record for a show that is intentionally not listed.
-        incoming = [row for row in rows if row.get('id') == alias and not removed_event(row)]
+        incoming = [row for row in rows if row.get('id') == alias]
         if not incoming:
             continue
         reviewed = [row for row in rows if row.get('id') == canonical_id]
@@ -97,6 +93,12 @@ def reconcile_provider_duplicates(feeds, history=()):
                 # A copy prevents rewriting the retained historical evidence.
                 reviewed = [copy.deepcopy(retained[0])]
         if not reviewed:
+            # A deliberately withheld occurrence may have no canonical record.
+            # Keep its raw evidence for the central publication filter without
+            # restoring it from history. Existing canonical copies still get
+            # the full identity/conflict checks below; unknown losses still fail.
+            if all(removed_event(row) for row in incoming):
+                continue
             raise ValueError(f'{alias}: missing reviewed record {canonical_id}')
         # The current manual seed can contain newly verified artist-profile
         # associations that an older supplemental copy has not received yet.
