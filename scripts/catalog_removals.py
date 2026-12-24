@@ -218,6 +218,16 @@ def owner_rejected_occurrence(event):
 def withheld_event(event):
     if owner_rejected_occurrence(event):
         return True
+    # These three newly syndicated RWG Tour stops were reviewed on Dec 23 and
+    # held until a real venue and public admission can be verified. The source
+    # field currently repeats the tour title as a venue. Do not infer that
+    # absence from another provider view cancels the performances.
+    if (event.get("startDate"), str(event.get("id") or "").removeprefix("manual:")) in {
+        ("2027-01-19", "bandsintown:109318618"),
+        ("2027-01-20", "bandsintown:109318644"),
+        ("2027-01-28", "bandsintown:109318662"),
+    }:
+        return True
     # The Feb 13 Los Angeles lineup confirms 1K Phew; Suwanee's set is still unverified.
     # Keep this exact occurrence in review without suppressing other Ignition stops.
     if event.get("startDate") == "2027-02-13" and (
