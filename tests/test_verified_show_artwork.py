@@ -11,6 +11,51 @@ import apply_verified_show_artwork as artwork
 
 
 class VerifiedShowArtworkTests(unittest.TestCase):
+    def test_withheld_alias_needs_no_canonical_and_cannot_restore_history(self):
+        from build_seo_site import merge_events
+        incoming = dict(id='official:540ae4cdd11793a36815', title='1K Phew at TBD',
+                        startDate='2027-02-13', venue='TBD', city='Atlanta', state='GA',
+                        country='US', artists=['1K Phew'], status='scheduled')
+        canonical = dict(incoming, id='bandsintown:1040595947',
+                         venue='Peachtree Ridge High School', city='Suwanee')
+        for history in ([], [{'event': canonical, 'firstSeenOnCalendar': '2026-09-01'}]):
+            with self.subTest(retained=bool(history)):
+                feeds = {'events.json': [copy.deepcopy(incoming)]}
+                before_feeds, before_history = copy.deepcopy(feeds), copy.deepcopy(history)
+                self.assertEqual(0, artwork.reconcile_provider_duplicates(feeds, history))
+                self.assertEqual(before_feeds, feeds)
+                self.assertEqual(before_history, history)
+                self.assertEqual([], merge_events(feeds['events.json'], []))
+
+    def test_withheld_occurrence_does_not_bypass_other_missing_canonical_guards(self):
+        for alias, day in (('official:540ae4cdd11793a36815', '2027-02-14'),
+                           ('official:b240438b7b7f8a82189d', '2027-02-20')):
+            with self.subTest(alias=alias, day=day):
+                row = dict(id=alias, title='1K Phew', startDate=day, venue='TBD',
+                           city='Atlanta', state='GA', artists=['1K Phew'])
+                feeds = {'events.json': [row]}
+                before = copy.deepcopy(feeds)
+                with self.assertRaisesRegex(ValueError, 'missing reviewed record'):
+                    artwork.reconcile_provider_duplicates(feeds)
+                self.assertEqual(before, feeds)
+
+    def test_reviewed_new_york_ignition_still_reconciles_beside_withheld_atlanta(self):
+        from build_seo_site import merge_events
+        held = dict(id='official:540ae4cdd11793a36815', title='1K Phew at TBD',
+                    startDate='2027-02-13', venue='TBD', city='Atlanta', state='GA', artists=['1K Phew'])
+        reviewed = dict(id='bandsintown:1040597655', title='1K Phew at Ignition New York',
+                        startDate='2027-02-20', venue='Calvary Baptist Church NYC',
+                        city='New York', state='NY', country='US', artists=['1K Phew'])
+        incoming = dict(reviewed, id='official:b240438b7b7f8a82189d', venue='TBD')
+        feeds = {'events.json': [held, incoming], 'supplemental-events.json': [reviewed]}
+        history = [{'event': copy.deepcopy(held)}]
+        before = copy.deepcopy(history)
+        self.assertEqual(1, artwork.reconcile_provider_duplicates(feeds, history))
+        published = merge_events(*feeds.values())
+        self.assertEqual(['bandsintown:1040597655'], [row['id'] for row in published])
+        self.assertEqual('Calvary Baptist Church NYC', published[0]['venue'])
+        self.assertEqual(before, history)
+
     def test_philadelphia_ticketmaster_import_keeps_reviewed_concert_and_billing(self):
         from build_seo_site import event_path, merge_events
         reviewed = dict(id="bandsintown:109165412", title="Alex Jean at Underground Arts",

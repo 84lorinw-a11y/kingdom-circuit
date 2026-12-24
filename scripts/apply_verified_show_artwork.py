@@ -81,7 +81,11 @@ def reconcile_provider_duplicates(feeds, history=()):
     changed = 0
     reconciled = set()
     for alias, canonical_id in PROVIDER_ALIASES.items():
-        incoming = [row for row in rows if row.get('id') == alias]
+        # A refreshed provider can repeat a deliberately withheld occurrence
+        # after its canonical record was excluded. Preserve that raw evidence
+        # for the central publication filter; never restore it from history or
+        # demand a canonical record for a show that is intentionally not listed.
+        incoming = [row for row in rows if row.get('id') == alias and not removed_event(row)]
         if not incoming:
             continue
         reviewed = [row for row in rows if row.get('id') == canonical_id]
