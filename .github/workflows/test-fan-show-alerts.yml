@@ -1,0 +1,24 @@
+name: Test fan show alerts
+on:
+  pull_request:
+    paths:
+      - "scripts/fan-alerts/**"
+      - ".github/workflows/*fan-show-alerts.yml"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts/fan-alerts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - working-directory: scripts/fan-alerts
+        run: |
+          node --experimental-sqlite --test tests/*.test.mjs discovery/*.test.mjs
+          python3 -m unittest discover -s discovery -p 'test_*.py'

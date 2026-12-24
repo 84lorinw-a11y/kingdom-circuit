@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Local show alerts | Kingdom Circuit</title>
+  <link rel="icon" href="/kingdom-circuit.png">
+  <link rel="stylesheet" href="/alerts.css">
+  <script src="/alerts.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a href="https://kingdomcircuit.com/" class="brand">
+        <img src="/kingdom-circuit.png" width="48" height="48" alt="" aria-hidden="true">
+        Kingdom Circuit
+      </a>
+      <a href="https://kingdomcircuit.com/shows/">Browse shows</a>
+    </div>
+  </header>
+  <main>
+    <h1 id="heading" tabindex="-1">Local show alerts</h1>
+    <p id="intro">Get an email when an artist you follow has a new public show near you.</p>
+    <noscript>Turn on JavaScript to sign up, manage your artists, or unsubscribe.</noscript>
+    <p id="error" role="alert" hidden></p>
+    <p id="message" role="status" hidden></p>
+    <form id="settings" hidden>
+      <fieldset>
+        <legend>Your artists</legend>
+        <label for="search">Search the artist directory</label>
+        <input id="search" type="search" autocomplete="off" placeholder="Artist name">
+        <p id="match-count" class="hint" role="status"></p>
+        <div id="results" class="choices" role="group" aria-label="Matching artists"></div>
+        <button id="more" type="button" class="secondary" hidden>Show more artists</button>
+        <p id="picked-label" class="hint">Selected artists</p>
+        <ul id="picked" aria-labelledby="picked-label"></ul>
+      </fieldset>
+      <fieldset>
+        <legend>Your area</legend>
+        <div class="location">
+          <div>
+            <label for="zip">U.S. ZIP code</label>
+            <input id="zip" name="postal-code" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" title="Enter a five-digit U.S. ZIP code" required>
+          </div>
+          <div>
+            <label for="radius">Distance</label>
+            <select id="radius" required>
+              <option value="25">Within 25 miles</option>
+              <option value="50" selected>Within 50 miles</option>
+              <option value="100">Within 100 miles</option>
+              <option value="150">Within 150 miles</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset id="signup-fields">
+        <legend>Your email</legend>
+        <label for="email">Email address</label>
+        <input id="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required>
+        <label class="check"><input id="consent" type="checkbox" required><span>Email me when my artists have new shows in my area. I can unsubscribe anytime.</span></label>
+      </fieldset>
+      <button id="save" class="primary" type="submit">Send confirmation email</button>
+    </form>
+    <section id="action" hidden aria-labelledby="heading">
+      <button id="action-button" type="button" class="primary"></button>
+    </section>
+    <p id="link-actions" hidden><a id="next-action"></a></p>
+    <button id="retry" type="button" class="secondary" hidden>Try again</button>
+  </main>
+</body>
+</html>
