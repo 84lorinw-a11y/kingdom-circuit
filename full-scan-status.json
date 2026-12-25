@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:20:32Z",
+  "generatedAt": "2026-12-25T11:57:25Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 538,
-    "no_events": 726,
-    "failed": 9
+    "no_events": 723,
+    "failed": 12
   },
   "newEvents": [],
   "sourceResults": [
@@ -3135,8 +3135,9 @@
       "artist": "Datin",
       "source": "official website",
       "url": "https://www.themenacemovement.com/datin/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.themenacemovement.com/datin/: <urlopen error timed out>"
     },
     {
       "artist": "Datin",
@@ -3502,8 +3503,9 @@
       "artist": "C4 Crotona",
       "source": "official website",
       "url": "https://www.themenacemovement.com/c4-crotona/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.themenacemovement.com/c4-crotona/: <urlopen error timed out>"
     },
     {
       "artist": "C4 Crotona",
@@ -3593,8 +3595,9 @@
       "artist": "Monster Tarver",
       "source": "official website",
       "url": "https://www.themenacemovement.com/monster-tarver/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://www.themenacemovement.com/monster-tarver/: <urlopen error timed out>"
     },
     {
       "artist": "Monster Tarver",
