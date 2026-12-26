@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:57:25Z",
+  "generatedAt": "2026-12-26T11:56:59Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 301,
-    "rawUpcomingUSRows": 99,
+    "rawUpcomingUSRows": 98,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 100,
-    "newEventsPublished": 17,
+    "rawUpcomingRows": 99,
+    "newEventsPublished": 16,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 538,
-    "no_events": 723,
-    "failed": 12
+    "no_events": 719,
+    "failed": 16
   },
   "newEvents": [],
   "sourceResults": [
@@ -6564,8 +6564,9 @@
       "artist": "Deraj",
       "source": "official website",
       "url": "https://bio.site/justderaj",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://bio.site/justderaj: HTTP Error 403: Forbidden"
     },
     {
       "artist": "Deraj",
@@ -7656,8 +7657,9 @@
       "artist": "ZEKE",
       "source": "official website",
       "url": "https://bio.site/zekegarciamusic",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://bio.site/zekegarciamusic: HTTP Error 403: Forbidden"
     },
     {
       "artist": "ZEKE",
@@ -9124,8 +9126,9 @@
       "artist": "Semajay ThegospelRapper",
       "source": "official website",
       "url": "https://bio.site/SemajayMusic",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://bio.site/SemajayMusic: HTTP Error 403: Forbidden"
     },
     {
       "artist": "Semajay ThegospelRapper",
@@ -9368,8 +9371,9 @@
       "artist": "Aable",
       "source": "official website",
       "url": "https://bio.site/aable",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve https://bio.site/aable: HTTP Error 403: Forbidden"
     },
     {
       "artist": "Aable",
