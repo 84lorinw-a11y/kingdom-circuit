@@ -218,10 +218,29 @@ def owner_rejected_occurrence(event):
 def withheld_event(event):
     if owner_rejected_occurrence(event):
         return True
-    # These three newly syndicated RWG Tour stops were reviewed on Dec 23 and
-    # held until a real venue and public admission can be verified. The source
-    # field currently repeats the tour title as a venue. Do not infer that
-    # absence from another provider view cancels the performances.
+    # These three RWG Tour occurrences were reviewed on Dec 23 and held until
+    # their physical venues and public admission can be verified. Bandsintown
+    # later issued new IDs for the same Poolville and Oak Park dates. Match the
+    # artist, tour and locality too, so a source-ID change cannot publish a
+    # held occurrence. Other 808 BEEZY bookings remain eligible for review.
+    rwg_held_occurrences = {
+        ("2027-01-19", "poolville", "tx"),
+        ("2027-01-20", "boyd", "tx"),
+        ("2027-01-28", "oak park", "il"),
+    }
+    if (
+        (
+            str(event.get("startDate") or ""),
+            str(event.get("city") or "").casefold().strip(),
+            str(event.get("state") or "").casefold().strip(),
+        ) in rwg_held_occurrences
+        and any(str(name).casefold().strip() == "808 beezy"
+                for name in event.get("artists", []))
+        and str(event.get("title") or event.get("tour") or "").casefold().strip()
+        == "rwg tour 2027"
+    ):
+        return True
+    # Keep the original source identities held even if a provider omits fields.
     if (event.get("startDate"), str(event.get("id") or "").removeprefix("manual:")) in {
         ("2027-01-19", "bandsintown:109318618"),
         ("2027-01-20", "bandsintown:109318644"),
@@ -494,3 +513,4 @@ def apply(root: Path):
 
 if __name__ == "__main__":
     apply(Path(__file__).resolve().parents[1])
+
