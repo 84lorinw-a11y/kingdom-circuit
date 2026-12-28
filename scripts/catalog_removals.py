@@ -218,6 +218,19 @@ def owner_rejected_occurrence(event):
 def withheld_event(event):
     if owner_rejected_occurrence(event):
         return True
+    # This newly syndicated Ryan Ellis booking is the same Feb 20 Silo Room
+    # event as Eventbrite 2005927517202. Its confirmed bill includes RIVA
+    # and secular R&B/hip-hop opener MF DOMO; it has not been selected for
+    # the curated CHH calendar. Match the occurrence across source-ID changes.
+    if (
+        event.get("startDate") == "2027-02-20"
+        and str(event.get("city") or "").casefold().strip() == "san diego"
+        and str(event.get("state") or "").casefold().strip() == "ca"
+        and str(event.get("venue") or "").casefold().strip() == "the silo room"
+        and any(str(name).casefold().strip() == "ryan ellis"
+                for name in event.get("artists", []))
+    ):
+        return True
     # These three RWG Tour occurrences were reviewed on Dec 23 and held until
     # their physical venues and public admission can be verified. Bandsintown
     # later issued new IDs for the same Poolville and Oak Park dates. Match the
@@ -513,4 +526,5 @@ def apply(root: Path):
 
 if __name__ == "__main__":
     apply(Path(__file__).resolve().parents[1])
+
 
