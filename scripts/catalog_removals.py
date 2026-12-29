@@ -218,21 +218,24 @@ def owner_rejected_occurrence(event):
 def withheld_event(event):
     if owner_rejected_occurrence(event):
         return True
-    # Eventbrite 2006621320386 confirms CrossOver 27 on Dec 31 at Church
-    # Sixteen 15 with Kelo Cho and Big Fil. A new Bandsintown row published
-    # only Big Fil before the organizer's complete occurrence was selected.
-    # Hold this exact show across source-ID changes until owner selection.
-    if event.get("startDate") == "2026-12-31" and (
-        str(event.get("id") or "").removeprefix("manual:")
-        == "bandsintown:1041360018"
-        or (
-            str(event.get("state") or "").casefold().strip() == "fl"
-            and "2820 gibson road" in (
-                str(event.get("address") or "") + " "
-                + str(event.get("venue") or "")
-            ).casefold()
-            and any(str(name).casefold().strip() in {"big fil", "kelo cho"}
-                    for name in event.get("artists", []))
+    # CrossOver 27 is now listed with the complete organizer bill. Keep the
+    # partial BIG FIL provider listing and duplicate imports off the calendar.
+    if (
+        event.get("startDate") == "2026-12-31"
+        and str(event.get("id") or "").removeprefix("manual:")
+        != "crossover-2027-kelo-cho-big-fil-jacksonville-2026-12-31"
+        and (
+            str(event.get("id") or "").removeprefix("manual:")
+            == "bandsintown:1041360018"
+            or (
+                str(event.get("state") or "").casefold().strip() == "fl"
+                and "2820 gibson road" in (
+                    str(event.get("address") or "") + " "
+                    + str(event.get("venue") or "")
+                ).casefold()
+                and any(str(name).casefold().strip() in {"big fil", "kelo cho"}
+                        for name in event.get("artists", []))
+            )
         )
     ):
         return True
