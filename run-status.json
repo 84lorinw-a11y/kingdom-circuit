@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-28T11:20:05Z",
-  "lastSuccessfulUpdate": "2026-12-28T11:20:05Z",
+  "lastAttempt": "2026-12-29T11:20:48Z",
+  "lastSuccessfulUpdate": "2026-12-29T11:20:48Z",
   "eventsPublished": 306,
-  "candidatesCollected": 673,
+  "candidatesCollected": 671,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,12 +15,12 @@
   "socialSearchArtistsEnabled": 487,
   "freeTextAliasesProtected": 406,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 69,
-  "ticketmasterEventsFound": 78,
+  "officialEventsFound": 68,
+  "ticketmasterEventsFound": 77,
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
   "instagramQueriesAttempted": 487,
-  "instagramResultsFound": 1,
+  "instagramResultsFound": 2,
   "instagramEventsFound": 0,
   "instagramCandidates": [
     {
@@ -48,8 +48,18 @@
       "reason": "the known post was not publicly indexed with enough event details"
     },
     {
-      "url": "https://www.instagram.com/reel/DgMmMP0SuTv/",
-      "title": "Akshay Bhatt | Free Fire Tournament Day Part - 2 Share ...",
+      "url": "https://www.instagram.com/p/DYmU-40gdPL/",
+      "title": "Black Forest Bakery | This Saturday at the Kootenai County ...",
+      "artists": [],
+      "date": "",
+      "city": "",
+      "state": "",
+      "score": 1,
+      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
+    },
+    {
+      "url": "https://www.instagram.com/reel/C3A2Kr8MAIE/",
+      "title": "Micro Center | The thing about Shaq is true though # ...",
       "artists": [],
       "date": "",
       "city": "",
@@ -201,7 +211,7 @@
     {
       "name": "Reach Records consolidated calendar",
       "status": "ok",
-      "eventsFound": 16
+      "eventsFound": 15
     },
     {
       "name": "Reach Records - 1K Phew",
@@ -637,5 +647,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-29T08:50:05Z"
+  "artistWebsiteMergeAt": "2026-12-29T12:15:58Z"
 }
