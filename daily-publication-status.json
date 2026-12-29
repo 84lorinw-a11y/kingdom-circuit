@@ -2303,14 +2303,14 @@
     }
   },
   "latest": {
-    "runId": "52508718945",
+    "runId": "52540373356",
     "attempt": "1",
     "conclusion": "success",
-    "mode": "full",
+    "mode": "dates",
     "day": "2026-12-29",
-    "finishedAt": "2026-12-29T12:32:43.484834+00:00",
+    "finishedAt": "2026-12-29T14:49:49.662628+00:00",
     "stages": {
-      "collection": "success",
+      "collection": "skipped",
       "source_save": "success",
       "build": "success",
       "deployment": "success",
@@ -2318,10 +2318,10 @@
       "freshness": "success"
     },
     "catalogDay": "2026-12-29",
-    "savedSourceSha": "8438826bbd28222007b1255c48846368eda7cd04",
-    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/52508718945",
-    "checkedOutSha": "b395e4c32cffb1a983822feb73236d3bc6aa450c",
-    "publishedUrlStateBlob": "0b7d2552807dc54731b27737b1d3439cf8a06983",
+    "savedSourceSha": "c4b279e399c55c57fc1fb7486d603cf3ffa45c7e",
+    "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/52540373356",
+    "checkedOutSha": "a583f2595cf0f131da022d83a762e0d752b37d9d",
+    "publishedUrlStateBlob": "b1b1ac7e384212f513808bee6665c9047803d8d1",
     "attemptedCatalogDay": "2026-12-29"
   },
   "completed": {
@@ -4299,12 +4299,12 @@
       "attemptedCatalogDay": "2026-12-28"
     },
     "dates:2026-12-29": {
-      "runId": "52484390653",
+      "runId": "52540373356",
       "attempt": "1",
       "conclusion": "success",
       "mode": "dates",
       "day": "2026-12-29",
-      "finishedAt": "2026-12-29T09:05:42.007333+00:00",
+      "finishedAt": "2026-12-29T14:49:49.662628+00:00",
       "stages": {
         "collection": "skipped",
         "source_save": "success",
@@ -4314,10 +4314,10 @@
         "freshness": "success"
       },
       "catalogDay": "2026-12-29",
-      "savedSourceSha": "6ed35d2a68b78b77a232b8e6e24c0decbcb749bb",
-      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/52484390653",
-      "checkedOutSha": "a0edf1bea9482423edaaef499a435ea88c14f3a6",
-      "publishedUrlStateBlob": "b673fc77547cac78c88a80e658daf71141794726",
+      "savedSourceSha": "c4b279e399c55c57fc1fb7486d603cf3ffa45c7e",
+      "htmlUrl": "https://github.com/84lorinw-a11y/kingdom-circuit/actions/runs/52540373356",
+      "checkedOutSha": "a583f2595cf0f131da022d83a762e0d752b37d9d",
+      "publishedUrlStateBlob": "b1b1ac7e384212f513808bee6665c9047803d8d1",
       "attemptedCatalogDay": "2026-12-29"
     },
     "full:2026-12-29": {
