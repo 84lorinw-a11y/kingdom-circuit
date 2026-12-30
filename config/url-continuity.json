@@ -16025,7 +16025,9 @@
     },
     "manual:jackie-hill-perry-blameless-dallas-2027-03-04": {
       "path": "/event/blameless-the-tour-with-jackie-hill-perry-2027-03-04-dallas-206bae/",
-      "sourceIds": [],
+      "sourceIds": [
+        "ticketmaster:Z7r9jZ1AAkbFt"
+      ],
       "event": {
         "id": "manual:jackie-hill-perry-blameless-dallas-2027-03-04",
         "title": "Blameless: The Tour with Jackie Hill Perry",
@@ -16042,6 +16044,7 @@
         "artists": [
           "Jackie Hill Perry"
         ],
+        "headliner": "Jackie Hill Perry",
         "status": "scheduled",
         "eventType": "concert",
         "officialUrl": "https://stillblameless.com/tour",
@@ -16050,7 +16053,9 @@
         "imageType": "event_artwork",
         "confidence": "high",
         "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Studio at The Bomb Factory in Dallas.",
-        "mergedFromIds": []
+        "mergedFromIds": [
+          "ticketmaster:Z7r9jZ1AAkbFt"
+        ]
       }
     },
     "manual:jackie-hill-perry-blameless-orlando-2027-03-06": {
@@ -26070,7 +26075,8 @@
     "/event/rwg-tour-2027-2027-01-07-perryville-6a061f/": "/event/rwg-tour-2027-2027-01-08-perryville-6a061f/",
     "/event/xtreme-winter-2026-hulvey-and-anne-wilson-2026-12-30-gatlinburg-a4ae58/": "/event/xtreme-winter-2026-hulvey-and-anne-wilson-2026-12-30-gatlinburg-6b7934/",
     "/event/rock-the-universe-2027-2027-01-22-orlando-b1adef/": "/event/rock-the-universe-2027-2027-01-22-orlando-cc7c28/",
-    "/event/alive-music-festival-2027-2027-07-15-mineral-city-4cb1fc/": "/event/alive-music-festival-2027-2027-07-15-mineral-city-873455/"
+    "/event/alive-music-festival-2027-2027-07-15-mineral-city-4cb1fc/": "/event/alive-music-festival-2027-2027-07-15-mineral-city-873455/",
+    "/event/blameless-the-tour-with-jackie-hill-perry-2027-03-04-dallas-691699/": "/event/blameless-the-tour-with-jackie-hill-perry-2027-03-04-dallas-206bae/"
   },
   "pages": {
     "/artists/180mindset/": {
@@ -51083,5 +51089,5 @@
     "/event/stixx-aka-conejo-at-zeyzey-2026-10-15-miami-b00619/",
     "/event/winterslam-charity-tournament-5th-anniversary-2026-12-05-forest-park-eb8be2/"
   ],
-  "publishedAt": "2026-12-30T08:58:57.815687+00:00"
+  "publishedAt": "2026-12-30T12:22:45.585469+00:00"
 }
