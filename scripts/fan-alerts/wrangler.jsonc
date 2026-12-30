@@ -1,0 +1,21 @@
+{
+  "name": "kingdom-circuit-fan-alerts",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-11",
+  "workers_dev": true,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "kingdom-circuit-fan-alerts",
+    "database_id": "6e6954e4-2e80-4a32-947c-ab159dcbb634"
+  }],
+  "vars": {
+    "APP_ORIGIN": "https://kingdom-circuit-fan-alerts.84lorinw.workers.dev",
+    "SENDER_EMAIL": "hello@kingdomcircuit.com",
+    "REPLY_TO_EMAIL": "kingdomcircuit@gmail.com",
+    "DAILY_CAP": "300",
+    "CONFIRM_DAILY_CAP": "50"
+  },
+  "keep_vars": true,
+  "triggers": { "crons": ["*/15 * * * *"] }
+}

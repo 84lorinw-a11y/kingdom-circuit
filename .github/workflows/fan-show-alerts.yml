@@ -1,0 +1,39 @@
+name: Sync fan show alerts
+on:
+  workflow_run:
+    workflows: [Update and deploy show calendar]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kc-fan-show-alerts
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: >-
+      vars.FAN_ALERTS_ENABLED == 'true' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/fan-alerts/catalog.mjs
+            /scripts/fan-alerts/discovery/
+      - name: Sync the verified live release to fan alerts
+        env:
+          ALERTS_SYNC_SECRET: ${{ secrets.ALERTS_SYNC_SECRET }}
+          FAN_ALERTS_ORIGIN: ${{ vars.FAN_ALERTS_ORIGIN }}
+          PUBLICATION_RUN_ID: ${{ github.event.workflow_run.id }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/fan-alerts/discovery/trigger.py

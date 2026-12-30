@@ -1,0 +1,9 @@
+{
+  "name": "kingdom-circuit-my-shows",
+  "main": "index.mjs",
+  "compatibility_date": "2026-11-11",
+  "workers_dev": true,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "kingdom-circuit-fan-alerts", "database_id": "6e6954e4-2e80-4a32-947c-ab159dcbb634" }],
+  "triggers": { "crons": ["12,42 * * * *"] }
+}
