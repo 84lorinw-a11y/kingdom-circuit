@@ -1,10 +1,10 @@
 {
   "status": "warning",
   "collectorVersion": 8,
-  "lastAttempt": "2026-12-30T11:19:54Z",
-  "lastSuccessfulUpdate": "2026-12-30T11:19:54Z",
+  "lastAttempt": "2026-12-31T11:20:55Z",
+  "lastSuccessfulUpdate": "2026-12-31T11:20:55Z",
   "eventsPublished": 312,
-  "candidatesCollected": 680,
+  "candidatesCollected": 679,
   "artistsConfigured": 532,
   "artistsByPriority": {
     "priority1": 115,
@@ -15,12 +15,12 @@
   "socialSearchArtistsEnabled": 487,
   "freeTextAliasesProtected": 406,
   "artistsMatchedOnTicketmaster": 61,
-  "officialEventsFound": 66,
+  "officialEventsFound": 65,
   "ticketmasterEventsFound": 78,
   "instagramArtistsConfigured": 487,
   "instagramQueriesRun": 489,
   "instagramQueriesAttempted": 487,
-  "instagramResultsFound": 1,
+  "instagramResultsFound": 0,
   "instagramEventsFound": 0,
   "instagramCandidates": [
     {
@@ -46,16 +46,6 @@
       "state": "",
       "score": 2,
       "reason": "the known post was not publicly indexed with enough event details"
-    },
-    {
-      "url": "https://www.instagram.com/p/DOPKjp3jbDQ/",
-      "title": "Artforum | Hannah Wilke, Untitled (detail), 1987–92, thirty-eight ...",
-      "artists": [],
-      "date": "",
-      "city": "",
-      "state": "",
-      "score": 0,
-      "reason": "official artist ownership was not clear; live-music language was missing; a future date was not explicit; a U.S. city/state was not explicit; no tracked artist was confidently matched"
     }
   ],
   "instagramMode": "free priority-tier public-index scan; Stories, private posts, and unindexed posts are not visible",
@@ -201,7 +191,7 @@
     {
       "name": "Reach Records consolidated calendar",
       "status": "ok",
-      "eventsFound": 13
+      "eventsFound": 12
     },
     {
       "name": "Reach Records - 1K Phew",
@@ -637,5 +627,5 @@
   "artistWebsiteEventsFound": 0,
   "artistWebsiteSeedEvents": 20,
   "artistWebsiteEventsAdded": 0,
-  "artistWebsiteMergeAt": "2026-12-31T08:49:58Z"
+  "artistWebsiteMergeAt": "2026-12-31T12:14:50Z"
 }

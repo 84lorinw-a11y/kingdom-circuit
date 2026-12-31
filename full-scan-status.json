@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:57:28Z",
+  "generatedAt": "2026-12-31T11:58:01Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,9 +9,9 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 302,
-    "rawUpcomingUSRows": 94,
+    "rawUpcomingUSRows": 93,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 95,
+    "rawUpcomingRows": 94,
     "newEventsPublished": 17,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 538,
-    "no_events": 718,
-    "failed": 17
+    "no_events": 723,
+    "failed": 12
   },
   "newEvents": [],
   "sourceResults": [
@@ -6564,9 +6564,8 @@
       "artist": "Deraj",
       "source": "official website",
       "url": "https://bio.site/justderaj",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://bio.site/justderaj: HTTP Error 403: Forbidden"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Deraj",
@@ -7657,9 +7656,8 @@
       "artist": "ZEKE",
       "source": "official website",
       "url": "https://bio.site/zekegarciamusic",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://bio.site/zekegarciamusic: HTTP Error 403: Forbidden"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "ZEKE",
@@ -8232,9 +8230,8 @@
       "artist": "Lady Cam",
       "source": "official website",
       "url": "http://www.iloveladycam.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve http://www.iloveladycam.com/: HTTP Error 429: Too Many Requests"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Lady Cam",
@@ -9127,9 +9124,8 @@
       "artist": "Semajay ThegospelRapper",
       "source": "official website",
       "url": "https://bio.site/SemajayMusic",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://bio.site/SemajayMusic: HTTP Error 403: Forbidden"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Semajay ThegospelRapper",
@@ -9372,9 +9368,8 @@
       "artist": "Aable",
       "source": "official website",
       "url": "https://bio.site/aable",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://bio.site/aable: HTTP Error 403: Forbidden"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Aable",
