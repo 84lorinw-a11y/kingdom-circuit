@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:58:01Z",
+  "generatedAt": "2027-01-01T11:58:54Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 302,
-    "rawUpcomingUSRows": 93,
+    "rawUpcomingUSRows": 90,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 94,
-    "newEventsPublished": 17,
+    "rawUpcomingRows": 91,
+    "newEventsPublished": 16,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 538,
-    "no_events": 723,
-    "failed": 12
+    "no_events": 724,
+    "failed": 11
   },
   "newEvents": [],
   "sourceResults": [
@@ -9760,9 +9760,8 @@
       "artist": "Mynista",
       "source": "official website",
       "url": "https://www.mynista.com/",
-      "status": "failed",
-      "eventsFound": 0,
-      "error": "Unable to retrieve https://www.mynista.com/: HTTP Error 403: Forbidden"
+      "status": "no_events",
+      "eventsFound": 0
     },
     {
       "artist": "Mynista",
