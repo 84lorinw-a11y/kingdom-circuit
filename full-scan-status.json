@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:58:54Z",
+  "generatedAt": "2027-01-02T11:59:59Z",
   "artistsChecked": 532,
   "rawEventsFound": 0,
   "newEventsPublished": 0,
@@ -9,10 +9,10 @@
     "status": "ok",
     "artistsAttempted": 532,
     "resolved": 302,
-    "rawUpcomingUSRows": 90,
+    "rawUpcomingUSRows": 91,
     "rawUpcomingCARows": 1,
-    "rawUpcomingRows": 91,
-    "newEventsPublished": 16,
+    "rawUpcomingRows": 92,
+    "newEventsPublished": 17,
     "festivalCandidatesHeld": 0,
     "requestErrors": 0
   },
@@ -25,8 +25,8 @@
   "sourceStatusCounts": {
     "delegated_to_structured_rest": 532,
     "blocked_by_robots": 538,
-    "no_events": 724,
-    "failed": 11
+    "no_events": 723,
+    "failed": 12
   },
   "newEvents": [],
   "sourceResults": [
@@ -8230,8 +8230,9 @@
       "artist": "Lady Cam",
       "source": "official website",
       "url": "http://www.iloveladycam.com/",
-      "status": "no_events",
-      "eventsFound": 0
+      "status": "failed",
+      "eventsFound": 0,
+      "error": "Unable to retrieve http://www.iloveladycam.com/: HTTP Error 429: Too Many Requests"
     },
     {
       "artist": "Lady Cam",

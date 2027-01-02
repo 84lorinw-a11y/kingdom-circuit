@@ -1923,6 +1923,51 @@
     "organizerLinkName": "Murray Hill Theatre"
   },
   {
+    "id": "official:251d4a4346ad2bb4c509",
+    "title": "1K Phew — Live at Believe Music Hall",
+    "startDate": "2027-01-18",
+    "startTime": "",
+    "timezone": "",
+    "venue": "Believe Music Hall",
+    "address": "",
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "US",
+    "artists": [
+      "1K Phew"
+    ],
+    "headliner": "1K Phew",
+    "eventType": "concert",
+    "status": "scheduled",
+    "ticketUrl": "https://www.bandsintown.com/t/1041395739?app_id=01df058d58993b0aa9bad03067b3503e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket",
+    "officialUrl": "https://www.reachrecords.com/artists/1k-phew/",
+    "image": "assets/artists/1k-phew-owner-oct13.png",
+    "price": "",
+    "sourceName": "Reach Records - 1K Phew",
+    "sources": [
+      {
+        "name": "Reach Records - 1K Phew",
+        "url": "https://www.reachrecords.com/artists/1k-phew/",
+        "type": "reach_records",
+        "authority": "artist_label",
+        "priority": 86
+      },
+      {
+        "name": "Reach Records consolidated calendar",
+        "url": "https://www.reachrecords.com/events/",
+        "type": "reach_records",
+        "authority": "artist_label",
+        "priority": 84
+      }
+    ],
+    "lastVerified": "2027-01-02T11:22:07Z",
+    "confidence": "high",
+    "imageType": "artist",
+    "imagePosition": "50% 0%",
+    "verifiedVersion": 9,
+    "firstSeen": "2027-01-02T11:22:07Z"
+  },
+  {
     "id": "official:62b3f45ab589953c12cc",
     "title": "Rock the Universe 2027",
     "startDate": "2027-01-22",
@@ -1970,27 +2015,27 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "endDate": "2027-01-23",
+    "doorsTime": "16:00",
+    "auditVerified": "2026-10-08",
     "officialBill": [
       "1K Phew",
       "gio.",
       "Torey D'Shaun",
       "DJ Bryce G"
     ],
-    "doorsTime": "16:00",
     "ageRestriction": "All ages",
-    "scheduleNote": "Event-ticket holders may enter after 4 PM; each night runs until 1 AM. Individual performance times have not been announced.",
+    "imageOverride": true,
     "postalCode": "32819",
+    "scheduleNote": "Event-ticket holders may enter after 4 PM; each night runs until 1 AM. Individual performance times have not been announced.",
     "advertisedBilling": [
       "1K Phew",
       "gio.",
       "Torey D'Shaun",
       "DJ Bryce G"
     ],
-    "imageOverride": true,
-    "auditVerified": "2026-10-08",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -2151,34 +2196,34 @@
     "lastVerified": "2026-12-22T15:29:59+00:00",
     "confidence": "high",
     "endDate": "2027-01-23",
+    "imageSourceUrl": "https://zenwi.me/salt-and-light-nights",
+    "startDateTime": "2027-01-23T18:00:00-05:00",
+    "doorsTime": "17:30",
+    "imageSource": "Official Salt and Light Nights flyer on Zenwi’s event page",
+    "auditVerified": "2026-12-22",
+    "detailsPending": true,
+    "officialBill": [],
+    "publicDescription": "Azenwi 4 Africa hosts a fundraiser at Cafe Hey with coffee, tea and live music. Doors open at 5:30 PM. Zenwi’s event page gives a 6 PM start. The artist lineup is still to be announced.",
+    "ageRestriction": "Ages 16 and up. Guests under 18 must attend with a guardian over 18.",
+    "imageOverride": true,
+    "organizer": "Azenwi 4 Africa",
+    "postalCode": "33602",
+    "endTime": "19:30",
     "scheduleDetails": [
       {
         "label": "Event hours",
         "text": "Doors at 5:30 PM. Zenwi’s event page lists a 6 PM start, and the Instagram flyer lists a 7:30 PM end."
       }
     ],
-    "lineupStatus": "to_be_announced",
-    "detailsPending": true,
-    "organizerWebsite": "https://zenwi.me/salt-and-light-nights",
-    "officialBill": [],
-    "doorsTime": "17:30",
     "unconfirmedArtists": [
       "Zenwi"
     ],
     "detailImageLayout": "portrait",
-    "ageRestriction": "Ages 16 and up. Guests under 18 must attend with a guardian over 18.",
-    "endTime": "19:30",
-    "endDateTime": "2027-01-23T19:30:00-05:00",
-    "postalCode": "33602",
-    "imageSourceUrl": "https://zenwi.me/salt-and-light-nights",
-    "advertisedBilling": [],
-    "publicDescription": "Azenwi 4 Africa hosts a fundraiser at Cafe Hey with coffee, tea and live music. Doors open at 5:30 PM. Zenwi’s event page gives a 6 PM start. The artist lineup is still to be announced.",
-    "imageOverride": true,
+    "organizerWebsite": "https://zenwi.me/salt-and-light-nights",
     "confirmedMusicalBilling": [],
-    "organizer": "Azenwi 4 Africa",
-    "startDateTime": "2027-01-23T18:00:00-05:00",
-    "auditVerified": "2026-12-22",
-    "imageSource": "Official Salt and Light Nights flyer on Zenwi’s event page",
+    "advertisedBilling": [],
+    "lineupStatus": "to_be_announced",
+    "endDateTime": "2027-01-23T19:30:00-05:00",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -2222,7 +2267,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -2431,7 +2476,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "artist",
     "imagePosition": "50% 0%",
@@ -2573,25 +2618,25 @@
     "lastVerified": "2026-11-13",
     "confidence": "high",
     "endDate": "2027-02-15",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "startDateTime": "2027-02-15T19:00:00-06:00",
+    "doorsTime": "18:15",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-11-09",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "18:15",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Pageant in St. Louis. The show begins at 7 PM, with general admission doors at 6:15 PM. All ages are welcome.",
     "ageRestriction": "All ages",
+    "imageOverride": true,
+    "postalCode": "63112",
+    "detailImageLayout": "portrait",
     "scheduleNote": "General admission doors open at 6:15 PM. Show begins at 7 PM.",
     "venueUrl": "https://www.thepageant.com/venue-info/the-pageant/",
     "ticketUrlVerified": true,
-    "postalCode": "63112",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Pageant in St. Louis. The show begins at 7 PM, with general admission doors at 6:15 PM. All ages are welcome.",
-    "imageOverride": true,
-    "startDateTime": "2027-02-15T19:00:00-06:00",
-    "auditVerified": "2026-11-09",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -2638,23 +2683,23 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-02-16",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "doorsTime": "18:15",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "18:15",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Minglewood Hall in Memphis.",
     "ageRestriction": "All Ages",
+    "imageOverride": true,
+    "postalCode": "38104",
+    "detailImageLayout": "portrait",
     "venueUrl": "https://minglewoodhallmemphis.com/",
     "ticketUrlVerified": true,
-    "postalCode": "38104",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Minglewood Hall in Memphis.",
-    "imageOverride": true,
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -2701,23 +2746,23 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-02-18",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "doorsTime": "18:15",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "18:15",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Fillmore Charlotte in Charlotte.",
     "ageRestriction": "All Ages",
+    "imageOverride": true,
+    "postalCode": "28206",
+    "detailImageLayout": "portrait",
     "venueUrl": "https://www.fillmorenc.com/visit",
     "ticketUrlVerified": true,
-    "postalCode": "28206",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Fillmore Charlotte in Charlotte.",
-    "imageOverride": true,
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -2754,7 +2799,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "artist",
     "imagePosition": "50% 0%",
@@ -2792,7 +2837,7 @@
         "priority": 84
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "artist",
     "imagePosition": "center",
@@ -2914,22 +2959,22 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-02-20",
-    "officialBill": [
-      "Jackie Hill Perry"
-    ],
-    "detailImageLayout": "portrait",
-    "venueUrl": "https://ironcitybham.com/contact/",
-    "ticketUrlVerified": true,
-    "postalCode": "35233",
     "imageSourceUrl": "https://stillblameless.com/tour",
-    "advertisedBilling": [
+    "startDateTime": "2027-02-20T19:00:00-06:00",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
+    "officialBill": [
       "Jackie Hill Perry"
     ],
     "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Iron City in Birmingham.",
     "imageOverride": true,
-    "startDateTime": "2027-02-20T19:00:00-06:00",
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "postalCode": "35233",
+    "detailImageLayout": "portrait",
+    "venueUrl": "https://ironcitybham.com/contact/",
+    "ticketUrlVerified": true,
+    "advertisedBilling": [
+      "Jackie Hill Perry"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -2976,24 +3021,24 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-02-23",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "startDateTime": "2027-02-23T19:00:00-05:00",
+    "doorsTime": "18:15",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "18:15",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Union Transfer in Philadelphia.",
     "ageRestriction": "All Ages",
+    "imageOverride": true,
+    "postalCode": "19123",
+    "detailImageLayout": "portrait",
     "venueUrl": "https://utphilly.com/ticket-info/",
     "ticketUrlVerified": true,
-    "postalCode": "19123",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Union Transfer in Philadelphia.",
-    "imageOverride": true,
-    "startDateTime": "2027-02-23T19:00:00-05:00",
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3040,23 +3085,23 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-02-24",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "doorsTime": "19:00",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "19:00",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Irving Plaza in New York. General admission starts at 7 PM. The show starts at 7:30 PM. Guests under 16 must be accompanied by a guardian.",
     "ageRestriction": "16+ unless accompanied by a guardian",
+    "imageOverride": true,
+    "postalCode": "10003",
+    "detailImageLayout": "portrait",
     "venueUrl": "https://www.irvingplaza.com/visit",
     "ticketUrlVerified": true,
-    "postalCode": "10003",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Irving Plaza in New York. General admission starts at 7 PM. The show starts at 7:30 PM. Guests under 16 must be accompanied by a guardian.",
-    "imageOverride": true,
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3103,27 +3148,27 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-02-26",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "startDateTime": "2027-02-26T19:00:00-06:00",
+    "doorsTime": "18:15",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "18:15",
-    "detailImageLayout": "portrait",
-    "ageRestriction": "All Ages",
-    "venueUrl": "https://www.jamusa.com/venues/the-vic",
-    "postalCode": "60657",
-    "imageSourceUrl": "https://stillblameless.com/tour",
-    "advertisedBilling": [
-      "Jackie Hill Perry"
-    ],
     "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Vic Theatre in Chicago. Preston Perry is also billed as a guest; his role has not been specified.",
+    "ageRestriction": "All Ages",
     "imageOverride": true,
     "organizer": {
       "name": "TPR.",
       "url": "https://tprlive.co/"
     },
-    "startDateTime": "2027-02-26T19:00:00-06:00",
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "postalCode": "60657",
+    "detailImageLayout": "portrait",
+    "venueUrl": "https://www.jamusa.com/venues/the-vic",
+    "advertisedBilling": [
+      "Jackie Hill Perry"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3160,7 +3205,7 @@
         "priority": 74
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "endDate": "2027-02-27",
     "endTime": "19:00",
@@ -3205,24 +3250,24 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-02-28",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "startDateTime": "2027-02-28T20:00:00-05:00",
+    "doorsTime": "19:00",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "19:00",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Bogart's in Cincinnati.",
     "ageRestriction": "All Ages",
+    "imageOverride": true,
+    "postalCode": "45219",
+    "detailImageLayout": "portrait",
     "venueUrl": "https://www.bogarts.com/",
     "ticketUrlVerified": true,
-    "postalCode": "45219",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Bogart's in Cincinnati.",
-    "imageOverride": true,
-    "startDateTime": "2027-02-28T20:00:00-05:00",
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3269,24 +3314,24 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-03-03",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "startDateTime": "2027-03-03T19:00:00-06:00",
+    "doorsTime": "18:15",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "18:15",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Warehouse Live Midtown in Houston. Early entry starts at 6 PM. General admission starts at 6:15 PM.",
     "ageRestriction": "All Ages",
+    "imageOverride": true,
+    "postalCode": "77006",
+    "detailImageLayout": "portrait",
     "venueUrl": "https://warehouselivemidtown.com/",
     "ticketUrlVerified": true,
-    "postalCode": "77006",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to Warehouse Live Midtown in Houston. Early entry starts at 6 PM. General admission starts at 6:15 PM.",
-    "imageOverride": true,
-    "startDateTime": "2027-03-03T19:00:00-06:00",
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3333,24 +3378,24 @@
     "lastVerified": "2026-12-18T14:27:41+00:00",
     "confidence": "high",
     "endDate": "2027-03-04",
+    "imageSourceUrl": "https://stillblameless.com/tour",
+    "startDateTime": "2027-03-04T19:00:00-06:00",
+    "doorsTime": "18:15",
+    "imageSource": "Official Blameless: The Tour 2027 poster",
+    "auditVerified": "2026-12-18",
     "officialBill": [
       "Jackie Hill Perry"
     ],
-    "doorsTime": "18:15",
-    "detailImageLayout": "portrait",
+    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Studio at The Bomb Factory in Dallas.",
     "ageRestriction": "All Ages",
+    "imageOverride": true,
+    "postalCode": "75226",
+    "detailImageLayout": "portrait",
     "venueUrl": "https://www.thebombfactory.com/",
     "ticketUrlVerified": true,
-    "postalCode": "75226",
-    "imageSourceUrl": "https://stillblameless.com/tour",
     "advertisedBilling": [
       "Jackie Hill Perry"
     ],
-    "publicDescription": "Jackie Hill Perry brings Blameless: The Tour to The Studio at The Bomb Factory in Dallas.",
-    "imageOverride": true,
-    "startDateTime": "2027-03-04T19:00:00-06:00",
-    "auditVerified": "2026-12-18",
-    "imageSource": "Official Blameless: The Tour 2027 poster",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3550,20 +3595,20 @@
         "priority": 115
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "endDate": "2027-05-01",
-    "detailImageLayout": "portrait",
+    "imageSourceUrl": "https://www.instagram.com/p/DfTOHOODGjO/",
+    "startDateTime": "2027-05-01T18:00:00-05:00",
+    "imageSource": "APTITUDE official reschedule announcement",
+    "auditVerified": "2026-11-04",
+    "publicDescription": "Rescheduled from November 14, 2026 to May 1, 2027. Existing tickets remain valid.",
     "ageRestriction": "All ages",
+    "imageOverride": true,
     "endTime": "22:00",
+    "detailImageLayout": "portrait",
     "ticketUrlVerified": true,
     "endDateTime": "2027-05-01T22:00:00-05:00",
-    "imageSourceUrl": "https://www.instagram.com/p/DfTOHOODGjO/",
-    "publicDescription": "Rescheduled from November 14, 2026 to May 1, 2027. Existing tickets remain valid.",
-    "imageOverride": true,
-    "startDateTime": "2027-05-01T18:00:00-05:00",
-    "auditVerified": "2026-11-04",
-    "imageSource": "APTITUDE official reschedule announcement",
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3616,7 +3661,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -3663,36 +3708,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Tiffany Hudson"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "27607",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh9_zkCt1T/",
-    "advertisedBilling": [
+    "startDateTime": "2027-06-09T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Original city showcard shared by packathletics on Instagram.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Tiffany Hudson"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Carter-Finley Stadium with Phil Wickham and Tiffany Hudson. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "27607",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Tiffany Hudson"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-06-09T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Original city showcard shared by packathletics on Instagram.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Tiffany Hudson"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3752,36 +3797,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Tiffany Hudson"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "19148",
     "imageSourceUrl": "https://www.instagram.com/p/DgiVIiNG8ly/",
-    "advertisedBilling": [
+    "startDateTime": "2027-06-11T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Tiffany Hudson"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Citizens Bank Park with Phil Wickham and Tiffany Hudson. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "19148",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Tiffany Hudson"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-06-11T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Tiffany Hudson"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3849,36 +3894,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Lecrae"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "15212",
     "imageSourceUrl": "https://www.instagram.com/p/DgiFNd_kcQE/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-06-15T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Lecrae"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to PNC Park with Phil Wickham and Lecrae. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "15212",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Lecrae"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-06-15T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Lecrae"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -3915,7 +3960,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -3977,36 +4022,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Lecrae"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "20003",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh-vdfoxtK/",
-    "advertisedBilling": [
+    "startDateTime": "2027-06-18T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Lecrae"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Nationals Park with Phil Wickham and Lecrae. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "20003",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Lecrae"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-06-18T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Lecrae"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4043,7 +4088,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4105,36 +4150,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "indie tribe."
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "40208",
     "imageSourceUrl": "https://www.instagram.com/p/DgiEPcAkcxf/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-06-21T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "indie tribe."
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to L&N Federal Credit Union Stadium with Phil Wickham and indie tribe. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "40208",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "indie tribe."
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-06-21T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "indie tribe."
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4194,19 +4239,12 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Kari Jobe",
-      "Cody Carnes"
-    ],
-    "doorsTime": "17:30",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "The venue lists an artist presale beginning December 9, 2026, at 10:00 AM local time. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": true,
-    "postalCode": "48201",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDXDNkdwA/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-06-23T19:00:00-04:00",
+    "doorsTime": "17:30",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Kari Jobe",
@@ -4214,19 +4252,26 @@
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Fifth Third Park with Phil Wickham, Kari Jobe and Cody Carnes. The venue lists an artist presale beginning December 9, 2026, at 10:00 AM local time. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "48201",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "The venue lists an artist presale beginning December 9, 2026, at 10:00 AM local time. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": true,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Kari Jobe",
       "Cody Carnes"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-06-23T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Kari Jobe",
+      "Cody Carnes"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4263,7 +4308,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4310,19 +4355,12 @@
     ],
     "lastVerified": "2026-12-21T17:09:09+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Kari Jobe",
-      "Cody Carnes"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "venueUrl": "https://nissanstadium.com/event/forrest-frank-june-26-2027/",
-    "ticketUrlVerified": false,
-    "postalCode": "37213",
     "imageSourceUrl": "https://www.instagram.com/p/DhI1YEihXOj/",
-    "advertisedBilling": [
+    "startDateTime": "2027-06-26T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Nissan Stadium Nashville concert poster announcing standard tickets sold out",
+    "auditVerified": "2026-12-21",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Kari Jobe",
@@ -4330,20 +4368,27 @@
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to the new Nissan Stadium with Phil Wickham, Kari Jobe and Cody Carnes. The stadium announced that standard tickets sold out, with premium suites and studio boxes still available at the time of the announcement.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "37213",
     "publicNotice": "Nissan Stadium announced that standard tickets sold out. Check with the venue for premium suites and studio boxes.",
+    "detailImageLayout": "portrait",
+    "venueUrl": "https://nissanstadium.com/event/forrest-frank-june-26-2027/",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Kari Jobe",
       "Cody Carnes"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-06-26T19:00:00-05:00",
-    "auditVerified": "2026-12-21",
-    "imageSource": "Nissan Stadium Nashville concert poster announcing standard tickets sold out",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Kari Jobe",
+      "Cody Carnes"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4403,36 +4448,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Chris Tomlin"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": true,
-    "postalCode": "35203",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh-WN9jSA4/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-07T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Original city showcard shared by protectivestadium on Instagram.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Protective Stadium with Phil Wickham and Chris Tomlin. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "35203",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": true,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-07T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Original city showcard shared by protectivestadium on Instagram.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Chris Tomlin"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4492,36 +4537,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Chris Tomlin"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "33607",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh_MfODeD9/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-09T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Original city showcard shared by rjstadium on Instagram.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Raymond James Stadium with Phil Wickham and Chris Tomlin. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "33607",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-09T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Original city showcard shared by rjstadium on Instagram.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Chris Tomlin"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4581,36 +4626,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Chris Tomlin"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "33125",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh_DhsDbF5/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-11T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Original city showcard shared by loandepotpark on Instagram.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to loanDepot Park with Phil Wickham and Chris Tomlin. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time. The venue offers registration for presale updates on its concert page.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "33125",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-11T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Original city showcard shared by loandepotpark on Instagram.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Chris Tomlin"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4670,36 +4715,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Chris Tomlin"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "30339",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh_EPlBZ2g/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-14T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Truist Park with Phil Wickham and Chris Tomlin. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "30339",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-14T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Chris Tomlin"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4749,24 +4794,10 @@
     "lastVerified": "2026-12-23T20:09:55+00:00",
     "confidence": "high",
     "endDate": "2027-07-17",
-    "scheduleDetails": [
-      {
-        "label": "Thursday, July 15",
-        "text": "De La Cruz plays the Next Gen Stage from 10:15 to 10:55 AM, followed by Madalyn Rae from 11 to 11:45 AM. Set for the Fall plays the Woods Stage at 11:15 AM. Gable Price & Friends play the Next Gen Stage at noon and the Main Stage at 5:15 PM. Gabe Von Oven performs on the Next Gen Stage from 1:15 to 2:05 PM. Alex Jean follows from 2:30 to 3:30 PM, while DOE plays the Woods Stage. for KING + COUNTRY plays the Main Stage from 9:15 to 11 PM."
-      },
-      {
-        "label": "Friday, July 16",
-        "text": "Kaden Jordan plays the Next Gen Stage from 10:15 to 10:55 AM. Grace Runkle follows at noon, Keep Warm at 1:15 PM and Bodie. at 2:30 PM. Alex Jean plays the Main Stage from 4 to 4:45 PM. Jamie MacDonald closes the Main Stage from 7:30 to 8:40 PM."
-      },
-      {
-        "label": "Saturday, July 17",
-        "text": "Hailey Hutcheson plays the Next Gen Stage from 1:15 to 2:05 PM. Jon Keith follows from 2:30 to 3:30 PM while Joe L Barnes plays the Woods Stage. On the Main Stage, Bodie. performs from 3:30 to 4 PM and Madison Ryann Ward from 4 to 4:50 PM."
-      },
-      {
-        "label": "Entry",
-        "text": "The Welcome Center opens at 9 AM Eastern each day. All set times are local."
-      }
-    ],
+    "imageSourceUrl": "https://www.instagram.com/p/DhTHXbjFnJv/?img_index=2",
+    "doorsTime": "09:00",
+    "imageSource": "Alive Music Festival’s July 15–17 lineup flyer published December 23, 2026",
+    "auditVerified": "2026-12-23",
     "officialBill": [
       "for KING + COUNTRY",
       "Alex Jean",
@@ -4786,33 +4817,34 @@
       "Kaden Jordan",
       "Grace Runkle"
     ],
-    "doorsTime": "09:00",
-    "detailImageLayout": "portrait",
-    "ageRestriction": "All ages",
-    "ticketUrlVerified": true,
-    "postalCode": "44656",
-    "imageSourceUrl": "https://www.instagram.com/p/DhTHXbjFnJv/?img_index=2",
-    "advertisedBilling": [
-      "for KING + COUNTRY",
-      "Alex Jean",
-      "DOE",
-      "Joe L Barnes",
-      "Gable Price & Friends",
-      "Set for the Fall",
-      "Keep Warm",
-      "Jamie MacDonald",
-      "Jon Keith",
-      "Bodie.",
-      "Madison Ryann Ward",
-      "De La Cruz",
-      "Madalyn Rae",
-      "Gabe Von Oven",
-      "Hailey Hutcheson",
-      "Kaden Jordan",
-      "Grace Runkle"
-    ],
     "publicDescription": "Kaden Jordan opens the Next Gen Stage on Friday, July 16, at 10:15 AM. Jon Keith plays that stage on Saturday at 2:30 PM. Alex Jean plays the Next Gen Stage on Thursday at 2:30 PM and the Main Stage on Friday at 4 PM. De La Cruz opens Thursday at 10:15 AM. All times are Eastern.",
+    "ageRestriction": "All ages",
     "imageOverride": true,
+    "organizer": {
+      "name": "Alive Music Festival",
+      "url": "https://www.alive.org/"
+    },
+    "postalCode": "44656",
+    "scheduleDetails": [
+      {
+        "label": "Thursday, July 15",
+        "text": "De La Cruz plays the Next Gen Stage from 10:15 to 10:55 AM, followed by Madalyn Rae from 11 to 11:45 AM. Set for the Fall plays the Woods Stage at 11:15 AM. Gable Price & Friends play the Next Gen Stage at noon and the Main Stage at 5:15 PM. Gabe Von Oven performs on the Next Gen Stage from 1:15 to 2:05 PM. Alex Jean follows from 2:30 to 3:30 PM, while DOE plays the Woods Stage. for KING + COUNTRY plays the Main Stage from 9:15 to 11 PM."
+      },
+      {
+        "label": "Friday, July 16",
+        "text": "Kaden Jordan plays the Next Gen Stage from 10:15 to 10:55 AM. Grace Runkle follows at noon, Keep Warm at 1:15 PM and Bodie. at 2:30 PM. Alex Jean plays the Main Stage from 4 to 4:45 PM. Jamie MacDonald closes the Main Stage from 7:30 to 8:40 PM."
+      },
+      {
+        "label": "Saturday, July 17",
+        "text": "Hailey Hutcheson plays the Next Gen Stage from 1:15 to 2:05 PM. Jon Keith follows from 2:30 to 3:30 PM while Joe L Barnes plays the Woods Stage. On the Main Stage, Bodie. performs from 3:30 to 4 PM and Madison Ryann Ward from 4 to 4:50 PM."
+      },
+      {
+        "label": "Entry",
+        "text": "The Welcome Center opens at 9 AM Eastern each day. All set times are local."
+      }
+    ],
+    "detailImageLayout": "portrait",
+    "ticketUrlVerified": true,
     "confirmedMusicalBilling": [
       "for KING + COUNTRY",
       "Alex Jean",
@@ -4832,12 +4864,25 @@
       "Kaden Jordan",
       "Grace Runkle"
     ],
-    "organizer": {
-      "name": "Alive Music Festival",
-      "url": "https://www.alive.org/"
-    },
-    "auditVerified": "2026-12-23",
-    "imageSource": "Alive Music Festival’s July 15–17 lineup flyer published December 23, 2026",
+    "advertisedBilling": [
+      "for KING + COUNTRY",
+      "Alex Jean",
+      "DOE",
+      "Joe L Barnes",
+      "Gable Price & Friends",
+      "Set for the Fall",
+      "Keep Warm",
+      "Jamie MacDonald",
+      "Jon Keith",
+      "Bodie.",
+      "Madison Ryann Ward",
+      "De La Cruz",
+      "Madalyn Rae",
+      "Gabe Von Oven",
+      "Hailey Hutcheson",
+      "Kaden Jordan",
+      "Grace Runkle"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -4874,7 +4919,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -4921,36 +4966,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Chris Tomlin"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "73019",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh_zuJxbC1/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-16T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Gaylord Family - Oklahoma Memorial Stadium with Phil Wickham and Chris Tomlin. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "73019",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-16T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Chris Tomlin"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5010,36 +5055,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Chris Tomlin"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "The venue lists an artist presale beginning December 9, 2026, at 10:00 AM local time. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "50011",
     "imageSourceUrl": "https://www.instagram.com/p/DgiD_ZTkRi3/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-18T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Jack Trice Stadium with Phil Wickham and Chris Tomlin. The venue lists an artist presale beginning December 9, 2026, at 10:00 AM local time. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "50011",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "The venue lists an artist presale beginning December 9, 2026, at 10:00 AM local time. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Chris Tomlin"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-18T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Chris Tomlin"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5100,36 +5145,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Hulvey"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "72701",
     "imageSourceUrl": "https://www.instagram.com/p/DgiAQyiyOD4/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-23T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Official city showcard shared by @arkrazorbacks.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Hulvey"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Razorback Stadium with Phil Wickham and Hulvey. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "72701",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Hulvey"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-23T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Official city showcard shared by @arkrazorbacks.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Hulvey"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5166,7 +5211,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5227,36 +5272,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Tauren Wells"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "43210",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh-uc2DcNG/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-25T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Official city showcard shared by @theschott.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Tauren Wells"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Ohio Stadium with Phil Wickham and Tauren Wells. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "43210",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Tauren Wells"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-25T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Official city showcard shared by @theschott.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Tauren Wells"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5302,36 +5347,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Tauren Wells"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "60613",
     "imageSourceUrl": "https://www.instagram.com/p/DgiD1GDlrRG/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-27T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Tauren Wells"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Wrigley Field with Phil Wickham and Tauren Wells. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "60613",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Tauren Wells"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-27T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Tauren Wells"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5392,36 +5437,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "KB"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "53214",
     "imageSourceUrl": "https://www.instagram.com/p/Dgi8_-_Dfo5/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-29T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "KB"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to American Family Field with Phil Wickham and KB. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "53214",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "KB"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-29T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "KB"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5482,36 +5527,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "KB"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "55403",
     "imageSourceUrl": "https://www.instagram.com/p/Dgi8_-_Dfo5/",
-    "advertisedBilling": [
+    "startDateTime": "2027-07-31T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "KB"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Target Field with Phil Wickham and KB. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "55403",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "KB"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-07-31T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "KB"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5572,36 +5617,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "KB"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "63102",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh_PaqoSjV/",
-    "advertisedBilling": [
+    "startDateTime": "2027-08-02T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "KB"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Busch Stadium with Phil Wickham and KB. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "63102",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "KB"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-08-02T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "KB"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5638,7 +5683,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -5685,36 +5730,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Crowder"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "76011",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDQO4D6vm/",
-    "advertisedBilling": [
+    "startDateTime": "2027-08-06T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Original city showcard shared by attstadium on Instagram.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Crowder"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to AT&T Stadium with Phil Wickham and Crowder. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "76011",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Crowder"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-08-06T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Original city showcard shared by attstadium on Instagram.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Crowder"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5774,36 +5819,36 @@
     ],
     "lastVerified": "2026-12-04T16:12:09+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Crowder"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": true,
-    "postalCode": "78203",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDonPEY2n/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-08-08T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Crowder"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Alamodome with Phil Wickham and Crowder. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "78203",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": true,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Crowder"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-08-08T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Crowder"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5863,36 +5908,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Brooke Ligertwood"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "46225",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDPyXkWmY/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-08-22T19:00:00-04:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Brooke Ligertwood"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Lucas Oil Stadium with Phil Wickham and Brooke Ligertwood. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "46225",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Brooke Ligertwood"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-08-22T19:00:00-04:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Brooke Ligertwood"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -5952,36 +5997,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Brooke Ligertwood"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "64129",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDPyXkWmY/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-08-26T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Brooke Ligertwood"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Kauffman Stadium with Phil Wickham and Brooke Ligertwood. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "64129",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Brooke Ligertwood"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-08-26T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Brooke Ligertwood"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6137,36 +6182,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Crowder"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "80205",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDonPEY2n/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-08-28T19:00:00-06:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Crowder"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Coors Field with Phil Wickham and Crowder. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "80205",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Crowder"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-08-28T19:00:00-06:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Crowder"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6212,36 +6257,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "TobyMac"
-    ],
-    "doorsTime": "16:30",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time. TPR lists a 6:30 PM start. Forrest Frank’s tour calendar lists 7 PM.",
-    "ticketUrlVerified": false,
-    "postalCode": "97205",
     "imageSourceUrl": "https://www.instagram.com/p/DgiELR_ESSA/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-01T18:30:00-07:00",
+    "doorsTime": "16:30",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "TobyMac"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Providence Park with Phil Wickham and TobyMac. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time. TPR lists a 6:30 PM start. Forrest Frank’s tour calendar lists 7 PM.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "97205",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time. TPR lists a 6:30 PM start. Forrest Frank’s tour calendar lists 7 PM.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "TobyMac"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-01T18:30:00-07:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "TobyMac"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6285,7 +6330,7 @@
         "priority": 94
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6346,36 +6391,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "TobyMac"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "84112",
     "imageSourceUrl": "https://www.instagram.com/p/DgiELR_ESSA/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-03T19:00:00-06:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "TobyMac"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Rice Eccles Stadium with Phil Wickham and TobyMac. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "84112",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "TobyMac"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-03T19:00:00-06:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "TobyMac"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6435,36 +6480,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "TobyMac"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "83706",
     "imageSourceUrl": "https://www.instagram.com/p/DgiELR_ESSA/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-05T19:00:00-06:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "TobyMac"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Albertsons Stadium with Phil Wickham and TobyMac. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "83706",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "TobyMac"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-05T19:00:00-06:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "TobyMac"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6525,36 +6570,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Andy Mineo"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "98134",
     "imageSourceUrl": "https://www.instagram.com/p/DgiL-xVuw5m/",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-08T19:00:00-07:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Andy Mineo"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to T-Mobile Park with Phil Wickham and Andy Mineo. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "98134",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Andy Mineo"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-08T19:00:00-07:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Andy Mineo"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6591,7 +6636,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6653,36 +6698,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Andy Mineo"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "92101",
     "imageSourceUrl": "https://www.instagram.com/p/DgiIacNtPAq/",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-12T19:00:00-07:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Andy Mineo"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Petco Park with Phil Wickham and Andy Mineo. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "92101",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Andy Mineo"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-12T19:00:00-07:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Andy Mineo"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6719,7 +6764,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6780,36 +6825,36 @@
     ],
     "lastVerified": "2026-12-04T16:12:09+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Brooke Ligertwood"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "92806",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDPyXkWmY/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-16T19:00:00-07:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Brooke Ligertwood"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Angel Stadium with Phil Wickham and Brooke Ligertwood. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "92806",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Brooke Ligertwood"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-16T19:00:00-07:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Brooke Ligertwood"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6870,36 +6915,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Hulvey"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "85004",
     "imageSourceUrl": "https://www.instagram.com/p/Dgh-jKshvzu/",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-18T19:00:00-07:00",
+    "doorsTime": "17:00",
+    "imageSource": "Original city showcard shared by chasefield on Instagram.",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Hulvey"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Chase Field with Phil Wickham and Hulvey. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "85004",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Hulvey"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-18T19:00:00-07:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Original city showcard shared by chasefield on Instagram.",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Hulvey"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
@@ -6936,7 +6981,7 @@
         "priority": 90
       }
     ],
-    "lastVerified": "2027-01-01T11:21:06Z",
+    "lastVerified": "2027-01-02T11:22:07Z",
     "confidence": "high",
     "imageType": "event_artwork",
     "imagePosition": "center",
@@ -6998,36 +7043,36 @@
     ],
     "lastVerified": "2026-12-04T16:09:34+00:00",
     "confidence": "high",
-    "officialBill": [
-      "Forrest Frank",
-      "Phil Wickham",
-      "Hulvey"
-    ],
-    "doorsTime": "17:00",
-    "detailImageLayout": "portrait",
-    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
-    "ticketUrlVerified": false,
-    "postalCode": "77002",
     "imageSourceUrl": "https://www.instagram.com/p/DgiDWO5kU7X/?img_index=2",
-    "advertisedBilling": [
+    "startDateTime": "2027-09-24T19:00:00-05:00",
+    "doorsTime": "17:00",
+    "imageSource": "Organizer or artist Instagram event artwork",
+    "auditVerified": "2026-12-04",
+    "officialBill": [
       "Forrest Frank",
       "Phil Wickham",
       "Hulvey"
     ],
     "publicDescription": "Forrest Frank brings The Jesus Generation World Tour to Daikin Park with Phil Wickham and Hulvey. TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
     "imageOverride": true,
+    "organizer": {
+      "name": "TPR.",
+      "url": "https://tprlive.co"
+    },
+    "postalCode": "77002",
+    "detailImageLayout": "portrait",
+    "scheduleNote": "TPR’s presale runs December 10, 2026, from 10 AM to 10 PM local time. General ticket sales open December 11, 2026, at 10 AM local time.",
+    "ticketUrlVerified": false,
     "confirmedMusicalBilling": [
       "Forrest Frank",
       "Phil Wickham",
       "Hulvey"
     ],
-    "organizer": {
-      "name": "TPR.",
-      "url": "https://tprlive.co"
-    },
-    "startDateTime": "2027-09-24T19:00:00-05:00",
-    "auditVerified": "2026-12-04",
-    "imageSource": "Organizer or artist Instagram event artwork",
+    "advertisedBilling": [
+      "Forrest Frank",
+      "Phil Wickham",
+      "Hulvey"
+    ],
     "imageType": "event_artwork",
     "imagePosition": "center",
     "verifiedVersion": 9,
